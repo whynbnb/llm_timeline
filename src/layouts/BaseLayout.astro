@@ -24,11 +24,140 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
     <title>{title}</title>
     <script is:inline>
       (function () {
-        try {
-          var saved = localStorage.getItem('llm-timeline-theme');
-          var theme = saved === 'dark' ? 'dark' : 'light';
-          document.documentElement.setAttribute('data-theme', theme);
-        } catch (e) {}
+        var KEY = 'llm-timeline-theme';
+        var root = document.documentElement;
+
+        function normalize(value) {
+          return value === 'dark' ? 'dark' : value === 'light' ? 'light' : null;
+        }
+
+        function readStored() {
+          try {
+            return normalize(localStorage.getItem(KEY));
+          } catch (e) {
+            return null;
+          }
+        }
+
+        function readParam() {
+          try {
+            return normalize(new URLSearchParams(location.search).get('theme'));
+          } catch (e) {
+            return null;
+          }
+        }
+
+        // On file:// some browsers isolate localStorage per file, so the theme
+        // is also carried on internal links as ?theme=dark|light.
+        function decorateLinks(theme) {
+          if (!document.body) return;
+          var links = document.querySelectorAll('a[href]');
+          for (var i = 0; i < links.length; i++) {
+            var a = links[i];
+            var href = a.getAttribute('href');
+            if (!href || href.charAt(0) === '#' || /^(https?:|mailto:|tel:|javascript:)/i.test(href)) continue;
+            try {
+              var url = new URL(href, location.href);
+              if (url.protocol !== location.protocol || !/\.html$/i.test(url.pathname)) continue;
+              if (url.protocol !== 'file:' && url.origin !== location.origin) continue;
+              url.searchParams.set('theme', theme);
+              a.setAttribute('href', url.href);
+            } catch (e) {}
+          }
+        }
+
+        function updateLocation(theme) {
+          try {
+            var url = new URL(location.href);
+            url.searchParams.set('theme', theme);
+            history.replaceState(null, '', url.href);
+          } catch (e) {}
+        }
+
+        function syncButton(theme) {
+          var btn = document.getElementById('theme-toggle');
+          if (!btn) return;
+          var label = theme === 'dark' ? btn.getAttribute('data-label-light') : btn.getAttribute('data-label-dark');
+          if (label) {
+            btn.setAttribute('aria-label', label);
+            btn.setAttribute('title', label);
+          }
+          btn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+        }
+
+        function apply(theme, persist) {
+          theme = theme === 'dark' ? 'dark' : 'light';
+          root.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#15171a' : '#f7f5f0');
+          if (persist) {
+            try {
+              localStorage.setItem(KEY, theme);
+            } catch (e) {}
+          }
+          window.__theme = theme;
+          syncButton(theme);
+        }
+
+        function decorate(theme) {
+          if (!window.__themeExplicit) return;
+          decorateLinks(theme);
+          updateLocation(theme);
+        }
+
+        function notify(theme) {
+          try {
+            window.dispatchEvent(new CustomEvent('themechange', { detail: theme }));
+          } catch (e) {}
+        }
+
+        window.__getTheme = function () {
+          return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+        };
+
+        window.__setTheme = function (theme) {
+          window.__themeExplicit = true;
+          apply(theme, true);
+          decorate(window.__theme);
+          notify(window.__theme);
+        };
+
+        window.__syncTheme = function () {
+          var stored = readStored();
+          window.__themeExplicit = !!stored;
+          apply(stored || 'light', false);
+          decorate(window.__theme);
+          notify(window.__theme);
+        };
+
+        var fromParam = readParam();
+        var stored = readStored();
+        window.__themeExplicit = !!(fromParam || stored);
+        apply(fromParam || stored || 'light', !!fromParam);
+
+        // Re-apply once the DOM exists (toggle label, internal links, URL).
+        document.addEventListener('DOMContentLoaded', function () {
+          apply(root.getAttribute('data-theme'), false);
+          decorate(window.__theme);
+        });
+
+        // Browser back/forward cache can restore an old DOM; resync.
+        window.addEventListener('pageshow', function (ev) {
+          if (ev.persisted) window.__syncTheme();
+        });
+
+        // Keep other open tabs/pages in step.
+        window.addEventListener('storage', function (ev) {
+          if (ev.key === KEY) {
+            var next = normalize(ev.newValue) || 'light';
+            window.__themeExplicit = true;
+            apply(next, false);
+            decorate(next);
+            notify(next);
+          } else if (ev.key === null) {
+            window.__syncTheme();
+          }
+        });
       })();
     </script>
   </head>

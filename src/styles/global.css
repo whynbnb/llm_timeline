@@ -15,12 +15,12 @@
   --radius-lg: 8px;
   --radius-xl: 10px;
   --gold: #a44a2a;
-  --cat-model: #5478ad;
-  --cat-opensource: #478b73;
-  --cat-research: #796dab;
-  --cat-compute: #ac7e36;
-  --cat-policy: #ad5656;
-  --cat-business: #9c6280;
+  --cat-model: #5f86bd;
+  --cat-opensource: #4f9880;
+  --cat-research: #8879bd;
+  --cat-compute: #bd8f45;
+  --cat-policy: #bf6464;
+  --cat-business: #b06f90;
 }
 
 html[data-theme='dark'] {
@@ -31,8 +31,8 @@ html[data-theme='dark'] {
   --border: rgba(235, 228, 216, 0.1);
   --border-strong: rgba(235, 228, 216, 0.26);
   --text: #e8e3da;
-  --text-dim: #b0a99d;
-  --text-faint: #7f7a71;
+  --text-dim: #b6afa3;
+  --text-faint: #938d83;
   --accent: #d08a63;
   --accent-2: #c2a377;
   --accent-contrast: #15171a;
@@ -43,7 +43,7 @@ html[data-theme='dark'] {
   --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
   --shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.2);
   --rail: #3a3d42;
-  --topbar-bg: rgba(21, 23, 26, 0.95);
+  --topbar-bg: #15171a;
   --code-bg: rgba(0, 0, 0, 0.25);
   --gold: #d08a63;
   color-scheme: dark;
@@ -57,8 +57,8 @@ html[data-theme='light'] {
   --border: #e2ddd2;
   --border-strong: #c5beb0;
   --text: #22252a;
-  --text-dim: #555b63;
-  --text-faint: #83888f;
+  --text-dim: #525860;
+  --text-faint: #6e747c;
   --accent: #a44a2a;
   --accent-2: #8a6a4a;
   --accent-contrast: #f7f5f0;
@@ -69,7 +69,7 @@ html[data-theme='light'] {
   --shadow: 0 10px 28px rgba(40, 34, 24, 0.08);
   --shadow-soft: 0 1px 3px rgba(40, 34, 24, 0.05);
   --rail: #d5cfc3;
-  --topbar-bg: rgba(247, 245, 240, 0.96);
+  --topbar-bg: #f7f5f0;
   --code-bg: rgba(34, 37, 42, 0.05);
   --gold: #a44a2a;
   color-scheme: light;
@@ -98,7 +98,6 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
-  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 ::selection {
@@ -1188,14 +1187,6 @@ html[data-theme='light'] .source.type-repo {
   .container,
   .topbar-inner {
     width: min(1080px, 100% - 28px);
-  }
-
-  .topnav {
-    gap: 14px;
-  }
-
-  .topnav > a:not(.lang-switch) {
-    display: none;
   }
 
   .hero {
@@ -3395,4 +3386,127 @@ html[data-theme='light'] .ecard:hover {
 
 [data-axis-group='category'] .chip-cat.is-active .chip-count {
   opacity: 0.55;
+}
+
+
+/* ==========================================================================
+   Header layout: brand / primary nav / actions (keeps nav reachable on mobile)
+   ========================================================================== */
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+}
+
+.topnav {
+  margin-left: auto;
+  gap: 20px;
+  font-size: 0.88rem;
+}
+
+.topnav > a {
+  color: var(--text-dim);
+  text-decoration: none;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.topnav > a:hover,
+.topnav > a.is-current {
+  color: var(--text);
+}
+
+.topnav > a.is-current {
+  font-weight: 600;
+}
+
+.topbar-actions .lang-switch {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+  line-height: 1;
+}
+
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 116px;
+  }
+
+  .topbar-inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 9px 0 0;
+    gap: 0 12px;
+  }
+
+  .brand {
+    order: 1;
+    height: 36px;
+  }
+
+  .topbar-actions {
+    order: 2;
+    margin-left: auto;
+    gap: 8px;
+  }
+
+  .topbar-actions .icon-btn {
+    width: 30px;
+    height: 30px;
+    padding: 6px;
+  }
+
+  .topbar-actions .lang-switch {
+    height: 30px;
+    padding: 0 9px;
+    font-size: 0.78rem !important;
+  }
+
+  .topnav {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+    margin-top: 8px;
+    padding: 8px 0;
+    border-top: 1px solid var(--border);
+    gap: 18px;
+    font-size: 0.86rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .topnav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .topnav > a {
+    flex: none;
+  }
+}
+
+/* Long source titles shrink inside narrow cards instead of being clipped */
+.source {
+  max-width: 100%;
+}
+
+.source-title {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  .event-sources {
+    align-items: stretch;
+  }
+
+  .source-list {
+    width: 100%;
+  }
 }

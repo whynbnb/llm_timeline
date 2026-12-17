@@ -18,12 +18,12 @@ const yearsDesc = [...stats.years].reverse();
 const buildDate = new Date().toISOString().slice(0, 10);
 
 const catColor: Record<string, string> = {
-  model: '#5478ad',
-  opensource: '#478b73',
-  research: '#796dab',
-  compute: '#ac7e36',
-  policy: '#ad5656',
-  business: '#9c6280',
+  model: '#5f86bd',
+  opensource: '#4f9880',
+  research: '#8879bd',
+  compute: '#bd8f45',
+  policy: '#bf6464',
+  business: '#b06f90',
 };
 
 const catCount = (k: string) => stats.byCategory[k] ?? 0;
@@ -76,7 +76,7 @@ function sourceTypeSummary(e: TimelineEvent) {
 <BaseLayout locale={locale} title={`${t.siteName} · ${t.siteTagline}`} description={t.heroSubtitle}>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href={locale === 'zh' ? './' : '../'}>
+      <a class="brand" href={locale === 'zh' ? './index.html' : '../index.html'}>
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="9"></circle>
@@ -88,10 +88,12 @@ function sourceTypeSummary(e: TimelineEvent) {
       <nav class="topnav" aria-label="Primary">
         <a id="nav-timeline" href="#timeline">{locale === 'zh' ? '时间线' : 'Timeline'}</a>
         <a id="nav-cards" href="#cards">{locale === 'zh' ? '卡片' : 'Cards'}</a>
-        <a href={locale === 'zh' ? 'axis/index.html' : '../axis/index.html'}>{locale === 'zh' ? '时间轴' : 'Time Axis'}</a>
+        <a href="axis/index.html">{locale === 'zh' ? '时间轴' : 'Time Axis'}</a>
         <a href="#about">{locale === 'zh' ? '关于' : 'About'}</a>
+      </nav>
+      <div class="topbar-actions">
         <a class="lang-switch" href={t.langSwitchHref}>{t.langSwitch}</a>
-        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle}>
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle} data-label-dark={t.themeToDark} data-label-light={t.themeToLight}>
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
@@ -100,7 +102,7 @@ function sourceTypeSummary(e: TimelineEvent) {
             <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path>
           </svg>
         </button>
-      </nav>
+      </div>
     </div>
   </header>
 
@@ -862,10 +864,7 @@ function sourceTypeSummary(e: TimelineEvent) {
       // theme toggle
       const themeBtn = $('#theme-toggle');
       themeBtn.addEventListener('click', () => {
-        const cur = document.documentElement.getAttribute('data-theme');
-        const next = cur === 'light' ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', next);
-        try { localStorage.setItem('llm-timeline-theme', next); } catch (e) {}
+        window.__setTheme(window.__getTheme() === 'light' ? 'dark' : 'light');
       });
 
       // "/" focuses search, Escape closes modal / blurs search

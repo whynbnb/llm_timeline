@@ -13,12 +13,12 @@ const { locale } = Astro.props;
 const t = getUI(locale);
 const stats = computeStats(events);
 const catColor: Record<string, string> = {
-  model: '#5478ad',
-  opensource: '#478b73',
-  research: '#796dab',
-  compute: '#ac7e36',
-  policy: '#ad5656',
-  business: '#9c6280',
+  model: '#5f86bd',
+  opensource: '#4f9880',
+  research: '#8879bd',
+  compute: '#bd8f45',
+  policy: '#bf6464',
+  business: '#b06f90',
 };
 
 const axisData = events.map((e) => ({
@@ -36,9 +36,9 @@ const axisData = events.map((e) => ({
 const dataJson = JSON.stringify(axisData).replace(/</g, '\\u003c');
 
 const isZh = locale === 'zh';
-const homeHref = isZh ? '../index.html' : '../../index.html';
+const homeHref = '../index.html';
 const cardsHref = `${homeHref}?view=cards`;
-const langHref = isZh ? '../../en/axis/index.html' : '../../axis/index.html';
+const langHref = isZh ? '../en/axis/index.html' : '../../axis/index.html';
 
 const catCount = (k: string) => stats.byCategory[k] ?? 0;
 const regionCount = (k: string) => stats.byRegion[k] ?? 0;
@@ -88,10 +88,12 @@ const clientI18n = {
       <nav class="topnav" aria-label="Primary">
         <a href={homeHref}>{t.axisNavTimeline}</a>
         <a href={cardsHref}>{t.axisNavCards}</a>
-        <a class="is-current" href="./">{t.axisNavAxis}</a>
+        <a class="is-current" href="./index.html" aria-current="page">{t.axisNavAxis}</a>
         <a href="#about">{t.axisNavAbout}</a>
+      </nav>
+      <div class="topbar-actions">
         <a class="lang-switch" href={langHref}>{t.langSwitch}</a>
-        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle}>
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle} data-label-dark={t.themeToDark} data-label-light={t.themeToLight}>
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
@@ -100,7 +102,7 @@ const clientI18n = {
             <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path>
           </svg>
         </button>
-      </nav>
+      </div>
     </div>
   </header>
 
@@ -273,7 +275,7 @@ const clientI18n = {
             <div><b>{stats.total}</b><span>{t.statEvents}</span></div>
             <div><b>{stats.sources}</b><span>{t.statSources}</span></div>
             <div><b>{stats.primaryShare}%</b><span>{t.statPrimary}</span></div>
-            <div><b>{stats.firstDate} → {stats.lastDate}</b><span>{t.axisRangeLabel}</span></div>
+            <div><b>{stats.firstDate} → {stats.lastDate}</b><span>{t.axisDateRange}</span></div>
           </div>
           <p class="about-note">{t.footerNote}</p>
         </div>
@@ -410,9 +412,7 @@ const clientI18n = {
           laneA: dark ? 'rgba(235,228,216,0.022)' : 'rgba(34,37,42,0.022)',
           axisLine: dark ? 'rgba(235,228,216,0.32)' : 'rgba(34,37,42,0.32)',
           ring: dark ? 'rgba(235,228,216,0.4)' : 'rgba(34,37,42,0.35)',
-          cat: dark
-            ? { model: '#7ea3d2', opensource: '#6cb598', research: '#a293d6', compute: '#d0a25e', policy: '#d08585', business: '#c98fa9' }
-            : { model: '#5478ad', opensource: '#478b73', research: '#796dab', compute: '#ac7e36', policy: '#ad5656', business: '#9c6280' },
+          cat: { model: '#5f86bd', opensource: '#4f9880', research: '#8879bd', compute: '#bd8f45', policy: '#bf6464', business: '#b06f90' },
         };
       }
 
@@ -1337,10 +1337,10 @@ const clientI18n = {
       // theme toggle
       const themeBtn = document.getElementById('theme-toggle');
       themeBtn.addEventListener('click', () => {
-        const cur = document.documentElement.getAttribute('data-theme');
-        const next = cur === 'light' ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', next);
-        try { localStorage.setItem('llm-timeline-theme', next); } catch (err) {}
+        window.__setTheme(window.__getTheme() === 'light' ? 'dark' : 'light');
+      });
+      window.addEventListener('themechange', () => {
+        hideTooltip();
         draw();
         drawMini();
       });
