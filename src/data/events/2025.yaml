@@ -1,0 +1,1946 @@
+# AI 时间线 · 2025 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2025-01-13-us-ai-diffusion-rule
+  date: 2025-01-13
+  category: policy
+  importance: 4
+  region: us
+  org: U.S. Department of Commerce, BIS
+  tags:
+    - 出口管制
+    - AI扩散规则
+    - 算力
+    - 模型权重
+  title:
+    zh: 美国 BIS 发布 AI 扩散规则，管制先进芯片与闭源模型权重
+    en: U.S. BIS Issues AI Diffusion Rule Controlling Advanced Chips and Closed Model Weights
+  summary:
+    zh: 拜登政府离任前发布《人工智能扩散框架》临时最终规则：对先进计算芯片及训练算力达 10^26 次操作的闭源模型权重实施全球许可管理，按国家划分三级配额并新设 UVEU/NVEU 数据中心授权，原定 2025 年 5 月 15 日合规生效。
+    en: The outgoing Biden administration issued the interim final Framework for Artificial Intelligence Diffusion, imposing worldwide licensing on advanced computing chips and closed model weights trained with 10^26 or more operations, with tiered country allocations plus new UVEU/NVEU data-center authorizations; compliance was originally set for May 15, 2025.
+  sources:
+    - type: gov
+      title: BIS 新闻稿：Biden-Harris Administration Announces Regulatory Framework for the Responsible Diffusion of Advanced Artificial Intelligence Technology
+      url: https://www.bis.gov/press-release/biden-harris-administration-announces-regulatory-framework-responsible-diffusion-advanced-artificial
+    - type: gov
+      title: Federal Register：Framework for Artificial Intelligence Diffusion（90 FR 4544，2025-01-15 刊发）
+      url: https://www.federalregister.gov/documents/2025/01/15/2025-00636/framework-for-artificial-intelligence-diffusion
+- id: 2025-01-20-deepseek-r1
+  date: 2025-01-20
+  category: model
+  importance: 5
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-R1
+    - 开源推理模型
+    - 强化学习
+  title:
+    zh: DeepSeek 发布并开源推理模型 R1，性能对标 OpenAI o1
+    en: DeepSeek releases open-weight reasoning model R1, matching OpenAI o1
+  summary:
+    zh: DeepSeek 发布推理模型 DeepSeek-R1，基于 DeepSeek-V3-Base 的 671B 总参数、37B 激活 MoE 架构，通过纯强化学习激发自我反思、验证等推理能力，官方称其在数学、代码与推理任务上对标 OpenAI o1。R1、R1-Zero 及 6 个蒸馏小模型（1.5B–70B）同步以 MIT 许可开源，API 定价为每百万输入 tokens 1 元（缓存命中）/4 元（未命中）、输出 16 元。
+    en: DeepSeek released DeepSeek-R1, a 671B-total/37B-active MoE reasoning model built on DeepSeek-V3-Base that uses pure reinforcement learning to elicit self-reflection and verification, claiming performance on par with OpenAI o1 on math, coding and reasoning. R1, R1-Zero and six distilled models (1.5B–70B) were open-sourced under the MIT License, with API pricing of RMB 1 (cache hit)/4 (miss) per million input tokens and RMB 16 per million output tokens.
+  sources:
+    - type: official
+      title: DeepSeek-R1 Release (DeepSeek API Docs)
+      url: https://api-docs.deepseek.com/news/news250120
+    - type: repo
+      title: deepseek-ai/DeepSeek-R1 (GitHub)
+      url: https://github.com/deepseek-ai/DeepSeek-R1
+    - type: paper
+      title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning (arXiv)"
+      url: https://arxiv.org/abs/2501.12948
+- id: 2025-01-21-stargate-project
+  date: 2025-01-21
+  category: compute
+  importance: 5
+  region: us
+  org: OpenAI, SoftBank, Oracle, MGX
+  tags:
+    - Stargate
+    - AI基础设施
+    - 数据中心
+    - 算力投资
+  title:
+    zh: OpenAI 等四家宣布 5000 亿美元 Stargate 计划
+    en: OpenAI, SoftBank, Oracle and MGX Announce the $500 Billion Stargate Project
+  summary:
+    zh: 新公司 Stargate 计划四年内在美国投资 5000 亿美元建设 AI 基础设施，并立即部署 1000 亿美元，孙正义任董事长；初始股权出资方为软银、OpenAI、甲骨文与 MGX，Arm、微软、英伟达、甲骨文为关键技术伙伴，首个数据中心落地得克萨斯州。
+    en: Stargate, a new company, intends to invest $500 billion over four years in U.S. AI infrastructure, starting with $100 billion immediately, with Masayoshi Son as chairman; initial equity funders are SoftBank, OpenAI, Oracle and MGX, key technology partners include Arm, Microsoft, NVIDIA and Oracle, and the buildout starts in Texas.
+  sources:
+    - type: official
+      title: OpenAI：Announcing The Stargate Project
+      url: https://openai.com/index/announcing-the-stargate-project/
+- id: 2025-01-27-deepseek-market-shock
+  date: 2025-01-27
+  category: business
+  importance: 4
+  region: cn
+  org: DeepSeek, NVIDIA
+  tags:
+    - DeepSeek冲击
+    - 英伟达
+    - 美股
+  title:
+    zh: DeepSeek 登顶美区免费榜，英伟达单日市值蒸发近 6000 亿美元
+    en: DeepSeek tops US App Store as Nvidia sheds nearly $600 billion in a day
+  summary:
+    zh: 受 DeepSeek-R1 低成本高性能冲击，1 月 27 日英伟达股价暴跌 17% 至 118.58 美元，市值蒸发约 5890 亿至 5930 亿美元，创美股单日市值损失纪录，纳斯达克指数下跌 3.1%。同日 DeepSeek 应用登顶美国 App Store 免费应用榜，超过 ChatGPT。
+    en: Sparked by DeepSeek-R1's low-cost performance, Nvidia plunged 17% to $118.58 on Jan 27, shedding roughly $589–593 billion in market value in the largest one-day loss in US history, while the Nasdaq fell 3.1%. DeepSeek's app also overtook ChatGPT as the top free app on the US App Store that day.
+  sources:
+    - type: news
+      title: Nvidia sheds almost $600 billion in market cap, biggest drop ever (CNBC)
+      url: https://www.cnbc.com/2025/01/27/nvidia-sheds-almost-600-billion-in-market-cap-biggest-drop-ever.html
+    - type: news
+      title: DeepSeek displaces ChatGPT as the App Store's top app (TechCrunch)
+      url: https://techcrunch.com/2025/01/27/deepseek-displaces-chatgpt-as-the-app-stores-top-app/
+- id: 2025-02-11-paris-ai-action-summit
+  date: 2025-02-11
+  category: policy
+  importance: 4
+  region: eu
+  org: France, India, European Commission
+  tags:
+    - 巴黎AI行动峰会
+    - AI治理
+    - 国际合作
+  title:
+    zh: 巴黎 AI 行动峰会举行，63 国签署包容与可持续 AI 声明
+    en: Paris AI Action Summit Concludes with 63 Countries Signing Inclusive and Sustainable AI Statement
+  summary:
+    zh: 法国与印度共同主办的 AI 行动峰会于 2 月 10–11 日在巴黎举行，100 多国代表参会；63 个国家以及欧盟委员会、非盟委员会签署《关于面向人民和地球的包容与可持续人工智能的声明》，聚焦缩小数字鸿沟、开放模型与 AI 能源影响，美国与英国未签署。
+    en: The AI Action Summit co-chaired by France and India was held in Paris on February 10-11 with participants from more than 100 countries; 63 countries plus the European Union and African Union Commission signed the statement on inclusive and sustainable AI for people and the planet, while the United States and United Kingdom did not.
+  sources:
+    - type: gov
+      title: Élysée：Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet
+      url: https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet
+- id: 2025-02-19-xai-grok-3
+  date: 2025-02-19
+  category: model
+  importance: 4
+  region: us
+  org: xAI
+  tags:
+    - Grok 3
+    - 推理模型
+    - xAI
+  title:
+    zh: xAI 发布 Grok 3 Beta 推理模型
+    en: xAI Releases Grok 3 Beta Reasoning Models
+  summary:
+    zh: xAI 发布 Grok 3 Beta 及轻量版 Grok 3 mini，在 Colossus 超算上训练，算力约为上一代前沿模型的 10 倍；Grok 3 (Think) 在 AIME 2025 得 93.3%（cons@64）、GPQA 84.6%、LiveCodeBench 79.4%，聊天版本在 LMArena 的 Elo 达 1402。
+    en: xAI released Grok 3 Beta and the smaller Grok 3 mini, trained on its Colossus supercluster with about 10x the compute of previous state-of-the-art models; Grok 3 (Think) scored 93.3% on AIME 2025 (cons@64), 84.6% on GPQA and 79.4% on LiveCodeBench, while its chat version reached an Elo of 1402 on LMArena.
+  sources:
+    - type: official
+      title: xAI：Grok 3 Beta — The Age of Reasoning Agents
+      url: https://x.ai/news/grok-3
+- id: 2025-02-24-alibaba-380b-ai-infrastructure
+  date: 2025-02-24
+  category: compute
+  importance: 4
+  region: cn
+  org: Alibaba
+  tags:
+    - AI基础设施
+    - 资本开支
+    - 阿里云
+  title:
+    zh: 阿里巴巴宣布三年投入至少 3800 亿元建设云和 AI 基础设施
+    en: Alibaba to invest at least RMB 380 billion in cloud and AI infrastructure over three years
+  summary:
+    zh: 阿里巴巴宣布未来三年投入至少 3800 亿元人民币（约 530 亿美元）建设云计算和 AI 基础设施，金额超过过去十年在云和 AI 基础设施上的投入总和。2025 年 9 月 24 日云栖大会上，CEO 吴泳铭表示将在该计划基础上追加更大投入，并计划到 2032 年把阿里云全球数据中心能耗较 2022 年提升 10 倍。
+    en: Alibaba pledged to invest at least RMB 380 billion (about US$53 billion) over three years in cloud and AI infrastructure, more than its total spending in the area over the prior decade. At the Apsara Conference on Sept 24, 2025, CEO Eddie Wu said Alibaba would add even larger investments beyond that plan and aims to raise Alibaba Cloud's global data-center energy use 10x by 2032 versus 2022.
+  sources:
+    - type: official
+      title: Alibaba to Invest RMB380 billion in AI and Cloud Infrastructure Over Next Three Years (Alibaba Group)
+      url: https://www.alibabagroup.com/en-US/document-1830678592242057216
+    - type: filing
+      title: Alibaba Group Voluntary Announcement (HKEX)
+      url: https://data.alibabagroup.com/ir_filings/HKEX/09988/en/202502242025022401001/2025022401001.pdf
+    - type: official
+      title: "Alibaba Cloud's Apsara Conference 2025: Full Stack AI + Cloud Leads the Way to the Future of AI (Alibaba Group)"
+      url: https://www.alibabagroup.com/en-US/document-1911884625546838016
+- id: 2025-02-24-claude-3-7-sonnet
+  date: 2025-02-24
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude 3.7 Sonnet
+    - 混合推理
+    - Claude Code
+  title:
+    zh: Anthropic 推出 Claude 3.7 与 Claude Code
+    en: Anthropic Launches Claude 3.7 Sonnet and Claude Code
+  summary:
+    zh: Claude 3.7 Sonnet 成为市场上首个混合推理模型，可在即时回答与用户可见的扩展思考间切换；SWE-bench Verified 得 70.3%（官方脚手架；无脚手架 63.7%），定价维持每百万输入/输出 token 3/15 美元；同日以有限研究预览形式推出命令行编程工具 Claude Code。
+    en: Claude 3.7 Sonnet became the first hybrid reasoning model on the market, letting users switch between near-instant answers and visible extended thinking; it scored 70.3% on SWE-bench Verified with Anthropic's scaffold (63.7% without) at $3/$15 per million input/output tokens, and Anthropic also launched Claude Code as a limited research preview.
+  sources:
+    - type: official
+      title: Anthropic：Claude 3.7 Sonnet and Claude Code
+      url: https://www.anthropic.com/news/claude-3-7-sonnet
+- id: 2025-02-26-nvidia-blackwell-q4
+  date: 2025-02-26
+  category: compute
+  importance: 4
+  region: us
+  org: NVIDIA
+  tags:
+    - 英伟达
+    - Blackwell
+    - 数据中心
+    - 财报
+  title:
+    zh: 英伟达 Blackwell 首季营收 110 亿美元，Q4 营收 393 亿
+    en: NVIDIA Blackwell Revenue Hits $11 Billion in First Quarter as Q4 Sales Reach $39.3 Billion
+  summary:
+    zh: 英伟达 2025 财年第四季度营收 393 亿美元（同比 +78%），数据中心营收 356 亿美元（同比 +93%）；Blackwell 架构当季贡献 110 亿美元，为公司史上最快产品爬坡，全财年营收 1305 亿美元（同比 +114%）。
+    en: NVIDIA reported Q4 fiscal 2025 revenue of $39.3 billion (up 78% year over year) and Data Center revenue of $35.6 billion (up 93%); Blackwell architecture revenue reached $11.0 billion in the quarter, its fastest product ramp ever, while full-year revenue rose 114% to $130.5 billion.
+  sources:
+    - type: official
+      title: NVIDIA Newsroom：NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025
+      url: https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025
+    - type: filing
+      title: SEC 8-K 附件 99.2：Q4FY25 CFO Commentary（披露 Blackwell 当季营收 110 亿美元）
+      url: https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/q4fy25cfocommentary.htm
+- id: 2025-02-27-openai-gpt-4-5
+  date: 2025-02-27
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-4.5
+    - 预训练
+    - 研究预览
+  title:
+    zh: OpenAI 发布 GPT-4.5 研究预览
+    en: OpenAI Releases GPT-4.5 Research Preview
+  summary:
+    zh: OpenAI 推出迄今最大、最强的聊天模型 GPT-4.5 研究预览，通过扩展无监督预训练与后训练提升模式识别与情商表现；SimpleQA 准确率 62.5%、幻觉率 37.1%，SWE-Lancer Diamond 得分 32.6%，首批面向 ChatGPT Pro 用户与 API 开发者开放。
+    en: OpenAI released a research preview of GPT-4.5, its largest and strongest chat model yet, scaling unsupervised pre-training and post-training; it reached 62.5% accuracy and a 37.1% hallucination rate on SimpleQA and 32.6% on SWE-Lancer Diamond, initially available to ChatGPT Pro users and API developers.
+  sources:
+    - type: official
+      title: OpenAI：Introducing GPT-4.5
+      url: https://openai.com/index/introducing-gpt-4-5/
+- id: 2025-03-03-anthropic-series-e
+  date: 2025-03-03
+  category: business
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Anthropic
+    - 融资
+    - 估值
+  title:
+    zh: Anthropic 完成 35 亿美元 E 轮融资，估值 615 亿美元
+    en: Anthropic Raises $3.5 Billion Series E at $61.5 Billion Valuation
+  summary:
+    zh: Anthropic 以 615 亿美元投后估值完成 35 亿美元 E 轮融资，由 Lightspeed Venture Partners 领投，Bessemer、Cisco Investments、D1 Capital、Fidelity、General Catalyst、Jane Street、Menlo Ventures、Salesforce Ventures 等参投，资金用于下一代 Claude 研发与算力扩张。
+    en: Anthropic raised $3.5 billion at a $61.5 billion post-money valuation in a Series E led by Lightspeed Venture Partners, with Bessemer, Cisco Investments, D1 Capital, Fidelity, General Catalyst, Jane Street, Menlo Ventures, Salesforce Ventures and others participating, to fund next-generation Claude development and compute expansion.
+  sources:
+    - type: official
+      title: Anthropic：Anthropic raises Series E at $61.5B post-money valuation
+      url: https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation
+- id: 2025-03-06-manus-general-agent
+  date: 2025-03-06
+  category: model
+  importance: 4
+  region: cn
+  org: Butterfly Effect (Manus)
+  tags:
+    - AI Agent
+    - Manus
+    - 通用智能体
+  title:
+    zh: 蝴蝶效应发布通用 AI Agent Manus，邀请码内测引爆市场
+    en: Butterfly Effect launches Manus, a general AI agent, in invite-only beta
+  summary:
+    zh: 中国团队 Butterfly Effect（Monica.im）发布通用 AI 智能体 Manus 早期预览版，可自主完成简历筛选、房产筛选、股票分析等任务，并直接交付表格、报告或网站；官方称其在 GAIA 基准三个难度级别均达到 SOTA、超过 OpenAI Deep Research。产品采用邀请内测，邀请码在二手平台一度被炒至数万元人民币。
+    en: Chinese team Butterfly Effect (Monica.im) launched the early preview of Manus, a general AI agent that autonomously handles tasks such as resume screening, property research and stock analysis, delivering spreadsheets, reports or websites. It claimed state-of-the-art results on all three GAIA difficulty levels, beating OpenAI's Deep Research, and invite codes for its invite-only beta were resold for tens of thousands of yuan.
+  sources:
+    - type: official
+      title: What we saw in the past three months. And what we see in the future. (Manus Blog, June 26, 2025)
+      url: https://manus.im/blog/what-we-saw-in-the-past-three-months-and-what-we-see-in-the-future
+    - type: news
+      title: Chinese startup releases AI agent Manus (CGTN, citing Reuters)
+      url: https://news.cgtn.com/news/2025-03-06/Chinese-startup-releases-AI-agent-Manus-1BwL79YE7pS/p.html
+- id: 2025-03-11-eu-gpai-code-third-draft
+  date: 2025-03-11
+  category: policy
+  importance: 3
+  region: eu
+  org: European Commission, European AI Office
+  tags:
+    - 欧盟AI法案
+    - GPAI
+    - 行为准则
+  title:
+    zh: 欧盟发布通用 AI 行为准则第三稿
+    en: European Commission Publishes Third Draft of the General-Purpose AI Code of Practice
+  summary:
+    zh: 欧洲 AI 办公室发布《通用人工智能行为准则》第三稿，进入最后一轮起草：面向所有 GPAI 模型提供者提出 2 项透明度与版权承诺，并针对具系统性风险的模型追加 16 项安全与安保承诺，涵盖模型评估、事件报告与网络安全，最终版原计划 2025 年 5 月完成。
+    en: The European AI Office published the third draft of the General-Purpose AI Code of Practice, kicking off the final drafting round with 2 transparency and copyright commitments for all GPAI providers plus 16 safety and security commitments for models with systemic risk, covering evaluations, incident reporting and cybersecurity; the final code was targeted for May 2025.
+  sources:
+    - type: gov
+      title: European Commission：Third Draft of the General-Purpose AI Code of Practice published
+      url: https://digital-strategy.ec.europa.eu/en/library/third-draft-general-purpose-ai-code-practice-published-written-independent-experts
+- id: 2025-03-16-ernie-4-5-and-x1
+  date: 2025-03-16
+  category: model
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - 文心大模型
+    - ERNIE X1
+    - 多模态
+  title:
+    zh: 百度发布文心大模型 4.5 与深度思考模型 X1，文心一言免费
+    en: Baidu launches native multimodal ERNIE 4.5 and reasoning model ERNIE X1, makes ERNIE Bot free
+  summary:
+    zh: 百度发布原生多模态基础模型文心大模型 4.5 与多模态深度思考模型 X1，并提前将文心一言对个人用户免费开放。ERNIE 4.5 API 输入/输出定价低至每千 tokens 0.004 元/0.016 元，X1 为 0.002 元/0.008 元，百度称 X1 性能对标 DeepSeek-R1 而价格仅为其一半。
+    en: Baidu launched ERNIE 4.5, a native multimodal foundation model, and ERNIE X1, a multimodal deep-thinking reasoning model, while making ERNIE Bot free to individual users ahead of schedule. ERNIE 4.5 API pricing starts at RMB 0.004/0.016 per 1,000 input/output tokens and X1 at RMB 0.002/0.008, with Baidu saying X1 matches DeepSeek-R1's performance at half the price.
+  sources:
+    - type: official
+      title: Baidu Unveils ERNIE 4.5 and Reasoning Model ERNIE X1, Makes ERNIE Bot Free Ahead of Schedule (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/baidu-unveils-ernie-4-5-and-reasoning-model-ernie-x1--makes-ernie-bot-free-ahead-of-schedule-302402490.html
+    - type: official
+      title: 两连发！文心大模型4.5及X1，免费！(百度)
+      url: https://home.baidu.com/home/index/news_detail/id/18020
+- id: 2025-03-25-deepseek-v3-0324
+  date: 2025-03-25
+  category: opensource
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V3
+    - MIT许可
+    - 开源模型
+  title:
+    zh: DeepSeek 更新 V3-0324 并改用 MIT 许可开源权重
+    en: DeepSeek releases V3-0324 update under the MIT License
+  summary:
+    zh: DeepSeek 发布 V3 小版本升级 V3-0324，沿用约 660B 参数 MoE 基座、仅改进后训练，开源权重上下文为 128K（网页、App 与 API 为 64K），并首次将 V3 系列改为 MIT 许可、允许蒸馏与商用。新版在 MMLU-Pro（81.2）、GPQA（68.4）、LiveCodeBench（49.2）等基准上较原版明显提升。
+    en: DeepSeek released V3-0324, a post-training-only upgrade to its roughly 660B-parameter MoE model with a 128K open-weight context (64K on web, app and API), relicensing the V3 series under MIT to allow distillation and commercial use. Scores rose to 81.2 on MMLU-Pro, 68.4 on GPQA and 49.2 on LiveCodeBench.
+  sources:
+    - type: official
+      title: DeepSeek-V3 模型更新，各项能力全面进阶 (DeepSeek)
+      url: https://www.deepseek.com/en/news/v3-0324
+    - type: official
+      title: DeepSeek-V3-0324 Release (DeepSeek API Docs)
+      url: https://api-docs.deepseek.com/news/news250325
+- id: 2025-03-25-google-gemini-2-5-pro
+  date: 2025-03-25
+  category: model
+  importance: 4
+  region: us
+  org: Google, Google DeepMind
+  tags:
+    - Gemini 2.5 Pro
+    - 思考模型
+    - 长上下文
+  title:
+    zh: 谷歌发布 Gemini 2.5 Pro 实验版思考模型
+    en: Google Releases Experimental Gemini 2.5 Pro Thinking Model
+  summary:
+    zh: 谷歌推出首个 Gemini 2.5 模型——实验版 Gemini 2.5 Pro，为默认先思考再作答的推理模型；发布即居 LMArena 榜首，支持 100 万 token 上下文（200 万即将推出），在 Humanity's Last Exam 无工具得分 18.8%，并在 GPQA 与 AIME 2025 领先。
+    en: "Google introduced Gemini 2.5 Pro experimental, the first Gemini 2.5 model and a thinking model that reasons before responding; it debuted at #1 on LMArena, ships with a 1-million-token context window (2 million coming), scored a state-of-the-art 18.8% on Humanity's Last Exam without tools, and leads GPQA and AIME 2025."
+  sources:
+    - type: official
+      title: "Google：Gemini 2.5: Our newest Gemini model with thinking"
+      url: https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/
+- id: 2025-03-25-gpt-4o-image-generation
+  date: 2025-03-25
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-4o
+    - 图像生成
+    - 原生多模态
+  title:
+    zh: OpenAI 在 GPT-4o 中推出原生图像生成
+    en: OpenAI Launches Native Image Generation in GPT-4o
+  summary:
+    zh: OpenAI 将原生图像生成能力直接内置于 GPT-4o，显著改进文字渲染、多轮生成、指令遵循与上下文一致性；当日起作为 ChatGPT 默认图像生成器向 Plus、Pro、Team 及免费用户推出，DALL·E 仍可通过专用 GPT 访问。
+    en: OpenAI built native image generation directly into GPT-4o, improving text rendering, multi-turn generation, instruction following and contextual consistency; it rolled out as ChatGPT's default image generator for Plus, Pro, Team and Free users, with DALL·E still accessible through a dedicated GPT.
+  sources:
+    - type: official
+      title: OpenAI：Introducing 4o Image Generation
+      url: https://openai.com/index/introducing-4o-image-generation/
+- id: 2025-03-27-coreweave-ipo
+  date: 2025-03-27
+  category: business
+  importance: 3
+  region: us
+  org: CoreWeave
+  tags:
+    - CoreWeave
+    - IPO
+    - AI云
+    - 英伟达
+  title:
+    zh: CoreWeave 纳斯达克上市，IPO 募资 15 亿美元
+    en: AI Cloud Provider CoreWeave Prices IPO at $40 per Share, Raising $1.5 Billion
+  summary:
+    zh: 英伟达支持的 AI 云厂商 CoreWeave 以每股 40 美元定价 IPO，发行 3750 万股，低于 47–55 美元原区间并较原计划 4900 万股缩量，募资约 15 亿美元，为 2021 年以来美国最大科技 IPO；股票 3 月 28 日以代码 CRWV 在纳斯达克开始交易。
+    en: NVIDIA-backed AI cloud provider CoreWeave priced its IPO at $40 per share, selling 37.5 million shares below the $47-$55 range and down from 49 million planned, raising about $1.5 billion in the largest U.S. tech IPO since 2021; shares began trading on Nasdaq under CRWV on March 28.
+  sources:
+    - type: news
+      title: CNBC：CoreWeave prices IPO at $40 a share, below expected range
+      url: https://www.cnbc.com/2025/03/27/coreweave-prices-ipo-at-40-a-share-below-expected-range.html
+- id: 2025-03-28-xai-acquires-x
+  date: 2025-03-28
+  category: business
+  importance: 4
+  region: us
+  org: xAI, X
+  tags:
+    - xAI
+    - X
+    - 并购
+    - 马斯克
+  title:
+    zh: xAI 以全股票交易收购 X，合并估值 1130 亿美元
+    en: xAI Acquires X in All-Stock Deal Valuing xAI at $80 Billion and X at $33 Billion
+  summary:
+    zh: 马斯克宣布 xAI 以全股票交易收购社交平台 X：xAI 估值 800 亿美元，X 估值 330 亿美元（即 450 亿美元企业价值减去 120 亿美元债务），合并后打通数据、模型、算力与分发渠道。
+    en: Elon Musk announced that xAI acquired social platform X in an all-stock transaction valuing xAI at $80 billion and X at $33 billion ($45 billion less $12 billion in debt), combining data, models, compute and distribution.
+  sources:
+    - type: news
+      title: CNBC：Elon Musk says xAI has acquired X, in deal valuing X at $33 billion
+      url: https://www.cnbc.com/2025/03/28/elon-musk-says-xai-has-acquired-x-in-deal-that-values-social-media-site-at-33-billion.html
+- id: 2025-03-31-openai-40b-funding
+  date: 2025-03-31
+  category: business
+  importance: 5
+  region: us
+  org: OpenAI, SoftBank
+  tags:
+    - OpenAI
+    - 融资
+    - 估值
+    - 软银
+  title:
+    zh: OpenAI 完成 400 亿美元融资，投后估值 3000 亿美元
+    en: OpenAI Raises $40 Billion at $300 Billion Post-Money Valuation
+  summary:
+    zh: OpenAI 宣布完成 400 亿美元融资，投后估值 3000 亿美元，并与软银集团建立合作伙伴关系；资金将用于推进前沿研究、扩展算力基础设施，当时 ChatGPT 周活跃用户约 5 亿。
+    en: OpenAI announced $40 billion in new funding at a $300 billion post-money valuation, working in partnership with SoftBank Group, to push frontier research and scale compute infrastructure for ChatGPT's roughly 500 million weekly users.
+  sources:
+    - type: official
+      title: OpenAI：New funding to build towards AGI
+      url: https://openai.com/index/march-funding-updates/
+- id: 2025-04-05-meta-llama-4
+  date: 2025-04-05
+  category: opensource
+  importance: 4
+  region: us
+  org: Meta
+  tags:
+    - Llama 4
+    - 开源模型
+    - MoE
+    - 多模态
+  title:
+    zh: Meta 发布开源 Llama 4 Scout 与 Maverick
+    en: Meta Releases Open-Weight Llama 4 Scout and Maverick
+  summary:
+    zh: Meta 推出首批 Llama 4 开源权重模型，均为原生多模态 MoE 架构：Scout 激活 17B、总参数 109B、16 个专家、上下文 1000 万 token；Maverick 激活 17B、总参数 400B、128 个专家、上下文 100 万 token；同时预览 288B 激活参数的教师模型 Behemoth。
+    en: "Meta released the first Llama 4 open-weight models, both natively multimodal mixture-of-experts: Scout has 17B active and 109B total parameters with 16 experts and a 10M-token context, Maverick has 17B active and 400B total parameters with 128 experts and a 1M context, and Meta previewed the 288B-active teacher model Behemoth."
+  sources:
+    - type: repo
+      title: GitHub meta-llama/llama-models：Llama 4 MODEL_CARD.md（发布日期 2025-04-05）
+      url: https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md
+    - type: official
+      title: Hugging Face Blog：Welcome Llama 4 Maverick & Scout on Hugging Face
+      url: https://huggingface.co/blog/llama4-release
+- id: 2025-04-10-huawei-cloudmatrix-384-ascend-roadmap
+  date: 2025-04-10
+  category: compute
+  importance: 4
+  region: cn
+  org: Huawei
+  tags:
+    - 华为云
+    - 昇腾
+    - CloudMatrix 384
+    - AI算力
+  title:
+    zh: 华为云发布 CloudMatrix 384 超节点，并公布昇腾 950 路线图
+    en: Huawei Cloud launches CloudMatrix 384 supernode and unveils Ascend 950 roadmap
+  summary:
+    zh: 华为云发布 CloudMatrix 384 超节点，将 384 张昇腾 910C 芯片通过新型高速总线全对等互联，并宣布已在芜湖数据中心规模上线。同年 9 月 18 日华为公布昇腾路线图：昇腾 950PR（2026 年 Q1）、950DT（2026 年 Q4，144GB 自研 HBM）、960（2027 年 Q4）、970（2028 年 Q4），其中 Atlas 950 SuperPoD 可容纳 8192 张昇腾 950DT、提供 8 EFLOPS FP8 算力，计划 2026 年 Q4 上市。
+    en: "Huawei Cloud launched the CloudMatrix 384 supernode, interconnecting 384 Ascend 910C chips via a new peer-to-peer high-speed bus and deploying it at scale in its Wuhu data center. On Sept 18, 2025, Huawei added an Ascend roadmap: the 950PR (Q1 2026), 950DT (Q4 2026, 144GB in-house HBM), 960 (Q4 2027) and 970 (Q4 2028), with the Atlas 950 SuperPoD packing up to 8,192 Ascend 950DT chips and 8 EFLOPS of FP8 compute for Q4 2026."
+  sources:
+    - type: official
+      title: 华为云发布CloudMatrix 384超节点 多项性能全面突破 (华为云)
+      url: https://www.huaweicloud.com/news/2025/20250424094932570.html
+    - type: official
+      title: "Groundbreaking SuperPoD Interconnect: Leading a New Paradigm for AI Infrastructure (Huawei, Sept 18, 2025)"
+      url: https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech
+- id: 2025-04-15-kling-2-0
+  date: 2025-04-15
+  category: model
+  importance: 3
+  region: cn
+  org: Kuaishou
+  tags:
+    - 可灵2.0
+    - 视频生成
+    - 可图2.0
+    - 多模态
+  title:
+    zh: 快手发布可灵 2.0 视频生成与可图 2.0 图像生成模型
+    en: Kuaishou launches Kling 2.0 video and Kolors 2.0 image generation models
+  summary:
+    zh: 快手可灵 AI 在北京发布可灵 2.0 视频生成模型与可图 2.0 图像生成模型，推出可灵 2.0 大师版以及基于多模态视觉语言（MVL）的多模态视频编辑功能，可对视频元素进行增、删、改。官方称可灵全球用户突破 2200 万，自 2024 年 6 月上线以来月活用户增长 25 倍。
+    en: Kuaishou's Kling AI launched the Kling 2.0 video generation model and Kolors 2.0 image generation model, including a Kling 2.0 Master Edition and multimodal video editing based on its Multi-modal Visual Language (MVL) concept for adding, removing or replacing elements. Kling's global user base surpassed 22 million, with monthly active users up 25x since its June 2024 launch.
+  sources:
+    - type: official
+      title: 可灵 AI 更新公告（2025-04-15 可灵 2.0 上线）
+      url: https://app.klingai.com/cn/release-history
+    - type: news
+      title: 快手可灵AI全系模型进入2.0时代 上线多模态视频编辑功能 (中国日报)
+      url: https://cn.chinadaily.com.cn/a/202504/15/WS67fe4409a310e29a7c4a964f.html
+- id: 2025-04-15-nvidia-h20-export-license
+  date: 2025-04-15
+  category: policy
+  importance: 4
+  region: us
+  org: NVIDIA, U.S. Government
+  tags:
+    - H20
+    - 出口管制
+    - 英伟达
+    - 许可证
+  title:
+    zh: 美方要求英伟达 H20 对华出口须许可证，英伟达计提约 55 亿美元
+    en: U.S. requires export licenses for Nvidia H20 chips to China; Nvidia takes ~$5.5B charge
+  summary:
+    zh: 英伟达在 4 月 15 日提交的 8-K 中披露，美国政府 4 月 9 日通知其向中国（含香港、澳门）及 D:5 国家出口 H20 等芯片需申请许可证，4 月 14 日进一步明确该要求无限期生效；公司预计 2026 财年第一季度计提最高约 55 亿美元的库存、采购承诺及相关准备金。7 月 14 日英伟达称美方保证将发放许可证，恢复 H20 对华销售，并推出面向中国市场的新款合规 GPU。
+    en: NVIDIA disclosed in an April 15 Form 8-K that the U.S. government on April 9 required licenses for exports of H20 chips to China (including Hong Kong and Macau) and D:5 countries, and on April 14 said the requirement would remain in effect indefinitely; NVIDIA expected up to about $5.5 billion in first-quarter fiscal 2026 charges for inventory, purchase commitments and reserves. On July 14 Nvidia said the U.S. had assured licenses would be granted, resuming H20 sales to China and announcing a new fully compliant GPU for the Chinese market.
+  sources:
+    - type: filing
+      title: NVIDIA Corporation Form 8-K (April 15, 2025, SEC)
+      url: https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm
+    - type: official
+      title: NVIDIA CEO Jensen Huang Promotes AI in Washington, DC and China (NVIDIA Blog, July 14, 2025)
+      url: https://blogs.nvidia.com/blog/nvidia-ceo-promotes-ai-in-dc-and-china/
+    - type: news
+      title: Nvidia says it will record $5.5 billion quarterly charge tied to H20 processors exported to China (CNBC)
+      url: https://www.cnbc.com/2025/04/15/nvidia-says-it-will-record-5point5-billion-quarterly-charge-tied-to-h20-processors-exported-to-china.html
+- id: 2025-04-16-openai-o3-o4-mini
+  date: 2025-04-16
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - o3
+    - o4-mini
+    - 推理模型
+    - 工具调用
+  title:
+    zh: OpenAI 发布 o3 与 o4-mini，首次实现全工具自主调用
+    en: OpenAI Releases o3 and o4-mini with Full Agentic Tool Access
+  summary:
+    zh: OpenAI 推出 o3 与 o4-mini，为首批可在 ChatGPT 中自主组合网络搜索、Python、图像推理与图像生成等全部工具的推理模型；SWE-bench Verified 分别得 69.1% 与 68.1%，Codeforces Elo 为 2706 与 2719，o4-mini 借助 Python 解释器在 AIME 2025 达 99.5% pass@1。
+    en: OpenAI released o3 and o4-mini, its first reasoning models that can agentically combine every ChatGPT tool, including web search, Python, visual reasoning and image generation; they scored 69.1% and 68.1% on SWE-bench Verified with Codeforces Elo ratings of 2706 and 2719, and o4-mini hit 99.5% pass@1 on AIME 2025 with a Python interpreter.
+  sources:
+    - type: official
+      title: OpenAI：Introducing OpenAI o3 and o4-mini
+      url: https://openai.com/index/introducing-o3-and-o4-mini/
+- id: 2025-04-29-qwen3-open-source
+  date: 2025-04-29
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba
+  tags:
+    - Qwen3
+    - 开源模型
+    - 混合推理
+  title:
+    zh: 阿里发布并开源 Qwen3 系列，旗舰 235B-A22B 支持混合推理
+    en: Alibaba releases Qwen3 open-source family with 235B-A22B flagship and hybrid reasoning
+  summary:
+    zh: 阿里发布并开源 Qwen3 系列 8 款模型，包括 0.6B 至 32B 六款稠密模型与 30B-A3B、235B-A22B 两款 MoE 模型，均采用 Apache 2.0 许可。全系支持思考/非思考混合推理，API 思考预算最高 38K tokens，基于 36 万亿 tokens 训练，支持 119 种语言、MCP 与原生 128K 上下文。
+    en: "Alibaba released and open-sourced eight Qwen3 models under Apache 2.0: six dense models from 0.6B to 32B and two MoE models (30B-A3B and 235B-A22B). All support hybrid thinking/non-thinking modes with up to 38K thinking tokens via API, are trained on 36 trillion tokens, cover 119 languages and MCP, and offer a native 128K context."
+  sources:
+    - type: official
+      title: Alibaba Introduces Qwen3, Setting New Benchmark in Open-Source AI with Hybrid Reasoning (Alibaba Cloud Press Room)
+      url: https://www.alibabacloud.com/en/press-room/alibaba-introduces-qwen3-setting-new-benchmark
+    - type: official
+      title: Alibaba Introduces Qwen3, Setting New Benchmark in Open-Source AI with Hybrid Reasoning (Alibaba Cloud Community)
+      url: https://www.alibabacloud.com/blog/alibaba-introduces-qwen3-setting-new-benchmark-in-open-source-ai-with-hybrid-reasoning_602192
+    - type: repo
+      title: QwenLM/Qwen3 (GitHub)
+      url: https://github.com/QwenLM/Qwen3
+- id: 2025-05-13-rescind-ai-diffusion-rule
+  date: 2025-05-13
+  category: policy
+  importance: 4
+  region: us
+  org: U.S. Department of Commerce, BIS
+  tags:
+    - 出口管制
+    - AI扩散规则
+    - 政策撤销
+  title:
+    zh: 美国商务部撤销拜登时期 AI 扩散规则
+    en: U.S. Commerce Department Rescinds Biden-Era AI Diffusion Rule
+  summary:
+    zh: 美国商务部与 BIS 宣布撤销 1 月发布的 AI 扩散规则，并指示执法部门不执行原定 5 月 15 日生效的合规要求，称其将扼杀创新、损害盟友关系；同日发布针对华为昇腾芯片及中国 AI 模型训练使用的风险指引，联邦公报于 5 月 15 日刊出正式撤销规则。
+    en: The Commerce Department and BIS announced rescission of the January AI Diffusion Rule and instructed enforcement officials not to enforce its May 15 compliance requirements, arguing it would stifle innovation and harm alliances; BIS also issued guidance on Huawei Ascend chips and Chinese AI models, and the formal rescission was published in the Federal Register on May 15.
+  sources:
+    - type: gov
+      title: BIS 新闻稿：Department of Commerce Announces Rescission of Biden-Era Artificial Intelligence Diffusion Rule, Strengthens Chip-Related Export Controls
+      url: https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens
+    - type: gov
+      title: Federal Register：Rescission of Framework for Artificial Intelligence Diffusion（2025-05-15 刊发）
+      url: https://www.federalregister.gov/documents/2025/05/15/2025-08565/rescission-of-framework-for-artificial-intelligence-diffusion
+- id: 2025-05-14-google-alphaevolve
+  date: 2025-05-14
+  category: research
+  importance: 4
+  region: uk
+  org: Google DeepMind
+  tags:
+    - AlphaEvolve
+    - 算法发现
+    - 矩阵乘法
+    - Gemini
+  title:
+    zh: DeepMind 发布 AlphaEvolve，算法发现突破矩阵乘法纪录
+    en: Google DeepMind Unveils AlphaEvolve, Which Finds a Faster Matrix Multiplication Algorithm
+  summary:
+    zh: Google DeepMind 推出由 Gemini 驱动的进化式编码智能体 AlphaEvolve，找到仅用 48 次标量乘法计算 4×4 复数矩阵的算法，首次改进 Strassen 1969 年算法；其数据中心调度方案回收谷歌全球算力约 0.7%，使 FlashAttention 内核最高提速 32.5%，在 50 多个开放数学问题上 20% 刷新此前最优解。
+    en: Google DeepMind introduced AlphaEvolve, a Gemini-powered evolutionary coding agent that found an algorithm multiplying 4x4 complex matrices with 48 scalar multiplications, improving on Strassen's 1969 algorithm, and a data-center scheduling solution recovering about 0.7% of Google's global compute; it sped up a FlashAttention kernel by up to 32.5% and improved the best known result on 20% of more than 50 open math problems.
+  sources:
+    - type: official
+      title: "Google DeepMind：AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms"
+      url: https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
+- id: 2025-05-16-openai-codex
+  date: 2025-05-16
+  category: opensource
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - Codex
+    - AI编程
+    - 软件工程智能体
+  title:
+    zh: OpenAI 发布云端编程智能体 Codex
+    en: OpenAI Launches Codex, a Cloud-Based Software Engineering Agent
+  summary:
+    zh: OpenAI 推出云端软件工程智能体 Codex，由针对软件工程优化的 o3 变体 codex-1 驱动，可在独立云沙箱中并行处理多个任务、读取 AGENTS.md 指引并提交拉取请求；面向 ChatGPT Pro、Business 与 Enterprise 用户开放，同时发布开源 Codex CLI 与 codex-mini-latest 模型。
+    en: OpenAI launched Codex, a cloud-based software engineering agent powered by codex-1, an o3 variant optimized for software engineering, that works on tasks in parallel in isolated cloud sandboxes, follows AGENTS.md guidance and proposes pull requests; it is available to ChatGPT Pro, Business and Enterprise users alongside an open-source Codex CLI and the codex-mini-latest model.
+  sources:
+    - type: official
+      title: OpenAI：Introducing Codex
+      url: https://openai.com/index/introducing-codex/
+- id: 2025-05-20-google-jules-public-beta
+  date: 2025-05-20
+  category: opensource
+  importance: 3
+  region: us
+  org: Google, Google Labs
+  tags:
+    - Jules
+    - AI编程
+    - 异步智能体
+  title:
+    zh: 谷歌异步编程智能体 Jules 进入公开测试
+    en: Google's Asynchronous Coding Agent Jules Enters Public Beta
+  summary:
+    zh: Google Labs 的异步 AI 编程智能体 Jules 进入公开测试，基于 Gemini 2.5 Pro，可将代码仓库克隆至 Google Cloud 安全虚拟机，在后台完成编写测试、修复 Bug、升级依赖等任务并输出计划、推理与代码差异；测试期间免费并设用量上限，支持 GitHub 集成。
+    en: Google Labs' Jules entered public beta as an asynchronous coding agent powered by Gemini 2.5 Pro that clones repositories into secure Google Cloud VMs, works in the background on tests, bug fixes and dependency upgrades, and returns a plan, reasoning and diff; access is free with usage limits during the beta, with GitHub integration.
+  sources:
+    - type: official
+      title: "Google：Jules: Google's autonomous AI coding agent"
+      url: https://blog.google/technology/google-labs/jules/
+- id: 2025-05-21-openai-acquires-io
+  date: 2025-05-21
+  category: business
+  importance: 4
+  region: us
+  org: OpenAI, io Products, LoveFrom
+  tags:
+    - OpenAI
+    - io
+    - Jony Ive
+    - 并购
+  title:
+    zh: OpenAI 收购 Jony Ive 硬件初创 io，交易约 64 亿美元
+    en: OpenAI to Acquire Jony Ive's Hardware Startup io in Roughly $6.4 Billion Deal
+  summary:
+    zh: OpenAI 宣布以约 64 亿美元全股票交易收购前苹果首席设计师 Jony Ive 联合创办的 AI 硬件公司 io Products，为其史上最大并购；约 55 名 io 员工并入 OpenAI 新硬件部门，Ive 与 LoveFrom 保持独立并承担 OpenAI 深度设计与创意职责，首批产品计划 2026 年亮相。
+    en: OpenAI agreed to acquire io Products, the AI hardware startup co-founded by former Apple design chief Jony Ive, in an all-stock deal valued at about $6.4 billion, its largest acquisition ever; roughly 55 io employees join a new OpenAI hardware unit, Ive and LoveFrom remain independent while taking deep design responsibilities, and first products are planned for 2026.
+  sources:
+    - type: official
+      title: OpenAI：A letter from Sam & Jony
+      url: https://openai.com/sam-and-jony/
+    - type: news
+      title: CNBC：OpenAI is buying iPhone designer Jony Ive's AI devices startup for $6.4 billion
+      url: https://www.cnbc.com/2025/05/21/openai-buys-iphone-designer-jony-ive-device-startup-for-6point4-billion.html
+- id: 2025-05-22-anthropic-claude-4
+  date: 2025-05-22
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude Opus 4
+    - Claude Sonnet 4
+    - Claude Code
+    - 编程智能体
+  title:
+    zh: Anthropic 推出 Claude Opus 4 与 Sonnet 4
+    en: Anthropic Releases Claude Opus 4 and Claude Sonnet 4
+  summary:
+    zh: Anthropic 推出 Claude Opus 4 与 Claude Sonnet 4，均支持即时与扩展思考两种模式及工具间思考；Opus 4 在 SWE-bench Verified 得 72.5%、Terminal-bench 得 43.2%，可连续自主工作数小时；Claude Code 转为正式版，新增 GitHub Actions 后台任务、VS Code 与 JetBrains 集成及 SDK，并首次启用 ASL-3 级部署防护。
+    en: Anthropic introduced Claude Opus 4 and Claude Sonnet 4, both hybrid models with extended thinking and thinking between tool calls; Opus 4 leads SWE-bench Verified at 72.5% and Terminal-bench at 43.2% and can work autonomously for hours, while Claude Code became generally available with GitHub Actions, VS Code and JetBrains integrations and an SDK, under Anthropic's first ASL-3 deployment safeguards.
+  sources:
+    - type: official
+      title: Anthropic：Introducing Claude 4
+      url: https://www.anthropic.com/news/claude-4
+- id: 2025-06-11-doubao-1-6-seed
+  date: 2025-06-11
+  category: model
+  importance: 4
+  region: cn
+  org: ByteDance
+  tags:
+    - 豆包
+    - Seed 1.6
+    - 多模态
+    - 自适应思考
+  title:
+    zh: 字节跳动火山引擎发布豆包大模型 1.6（Seed 1.6）
+    en: ByteDance's Volcano Engine launches Doubao 1.6 (Seed 1.6) model series
+  summary:
+    zh: 字节跳动在火山引擎 Force 原动力大会发布豆包大模型 1.6（Seed 1.6）系列，含 doubao-seed-1.6、thinking 与 flash 三款模型，基于 230B 总参数、23B 激活的稀疏 MoE，支持 256K 上下文、多模态理解、GUI 操作与自适应思考（AdaCoT）。官方称 thinking 版 GPQA Diamond 达 81.5 分、AIME25 达 86.3 分。
+    en: ByteDance launched the Doubao 1.6 (Seed 1.6) series at its Volcano Engine Force conference, with doubao-seed-1.6, a thinking variant and a flash variant built on a 230B-total/23B-active sparse MoE supporting 256K context, multimodal understanding, GUI operation and Adaptive CoT (AdaCoT). ByteDance reported GPQA Diamond 81.5 and AIME25 86.3 for the thinking model.
+  sources:
+    - type: official
+      title: Seed1.6 系列模型技术介绍 (字节跳动 Seed)
+      url: https://seed.bytedance.com/zh/blog/seed1-6-%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8B%E6%8A%80%E6%9C%AF%E4%BB%8B%E7%BB%8D
+    - type: official
+      title: 豆包大模型升级1.6版，视频模型上新（火山引擎 Force 原动力大会）
+      url: https://mp.weixin.qq.com/s/Hqff8CRFDkGUDZg1PADn4g
+    - type: news
+      title: 火山引擎发布豆包1.6大模型 豆包大模型日均tokens使用量已达16.4万亿 (每日经济新闻)
+      url: https://www.nbd.com.cn/articles/2025-06-11/3904060.html
+- id: 2025-06-12-meta-scale-ai-investment
+  date: 2025-06-12
+  category: business
+  importance: 4
+  region: us
+  org: Meta, Scale AI
+  tags:
+    - Meta
+    - Scale AI
+    - 数据标注
+    - 投资
+  title:
+    zh: Meta 143 亿美元入股 Scale AI 49%，创始人加入 Meta
+    en: Meta Invests $14.3 Billion in Scale AI for 49% Stake; Founder Alexandr Wang Joins Meta
+  summary:
+    zh: Meta 以约 143 亿美元投资数据标注公司 Scale AI，取得 49% 少数股权，估值超过 290 亿美元；Scale AI 创始人 Alexandr Wang 加入 Meta 参与超级智能项目并留任董事，首席战略官 Jason Droege 出任临时 CEO，Meta 将大幅扩大与 Scale 的数据合作。
+    en: Meta invested about $14.3 billion in data-labeling company Scale AI for a 49% minority stake, valuing Scale at over $29 billion; founder Alexandr Wang joined Meta to work on its superintelligence efforts while staying on Scale's board, CSO Jason Droege became interim CEO, and Meta will substantially expand its data partnership with Scale.
+  sources:
+    - type: official
+      title: Scale AI：Scale AI Announces Next Phase of Company's Evolution（2025-06-12）
+      url: https://scale.com/blog/scale-ai-announces-next-phase-of-company-evolution
+    - type: news
+      title: TechCrunch：Scale AI confirms 'significant' investment from Meta, says CEO Alexandr Wang is leaving
+      url: https://techcrunch.com/2025/06/13/scale-ai-confirms-significant-investment-from-meta-says-ceo-alexandr-wang-is-leaving/
+- id: 2025-06-16-minimax-m1
+  date: 2025-06-16
+  category: opensource
+  importance: 4
+  region: cn
+  org: MiniMax
+  tags:
+    - MiniMax-M1
+    - 开源模型
+    - 长上下文
+    - 混合注意力
+  title:
+    zh: MiniMax 开源 M1：456B 参数、支持 1M tokens 上下文
+    en: MiniMax open-sources M1 reasoning model with 456B parameters and 1M-token context
+  summary:
+    zh: MiniMax 开源混合注意力推理模型 MiniMax-M1，总参数 456B、每 token 激活 45.9B，支持 100 万 tokens 输入上下文与 8 万 tokens 推理输出，采用 Apache 2.0 许可。其强化学习阶段仅用 512 张 H800 训练 3 周、租赁成本约 53.47 万美元，SWE-bench Verified 得分最高 56.0%。
+    en: MiniMax open-sourced MiniMax-M1, a hybrid-attention reasoning model with 456B total and 45.9B activated parameters supporting a 1-million-token input context and 80K-token reasoning output under Apache 2.0. Its RL phase used just 512 H800 GPUs for three weeks at a rental cost of about $534,700, and it scored up to 56.0% on SWE-bench Verified.
+  sources:
+    - type: official
+      title: MiniMax-M1, the World's First Open-Source, Large-Scale, Hybrid-Attention Reasoning Model (MiniMax)
+      url: https://minimax.io/news/minimaxm1
+    - type: repo
+      title: MiniMax-AI/MiniMax-M1 (GitHub)
+      url: https://github.com/MiniMax-AI/MiniMax-M1
+    - type: paper
+      title: "MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention (arXiv)"
+      url: https://arxiv.org/abs/2506.13585
+- id: 2025-06-22-texas-traiga
+  date: 2025-06-22
+  category: policy
+  importance: 3
+  region: us
+  org: State of Texas
+  tags:
+    - 州级立法
+    - 得州TRAIGA
+    - AI监管
+  title:
+    zh: 得州州长签署 TRAIGA，全美首批州级 AI 综合立法之一
+    en: Texas Governor Signs TRAIGA, One of the First Comprehensive State AI Laws
+  summary:
+    zh: 得州州长 Greg Abbott 签署《得克萨斯负责任人工智能治理法案》（HB 149），2026 年 1 月 1 日生效；法案要求政府机构与医疗服务方披露 AI 使用，禁止社会评分及意图歧视等行为，由州总检察长执法，民事罚款每项违规最高 20 万美元、持续违规每日最高 4 万美元，并设监管沙盒与得州 AI 委员会。
+    en: Texas Governor Greg Abbott signed the Texas Responsible Artificial Intelligence Governance Act (HB 149), effective January 1, 2026; it requires AI disclosures by state agencies and health care providers, bans social scoring and intentional discrimination, gives the attorney general enforcement power with civil penalties up to $200,000 per uncurable violation and $40,000 per day for continuing violations, and creates a regulatory sandbox and the Texas AI Council.
+  sources:
+    - type: gov
+      title: Texas Legislature Online：89(R) History for HB 149（2025-06-22 州长签署）
+      url: https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149
+- id: 2025-06-23-bartz-v-anthropic-ruling
+  date: 2025-06-23
+  category: policy
+  importance: 4
+  region: us
+  org: U.S. District Court for the Northern District of California, Anthropic
+  tags:
+    - 版权诉讼
+    - 合理使用
+    - Anthropic
+    - AI训练
+  title:
+    zh: 美法院裁定 Anthropic 用合法所得书籍训练 AI 属合理使用
+    en: U.S. Court Rules Anthropic's Training on Lawfully Acquired Books Is Fair Use
+  summary:
+    zh: 加州北区联邦法官 William Alsup 就 Bartz 诉 Anthropic 案作出部分即决判决：用合法获得的书籍训练大语言模型、以及将购买的正版书数字化均属合理使用，但 Anthropic 从盗版网站下载逾 700 万本书构建中央书库不属合理使用，相关损害赔偿将进入庭审。
+    en: U.S. District Judge William Alsup granted partial summary judgment in Bartz v. Anthropic, ruling that training LLMs on lawfully acquired books and digitizing purchased print copies were fair use, but that Anthropic's downloading of more than seven million pirated books to build a central library was not, leaving damages for pirated copies to a trial.
+  sources:
+    - type: gov
+      title: GovInfo：Andrea Bartz et al. v. Anthropic PBC, Order on Fair Use（N.D. Cal.，2025-06-23）
+      url: https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-0.pdf
+- id: 2025-06-25-google-alphagenome
+  date: 2025-06-25
+  category: research
+  importance: 4
+  region: uk
+  org: Google DeepMind
+  tags:
+    - AlphaGenome
+    - 基因组学
+    - AI for Science
+  title:
+    zh: DeepMind 发布 AlphaGenome，可预测百万碱基 DNA 调控效应
+    en: Google DeepMind Releases AlphaGenome to Predict Regulatory Effects of DNA at 1M Base-Pair Scale
+  summary:
+    zh: Google DeepMind 发布基因组 AI 模型 AlphaGenome，输入最长 100 万个碱基对，可联合预测基因起止、RNA 剪接、表达量与染色质可及性等数千项分子特征；在 24 项序列预测评估中 22 项优于最强外部模型，在 26 项变异效应评估中 24 项持平或超越，并同步开放 API。
+    en: Google DeepMind released AlphaGenome, a genomic model that takes DNA sequences up to 1 million base pairs and jointly predicts thousands of molecular properties including gene boundaries, splicing, RNA expression and chromatin accessibility; it beat the best external models on 22 of 24 sequence evaluations and matched or exceeded them on 24 of 26 variant-effect evaluations, with an API made available.
+  sources:
+    - type: official
+      title: "Google DeepMind：AlphaGenome: AI for better understanding the genome"
+      url: https://deepmind.google/discover/blog/alphagenome-ai-for-better-understanding-the-genome/
+- id: 2025-06-25-google-gemini-cli
+  date: 2025-06-25
+  category: opensource
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Gemini CLI
+    - 开源
+    - 编程智能体
+    - MCP
+  title:
+    zh: 谷歌开源 Gemini CLI 终端智能体，免费额度每分钟 60 次
+    en: Google Open-Sources Gemini CLI Agent with 60 Requests per Minute Free Tier
+  summary:
+    zh: 谷歌以 Apache 2.0 协议开源终端 AI 智能体 Gemini CLI，可直接调用 Gemini 2.5 Pro 进行编程、内容生成与任务管理；个人 Google 账号预览期免费额度为每分钟 60 次、每日 1000 次模型请求，并内置对 Model Context Protocol（MCP）与扩展的支持。
+    en: Google open-sourced Gemini CLI under Apache 2.0, bringing Gemini 2.5 Pro into the terminal for coding, content creation and task management; the free preview tier for personal Google accounts offers 60 model requests per minute and 1,000 per day, with built-in Model Context Protocol (MCP) and extension support.
+  sources:
+    - type: official
+      title: "Google：Gemini CLI: your open-source AI agent"
+      url: https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/
+- id: 2025-06-27-hunyuan-a13b
+  date: 2025-06-27
+  category: opensource
+  importance: 3
+  region: cn
+  org: Tencent
+  tags:
+    - 混元
+    - Hunyuan-A13B
+    - MoE
+    - 开源模型
+  title:
+    zh: 腾讯开源混元 Hunyuan-A13B：80B 总参数、13B 激活
+    en: Tencent open-sources Hunyuan-A13B, an 80B-parameter MoE with 13B active
+  summary:
+    zh: 腾讯混元开源首个混合推理 MoE 模型 Hunyuan-A13B，总参数 80B、每 token 激活 13B，支持 256K 原生上下文与快/慢思考模式切换。官方称极端条件下单张中低端 GPU 即可部署，并同步开源 ArtifactsBench（1825 个任务）与 C3-Bench（1024 条）两个评测基准。
+    en: Tencent Hunyuan open-sourced Hunyuan-A13B, its first hybrid-reasoning MoE model, with 80B total and 13B activated parameters, a 256K native context and switchable fast/slow thinking. Tencent said it can run on a single mid-to-low-end GPU in extreme cases and also released the ArtifactsBench (1,825 tasks) and C3-Bench (1,024 cases) benchmarks.
+  sources:
+    - type: repo
+      title: Tencent-Hunyuan/Hunyuan-A13B (GitHub)
+      url: https://github.com/Tencent-Hunyuan/Hunyuan-A13B
+    - type: news
+      title: 腾讯，重磅开源！(证券时报)
+      url: https://www.stcn.com/article/detail/2304479.html
+- id: 2025-07-09-nvidia-4-trillion-market-cap
+  date: 2025-07-09
+  category: compute
+  importance: 4
+  region: us
+  org: NVIDIA
+  tags:
+    - NVIDIA
+    - 市值
+    - AI 芯片
+  title:
+    zh: NVIDIA 盘中市值首破 4 万亿美元
+    en: NVIDIA briefly becomes the first $4 trillion company
+  summary:
+    zh: 7 月 9 日 NVIDIA 股价盘中推高市值至 4 万亿美元以上，成为全球首家达到该里程碑的公司，当日收于约 3.97 万亿美元；次日（7 月 10 日）收涨 0.75% 至 164.10 美元，市值 4.004 万亿美元，首次收于 4 万亿美元上方。
+    en: On July 9 NVIDIA briefly crossed a $4 trillion market capitalization intraday, the first company ever to do so, closing the day at about $3.97 trillion; on July 10 it rose 0.75% to $164.10 for a $4.004 trillion close, its first close above $4 trillion.
+  sources:
+    - type: news
+      title: "CNBC: Nvidia briefly touched $4 trillion market cap for first time"
+      url: https://www.cnbc.com/2025/07/09/nvidia-4-trillion.html
+    - type: news
+      title: "CNBC: Trump hosts Jensen Huang at White House as Nvidia tops $4 trillion market cap"
+      url: https://www.cnbc.com/2025/07/10/nvidia-jensen-huang-donald-trump-4-trillion.html
+- id: 2025-07-09-xai-grok-4
+  date: 2025-07-09
+  category: model
+  importance: 4
+  region: us
+  org: xAI
+  tags:
+    - Grok 4
+    - 推理模型
+    - xAI
+  title:
+    zh: xAI 发布 Grok 4 与 SuperGrok Heavy 订阅
+    en: xAI releases Grok 4 and the SuperGrok Heavy tier
+  summary:
+    zh: xAI 推出旗舰推理模型 Grok 4，在 20 万块 GPU 的 Colossus 集群上以强化学习训练，原生支持工具调用与实时搜索；Humanity's Last Exam 无工具得分 25.4%，带 Python 与联网工具时 Grok 4 达 38.6%、并行测试时计算版 Grok 4 Heavy 达 44.4%，GPQA 为 87.5%、ARC-AGI-2 为 15.9%。
+    en: xAI launched Grok 4, a flagship reasoning model RL-trained on its 200,000-GPU Colossus cluster with native tool use and real-time search; it scored 25.4% on Humanity's Last Exam without tools and 38.6% with Python and internet tools, while Grok 4 Heavy, using parallel test-time compute, reached 44.4%, alongside 87.5% on GPQA and 15.9% on ARC-AGI-2.
+  sources:
+    - type: official
+      title: Grok 4 (xAI)
+      url: https://x.ai/news/grok-4
+- id: 2025-07-11-kimi-k2
+  date: 2025-07-11
+  category: opensource
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - Kimi K2
+    - 开源模型
+    - MoE
+    - Agent
+  title:
+    zh: 月之暗面开源 Kimi K2：1 万亿总参数、32B 激活的 MoE 模型
+    en: Moonshot AI open-sources Kimi K2, a 1-trillion-parameter MoE model with 32B active
+  summary:
+    zh: 月之暗面发布并开源 Kimi K2，采用 1 万亿总参数、32B 激活参数的 MoE 架构，使用 Muon 优化器在 15.5 万亿 tokens 上训练，支持 128K 上下文，面向 Agent 与工具调用优化。代码与权重以修改版 MIT 许可发布，API 模型名为 kimi-k2-0711-preview。
+    en: Moonshot AI released and open-sourced Kimi K2, a MoE model with 1 trillion total and 32B activated parameters trained with the Muon optimizer on 15.5 trillion tokens, featuring a 128K context and agentic tool-use optimization. Code and weights are released under a modified MIT license, with the API model named kimi-k2-0711-preview.
+  sources:
+    - type: repo
+      title: MoonshotAI/Kimi-K2 (GitHub)
+      url: https://github.com/MoonshotAI/Kimi-K2
+    - type: official
+      title: "Kimi K2: Open Agentic Intelligence (Moonshot AI)"
+      url: https://moonshotai.github.io/Kimi-K2/
+- id: 2025-07-19-openai-imo-2025-gold
+  date: 2025-07-19
+  category: research
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - IMO 2025
+    - 数学推理
+    - 金牌
+  title:
+    zh: OpenAI 实验推理模型 IMO 2025 达金牌水平
+    en: OpenAI experimental reasoning model reaches IMO 2025 gold level
+  summary:
+    zh: OpenAI 公布一款通用实验性推理 LLM 在 2025 年 IMO 中解出 6 题中的 5 题（P1–P5），在无工具、无联网、两场各 4.5 小时的赛制下用自然语言写证明，经三位前 IMO 奖牌得主独立评分共得 35/42 分，达到金牌线。
+    en: OpenAI said an experimental general-purpose reasoning LLM solved five of six IMO 2025 problems under contest rules—two 4.5-hour sessions, no tools or internet, natural-language proofs—scoring 35/42 after blind grading by three former IMO medalists, enough for gold.
+  sources:
+    - type: official
+      title: "OpenAI on X: gold medal-level performance on the 2025 International Mathematical Olympiad"
+      url: https://x.com/OpenAI/status/1946594928945148246
+    - type: repo
+      title: OpenAI IMO 2025 Proofs (GitHub)
+      url: https://github.com/aw31/openai-imo-2025-proofs
+- id: 2025-07-21-deepmind-gemini-deep-think-imo
+  date: 2025-07-21
+  category: research
+  importance: 4
+  region: uk
+  org: Google DeepMind
+  tags:
+    - Gemini Deep Think
+    - IMO 2025
+    - 数学推理
+  title:
+    zh: Gemini Deep Think 获 IMO 2025 官方认证金牌
+    en: Gemini with Deep Think officially reaches IMO 2025 gold standard
+  summary:
+    zh: Google DeepMind 宣布增强版 Gemini Deep Think（Gemini 2.5 Deep Think）在 IMO 2025 中完美解出 6 题中的 5 题、得 35/42 分，达到金牌水平；该结果由 IMO 评分员按学生同一标准正式评分认证，模型在 4.5 小时时限内端到端用自然语言完成证明。
+    en: Google DeepMind said an advanced version of Gemini Deep Think (Gemini 2.5 Deep Think) solved five of six IMO 2025 problems perfectly for 35/42 points and gold-medal level, working end-to-end in natural language within the 4.5-hour limit and officially graded and certified by IMO coordinators.
+  sources:
+    - type: official
+      title: "Google DeepMind: Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad"
+      url: https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/
+- id: 2025-07-23-us-ai-action-plan
+  date: 2025-07-23
+  category: policy
+  importance: 4
+  region: us
+  org: White House
+  tags:
+    - AI Action Plan
+    - 行政令
+    - 美国政策
+  title:
+    zh: 白宫发布《美国 AI 行动计划》并签署三项行政令
+    en: White House releases America's AI Action Plan and signs three AI orders
+  summary:
+    zh: 特朗普政府发布《赢得 AI 竞赛：美国 AI 行动计划》，提出加速创新、建设基础设施、国际外交与安全三大支柱下 90 多项联邦政策行动，同日签署行政令 14318（加速数据中心基础设施许可）、14319（防止联邦政府中的“觉醒 AI”）和 14320（推动美国 AI 技术栈出口）。
+    en: "The Trump administration released “Winning the AI Race: America's AI Action Plan,” listing more than 90 federal policy actions under three pillars—accelerating innovation, building infrastructure, and international diplomacy and security—and signed Executive Orders 14318 (data center permitting), 14319 (Preventing Woke AI in the Federal Government) and 14320 (exporting the American AI technology stack)."
+  sources:
+    - type: gov
+      title: "The White House: White House Unveils America's AI Action Plan"
+      url: https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/
+    - type: gov
+      title: "The White House: America's AI Action Plan (PDF)"
+      url: https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf
+- id: 2025-07-26-waic-global-ai-governance
+  date: 2025-07-26
+  category: policy
+  importance: 4
+  region: cn
+  org: Government of China
+  tags:
+    - 世界人工智能大会
+    - AI治理
+    - 世界人工智能合作组织
+  title:
+    zh: WAIC 发布全球 AI 治理行动计划，中国倡议成立世界 AI 合作组织
+    en: WAIC 2025 issues Global AI Governance Action Plan; China proposes World AI Cooperation Organization
+  summary:
+    zh: 2025 世界人工智能大会暨人工智能全球治理高级别会议在上海发表《人工智能全球治理行动计划》，提出促进 AI 创新发展、赋能千行百业、加快数字基础设施建设等 13 项具体行动。中国政府同期倡议成立世界人工智能合作组织，初步考虑将总部设在上海。
+    en: The 2025 World AI Conference and High-Level Meeting on Global AI Governance in Shanghai issued the Global AI Governance Action Plan with 13 concrete actions, including promoting AI innovation, empowering industries and accelerating digital infrastructure. China simultaneously proposed establishing a World AI Cooperation Organization, with its headquarters initially envisioned in Shanghai.
+  sources:
+    - type: gov
+      title: 人工智能全球治理行动计划（全文）(中国政府网)
+      url: https://www.gov.cn/yaowen/liebiao/202507/content_7033929.htm
+    - type: gov
+      title: 中国政府倡议成立世界人工智能合作组织 (中国政府网)
+      url: https://www.gov.cn/yaowen/liebiao/202507/content_7033957.htm
+- id: 2025-07-28-glm-4-5
+  date: 2025-07-28
+  category: opensource
+  importance: 4
+  region: cn
+  org: Zhipu AI (Z.ai)
+  tags:
+    - GLM-4.5
+    - 开源模型
+    - 智能体
+    - MIT许可
+  title:
+    zh: 智谱开源 GLM-4.5：355B 总参数、32B 激活的智能体模型
+    en: Zhipu releases and open-sources GLM-4.5, a 355B-parameter agentic model
+  summary:
+    zh: 智谱（Z.ai）发布并开源 GLM-4.5 与 GLM-4.5-Air，分别采用 355B 总参数/32B 激活与 106B 总参数/12B 激活的 MoE 架构，原生融合推理、编码与智能体（ARC）能力，支持思考/非思考混合模式与 128K 上下文，以 MIT 许可开源。
+    en: Zhipu (Z.ai) released and open-sourced GLM-4.5 and GLM-4.5-Air, MoE models with 355B total/32B active and 106B total/12B active parameters respectively, natively combining reasoning, coding and agentic (ARC) capabilities with hybrid thinking/non-thinking modes and a 128K context under the MIT license.
+  sources:
+    - type: official
+      title: "GLM-4.5: Reasoning, Coding, and Agentic Abilities (Z.ai)"
+      url: https://z.ai/blog/glm-4.5
+    - type: repo
+      title: zai-org/GLM-4.5 (GitHub)
+      url: https://github.com/zai-org/GLM-4.5
+    - type: official
+      title: Z.ai Releases GLM-4.5, Setting New Standards for AI Performance and Accessibility While Improving Affordability (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/zai-releases-glm-4-5--setting-new-standards-for-ai-performance-and-accessibility-while-improving-affordability-302514803.html
+- id: 2025-07-31-cac-summons-nvidia
+  date: 2025-07-31
+  category: policy
+  importance: 3
+  region: cn
+  org: CAC, NVIDIA
+  tags:
+    - 网信办
+    - 英伟达
+    - H20
+    - 网络安全
+  title:
+    zh: 国家网信办就 H20 芯片漏洞后门安全风险约谈英伟达
+    en: China's CAC summons Nvidia over H20 chip backdoor security risks
+  summary:
+    zh: 国家互联网信息办公室依据《网络安全法》《数据安全法》《个人信息保护法》，于 2025 年 7 月 31 日约谈英伟达公司，要求其就对华销售的 H20 算力芯片漏洞后门安全风险问题进行说明并提交相关证明材料。
+    en: China's Cyberspace Administration summoned Nvidia on July 31, 2025 under the Cybersecurity Law, Data Security Law and Personal Information Protection Law, demanding an explanation and supporting evidence regarding vulnerability and backdoor security risks in H20 chips sold to China.
+  sources:
+    - type: gov
+      title: 国家互联网信息办公室就H20算力芯片漏洞后门安全风险约谈英伟达公司 (中央网信办)
+      url: https://www.cac.gov.cn/2025-07/31/c_1755675743897163.htm
+    - type: news
+      title: 国家网信办约谈英伟达公司 (新华网)
+      url: https://news.cn/legal/20250731/c0eda51d5c7145ba86197f9a42b0da32/c.html
+- id: 2025-07-31-step-3-open-source
+  date: 2025-07-31
+  category: opensource
+  importance: 3
+  region: cn
+  org: StepFun
+  tags:
+    - 阶跃星辰
+    - Step 3
+    - 多模态
+    - 开源模型
+  title:
+    zh: 阶跃星辰开源多模态推理模型 Step 3：321B 总参数、38B 激活
+    en: StepFun open-sources Step 3 multimodal reasoning model with 321B parameters
+  summary:
+    zh: 阶跃星辰正式开源第三代基础模型 Step 3，采用 MoE 架构，总参数 321B（语言部分 316B）、每 token 激活 38B，支持 64K 上下文，以 Apache 2.0 许可发布。模型通过 MFA 注意力与 Attention-FFN 解耦（AFD）优化推理效率，官方称可在 8 张 48GB 显卡上部署。
+    en: StepFun open-sourced Step 3, its third-generation foundation model, a 321B-total MoE (316B in the language backbone) with 38B activated per token, a 64K context and Apache 2.0 licensing. Co-designed MFA attention and Attention-FFN Disaggregation (AFD) improve inference efficiency, and StepFun says it runs on eight 48GB GPUs.
+  sources:
+    - type: official
+      title: "Step3: Cost-Effective Multimodal Intelligence (StepFun)"
+      url: https://stepfun.ai/research/en/step3
+    - type: repo
+      title: stepfun-ai/Step3 (GitHub)
+      url: https://github.com/stepfun-ai/Step3
+    - type: paper
+      title: "Step-3 is Large yet Affordable: Model-system Co-design for Cost-effective Decoding (arXiv)"
+      url: https://arxiv.org/abs/2507.19427
+- id: 2025-08-05-openai-gpt-oss
+  date: 2025-08-05
+  category: opensource
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - gpt-oss
+    - 开源权重
+    - 推理模型
+  title:
+    zh: OpenAI 开源 gpt-oss-120b 与 gpt-oss-20b
+    en: OpenAI releases open-weight gpt-oss-120b and gpt-oss-20b
+  summary:
+    zh: OpenAI 以 Apache 2.0 许可证发布两款 MoE 开源权重推理模型：gpt-oss-120b（1170 亿总参数、每 token 激活 51 亿）核心推理接近 o4-mini，原生 MXFP4 量化后可在单张 80GB GPU 运行；gpt-oss-20b（210 亿总参数、激活 36 亿）对标 o3-mini，仅需 16GB 内存即可在端侧运行。
+    en: "OpenAI released two Apache 2.0 open-weight MoE reasoning models: gpt-oss-120b (117B total, 5.1B active parameters), near o4-mini on core reasoning and runnable on one 80GB GPU with native MXFP4 quantization, and gpt-oss-20b (21B total, 3.6B active), comparable to o3-mini and fitting in 16GB of memory."
+  sources:
+    - type: official
+      title: "OpenAI: Introducing gpt-oss"
+      url: https://openai.com/index/introducing-gpt-oss/
+    - type: repo
+      title: openai/gpt-oss (GitHub)
+      url: https://github.com/openai/gpt-oss
+- id: 2025-08-07-openai-gpt-5
+  date: 2025-08-07
+  category: model
+  importance: 5
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-5
+    - 旗舰模型
+    - 推理
+  title:
+    zh: OpenAI 发布 GPT-5，统一系统向全体 ChatGPT 用户开放
+    en: OpenAI launches GPT-5 as a unified system for all ChatGPT users
+  summary:
+    zh: GPT-5 以“快速模型 + GPT-5 thinking + 实时路由器”的统一系统发布，并推出扩展推理版 GPT-5 pro，向 Free、Plus、Pro、Team 等用户开放并取代 GPT-4o 成为默认模型；AIME 2025 无工具 94.6%、SWE-bench Verified 74.9%、Aider Polyglot 88%、MMMU 84.2%、HealthBench Hard 46.2%，思考模式下事实错误较 o3 减少约 80%。
+    en: GPT-5 launched as a unified system with a fast model, GPT-5 thinking and a real-time router, plus a GPT-5 pro variant, rolling out to all ChatGPT users as the new default; it scored 94.6% on AIME 2025 (no tools), 74.9% on SWE-bench Verified, 88% on Aider Polyglot, 84.2% on MMMU and 46.2% on HealthBench Hard, with about 80% fewer factual errors than o3 when thinking.
+  sources:
+    - type: official
+      title: "OpenAI: Introducing GPT-5"
+      url: https://openai.com/index/introducing-gpt-5/
+- id: 2025-08-26-gemini-2-5-flash-image-nano-banana
+  date: 2025-08-26
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Nano Banana
+    - 图像生成
+    - Gemini
+  title:
+    zh: 谷歌发布 Gemini 2.5 Flash Image（Nano Banana）
+    en: Google releases Gemini 2.5 Flash Image, aka nano-banana
+  summary:
+    zh: 谷歌推出图像生成与编辑模型 Gemini 2.5 Flash Image（别名 nano-banana），支持多图融合、角色一致性与自然语言局部编辑，定价每百万输出 token 30 美元、单张图片约 0.039 美元（1290 个输出 token），上线 Gemini API、AI Studio 与 Vertex AI。
+    en: Google launched Gemini 2.5 Flash Image (aka nano-banana) for image generation and editing, with multi-image blending, character consistency and targeted natural-language edits, priced at $30 per million output tokens—about $0.039 per image (1,290 tokens)—via the Gemini API, AI Studio and Vertex AI.
+  sources:
+    - type: official
+      title: "Google Developers Blog: Introducing Gemini 2.5 Flash Image, our state-of-the-art image model"
+      url: https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/
+- id: 2025-08-26-state-council-ai-plus
+  date: 2025-08-26
+  category: policy
+  importance: 4
+  region: cn
+  org: State Council of China
+  tags:
+    - 人工智能+
+    - 国务院
+    - 政策
+  title:
+    zh: 国务院印发《关于深入实施“人工智能+”行动的意见》
+    en: China's State Council issues guidelines on deepening the AI+ initiative
+  summary:
+    zh: 国务院印发《关于深入实施“人工智能+”行动的意见》（国发〔2025〕11号），部署“人工智能+”科学技术、产业发展、消费提质、民生福祉、治理能力、全球合作 6 大重点行动和 8 项基础支撑。意见提出到 2027 年新一代智能终端、智能体等应用普及率超 70%，2030 年超 90%，2035 年全面步入智能经济和智能社会发展新阶段。
+    en: China's State Council issued the guidelines on deepening the AI+ initiative (Guo Fa [2025] No. 11), laying out six key actions—AI plus science and technology, industry, consumption, livelihoods, governance and global cooperation—and eight foundational supports. Targets include penetration of next-generation intelligent terminals and agents above 70% by 2027 and above 90% by 2030, entering an intelligent economy and society by 2035.
+  sources:
+    - type: gov
+      title: 国务院关于深入实施“人工智能+”行动的意见 (中国政府网)
+      url: https://www.gov.cn/zhengce/content/202508/content_7037861.htm
+    - type: gov
+      title: 国务院印发《关于深入实施“人工智能+”行动的意见》 (中国政府网)
+      url: https://www.gov.cn/yaowen/liebiao/202508/content_7037868.htm
+- id: 2025-09-01-ai-content-labeling-measures
+  date: 2025-09-01
+  category: policy
+  importance: 4
+  region: cn
+  org: CAC, MIIT, MPS, NRTA
+  tags:
+    - 内容标识
+    - AI生成内容
+    - 监管
+  title:
+    zh: 《人工智能生成合成内容标识办法》施行，AI 内容须显式与隐式标识
+    en: China's AI-generated content labeling rules take effect, requiring explicit and implicit labels
+  summary:
+    zh: 国家网信办、工信部、公安部、国家广电总局联合发布的《人工智能生成合成内容标识办法》自 2025 年 9 月 1 日起施行，要求对 AI 生成合成内容添加文字、声音、图形等显式标识，并在文件元数据中添加隐式标识。强制性国家标准《网络安全技术 人工智能生成合成内容标识方法》同步实施。
+    en: The Measures for Labeling AI-Generated Synthetic Content, issued by CAC, MIIT, the Ministry of Public Security and NRTA, took effect on Sept 1, 2025, requiring explicit labels such as text, sound or graphics on AI-generated content plus implicit labels in file metadata. A mandatory national standard on AI content labeling methods took effect the same day.
+  sources:
+    - type: gov
+      title: 四部门联合发布《人工智能生成合成内容标识办法》 (国家网信办)
+      url: https://www.cac.gov.cn/2025-03/14/c_1743654685899683.htm
+    - type: gov
+      title: 四部门联合发布《人工智能生成合成内容标识办法》 (中国政府网)
+      url: https://www.gov.cn/lianbo/bumen/202503/content_7014283.htm
+- id: 2025-09-02-anthropic-series-f
+  date: 2025-09-02
+  category: business
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Anthropic
+    - 融资
+    - 估值
+  title:
+    zh: Anthropic 完成 130 亿美元 F 轮融资，估值 1830 亿美元
+    en: Anthropic raises $13B Series F at $183B post-money valuation
+  summary:
+    zh: Anthropic 完成由 ICONIQ 领投、Fidelity 与 Lightspeed 联合领投的 130 亿美元 F 轮融资，投后估值 1830 亿美元（3 月 E 轮为 615 亿美元）；公司年化收入 8 月已超 50 亿美元，企业客户逾 30 万家，Claude Code 年化收入超 5 亿美元。
+    en: Anthropic closed a $13 billion Series F led by ICONIQ with Fidelity and Lightspeed co-leading, at a $183 billion post-money valuation (up from $61.5 billion in March); run-rate revenue topped $5 billion by August, with over 300,000 business customers and Claude Code above $500 million in run-rate revenue.
+  sources:
+    - type: official
+      title: "Anthropic: Anthropic raises $13B Series F at $183B post-money valuation"
+      url: https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation
+- id: 2025-09-09-mistral-asml-series-c
+  date: 2025-09-09
+  category: business
+  importance: 3
+  region: eu
+  org: Mistral AI, ASML
+  tags:
+    - Mistral
+    - ASML
+    - 欧洲 AI
+  title:
+    zh: Mistral AI 完成 17 亿欧元 C 轮，ASML 领投 13 亿欧元
+    en: Mistral AI raises €1.7B Series C led by ASML's €1.3B investment
+  summary:
+    zh: 法国 Mistral AI 宣布 17 亿欧元 C 轮融资，投后估值 117 亿欧元（约 138 亿美元），荷兰光刻机巨头 ASML 以 13 亿欧元领投并获得约 11% 股权，双方同时建立将 Mistral 模型用于 ASML 产品与研发的战略合作；NVIDIA、DST Global、a16z、Bpifrance 等现有股东跟投。
+    en: France's Mistral AI announced a €1.7 billion Series C at a €11.7 billion post-money valuation (about $13.8 billion), led by ASML's €1.3 billion investment for roughly an 11% fully diluted stake, alongside a strategic partnership to apply Mistral models across ASML's products and R&D; existing investors including NVIDIA, DST Global and a16z participated.
+  sources:
+    - type: official
+      title: "Mistral AI: Mistral AI raises 1.7B€ to accelerate technological progress with AI"
+      url: https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/
+    - type: news
+      title: "Business Insider: French AI startup Mistral raises $1.5 billion from chip giant ASML"
+      url: https://www.businessinsider.com/mistral-funding-asml-chips-ai-europe-2025-9
+- id: 2025-09-15-samr-nvidia-antitrust
+  date: 2025-09-15
+  category: policy
+  importance: 4
+  region: cn
+  org: SAMR, NVIDIA
+  tags:
+    - 反垄断
+    - 英伟达
+    - 市场监管总局
+  title:
+    zh: 市场监管总局认定英伟达违反反垄断法，决定实施进一步调查
+    en: China's SAMR finds Nvidia violated antitrust law, opens further investigation
+  summary:
+    zh: 国家市场监督管理总局公告，经初步调查，英伟达公司违反《中华人民共和国反垄断法》以及 2020 年附加限制性条件批准其收购迈络思（Mellanox）股权案的审查决定公告，依法决定对其实施进一步调查。此前市场监管总局已于 2024 年 12 月 9 日对英伟达立案调查。
+    en: China's State Administration for Market Regulation said a preliminary investigation found that Nvidia violated the Anti-Monopoly Law and the conditions attached to the 2020 approval of its Mellanox acquisition, and decided to conduct a further investigation. SAMR had opened the case against Nvidia on Dec 9, 2024.
+  sources:
+    - type: gov
+      title: 英伟达违反反垄断法 市场监管总局依法决定实施进一步调查 (市场监管总局)
+      url: https://www.samr.gov.cn/xw/zj/art/2025/art_66b8363c3a194ba0a394a843d6cf3fd1.html
+    - type: news
+      title: 英伟达违反反垄断法 市场监管总局依法决定实施进一步调查 (新华网)
+      url: http://www.news.cn/20250915/d3ecae29f2db434f9f1d59806ac8f1ba/c.html
+- id: 2025-09-17-deepseek-r1-nature-paper
+  date: 2025-09-17
+  category: research
+  importance: 5
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-R1
+    - Nature
+    - 同行评审
+    - 强化学习
+  title:
+    zh: DeepSeek-R1 论文登《Nature》封面
+    en: DeepSeek-R1 paper appears on Nature cover as first peer-reviewed frontier LLM, revealing $294,000 training cost
+  summary:
+    zh: DeepSeek-R1 论文于 2025 年 9 月 17 日作为封面文章发表于《Nature》（第 645 卷，633–638 页），成为首个通过同行评审的主流大语言模型，经 8 位审稿人评审并公开审稿报告。补充材料首次披露 R1 相关训练共约 14.7 万 H800 GPU 小时，按每 GPU 小时 2 美元计总成本约 29.4 万美元（其中 R1 阶段使用 512 张 H800 训练约 80 小时）。
+    en: DeepSeek-R1's paper was published on the cover of Nature on Sept 17, 2025 (vol. 645, pp. 633–638), making it the first major LLM to pass peer review, with eight reviewers and reports published alongside. Supplementary material disclosed about 147,000 H800 GPU hours for R1-related training, or roughly $294,000 at $2 per GPU hour, including about 80 hours on 512 H800 GPUs for the R1 stage.
+  sources:
+    - type: paper
+      title: DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning (Nature 645, 633–638)
+      url: https://www.nature.com/articles/s41586-025-09422-z
+    - type: news
+      title: Secrets of DeepSeek AI model revealed in landmark paper (Nature News)
+      url: https://www.nature.com/articles/d41586-025-03015-6
+    - type: news
+      title: DeepSeek's R1 sets benchmark as first peer-reviewed major AI LLM (Xinhua)
+      url: https://english.news.cn/20250918/9375e7d23dca4163be9cd05da9da6e0b/c.html
+- id: 2025-09-23-stargate-five-sites-oracle
+  date: 2025-09-23
+  category: compute
+  importance: 4
+  region: us
+  org: OpenAI, Oracle, SoftBank
+  tags:
+    - Stargate
+    - 数据中心
+    - Oracle
+  title:
+    zh: OpenAI 与 Oracle、软银新增 5 个 Stargate 站点
+    en: OpenAI, Oracle and SoftBank add five Stargate sites
+  summary:
+    zh: OpenAI、Oracle 与软银宣布在得州沙克尔福德县、新墨西哥州多尼亚安娜县、俄亥俄州洛兹敦、得州米拉姆县及中西部（后确定为威斯康星州）新增 5 个 Stargate 数据中心站点；连同阿比林旗舰园区和 CoreWeave 项目，Stargate 规划容量接近 7GW、未来三年投资超 4000 亿美元，向 5000 亿美元/10GW 承诺提前推进；OpenAI 同时确认与 Oracle 的合作（最高 4.5GW）五年总额超过 3000 亿美元。
+    en: OpenAI, Oracle and SoftBank announced five new Stargate sites—Shackelford County and Milam County in Texas, Doña Ana County in New Mexico, Lordstown in Ohio, and a Midwest site later named as Wisconsin—bringing Stargate to nearly 7 GW of planned capacity and over $400 billion of investment over three years en route to the $500 billion/10 GW commitment; OpenAI also said its Oracle partnership of up to 4.5 GW exceeds $300 billion over five years.
+  sources:
+    - type: official
+      title: "OpenAI: OpenAI, Oracle, and SoftBank expand Stargate with five new AI data center sites"
+      url: https://openai.com/index/five-new-stargate-sites/
+    - type: official
+      title: "SoftBank Group: OpenAI, Oracle, and SoftBank Group expand Stargate with five new AI data center sites"
+      url: https://group.softbank/en/news/press/20250924
+- id: 2025-09-25-anthropic-copyright-settlement-preliminary
+  date: 2025-09-25
+  category: policy
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - 版权
+    - 和解
+    - Bartz v. Anthropic
+  title:
+    zh: 美国法官初步批准 Anthropic 15 亿美元作者版权和解
+    en: US judge preliminarily approves Anthropic's $1.5 billion authors settlement
+  summary:
+    zh: 美国北加州联邦法官 William Alsup 初步批准 Anthropic 与作者群体的 15 亿美元集体诉讼和解（Bartz 诉 Anthropic），覆盖约 48.2 万部作品、每部约 3000 美元加利息，为美国史上最大公开版权追偿；Anthropic 须销毁涉盗版数据集，最终批准尚待通知与索赔程序完成后决定。
+    en: US District Judge William Alsup preliminarily approved Anthropic's $1.5 billion class settlement with authors in Bartz v. Anthropic, covering about 482,000 works at roughly $3,000 per work plus interest—the largest publicly reported copyright recovery in US history—with Anthropic to destroy the pirated datasets and final approval still pending.
+  sources:
+    - type: news
+      title: "CNBC: Judge in Anthropic copyright case preliminarily approves $1.5 billion"
+      url: https://www.cnbc.com/2025/09/25/judge-anthropic-case-preliminary-ok-to-1point5b-settlement-with-authors.html
+    - type: news
+      title: "Authors Alliance: Bartz v Anthropic Settlement Gets Preliminary Approval – Key Takeaways"
+      url: https://www.authorsalliance.org/2025/09/28/bartz-v-anthropic-settlement-gets-preliminary-approval-key-takeaways/
+- id: 2025-09-29-california-sb-53
+  date: 2025-09-29
+  category: policy
+  importance: 4
+  region: us
+  org: State of California
+  tags:
+    - SB 53
+    - 州级立法
+    - 前沿 AI 安全
+  title:
+    zh: 加州州长签署 SB 53《前沿人工智能透明度法案》
+    en: California governor signs SB 53, the Transparency in Frontier AI Act
+  summary:
+    zh: 加州州长 Newsom 签署参议员 Wiener 提出的 SB 53，对训练算力超 10^26 FLOPs 的前沿模型及年营收超 5 亿美元的“大型前沿开发者”提出要求：公开前沿 AI 框架与透明度报告，发现关键安全事件后 15 天内报告州紧急服务办公室（迫在眉睫风险 24 小时内），并设举报人保护与每次最高 100 万美元民事罚款；2026 年 1 月 1 日生效。
+    en: California Governor Newsom signed SB 53 by Senator Wiener, requiring developers of frontier models trained above 10^26 FLOPs with more than $500 million in annual revenue to publish a frontier AI framework and transparency reports, report critical safety incidents to the state Office of Emergency Services within 15 days (24 hours for imminent risk), with whistleblower protections and civil penalties up to $1 million per violation; effective January 1, 2026.
+  sources:
+    - type: gov
+      title: "Office of Governor Gavin Newsom: Governor Newsom signs SB 53, advancing California's world-leading artificial intelligence industry"
+      url: https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/
+    - type: gov
+      title: "Office of Governor Gavin Newsom: SB 53 Signing Message (PDF)"
+      url: https://www.gov.ca.gov/wp-content/uploads/2025/09/SB-53-Signing-Message.pdf
+- id: 2025-09-29-claude-sonnet-4-5-claude-agent-sdk
+  date: 2025-09-29
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude Sonnet 4.5
+    - Claude Code
+    - Agent SDK
+  title:
+    zh: Anthropic 发布 Sonnet 4.5 与 Agent SDK
+    en: Anthropic releases Claude Sonnet 4.5, Claude Code 2.0 and the Claude Agent SDK
+  summary:
+    zh: Anthropic 发布号称全球最强编程模型的 Claude Sonnet 4.5，SWE-bench Verified 77.2%（并行测试时计算可达 82.0%）、OSWorld 61.4%，定价维持每百万 token 3/15 美元并在 ASL-3 防护下发布；同步推出 Claude Code 2.0（检查点、原生 VS Code 扩展）和 Claude Agent SDK，以及 API 的上下文编辑与记忆工具。
+    en: Anthropic released Claude Sonnet 4.5, claiming the best coding model with 77.2% on SWE-bench Verified (82.0% with parallel test-time compute) and 61.4% on OSWorld at $3/$15 per million tokens under ASL-3 protections, alongside Claude Code 2.0 (checkpoints, native VS Code extension), the Claude Agent SDK and new context-editing and memory tools.
+  sources:
+    - type: official
+      title: "Anthropic: Introducing Claude Sonnet 4.5"
+      url: https://www.anthropic.com/news/claude-sonnet-4-5
+    - type: official
+      title: "Anthropic: Enabling Claude Code to work more autonomously"
+      url: https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously
+- id: 2025-09-30-glm-4-6
+  date: 2025-09-30
+  category: opensource
+  importance: 3
+  region: cn
+  org: Zhipu AI (Z.ai)
+  tags:
+    - GLM-4.6
+    - 开源模型
+    - 编程
+    - 长上下文
+  title:
+    zh: 智谱发布并开源 GLM-4.6：上下文 200K，代码能力大幅提升
+    en: Zhipu releases GLM-4.6 with 200K context and stronger coding, open-sourced under MIT
+  summary:
+    zh: 智谱发布并开源 GLM-4.6，维持 355B 总参数、32B 激活的 MoE 架构，上下文窗口由 128K 扩至 200K（最大输出 128K），官方称在公开基准与真实编程任务中代码能力对齐 Claude Sonnet 4、在 CC-Bench 真实任务中对 Claude Sonnet 4 胜率 48.6%。模型以 MIT 许可开源，并已在寒武纪（FP8+Int4 混合量化）与摩尔线程国产 GPU 上完成适配。
+    en: Zhipu released and open-sourced GLM-4.6 under MIT, keeping its 355B-total/32B-active MoE architecture while expanding context from 128K to 200K (128K maximum output). Zhipu says its coding ability matches Claude Sonnet 4 on public benchmarks and real-world programming tasks, with a 48.6% win rate against Claude Sonnet 4 on CC-Bench, and it has been adapted to Cambricon (FP8+Int4 mixed quantization) and Moore Threads GPUs.
+  sources:
+    - type: official
+      title: "GLM-4.6: Advanced Agentic, Reasoning and Coding Capabilities (Z.ai)"
+      url: https://z.ai/blog/glm-4.6
+    - type: official
+      title: GLM-4.6 模型文档 (智谱AI开放文档)
+      url: https://docs.bigmodel.cn/cn/guide/models/text/glm-4.6
+    - type: news
+      title: 智谱发布新一代大模型GLM-4.6 寒武纪、摩尔线程完成适配 (证券日报)
+      url: http://www.zqrb.cn/gscy/qiyexinxi/2025-09-30/A1759216089046.html
+- id: 2025-09-30-openai-sora-2
+  date: 2025-09-30
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - Sora 2
+    - 视频生成
+    - Sora App
+  title:
+    zh: OpenAI 发布 Sora 2 视频音频模型与 Sora 社交 App
+    en: OpenAI launches Sora 2 video-audio model and the Sora iOS app
+  summary:
+    zh: OpenAI 发布旗舰视频与音频生成模型 Sora 2，可同步生成对白、环境声与音效并更准确模拟物理规律，同时上线邀请制的 Sora iOS 社交 App（先开放美国与加拿大），支持“cameo”把真人形象与声音注入生成视频；初期免费并提供更高画质的 Sora 2 Pro 给 ChatGPT Pro 用户。
+    en: OpenAI released Sora 2, a flagship video-and-audio model with synchronized dialogue, sound effects and better physical realism, alongside an invite-only Sora iOS social app starting in the US and Canada with a cameo feature that inserts real people's likeness and voice; it launched free with limits, with a higher-quality Sora 2 Pro for ChatGPT Pro users.
+  sources:
+    - type: official
+      title: "OpenAI: Sora 2 is here"
+      url: https://openai.com/index/sora-2/
+- id: 2025-10-02-openai-500b-secondary-sale
+  date: 2025-10-02
+  category: business
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI
+    - 估值
+    - 员工要约
+  title:
+    zh: OpenAI 员工老股出售落定，估值达 5000 亿美元
+    en: OpenAI employees sell $6.6B in shares at a $500 billion valuation
+  summary:
+    zh: OpenAI 完成约 66 亿美元的员工及前员工老股出售交易，公司估值达 5000 亿美元，低于此前授权的 103 亿美元上限；投资者包括 Thrive Capital、软银、Dragoneer、MGX 与 T. Rowe Price，创下当时未上市公司最高估值纪录。
+    en: OpenAI finalized a secondary sale of about $6.6 billion of shares by current and former employees at a $500 billion valuation, below the $10.3 billion authorized, with investors including Thrive Capital, SoftBank, Dragoneer, MGX and T. Rowe Price—a record valuation for a private company.
+  sources:
+    - type: news
+      title: "CNBC: OpenAI wraps $6.6 billion share sale at $500 billion valuation"
+      url: https://www.cnbc.com/2025/10/02/openai-share-sale-500-billion-valuation.html
+- id: 2025-10-06-openai-amd-6gw
+  date: 2025-10-06
+  category: compute
+  importance: 4
+  region: us
+  org: OpenAI, AMD
+  tags:
+    - AMD
+    - GPU
+    - 算力协议
+  title:
+    zh: OpenAI 与 AMD 签 6GW GPU 协议，或持股至多 10%
+    en: OpenAI and AMD sign 6 GW GPU deal with warrants for up to 160 million shares
+  summary:
+    zh: OpenAI 与 AMD 宣布跨多代 AMD Instinct GPU 的 6GW 部署协议，首批 1GW 基于 MI450 系列 GPU 于 2026 年下半年开始交付；AMD 向 OpenAI 发行最多 1.6 亿股普通股的认股权证（行权价 0.01 美元，按里程碑分批归属，全部归属对应 6GW 采购），最高约占 AMD 10% 股份。
+    en: OpenAI and AMD announced a 6 GW multi-generation agreement for AMD Instinct GPUs, with the first 1 GW on MI450-series GPUs starting in the second half of 2026; AMD issued OpenAI warrants for up to 160 million shares at $0.01, vesting on purchase milestones and fully vesting at 6 GW, potentially about 10% of AMD.
+  sources:
+    - type: official
+      title: "AMD: AMD and OpenAI Announce Strategic Partnership to Deploy 6 Gigawatts of AMD GPUs"
+      url: https://ir.amd.com/news-events/press-releases/detail/1260/amd-and-openai-announce-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus
+    - type: filing
+      title: AMD Form 8-K, October 6, 2025 (SEC)
+      url: https://ir.amd.com/financial-information/sec-filings/content/0001193125-25-230895/d28189d8k.htm
+- id: 2025-10-06-openai-devday-codex-agentkit
+  date: 2025-10-06
+  category: opensource
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - Codex
+    - AgentKit
+    - 开发者工具
+  title:
+    zh: OpenAI DevDay：Codex 转正并推出 AgentKit
+    en: "OpenAI DevDay: Codex goes GA alongside AgentKit and Apps SDK"
+  summary:
+    zh: 在 2025 年 DevDay 上 OpenAI 宣布编程智能体 Codex 结束研究预览正式商用，新增 Slack 集成、TypeScript 版 Codex SDK 与管理工具；同时推出 AgentKit（可视化 Agent Builder 测试版、ChatKit、连接器注册表测试版与 Evals）和基于 MCP 的 Apps SDK 预览，ChatGPT 周活跃用户已超 8 亿、平台开发者逾 400 万。
+    en: At DevDay 2025 OpenAI made its coding agent Codex generally available with a Slack integration, TypeScript Codex SDK and admin tools, and launched AgentKit (beta Agent Builder, ChatKit, beta Connector Registry, Evals) plus a preview Apps SDK built on MCP; it cited over 800 million weekly ChatGPT users and more than 4 million developers.
+  sources:
+    - type: official
+      title: "OpenAI: Codex is now generally available"
+      url: https://openai.com/index/codex-now-generally-available
+    - type: official
+      title: "OpenAI: Introducing AgentKit, new Evals, and RFT for agents"
+      url: https://openai.com/index/introducing-agentkit
+    - type: official
+      title: "OpenAI: Introducing apps in ChatGPT and the new Apps SDK"
+      url: https://openai.com/index/introducing-apps-in-chatgpt
+- id: 2025-10-13-openai-broadcom-10gw
+  date: 2025-10-13
+  category: compute
+  importance: 4
+  region: us
+  org: OpenAI, Broadcom
+  tags:
+    - Broadcom
+    - 定制芯片
+    - 算力
+  title:
+    zh: OpenAI 与博通合作部署 10GW 自研 AI 加速器
+    en: OpenAI and Broadcom to deploy 10 gigawatts of custom AI accelerators
+  summary:
+    zh: OpenAI 与 Broadcom 宣布联合开发并部署 10GW 的 OpenAI 自研 AI 加速器与系统：OpenAI 负责加速器与系统设计，Broadcom 负责联合开发与部署机架，计划自 2026 年下半年起部署、2029 年底前完成。
+    en: OpenAI and Broadcom announced a collaboration to develop and deploy 10 GW of OpenAI-designed AI accelerators and systems, with OpenAI designing the chips and systems and Broadcom co-developing and deploying racks starting in the second half of 2026 and completing by the end of 2029.
+  sources:
+    - type: official
+      title: "OpenAI: OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators"
+      url: https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration/
+- id: 2025-10-17-cambricon-q3-results
+  date: 2025-10-17
+  category: compute
+  importance: 3
+  region: cn
+  org: Cambricon
+  tags:
+    - 寒武纪
+    - 国产AI芯片
+    - 财报
+  title:
+    zh: 寒武纪前三季营收 46.07 亿元、净利 16.05 亿元，同比扭亏为盈
+    en: Cambricon swings to profit with RMB 4.61 billion revenue in first nine months of 2025
+  summary:
+    zh: 寒武纪 2025 年第三季度报告显示，前三季度营业收入 46.07 亿元，同比增长 2386.38%，归母净利润 16.05 亿元，同比扭亏为盈。其中第三季度营业收入 17.27 亿元，同比增长 1332.52%，归母净利润 5.67 亿元，已连续四个季度盈利。
+    en: Cambricon's Q3 2025 report showed revenue of RMB 4.607 billion for the first nine months, up 2,386.38% year on year, and net profit attributable to shareholders of RMB 1.605 billion versus a year-earlier loss. Third-quarter revenue alone was RMB 1.727 billion (+1,332.52%) with RMB 567 million of net profit, its fourth consecutive profitable quarter.
+  sources:
+    - type: filing
+      title: 中科寒武纪科技股份有限公司 2025 年第三季度报告 (巨潮资讯网)
+      url: https://static.cninfo.com.cn/finalpage/2025-10-18/1224719401.PDF
+    - type: news
+      title: 寒武纪：前三季度净利润16亿元，营收大增23倍 (财联社)
+      url: https://www.cls.cn/detail/2173116
+- id: 2025-10-27-minimax-m2
+  date: 2025-10-27
+  category: opensource
+  importance: 3
+  region: cn
+  org: MiniMax
+  tags:
+    - MiniMax-M2
+    - 开源模型
+    - Agent
+    - 代码
+  title:
+    zh: MiniMax 开源 M2：230B 总参数、10B 激活的 Agent 模型
+    en: MiniMax open-sources M2, a 230B-parameter agent and coding model with 10B active
+  summary:
+    zh: MiniMax 发布并开源 MiniMax-M2，采用 230B 总参数、10B 激活参数的 MoE 架构，支持 204.8K 上下文，以 MIT 许可发布，专为编码与 Agent 工作流优化。API 定价为每百万输入/输出 tokens 0.3/1.2 美元（2.1/8.4 元），约为 Claude Sonnet 4.5 的 8%，发布时在 Artificial Analysis 综合榜位列全球前五、开源第一。
+    en: MiniMax released and open-sourced MiniMax-M2 under MIT, a 230B-total/10B-active MoE with a 204.8K context built for coding and agentic workflows. API pricing of $0.30/$1.20 per million input/output tokens (RMB 2.1/8.4) is about 8% of Claude Sonnet 4.5's at roughly twice the speed, and at launch it ranked top five globally and first among open-source models on Artificial Analysis.
+  sources:
+    - type: official
+      title: "MiniMax M2 & Agent: Ingenious in Simplicity (MiniMax)"
+      url: https://www.minimax.io/news/minimax-m2
+    - type: repo
+      title: MiniMax-AI/MiniMax-M2 (GitHub)
+      url: https://github.com/MiniMax-AI/MiniMax-M2
+    - type: news
+      title: 开源全球第一！MiniMax新一代大模型M2到底有多强 (澎湃新闻)
+      url: https://www.thepaper.cn/newsDetail_forward_31844583
+- id: 2025-10-29-character-ai-under-18-chat-ban
+  date: 2025-10-29
+  category: policy
+  importance: 4
+  region: us
+  org: Character.AI
+  tags:
+    - Character.AI
+    - 未成年人保护
+    - AI 陪伴
+  title:
+    zh: Character.AI 宣布禁止 18 岁以下用户开放式聊天
+    en: Character.AI to remove open-ended AI chat for under-18 users
+  summary:
+    zh: Character.AI 宣布取消 18 岁以下用户的开放式 AI 角色聊天，最迟于 2025 年 11 月 25 日生效，过渡期内未成年用户每日聊天时长先从 2 小时逐步下调；同时上线自研年龄保障模型并接入 Persona 等第三方工具，还出资设立独立非营利机构 AI Safety Lab。
+    en: Character.AI announced it will remove open-ended AI character chat for under-18 users no later than November 25, 2025, with teen chat time capped at two hours a day and ramped down during the transition, alongside in-house and Persona-powered age assurance and funding for a new independent AI Safety Lab.
+  sources:
+    - type: official
+      title: "Character.AI Blog: Taking Bold Steps to Keep Teen Users Safe on Character.AI"
+      url: https://blog.character.ai/u18-chat-announcement/
+    - type: news
+      title: "TechCrunch: Character.AI is ending its chatbot experience for kids"
+      url: https://techcrunch.com/2025/10/29/character-ai-is-killing-the-chatbot-experience-for-minors/
+- id: 2025-10-29-nvidia-5-trillion-market-cap
+  date: 2025-10-29
+  category: compute
+  importance: 4
+  region: us
+  org: NVIDIA
+  tags:
+    - NVIDIA
+    - 市值
+    - AI 泡沫
+  title:
+    zh: NVIDIA 成为全球首家市值突破 5 万亿美元公司
+    en: NVIDIA becomes the first company worth $5 trillion
+  summary:
+    zh: NVIDIA 股价 10 月 29 日涨逾 3%，成为首家市值突破 5 万亿美元的公司（收盘约 5.03 万亿美元）；此前一天黄仁勋在 GTC 华盛顿站称 Blackwell 与 Rubin 芯片累计订单可见度达 5000 亿美元，并宣布为美国政府建造 7 台超算，市场同时热议 AI 泡沫风险。
+    en: NVIDIA shares rose more than 3% on October 29 to make it the first company worth $5 trillion (closing around $5.03 trillion), a day after CEO Jensen Huang cited $500 billion in cumulative Blackwell and Rubin chip orders and plans for seven new US government supercomputers, even as investors debated an AI bubble.
+  sources:
+    - type: news
+      title: "CNBC: Nvidia becomes first company to reach $5 trillion valuation, fueled by AI boom"
+      url: https://www.cnbc.com/2025/10/29/nvidia-on-track-to-hit-historic-5-trillion-valuation-amid-ai-rally.html
+    - type: news
+      title: "NBC News: Nvidia becomes the first company worth $5 trillion, powered by the AI frenzy"
+      url: https://www.nbcnews.com/business/markets/nvidia-record-five-trillion-ai-bubble-rcna240447
+- id: 2025-11-12-openai-gpt-5-1
+  date: 2025-11-12
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-5.1
+    - GPT-5.1 Thinking
+    - 聊天体验
+  title:
+    zh: OpenAI 发布 GPT-5.1 Instant 与 Thinking
+    en: OpenAI releases GPT-5.1 Instant and GPT-5.1 Thinking
+  summary:
+    zh: OpenAI 升级 GPT-5 系列，推出更温暖、更具对话感且首次能在困难问题上自适应决定是否思考的 GPT-5.1 Instant，以及在简单问题上更快、复杂问题上更持久的 GPT-5.1 Thinking，并新增语气与个性化设置；11 月 12 日起先向付费用户推送再覆盖免费用户，API 版本（gpt-5.1-chat-latest 与 gpt-5.1）于当周晚些时候上线。
+    en: OpenAI upgraded the GPT-5 family with GPT-5.1 Instant, now warmer and able to decide adaptively when to think on harder questions, and GPT-5.1 Thinking, faster on simple tasks and more persistent on complex ones, plus new tone personalization; it began rolling out November 12 to paid users before free users, with API models gpt-5.1-chat-latest and gpt-5.1 following later that week.
+  sources:
+    - type: official
+      title: "OpenAI: GPT-5.1: A smarter, more conversational ChatGPT"
+      url: https://openai.com/index/gpt-5-1/
+- id: 2025-11-13-ernie-5-0
+  date: 2025-11-13
+  category: model
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - 文心5.0
+    - 原生全模态
+    - 百度世界大会
+  title:
+    zh: 百度发布原生全模态大模型文心 5.0，总参数 2.4 万亿
+    en: Baidu unveils ERNIE 5.0, a natively omni-modal model with 2.4 trillion parameters
+  summary:
+    zh: 百度在 2025 百度世界大会发布原生全模态大模型文心 5.0，采用统一自回归架构与超稀疏 MoE，总参数超 2.4 万亿、激活参数比例低于 3%，原生支持文本、图像、音频、视频的理解与生成。百度称在 40 余项权威基准上其语言与多模态理解能力与 Gemini-2.5-Pro、GPT-5-High 持平，Preview 版同步上线文心 App 与千帆平台。
+    en: At Baidu World 2025, Baidu unveiled ERNIE 5.0, a natively omni-modal model using a unified autoregressive, ultra-sparse MoE architecture with over 2.4 trillion total parameters and under 3% activated, natively handling text, image, audio and video understanding and generation. Baidu said it matches Gemini-2.5-Pro and GPT-5-High on language and multimodal understanding across 40-plus benchmarks, with a Preview live on ERNIE App and Qianfan.
+  sources:
+    - type: official
+      title: Baidu Unveils ERNIE 5.0 and a Series of AI Applications at Baidu World 2025, Ramps Up Global Push (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/baidu-unveils-ernie-5-0-and-a-series-of-ai-applications-at-baidu-world-2025--ramps-up-global-push-302614531.html
+    - type: news
+      title: 百度文心大模型5.0在京发布 (央广网)
+      url: https://www.cnr.cn/bj/sijh/20251113/t20251113_527429007.shtml
+    - type: news
+      title: 2025百度世界大会举行 内化AI能力助推新质生产力发展 (新华网)
+      url: http://www.news.cn/info/20251113/6994fc620c184adf9d07aa05fced5e3e/c.html
+- id: 2025-11-18-google-gemini-3
+  date: 2025-11-18
+  category: model
+  importance: 5
+  region: us
+  org: Google
+  tags:
+    - Gemini 3
+    - 多模态
+    - Deep Think
+  title:
+    zh: 谷歌发布 Gemini 3 Pro，并预告 Deep Think 模式
+    en: Google launches Gemini 3 Pro with a Deep Think mode
+  summary:
+    zh: 谷歌发布 Gemini 3 Pro，LMArena 以 1501 Elo 登顶，Humanity's Last Exam 无工具 37.5%、GPQA Diamond 91.9%、SWE-bench Verified 76.2%、Terminal-Bench 2.0 54.2%，发布首日接入 Gemini App、搜索 AI Mode、AI Studio、Vertex AI 及新平台 Google Antigravity；面向 Ultra 订阅者的 Gemini 3 Deep Think 模式在完成额外安全评估后推出，HLE 41.0%、GPQA 93.8%、ARC-AGI-2 45.1%（带代码执行）。
+    en: Google launched Gemini 3 Pro, topping LMArena at 1501 Elo with 37.5% on Humanity's Last Exam (no tools), 91.9% on GPQA Diamond, 76.2% on SWE-bench Verified and 54.2% on Terminal-Bench 2.0, shipping day one in the Gemini app, Search AI Mode, AI Studio, Vertex AI and the new Google Antigravity platform; Gemini 3 Deep Think for Ultra subscribers, released after extra safety evaluation, scored 41.0% on HLE, 93.8% on GPQA and 45.1% on ARC-AGI-2 with code execution.
+  sources:
+    - type: official
+      title: "Google: A new era of intelligence with Gemini 3"
+      url: https://blog.google/products/gemini/gemini-3/
+    - type: official
+      title: "Google Developers Blog: Gemini 3 for developers: New reasoning, agentic capabilities"
+      url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers
+- id: 2025-11-18-microsoft-nvidia-anthropic
+  date: 2025-11-18
+  category: business
+  importance: 4
+  region: us
+  org: Microsoft, NVIDIA, Anthropic
+  tags:
+    - Anthropic
+    - 微软
+    - NVIDIA
+  title:
+    zh: 微软与 NVIDIA 投资 Anthropic，承诺 300 亿美元 Azure
+    en: Microsoft and NVIDIA to invest up to $15B in Anthropic, which commits $30B to Azure
+  summary:
+    zh: 微软、NVIDIA 与 Anthropic 宣布战略合作：Anthropic 承诺采购 300 亿美元 Azure 算力并额外签约最多 1GW 容量，微软与 NVIDIA 分别投资最多 50 亿和 100 亿美元；Claude Sonnet 4.5、Opus 4.1、Haiku 4.5 将上架 Microsoft Foundry，Anthropic 与 NVIDIA 将针对 Grace Blackwell 与 Vera Rubin 架构联合优化模型；CNBC 称此轮融资使 Anthropic 估值升至约 3500 亿美元区间。
+    en: "Microsoft, NVIDIA and Anthropic announced a strategic partnership: Anthropic committed to buy $30 billion of Azure compute plus additional capacity up to 1 GW, while Microsoft and NVIDIA invest up to $5 billion and $10 billion respectively; Claude Sonnet 4.5, Opus 4.1 and Haiku 4.5 come to Microsoft Foundry and Anthropic will co-optimize models for NVIDIA Grace Blackwell and Vera Rubin; CNBC reported the deal values Anthropic around $350 billion."
+  sources:
+    - type: official
+      title: "Microsoft: Microsoft, NVIDIA and Anthropic announce strategic partnerships"
+      url: https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships
+    - type: news
+      title: "CNBC: Anthropic valued in range of $350 billion following investment deal with Microsoft, Nvidia"
+      url: https://www.cnbc.com/2025/11/18/anthropic-ai-azure-microsoft-nvidia.html
+- id: 2025-11-19-eu-digital-omnibus-ai
+  date: 2025-11-19
+  category: policy
+  importance: 4
+  region: eu
+  org: European Commission
+  tags:
+    - EU AI Act
+    - Digital Omnibus
+    - 监管简化
+  title:
+    zh: 欧盟委员会提出 AI 数字综合简化提案，高风险规则延期
+    en: European Commission proposes Digital Omnibus on AI, deferring high-risk rules
+  summary:
+    zh: 欧盟委员会发布“数字综合简化”一揽子提案，其中 AI 部分将高风险 AI 系统规则的适用与标准及支持工具到位挂钩，合规过渡期最长 16 个月（Annex III 与 Annex I 系统最迟分别延至 2027 年 12 月 2 日和 2028 年 8 月 2 日）；同时把中小企业简化措施扩至小型中型企业、扩大监管沙盒并强化 AI Office 集中监管，整套数字方案预计到 2029 年节省最多 50 亿欧元行政成本。
+    en: The European Commission published its Digital Omnibus package, whose AI part ties application of high-risk AI rules to the availability of standards and support tools with a transition of up to 16 months—pushing deadlines to as late as December 2, 2027 (Annex III) and August 2, 2028 (Annex I)—while extending SME simplifications to small mid-caps, widening sandboxes and centralizing oversight in the AI Office; the package is estimated to save up to €5 billion in administrative costs by 2029.
+  sources:
+    - type: official
+      title: "European Commission: Digital Omnibus on AI Regulation Proposal"
+      url: https://digital-strategy.ec.europa.eu/en/library/digital-omnibus-ai-regulation-proposal
+    - type: official
+      title: "European Commission: Simpler EU digital rules and new digital wallets to save billions for businesses and boost innovation (IP/25/2718)"
+      url: https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2718
+- id: 2025-11-24-claude-opus-4-5
+  date: 2025-11-24
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude Opus 4.5
+    - 编程
+    - effort 参数
+  title:
+    zh: Anthropic 发布 Claude Opus 4.5，编程基准破 80%
+    en: Anthropic releases Claude Opus 4.5, topping 80% on SWE-bench Verified
+  summary:
+    zh: Anthropic 发布 Claude Opus 4.5，SWE-bench Verified 达 80.9%、Terminal-Bench 2.0 59.3%、ARC-AGI-2 37.6%、OSWorld 66.3%，API 价格降至每百万 token 5/25 美元；新增 effort 参数让中等档位以少 76% 输出 token 达到 Sonnet 4.5 的 SWE-bench 成绩，Claude Code 升级 Plan Mode 并登陆桌面端支持并行会话，模型在 ASL-3 下发布。
+    en: Anthropic released Claude Opus 4.5, scoring 80.9% on SWE-bench Verified, 59.3% on Terminal-Bench 2.0, 37.6% on ARC-AGI-2 and 66.3% on OSWorld, with API pricing cut to $5/$25 per million tokens; a new effort parameter lets medium effort match Sonnet 4.5's SWE-bench score with 76% fewer output tokens, and Claude Code upgraded Plan Mode and arrived in the desktop app with parallel sessions, released under ASL-3 safeguards.
+  sources:
+    - type: official
+      title: "Anthropic: Introducing Claude Opus 4.5"
+      url: https://www.anthropic.com/news/claude-opus-4-5
+    - type: paper
+      title: "Anthropic: Claude Opus 4.5 System Card (PDF)"
+      url: https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf
+- id: 2025-12-09-agentic-ai-foundation-mcp
+  date: 2025-12-09
+  category: opensource
+  importance: 3
+  region: global
+  org: Linux Foundation, Anthropic, OpenAI, Block
+  tags:
+    - MCP
+    - AAIF
+    - 开源治理
+  title:
+    zh: Linux 基金会成立 AAIF，Anthropic 移交 MCP
+    en: Linux Foundation forms Agentic AI Foundation as Anthropic donates MCP
+  summary:
+    zh: Linux 基金会宣布成立 Agentic AI Foundation（AAIF），由 Anthropic、Block 与 OpenAI 共同发起，创始项目包括 Anthropic 捐赠的 Model Context Protocol（已收录逾 1 万个 MCP 服务器）、Block 的 goose 与 OpenAI 的 AGENTS.md；白金成员包括 AWS、Anthropic、Block、Bloomberg、Cloudflare、Google、Microsoft 与 OpenAI。
+    en: The Linux Foundation formed the Agentic AI Foundation (AAIF), co-founded by Anthropic, Block and OpenAI, with founding projects including Anthropic's donated Model Context Protocol (over 10,000 published MCP servers), Block's goose and OpenAI's AGENTS.md; platinum members include AWS, Anthropic, Block, Bloomberg, Cloudflare, Google, Microsoft and OpenAI.
+  sources:
+    - type: official
+      title: "Linux Foundation: Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF)"
+      url: https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation
+    - type: official
+      title: "Anthropic: Donating the Model Context Protocol and establishing the Agentic AI Foundation"
+      url: https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation
+- id: 2025-12-11-disney-openai-sora
+  date: 2025-12-11
+  category: business
+  importance: 4
+  region: us
+  org: Disney, OpenAI
+  tags:
+    - Disney
+    - Sora
+    - 版权授权
+  title:
+    zh: 迪士尼与 OpenAI 达成三年授权协议并投资 10 亿美元
+    en: Disney and OpenAI sign three-year Sora licensing deal and $1 billion investment
+  summary:
+    zh: 迪士尼与 OpenAI 达成为期三年的授权协议，Sora 与 ChatGPT Images 可使用迪士尼、漫威、皮克斯与星球大战的 200 多个角色（不含真人演员肖像与声音），部分粉丝短视频可上线 Disney+；迪士尼将对 OpenAI 进行 10 亿美元股权投资并获得认股权证，同时成为 OpenAI 大客户，在 Disney+ 与员工端部署其 API 与 ChatGPT，交易尚待最终协议与审批。
+    en: Disney and OpenAI agreed a three-year licensing deal letting Sora and ChatGPT Images use more than 200 Disney, Marvel, Pixar and Star Wars characters (excluding talent likenesses and voices), with select fan videos eligible for Disney+; Disney will make a $1 billion equity investment in OpenAI with warrants and become a major customer deploying its APIs and ChatGPT, subject to definitive agreements and approvals.
+  sources:
+    - type: official
+      title: "OpenAI: The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters from across Disney's brands to Sora"
+      url: https://openai.com/index/disney-sora-agreement/
+    - type: official
+      title: "The Walt Disney Company: The Walt Disney Company and OpenAI Reach Landmark Agreement to Bring Beloved Characters from Across Disney's Brands to Sora"
+      url: https://thewaltdisneycompany.com/news/disney-openai-sora-agreement/
+- id: 2025-12-17-chinese-gpu-ipos
+  date: 2025-12-17
+  category: compute
+  importance: 4
+  region: cn
+  org: Moore Threads, MetaX
+  tags:
+    - 摩尔线程
+    - 沐曦股份
+    - IPO
+    - 国产GPU
+  title:
+    zh: 摩尔线程、沐曦相继登陆科创板，国产 GPU 两强市值均破三千亿
+    en: Chinese GPU makers Moore Threads and MetaX debut on STAR Market at multibillion-dollar valuations
+  summary:
+    zh: 国产 GPU 厂商摩尔线程（12 月 5 日，688795.SH）与沐曦股份（12 月 17 日，688802.SH）先后登陆科创板。摩尔线程发行价 114.28 元、募资约 80 亿元，首日收涨 425.46%、市值 2822 亿元；沐曦发行价 104.66 元、募资约 42 亿元，首日收涨 692.95%、市值 3320 亿元。
+    en: Chinese GPU makers Moore Threads (Dec 5, 688795.SH) and MetaX (Dec 17, 688802.SH) listed on the STAR Market. Moore Threads priced its IPO at RMB 114.28, raised about RMB 8 billion and rose 425.46% on debut to a RMB 282.25 billion market cap; MetaX priced at RMB 104.66, raised about RMB 4.2 billion and surged 692.95% to a RMB 332 billion market cap.
+  sources:
+    - type: news
+      title: 摩尔线程科创板上市首日高开468% 市值超3000亿元 (财新)
+      url: https://www.caixin.com/2025-12-05/102389953.html
+    - type: news
+      title: 沐曦股份上市首日上涨692.95% 总市值接近摩尔线程 (证券时报)
+      url: https://www.stcn.com/article/detail/3545101.html
+    - type: news
+      title: 国产GPU公司沐曦股份上市首日高开568% 市值超过3000亿元 (财新)
+      url: https://www.caixin.com/2025-12-17/102394109.html
+- id: 2025-12-22-zhipu-minimax-hk-ipo-filing
+  date: 2025-12-22
+  category: business
+  importance: 4
+  region: cn
+  org: Zhipu AI, MiniMax, CSRC
+  tags:
+    - IPO
+    - 港交所
+    - 智谱
+    - MiniMax
+  title:
+    zh: 智谱、MiniMax 港股 IPO 获证监会备案，拟合计发行约 7660 万股
+    en: Zhipu and MiniMax clear CSRC filing for Hong Kong IPOs
+  summary:
+    zh: 中国证监会国际合作司披露备案通知书，MiniMax 拟发行不超过 3357.72 万股境外上市普通股并在港交所上市，智谱拟发行不超过 4303.24 万股、另有 57 名股东所持 1.78 亿股境内股份“全流通”。此前智谱（12 月 19 日）与 MiniMax（12 月 21 日）已先后通过港交所聆讯，MiniMax 2025 年前三季度营收 5343.7 万美元、同比增长约 174%。
+    en: CSRC's international department published filing notices allowing MiniMax to issue up to 33.5772 million shares and Zhipu up to 43.0324 million shares on the Hong Kong Stock Exchange, plus full circulation of 178.28 million domestic Zhipu shares held by 57 shareholders. Zhipu (Dec 19) and MiniMax (Dec 21) had already passed HKEX hearings, with MiniMax posting US$53.437 million revenue in the first nine months of 2025, up about 174% year on year.
+  sources:
+    - type: gov
+      title: 关于MiniMax Group Inc.境外发行上市备案通知书 (中国证监会)
+      url: https://www.csrc.gov.cn/csrc/c105984/c7603849/content.shtml
+    - type: gov
+      title: 关于北京智谱华章科技股份有限公司境外发行上市及境内未上市股份“全流通”备案通知书 (中国证监会)
+      url: https://www.csrc.gov.cn/csrc/c105984/c7603851/content.shtml
+    - type: news
+      title: 智谱、MiniMax陆续通过港交所聆讯 国产AI大模型公司角逐“大模型第一股” (证券时报)
+      url: https://www.stcn.com/article/detail/3554740.html
+- id: 2025-12-29-meta-acquires-manus
+  date: 2025-12-29
+  category: business
+  importance: 4
+  region: cn
+  org: Meta, Manus
+  tags:
+    - Manus
+    - Meta
+    - 并购
+    - AI Agent
+  title:
+    zh: Meta 宣布收购 Manus，交易估值据报道超 20 亿美元
+    en: Meta to acquire general AI agent startup Manus in deal reported above $2 billion
+  summary:
+    zh: Meta 宣布 Manus 将加入 Meta，继续运营并销售 Manus 订阅服务，并将其 Agent 能力整合进 Meta AI 等消费与企业产品。Manus 称自 2025 年 3 月发布以来已处理超 147 万亿 tokens、创建超 8000 万台虚拟电脑；交易未披露财务条款，CNBC 称《华尔街日报》报道对价超过 20 亿美元，Manus 年化收入已超 1 亿美元。
+    en: Meta announced that Manus is joining Meta, which will keep operating and selling Manus's subscription service and integrate its agent into products including Meta AI. Manus said it has processed over 147 trillion tokens and created more than 80 million virtual computers since launching in March 2025; terms were not disclosed, and CNBC noted that the Wall Street Journal reported a price above $2 billion, with Manus annualized revenue above $100 million.
+  sources:
+    - type: official
+      title: Manus Joins Meta for Next Era of Innovation (Manus)
+      url: https://manus.im/blog/manus-joins-meta-for-next-era-of-innovation
+    - type: news
+      title: Meta acquires intelligent agent firm Manus, capping year of aggressive AI moves (CNBC)
+      url: https://www.cnbc.com/2025/12/30/meta-acquires-singapore-ai-agent-firm-manus-china-butterfly-effect-monicai.html
+    - type: news
+      title: Meta just bought Manus, an AI startup everyone has been talking about (TechCrunch)
+      url: https://techcrunch.com/2025/12/29/meta-just-bought-manus-an-ai-startup-everyone-has-been-talking-about/
+- id: 2025-12-31-moonshot-series-c
+  date: 2025-12-31
+  category: business
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - 月之暗面
+    - Kimi
+    - 融资
+    - 估值
+  title:
+    zh: 月之暗面完成 5 亿美元 C 轮融资，投后估值 43 亿美元
+    en: Moonshot AI closes $500 million Series C at $4.3 billion post-money valuation
+  summary:
+    zh: 月之暗面 CEO 杨植麟在内部全员信中宣布公司完成 5 亿美元 C 轮融资，由 IDG 领投，阿里、腾讯、王慧文等老股东超额认购，投后估值 43 亿美元，账面现金储备超过 100 亿元人民币。受 Kimi K2 Thinking 带动，11 月以来海外大模型 API 收入增长 4 倍，全球付费用户数月增速达 170%。
+    en: Moonshot AI CEO Yang Zhilin told staff that the company closed a $500 million Series C led by IDG, with existing investors including Alibaba, Tencent and Wang Huiwen oversubscribing, at a $4.3 billion post-money valuation and with more than RMB 10 billion in cash. Since Kimi K2 Thinking launched in November, overseas API revenue has grown 4x and global paying users have grown 170% month over month.
+  sources:
+    - type: news
+      title: 晚点独家丨Kimi 完成 5 亿美元新融资，杨植麟：账上有超百亿元人民币 (晚点 LatePost)
+      url: https://www.latepost.com/news/dj_detail?id=3348
+    - type: news
+      title: 智谱和MiniMax招股之际，月之暗面宣布完成5亿美元融资，现金储备超100亿元 (澎湃新闻)
+      url: https://www.thepaper.cn/newsDetail_forward_32291414

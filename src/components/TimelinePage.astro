@@ -1,0 +1,525 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { events, groupByYearMonth, computeStats } from '../lib/events';
+import { getUI } from '../lib/i18n';
+import { CATEGORIES, CATEGORY_KEYS, REGION_KEYS, SOURCE_TYPES } from '../lib/schema';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getUI(locale);
+const stats = computeStats(events);
+const grouped = groupByYearMonth(events);
+const yearsDesc = [...stats.years].reverse();
+const buildDate = new Date().toISOString().slice(0, 10);
+
+const catColor: Record<string, string> = {
+  model: '#818cf8',
+  opensource: '#34d399',
+  research: '#22d3ee',
+  compute: '#fbbf24',
+  policy: '#fb7185',
+  business: '#f472b6',
+};
+
+const catCount = (k: string) => stats.byCategory[k] ?? 0;
+const regionCount = (k: string) => stats.byRegion[k] ?? 0;
+const yearCount = (y: string) => events.filter((e) => e.date.startsWith(y)).length;
+
+const visibleCategories = CATEGORY_KEYS.filter((k) => catCount(k) > 0);
+const visibleRegions = REGION_KEYS.filter((k) => regionCount(k) > 0);
+
+function monthLabel(m: string) {
+  const idx = Number(m) - 1;
+  return t.monthNames[idx] ?? m;
+}
+
+function searchBlob(e: (typeof events)[number]) {
+  return [
+    e.id,
+    e.date,
+    e.org,
+    e.tags.join(' '),
+    e.title.zh,
+    e.title.en,
+    e.summary.zh,
+    e.summary.en,
+    t.categories[e.category],
+    t.regions[e.region],
+    t.sourceTypes[e.category as keyof typeof t.sourceTypes] ?? '',
+  ]
+    .join(' ')
+    .toLowerCase();
+}
+---
+
+<BaseLayout locale={locale} title={`${t.siteName} · ${t.siteTagline}`} description={t.heroSubtitle}>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href={locale === 'zh' ? '/' : '/en/'}>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v5l3 2"></path>
+          </svg>
+        </span>
+        <span class="brand-name">{t.siteName}</span>
+      </a>
+      <nav class="topnav" aria-label="Primary">
+        <a href="#timeline">{locale === 'zh' ? '时间线' : 'Timeline'}</a>
+        <a href="#about">{locale === 'zh' ? '关于' : 'About'}</a>
+        <a class="lang-switch" href={t.langSwitchHref}>{t.langSwitch}</a>
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle}>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          {t.siteTagline}
+        </p>
+        <h1 class="hero-title">{t.heroTitle}</h1>
+        <p class="hero-sub">{t.heroSubtitle}</p>
+
+        <div class="stats">
+          <div class="stat-card">
+            <span class="stat-value">{stats.total}</span>
+            <span class="stat-label">{t.statEvents}</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">{stats.sources}</span>
+            <span class="stat-label">{t.statSources}</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">{stats.primaryShare}%</span>
+            <span class="stat-label">{t.statPrimary}</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">{stats.years.length}</span>
+            <span class="stat-label">{t.statYears} · {stats.years[0]}–{stats.years[stats.years.length - 1]}</span>
+          </div>
+        </div>
+
+        <div class="dist" aria-hidden="true">
+          <div class="dist-bar">
+            {visibleCategories.map((k) => (
+              <span
+                class="dist-seg"
+                style={`width:${((catCount(k) / stats.total) * 100).toFixed(2)}%;background:${catColor[k]}`}
+                title={`${t.categories[k]} ${catCount(k)}`}
+              ></span>
+            ))}
+          </div>
+          <div class="dist-legend">
+            {visibleCategories.map((k) => (
+              <span class="dist-item">
+                <i style={`background:${catColor[k]}`}></i>
+                {t.categories[k]} <b>{catCount(k)}</b>
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolbar-wrap" aria-label="Filters">
+      <div class="container">
+        <div class="toolbar">
+          <div class="search-row">
+            <label class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M20 20l-3.5-3.5"></path>
+              </svg>
+              <input id="search-input" type="search" placeholder={t.searchPlaceholder} autocomplete="off" spellcheck="false" />
+            </label>
+            <button class="order-btn" id="order-toggle" type="button" data-desc={t.orderNewest} data-asc={t.orderOldest} aria-label={t.orderNewest}>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"></path>
+              </svg>
+              <span id="order-label">{t.orderNewest}</span>
+            </button>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">{t.categoryLabel}</span>
+            <div class="chips" data-filter="category">
+              <button class="chip chip-all is-active" type="button" data-value="all">{t.all}</button>
+              {visibleCategories.map((k) => (
+                <button class="chip chip-cat" type="button" data-value={k} style={`--chip-color:${catColor[k]}`}>
+                  <i class="chip-dot"></i>
+                  {t.categories[k]}
+                  <span class="chip-count">{catCount(k)}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">{t.regionLabel}</span>
+            <div class="chips" data-filter="region">
+              <button class="chip chip-all is-active" type="button" data-value="all">{t.all}</button>
+              {visibleRegions.map((k) => (
+                <button class="chip" type="button" data-value={k}>
+                  {t.regions[k]}
+                  <span class="chip-count">{regionCount(k)}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">{t.yearLabel}</span>
+            <div class="chips" data-filter="year">
+              <button class="chip chip-all is-active" type="button" data-value="all">{t.all}</button>
+              {yearsDesc.map((y) => (
+                <button class="chip" type="button" data-value={y}>
+                  {y}
+                  <span class="chip-count">{yearCount(y)}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">{t.importanceLabel}</span>
+            <div class="chips" data-filter="importance">
+              <button class="chip is-active" type="button" data-value="all">{t.importanceAll}</button>
+              <button class="chip" type="button" data-value="major">{t.importanceMajor}</button>
+              <button class="chip" type="button" data-value="milestone">{t.importanceMilestone}</button>
+            </div>
+          </div>
+
+          <div class="toolbar-foot">
+            <span id="result-count" class="result-count">
+              {t.showing} <b>{stats.total}</b> {t.of} {stats.total} {t.eventsUnit}
+            </span>
+            <button id="reset-filters" class="reset-btn" type="button">{t.clearFilters}</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="container timeline-section">
+      <div id="timeline-list" class="timeline" data-order="desc">
+        {grouped.map((yg) => (
+          <section class="year-block" data-year={yg.year}>
+            <div class="year-head">
+              <h2 class="year-title">{locale === 'zh' ? `${yg.year} 年` : yg.year}</h2>
+              <span class="year-count">{yg.months.reduce((n, m) => n + m.events.length, 0)} {t.eventsUnit}</span>
+            </div>
+            <div class="year-events">
+              {yg.months.map((mg) => (
+                <div class="month-block" data-month={mg.month}>
+                  <h3 class="month-title">{monthLabel(mg.month)}</h3>
+                  <div class="month-events">
+                    {mg.events.map((e) => (
+                      <article
+                        class="event"
+                        id={e.id}
+                        data-category={e.category}
+                        data-region={e.region}
+                        data-year={e.date.slice(0, 4)}
+                        data-importance={e.importance}
+                        data-search={searchBlob(e)}
+                        style={`--cat:${catColor[e.category]}`}
+                      >
+                        <span class="event-dot" aria-hidden="true"></span>
+                        <div class="event-card">
+                          <div class="event-top">
+                            <time class="event-date" datetime={e.date}>{e.date}</time>
+                            <span class="badge badge-cat">
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d={CATEGORIES[e.category]?.icon ?? ''}></path>
+                              </svg>
+                              {t.categories[e.category]}
+                            </span>
+                            <span class="badge badge-region">{t.regions[e.region]}</span>
+                            <span class="imp" title={`${t.importanceUnit} ${e.importance}/5`} aria-label={`${t.importanceUnit} ${e.importance}/5`}>
+                              {[1, 2, 3, 4, 5].map((i) => (
+                                <i class={i <= e.importance ? 'on' : ''}>◆</i>
+                              ))}
+                            </span>
+                          </div>
+
+                          <h4 class="event-title">{e.title[locale]}</h4>
+                          <p class="event-summary">{e.summary[locale]}</p>
+
+                          <div class="event-meta">
+                            <span class="org">{e.org}</span>
+                            {e.tags.length > 0 && (
+                              <span class="tags">
+                                {e.tags.map((tag) => (
+                                  <span class="tag">#{tag}</span>
+                                ))}
+                              </span>
+                            )}
+                          </div>
+
+                          <div class="event-sources">
+                            <span class="sources-label">{t.sourcesLabel}</span>
+                            <div class="source-list">
+                              {e.sources.map((s) => (
+                                <a
+                                  class={`source type-${s.type}`}
+                                  href={s.url}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  title={s.title}
+                                >
+                                  <span class="source-type">{t.sourceTypes[s.type] ?? SOURCE_TYPES[s.type]?.en ?? s.type}</span>
+                                  <span class="source-title">{s.title}</span>
+                                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17L17 7M9 7h8v8"></path>
+                                  </svg>
+                                </a>
+                              ))}
+                            </div>
+                          </div>
+                        </div>
+                      </article>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        ))}
+      </div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <div class="empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+        </div>
+        <p>{t.noResults}</p>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title">{t.methodologyTitle}</h2>
+          <ul class="method-list">
+            {t.methodology.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3>{locale === 'zh' ? '数据源结构' : 'Data structure'}</h3>
+          <pre><code>{`# src/data/events/2023.yaml
+- id: 2023-03-14-gpt-4
+  date: "2023-03-14"
+  category: model
+  importance: 5
+  region: us
+  org: OpenAI
+  tags: [GPT-4, 多模态]
+  title: { zh: ..., en: ... }
+  summary: { zh: ..., en: ... }
+  sources:
+    - type: official
+      title: ...
+      url: https://...`}</code></pre>
+          <p class="about-note">{t.footerNote}</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>{t.siteName} · {t.siteTagline}</span>
+      <span>{t.footerUpdated} {buildDate} · {stats.firstDate} — {stats.lastDate}</span>
+    </div>
+  </footer>
+
+  <script is:inline define:vars={{ i18n: {
+    showing: t.showing,
+    of: t.of,
+    eventsUnit: t.eventsUnit,
+    orderNewest: t.orderNewest,
+    orderOldest: t.orderOldest,
+    emptyText: t.noResults,
+  } }}>
+    (function () {
+      const state = {
+        q: '',
+        cats: new Set(),
+        regions: new Set(),
+        years: new Set(),
+        imp: 'all',
+        order: 'desc',
+      };
+
+      const $ = (sel) => document.querySelector(sel);
+      const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+
+      const timeline = $('#timeline-list');
+      const input = $('#search-input');
+      const countEl = $('#result-count');
+      const emptyEl = $('#empty-state');
+      const orderBtn = $('#order-toggle');
+      const orderLabel = $('#order-label');
+      const cards = $$('.event');
+      const total = cards.length;
+
+      const norm = (s) => (s || '').toLowerCase().trim();
+
+      function matches(card) {
+        if (state.cats.size && !state.cats.has(card.dataset.category)) return false;
+        if (state.regions.size && !state.regions.has(card.dataset.region)) return false;
+        if (state.years.size && !state.years.has(card.dataset.year)) return false;
+        const imp = Number(card.dataset.importance || 0);
+        if (state.imp === 'major' && imp < 4) return false;
+        if (state.imp === 'milestone' && imp < 5) return false;
+        if (state.q) {
+          const hay = card.dataset.search || '';
+          // match all whitespace-separated tokens
+          for (const token of state.q.split(/\s+/)) {
+            if (token && !hay.includes(token)) return false;
+          }
+        }
+        return true;
+      }
+
+      function apply() {
+        let visible = 0;
+        for (const card of cards) {
+          const ok = matches(card);
+          card.classList.toggle('is-hidden', !ok);
+          if (ok) visible++;
+        }
+        // hide empty months & years
+        for (const month of $$('.month-block')) {
+          const any = month.querySelector('.event:not(.is-hidden)');
+          month.classList.toggle('is-hidden', !any);
+        }
+        for (const year of $$('.year-block')) {
+          const any = year.querySelector('.month-block:not(.is-hidden)');
+          year.classList.toggle('is-hidden', !any);
+        }
+        countEl.innerHTML = i18n.showing + ' <b>' + visible + '</b> ' + i18n.of + ' ' + total + ' ' + i18n.eventsUnit;
+        emptyEl.hidden = visible !== 0;
+      }
+
+      function setChipGroup(name, value) {
+        const group = document.querySelector('.chips[data-filter="' + name + '"]');
+        if (!group) return;
+        const chips = Array.from(group.querySelectorAll('.chip'));
+        if (name === 'category' || name === 'region' || name === 'year') {
+          const set = name === 'category' ? state.cats : name === 'region' ? state.regions : state.years;
+          if (value === 'all') {
+            set.clear();
+          } else if (set.has(value)) {
+            set.delete(value);
+          } else {
+            set.add(value);
+          }
+          for (const chip of chips) {
+            const v = chip.dataset.value;
+            chip.classList.toggle('is-active', v === 'all' ? set.size === 0 : set.has(v));
+            chip.setAttribute('aria-pressed', chip.classList.contains('is-active') ? 'true' : 'false');
+          }
+        } else if (name === 'importance') {
+          state.imp = value;
+          for (const chip of chips) {
+            const on = chip.dataset.value === value;
+            chip.classList.toggle('is-active', on);
+            chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+          }
+        }
+        apply();
+      }
+
+      $$('.chips').forEach((group) => {
+        const name = group.dataset.filter;
+        group.addEventListener('click', (ev) => {
+          const chip = ev.target.closest('.chip');
+          if (!chip) return;
+          setChipGroup(name, chip.dataset.value);
+        });
+      });
+
+      // search (debounced)
+      let timer;
+      input.addEventListener('input', () => {
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          state.q = norm(input.value);
+          apply();
+        }, 100);
+      });
+
+      // order toggle
+      orderBtn.addEventListener('click', () => {
+        state.order = state.order === 'desc' ? 'asc' : 'desc';
+        timeline.dataset.order = state.order;
+        orderLabel.textContent = state.order === 'desc' ? i18n.orderNewest : i18n.orderOldest;
+        orderBtn.setAttribute('aria-label', orderLabel.textContent);
+      });
+
+      // reset
+      $('#reset-filters').addEventListener('click', () => {
+        state.q = '';
+        input.value = '';
+        state.cats.clear();
+        state.regions.clear();
+        state.years.clear();
+        state.imp = 'all';
+        $$('.chips').forEach((group) => {
+          const name = group.dataset.filter;
+          Array.from(group.querySelectorAll('.chip')).forEach((chip) => {
+            const on = chip.dataset.value === 'all';
+            chip.classList.toggle('is-active', on);
+            chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+        });
+        apply();
+      });
+
+      // theme toggle
+      const themeBtn = $('#theme-toggle');
+      themeBtn.addEventListener('click', () => {
+        const cur = document.documentElement.getAttribute('data-theme');
+        const next = cur === 'light' ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem('ai-timeline-theme', next); } catch (e) {}
+      });
+
+      // "/" focuses search, Escape blurs
+      document.addEventListener('keydown', (ev) => {
+        if (ev.key === '/' && document.activeElement !== input && !/input|textarea/i.test((document.activeElement && document.activeElement.tagName) || '')) {
+          ev.preventDefault();
+          input.focus();
+        } else if (ev.key === 'Escape' && document.activeElement === input) {
+          input.blur();
+        }
+      });
+
+      // sync initial aria states
+      $$('.chip').forEach((chip) => {
+        chip.setAttribute('aria-pressed', chip.classList.contains('is-active') ? 'true' : 'false');
+      });
+
+      apply();
+    })();
+  </script>
+</BaseLayout>

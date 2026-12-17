@@ -1,0 +1,1443 @@
+# AI 时间线 · 2024 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2024-01-16-zhipu-glm4
+  date: 2024-01-16
+  category: model
+  importance: 4
+  region: cn
+  org: 智谱AI
+  tags:
+    - 智谱
+    - GLM-4
+    - 大模型
+    - 智能体
+  title:
+    zh: 智谱发布 GLM-4：性能逼近 GPT-4，支持 128K 上下文
+    en: Zhipu AI releases GLM-4 with 128K context and All Tools agent capabilities
+  summary:
+    zh: 智谱AI在首届技术开放日发布新一代基座大模型 GLM-4，整体性能较 GLM-3 提升 60%，在 MMLU、GSM8K、HumanEval 等基准上达到 GPT-4 的约 90%–100%，支持 128K 上下文与 All Tools 工具调用，并上线 GLMs 智能体定制。
+    en: Zhipu AI unveiled GLM-4 at its first DevDay, claiming a 60% overall gain over GLM-3, roughly 90%–100% of GPT-4 performance on benchmarks such as MMLU, GSM8K and HumanEval, a 128K context window and All Tools tool-calling, alongside GLMs custom agents.
+  sources:
+    - type: official
+      title: 首届智谱AI技术开放日成功举办（智谱AI官网）
+      url: https://www.zhipuai.cn/zh/news/8
+    - type: news
+      title: 智谱AI发布新一代基座大模型GLM-4（新华网）
+      url: https://www.news.cn/tech/20240116/19d92dc316544dfba1cdc8bbba6b566f/c.html
+- id: 2024-02-05-deepseekmath-grpo
+  date: 2024-02-05
+  category: research
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek
+    - 数学推理
+    - GRPO
+    - 开源
+  title:
+    zh: DeepSeek 开源 DeepSeekMath 7B，提出 GRPO 算法
+    en: DeepSeek releases DeepSeekMath 7B and introduces the GRPO algorithm
+  summary:
+    zh: DeepSeek 公开 7B 数学模型 DeepSeekMath 及论文：在 120B 数学相关 tokens 上继续预训练，不使用外部工具在 MATH 基准取得 51.7%，64 样本自洽达 60.9%，接近 GPT-4 与 Gemini-Ultra；论文提出 GRPO 强化学习算法并开源模型权重。
+    en: "DeepSeek released DeepSeekMath 7B and its paper: continued pre-training on 120B math-related tokens, it scores 51.7% on MATH without tools (60.9% with 64-sample self-consistency), approaching GPT-4 and Gemini-Ultra; the paper introduces the GRPO reinforcement learning algorithm."
+  sources:
+    - type: paper
+      title: "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models（arXiv:2402.03300）"
+      url: https://arxiv.org/abs/2402.03300
+    - type: repo
+      title: deepseek-ai/DeepSeek-Math（GitHub）
+      url: https://github.com/deepseek-ai/DeepSeek-Math
+- id: 2024-02-15-google-gemini-1-5-pro
+  date: 2024-02-15
+  category: model
+  importance: 4
+  region: us
+  org: Google, Google DeepMind
+  tags:
+    - Gemini
+    - 长上下文
+    - MoE
+    - 多模态
+  title:
+    zh: Gemini 1.5 Pro 发布：100 万 token 上下文窗口
+    en: Google announces Gemini 1.5 Pro with a 1 million token context window
+  summary:
+    zh: Gemini 1.5 采用混合专家（MoE）架构，首个模型 Gemini 1.5 Pro 为中等规模多模态模型，性能与 Gemini 1.0 Ultra 相当，并支持最高 100 万 token 的上下文窗口，为当时大规模基础模型之最；先向开发者和企业客户开放限量预览。
+    en: Gemini 1.5 uses a Mixture-of-Experts architecture; its first model, Gemini 1.5 Pro, is a mid-size multimodal model matching Gemini 1.0 Ultra quality while offering a context window of up to 1 million tokens, the longest of any large-scale foundation model at the time; it launched as a limited preview for developers and enterprises.
+  sources:
+    - type: official
+      title: Introducing Gemini 1.5, Google's next-generation AI model
+      url: https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024/
+- id: 2024-02-15-openai-sora
+  date: 2024-02-15
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - 文生视频
+    - Sora
+    - 扩散模型
+  title:
+    zh: OpenAI 发布文生视频模型 Sora，可生成最长 60 秒高清视频
+    en: OpenAI unveils Sora, a text-to-video model that generates up to one-minute HD videos
+  summary:
+    zh: Sora 是基于扩散 Transformer 的文生视频模型，可根据文本生成最长 1 分钟、最高 1080p 的视频，并支持图像与视频提示、视频延展与无缝循环；发布时仅向红队测试者和部分创作者开放。
+    en: Sora is a diffusion-transformer text-to-video model that generates up to one-minute, 1080p videos from text, supports image and video prompts, video extension and seamless looping; at launch it was available only to red teamers and selected creators.
+  sources:
+    - type: official
+      title: "Sora: Creating video from text"
+      url: https://openai.com/index/sora/
+    - type: paper
+      title: Video generation models as world simulators
+      url: https://openai.com/index/video-generation-models-as-world-simulators/
+- id: 2024-02-19-moonshot-1b-funding
+  date: 2024-02-19
+  category: business
+  importance: 4
+  region: cn
+  org: 月之暗面
+  tags:
+    - 月之暗面
+    - Kimi
+    - 融资
+    - 估值
+  title:
+    zh: 月之暗面完成超 10 亿美元融资，投后估值约 25 亿美元
+    en: Moonshot AI raises over $1 billion at about $2.5 billion valuation
+  summary:
+    zh: 月之暗面完成新一轮超 10 亿美元融资，由阿里、红杉中国、小红书、美团等参与，老股东跟投，投后估值约 25 亿美元；这是当时中国大模型公司最大单轮融资，团队约 80 人，主力产品为 Kimi 智能助手。
+    en: Moonshot AI closed a funding round of more than $1 billion from Alibaba, HongShan, Xiaohongshu, Meituan and existing backers at a post-money valuation of about $2.5 billion, then the largest single round for a Chinese LLM startup; its main product is the Kimi assistant.
+  sources:
+    - type: news
+      title: 融资超10亿美金，AI公司「月之暗面」获阿里、红杉、小红书、美团新一轮投资（36氪）
+      url: https://36kr.com/p/2655063979180294
+    - type: news
+      title: 阿里、小红书争投！深度拆解国内大模型最大单笔融资（每日经济新闻）
+      url: https://www.nbd.com.cn/articles/2024-02-26/3256121.html
+- id: 2024-03-04-anthropic-claude-3
+  date: 2024-03-04
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude
+    - 多模态
+    - 长上下文
+  title:
+    zh: Anthropic 发布 Claude 3 系列三款模型
+    en: "Anthropic launches the Claude 3 family: Opus, Sonnet and Haiku"
+  summary:
+    zh: Claude 3 一次推出 Opus、Sonnet、Haiku 三档模型，均支持视觉输入与 200K token 上下文窗口；Anthropic 称最强型号 Opus 在 MMLU、GPQA、GSM8K 等基准上优于同类模型，Haiku 可在 3 秒内读完约 1 万 token 的论文。
+    en: Claude 3 debuted in three tiers — Opus, Sonnet and Haiku — all with vision input and a 200K token context window; Anthropic said flagship Opus outperforms peers on benchmarks such as MMLU, GPQA and GSM8K, while Haiku can read a roughly 10K-token research paper in under three seconds.
+  sources:
+    - type: official
+      title: Introducing the next generation of Claude
+      url: https://www.anthropic.com/news/claude-3-family
+- id: 2024-03-05-ai-plus-action
+  date: 2024-03-05
+  category: policy
+  importance: 4
+  region: cn
+  org: 国务院
+  tags:
+    - 政府工作报告
+    - 人工智能+
+    - 政策
+  title:
+    zh: 政府工作报告首提开展“人工智能+”行动
+    en: China's Government Work Report proposes an 'AI Plus' initiative
+  summary:
+    zh: 十四届全国人大二次会议《政府工作报告》首次提出开展“人工智能+”行动，要求深化大数据、人工智能研发应用，打造具有国际竞争力的数字产业集群，并适度超前建设数字基础设施、加快形成全国一体化算力体系。
+    en: China's 2024 Government Work Report, delivered on March 5, proposed for the first time an 'AI Plus' initiative to deepen AI adoption, build a globally competitive digital industry cluster, and accelerate a nationwide integrated computing network.
+  sources:
+    - type: gov
+      title: 政府工作报告（2024年3月5日，中国政府网）
+      url: https://www.gov.cn/yaowen/liebiao/202403/content_6939153.htm
+- id: 2024-03-12-cognition-devin
+  date: 2024-03-12
+  category: opensource
+  importance: 3
+  region: us
+  org: Cognition
+  tags:
+    - AI编程
+    - Agent
+    - Devin
+  title:
+    zh: Cognition 发布 AI 软件工程师 Devin
+    en: Cognition unveils Devin, an AI software engineer
+  summary:
+    zh: Devin 在沙箱环境中配备 shell、代码编辑器与浏览器，可自主规划并完成端到端软件任务；在 SWE-bench 上无辅助解决 13.86% 的问题，远高于此前最佳成绩 1.96%。
+    en: Devin works in a sandboxed environment with a shell, code editor and browser to plan and complete end-to-end engineering tasks; on SWE-bench it resolved 13.86% of issues unassisted, far above the previous state of the art of 1.96%.
+  sources:
+    - type: official
+      title: Introducing Devin, the first AI software engineer
+      url: https://cognition.com/blog/introducing-devin
+- id: 2024-03-17-xai-grok-1-open-weights
+  date: 2024-03-17
+  category: opensource
+  importance: 3
+  region: us
+  org: xAI
+  tags:
+    - Grok
+    - 开源权重
+    - MoE
+  title:
+    zh: xAI 开源 Grok-1 模型权重，3140 亿参数 MoE 架构
+    en: xAI open-sources Grok-1 weights, a 314B-parameter MoE model
+  summary:
+    zh: xAI 以 Apache 2.0 协议在 GitHub 发布 Grok-1 的开放权重与 JAX 示例代码：3140 亿参数的混合专家模型，8 个专家中每个 token 激活 2 个，64 层，最大上下文 8192 token；发布的是未经对话微调的基座模型。
+    en: "xAI released Grok-1 open weights and JAX example code on GitHub under Apache 2.0: a 314B-parameter Mixture-of-Experts model with 8 experts (2 active per token), 64 layers and an 8,192-token context; the release is a base model not fine-tuned for dialogue."
+  sources:
+    - type: repo
+      title: "xai-org/grok-1: Grok-1 open-weights model repository"
+      url: https://github.com/xai-org/grok-1
+- id: 2024-03-18-kimi-2m-context
+  date: 2024-03-18
+  category: model
+  importance: 4
+  region: cn
+  org: 月之暗面
+  tags:
+    - Kimi
+    - 长上下文
+    - 月之暗面
+  title:
+    zh: Kimi 智能助手上线 200 万字无损上下文内测
+    en: Moonshot's Kimi opens beta for 2 million-character lossless context
+  summary:
+    zh: 月之暗面宣布 Kimi 智能助手支持 200 万字超长无损上下文，较 2023 年 10 月的 20 万字提升 10 倍，即日开启内测；公司称相同成本与硬件下响应速度较发布时提升约 3 倍，并同步将产品与模型更名为 Kimi 智能助手、Kimi 大模型。
+    en: Moonshot AI said its Kimi assistant now supports a 2 million-character lossless context, 10 times its 200,000-character limit from October 2023, opening beta access the same day; it reported roughly 3x faster responses at the same hardware cost and renamed the product and model to Kimi.
+  sources:
+    - type: news
+      title: 时隔5个月，Kimi从20万字到200万字，月之暗面“长文本时代”一路狂奔（每日经济新闻）
+      url: https://www.nbd.com.cn/articles/2024-03-18/3285223.html
+    - type: news
+      title: 月之暗面Kimi支持200万字长文输入，预计今年发布多模态产品（界面新闻）
+      url: https://www.jiemian.com/article/10934920.html
+- id: 2024-03-18-nvidia-blackwell-platform
+  date: 2024-03-18
+  category: compute
+  importance: 4
+  region: us
+  org: NVIDIA
+  tags:
+    - Blackwell
+    - GPU
+    - GB200
+    - GTC
+  title:
+    zh: NVIDIA 在 GTC 发布 Blackwell 架构与 GB200 超级芯片
+    en: NVIDIA unveils Blackwell architecture and GB200 superchip at GTC
+  summary:
+    zh: Blackwell GPU 集成 2080 亿晶体管，采用台积电 4NP 工艺与 10 TB/s 裸片间互连；GB200 Grace Blackwell 超级芯片连接 2 颗 B200 GPU 与 1 颗 Grace CPU，GB200 NVL72 机柜含 72 颗 GPU 和 36 颗 CPU，官方称大模型推理性能较同规模 H100 提升最高 30 倍、成本与能耗降低最高 25 倍。
+    en: Blackwell GPUs pack 208 billion transistors on TSMC's 4NP process with a 10 TB/s die-to-die link; the GB200 Grace Blackwell Superchip pairs two B200 GPUs with one Grace CPU, and a GB200 NVL72 rack holds 72 GPUs and 36 CPUs, delivering up to 30x faster LLM inference and up to 25x lower cost and energy versus the same number of H100s, per NVIDIA.
+  sources:
+    - type: official
+      title: NVIDIA Blackwell Platform Arrives to Power a New Era of Computing
+      url: https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing
+- id: 2024-03-21-china-mobile-compute-capex
+  date: 2024-03-21
+  category: compute
+  importance: 3
+  region: cn
+  org: 中国移动
+  tags:
+    - 中国移动
+    - 算力投资
+    - 智算中心
+    - 资本开支
+  title:
+    zh: 中国移动计划 2024 年算力投资 475 亿元，同比增 21.5%
+    en: China Mobile plans RMB 47.5 billion in 2024 computing investment
+  summary:
+    zh: 中国移动发布 2023 年业绩：2024 年资本开支计划约 1730 亿元（同比 -4.0%），其中算力投资 475 亿元，较 2023 年的 391 亿元增长 21.5%；计划到 2024 年底智能算力（FP16）规模超过 17 EFLOPS，2023 年底为 10.1 EFLOPS（同比 +206%）。
+    en: China Mobile's 2023 results set a 2024 capex budget of about RMB 173 billion (-4.0% YoY), including RMB 47.5 billion for computing (up 21.5% from RMB 39.1 billion in 2023); it targets more than 17 EFLOPS of FP16 intelligent computing by end-2024, versus 10.1 EFLOPS at end-2023 (+206%).
+  sources:
+    - type: official
+      title: 中国移动2023年度业绩推介材料（2024年3月21日，中国移动官网）
+      url: https://www.chinamobileltd.com/en/ir/webcasts/pre240321.pdf
+    - type: news
+      title: 中国移动2024年资本开支1730亿元，占收比降至20%以下（C114通信网）
+      url: https://www.c114.com.cn/news/118/a1257942.html
+- id: 2024-04-02-cac-117-genai-filings
+  date: 2024-04-02
+  category: policy
+  importance: 3
+  region: cn
+  org: 国家互联网信息办公室
+  tags:
+    - 生成式AI
+    - 备案
+    - 网信办
+    - 监管
+  title:
+    zh: 网信办公告：117 个生成式 AI 服务完成备案
+    en: CAC says 117 generative AI services have completed filing
+  summary:
+    zh: 国家互联网信息办公室发布生成式人工智能服务已备案信息公告：截至 2024 年 3 月，共有 117 个生成式人工智能服务完成备案，其中北京 51 个、上海 24 个、广东 19 个；百度文心一言、阿里通义千问、腾讯混元助手、华为云盘古等均在列。
+    en: "China's Cyberspace Administration published its list of filed generative AI services: as of March 2024, 117 services had completed filing, led by Beijing (51), Shanghai (24) and Guangdong (19), including Baidu's ERNIE Bot, Alibaba's Tongyi Qianwen, Tencent Hunyuan and Huawei Cloud Pangu."
+  sources:
+    - type: gov
+      title: 国家互联网信息办公室关于发布生成式人工智能服务已备案信息的公告（2024年4月2日）
+      url: https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm
+    - type: news
+      title: 117款生成式人工智能服务已备案，大模型底层创新够了吗？（澎湃新闻）
+      url: https://www.thepaper.cn/newsDetail_forward_26910802
+- id: 2024-04-18-meta-llama-3
+  date: 2024-04-18
+  category: opensource
+  importance: 4
+  region: us
+  org: Meta
+  tags:
+    - Llama
+    - 开源模型
+    - 开源权重
+  title:
+    zh: Meta 发布 Llama 3，首批开放 8B 与 70B 模型
+    en: Meta releases Llama 3 with 8B and 70B open models
+  summary:
+    zh: Llama 3 首批提供 8B 与 70B 两种规模（预训练与指令微调版），使用 128K 词表分词器、在 8192 token 序列上训练，预训练数据超过 15 万亿 token；Meta 同时透露超 400B 参数的最大模型仍在训练中。
+    en: Llama 3 launched with 8B and 70B pretrained and instruction-tuned models, a 128K-token vocabulary tokenizer, training on 8,192-token sequences and more than 15 trillion pretraining tokens; Meta also disclosed that its largest 400B+ parameter model was still training.
+  sources:
+    - type: official
+      title: "Introducing Meta Llama 3: The most capable openly available LLM to date"
+      url: https://ai.meta.com/blog/meta-llama-3/
+    - type: repo
+      title: Meta Llama 3 Model Card
+      url: https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md
+- id: 2024-04-27-vidu-u-vit-video
+  date: 2024-04-27
+  category: research
+  importance: 3
+  region: cn
+  org: 清华大学, 生数科技
+  tags:
+    - Vidu
+    - 文生视频
+    - U-ViT
+    - 清华大学
+  title:
+    zh: 清华与生数科技发布视频大模型 Vidu，可生成 16 秒 1080P 视频
+    en: Tsinghua and Shengshu unveil Vidu, a text-to-video model generating 16-second 1080p clips
+  summary:
+    zh: 清华大学联合生数科技在中关村论坛发布视频大模型 Vidu，采用团队自研的 Diffusion 与 Transformer 融合架构 U-ViT（早于 Sora 采用的 DiT 路线），支持一键生成最长 16 秒、1080P 的高清视频，具备多镜头生成与高时空一致性。
+    en: Tsinghua University and Shengshu Technology unveiled Vidu at the Zhongguancun Forum, built on their U-ViT architecture that fuses diffusion and Transformer (predating Sora's DiT approach); it generates 16-second 1080p clips in one pass with multi-shot generation and high spatiotemporal consistency.
+  sources:
+    - type: official
+      title: 中国首个长时长、高一致性、高动态性视频大模型，Vidu 登场！（生数科技微信公众号）
+      url: https://mp.weixin.qq.com/s/Lba_WJTQWjQ3lOaLNJA4qA
+    - type: news
+      title: 直接生成16秒高清视频 我国自研视频大模型在京发布（新华网）
+      url: http://www.news.cn/tech/20240427/b6bde3b6731243a7b07ee372292c9879/c.html
+- id: 2024-05-06-deepseek-v2
+  date: 2024-05-06
+  category: opensource
+  importance: 4
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V2
+    - MoE
+    - MLA
+    - 开源
+  title:
+    zh: DeepSeek 开源 DeepSeek-V2：236B MoE 与 MLA
+    en: DeepSeek open-sources DeepSeek-V2, a 236B-parameter MoE model with MLA
+  summary:
+    zh: DeepSeek 开源 DeepSeek-V2：总参数 236B、每 token 激活 21B 的 MoE 模型，支持 128K 上下文，在 8.1T tokens 上预训练；采用 MLA（多头潜在注意力）与 DeepSeekMoE，相比 DeepSeek 67B 节省 42.5% 训练成本、KV 缓存减少 93.3%、最大生成吞吐提升 5.76 倍。
+    en: DeepSeek released DeepSeek-V2, a 236B-parameter MoE model activating 21B parameters per token with a 128K context, pre-trained on 8.1T tokens; its MLA and DeepSeekMoE architectures cut training costs by 42.5%, shrink the KV cache by 93.3% and raise peak generation throughput 5.76x versus DeepSeek 67B.
+  sources:
+    - type: repo
+      title: deepseek-ai/DeepSeek-V2（GitHub）
+      url: https://github.com/deepseek-ai/DeepSeek-V2
+    - type: paper
+      title: "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model（arXiv:2405.04434）"
+      url: https://arxiv.org/abs/2405.04434
+- id: 2024-05-08-google-deepmind-alphafold-3
+  date: 2024-05-08
+  category: research
+  importance: 5
+  region: uk
+  org: Google DeepMind, Isomorphic Labs
+  tags:
+    - AlphaFold
+    - 蛋白质
+    - 生物医药
+  title:
+    zh: DeepMind 发布 AlphaFold 3，可预测生物分子复合物
+    en: Google DeepMind unveils AlphaFold 3, predicting interactions of proteins with DNA, RNA and ligands
+  summary:
+    zh: AlphaFold 3 采用扩散架构，可统一预测蛋白质、DNA、RNA、配体、离子及修饰残基的复合物结构；对蛋白质与其他分子的相互作用预测精度较现有方法至少提升 50%，部分类别翻倍，在 PoseBusters 基准上比传统对接工具高 50%，并同步免费开放 AlphaFold Server。
+    en: AlphaFold 3 uses a diffusion-based architecture to jointly predict complexes of proteins, DNA, RNA, ligands, ions and modified residues; it improves protein-other-molecule interaction accuracy by at least 50% over existing methods (doubling it in some categories) and is 50% more accurate than docking tools on PoseBusters, with a free AlphaFold Server launched alongside.
+  sources:
+    - type: official
+      title: AlphaFold 3 predicts the structure and interactions of all of life's molecules
+      url: https://blog.google/innovation-and-ai/products/google-deepmind-isomorphic-alphafold-3-ai-model/
+    - type: paper
+      title: Accurate structure prediction of biomolecular interactions with AlphaFold 3 (Nature)
+      url: https://www.nature.com/articles/s41586-024-07487-w
+- id: 2024-05-13-openai-gpt-4o
+  date: 2024-05-13
+  category: model
+  importance: 5
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-4o
+    - 多模态
+    - 旗舰模型
+  title:
+    zh: OpenAI 发布旗舰模型 GPT-4o，统一处理文本、音频与视觉
+    en: OpenAI launches flagship GPT-4o with unified text, audio and vision
+  summary:
+    zh: GPT-4o（o 代表 omni）由单一神经网络端到端处理文本、音频、图像与视频输入并生成文本、音频或图像输出；对音频输入最快 232 毫秒、平均 320 毫秒响应，英文文本与代码性能与 GPT-4 Turbo 相当，API 速度提升 2 倍、价格降低 50%。
+    en: GPT-4o (o for omni) is a single end-to-end network that takes any mix of text, audio, image and video and outputs text, audio or images; it responds to audio in as little as 232 ms (320 ms on average), matches GPT-4 Turbo on English text and code, and is 2x faster and 50% cheaper in the API.
+  sources:
+    - type: official
+      title: Hello GPT-4o
+      url: https://openai.com/index/hello-gpt-4o/
+- id: 2024-05-15-doubao-price-war
+  date: 2024-05-15
+  category: model
+  importance: 4
+  region: cn
+  org: 字节跳动, 火山引擎
+  tags:
+    - 豆包
+    - 字节跳动
+    - 价格战
+    - 火山引擎
+  title:
+    zh: 字节发布豆包大模型，主力模型定价 0.0008 元/千 tokens
+    en: ByteDance launches Doubao models with cut-rate pricing
+  summary:
+    zh: 字节跳动在火山引擎原动力大会发布豆包大模型家族（通用 Pro/Lite 等 9 款模型），豆包通用模型 Pro-32k 输入定价 0.0008 元/千 tokens，较行业同规格低 99.3%，Pro-128k 为 0.005 元/千 tokens；豆包 App 月活 2600 万，大模型日均处理 1200 亿 tokens，此举被视作中国大模型价格战的开端。
+    en: ByteDance launched its Doubao model family (nine models including Pro and Lite) at the Volcano Engine Force conference, pricing Doubao Pro-32k input at RMB 0.0008 per thousand tokens, 99.3% below peer models, and Pro-128k at RMB 0.005; Doubao's app had 26 million MAU and the models processed 120 billion tokens a day, kicking off China's LLM price war.
+  sources:
+    - type: official
+      title: 字节跳动豆包大模型发布，火山引擎全栈 AI 服务助力企业智能化转型（火山引擎开发者社区）
+      url: https://developer.volcengine.com/articles/7369628105754804261
+    - type: news
+      title: 字节跳动发布豆包大模型，日均处理千亿级Tokens（新华网）
+      url: https://www.news.cn/tech/20240515/0cbd896c16e14a398c26f4195a360410/c.html
+- id: 2024-05-17-colorado-ai-act
+  date: 2024-05-17
+  category: policy
+  importance: 3
+  region: us
+  org: State of Colorado
+  tags:
+    - AI立法
+    - 算法歧视
+    - 州级监管
+  title:
+    zh: 科罗拉多州签署 SB24-205，成为美国首批综合性 AI 法案之一
+    en: Colorado signs SB24-205, one of the first comprehensive US state AI laws
+  summary:
+    zh: 州长 Jared Polis 签署 SB24-205《消费者保护（人工智能）》：自 2026 年 2 月 1 日起，高风险 AI 系统的开发者与部署者须以合理谨慎防止算法歧视，履行影响评估、消费者通知与申诉等义务，由州总检察长负责执行。
+    en: "Governor Jared Polis signed SB24-205 on consumer protections in AI: starting February 1, 2026, developers and deployers of high-risk AI systems must use reasonable care to prevent algorithmic discrimination, complete impact assessments and provide consumer notices and appeal rights, enforced by the state attorney general."
+  sources:
+    - type: gov
+      title: SB24-205 Consumer Protections for Artificial Intelligence (Colorado General Assembly)
+      url: https://leg.colorado.gov/bills/sb24-205
+- id: 2024-05-24-big-fund-phase3
+  date: 2024-05-24
+  category: compute
+  importance: 4
+  region: cn
+  org: 财政部, 国家集成电路产业投资基金
+  tags:
+    - 大基金三期
+    - 集成电路
+    - 半导体
+    - 国产算力
+  title:
+    zh: 国家大基金三期成立，注册资本 3440 亿元
+    en: China's third Big Fund for semiconductors established with RMB 344 billion
+  summary:
+    zh: 国家集成电路产业投资基金三期股份有限公司于 5 月 24 日在北京经开区注册成立，注册资本 3440 亿元，由财政部、国开金融等 19 家机构持股；工商银行等国有六大行合计拟出资 1140 亿元、持股 33.14%，基金注册资本超过一期（987.2 亿元）与二期（2041.5 亿元）之和。
+    en: China's third National Integrated Circuit Industry Investment Fund (Big Fund III) was registered on May 24 with RMB 344 billion in capital from 19 shareholders including the Ministry of Finance and China Development Bank Capital; the six largest state banks plan to contribute RMB 114 billion for a 33.14% stake, and its capital exceeds the first two funds combined (RMB 98.72 billion and RMB 204.15 billion).
+  sources:
+    - type: filing
+      title: 中国工商银行股份有限公司关于对外投资的公告（2024年5月27日）
+      url: https://v.icbc.com.cn/userfiles/resources/icbcltd/download/2024/2024052702cn.pdf
+    - type: news
+      title: 国家集成电路产业投资基金三期成立：注册资本3440亿元 多家大行拟出资（央广网）
+      url: https://www.cnr.cn/jrpd/mxdj/20240527/t20240527_526720907.shtml
+- id: 2024-06-05-nvidia-three-trillion-market-cap
+  date: 2024-06-05
+  category: compute
+  importance: 4
+  region: us
+  org: NVIDIA
+  tags:
+    - NVIDIA
+    - 市值
+    - 算力
+  title:
+    zh: NVIDIA 市值首破 3 万亿美元，超越苹果升至全球第二
+    en: NVIDIA market cap tops $3 trillion for the first time, overtaking Apple
+  summary:
+    zh: 受 AI 芯片需求推动，NVIDIA 股价 6 月 5 日收涨约 5% 至 1224.40 美元，市值达到约 3.01 万亿美元，首次突破 3 万亿美元并超越苹果，成为仅次于微软的全球市值第二高上市公司。
+    en: Driven by AI chip demand, NVIDIA shares closed up about 5% at $1,224.40 on June 5, giving it a market value of roughly $3.01 trillion; it crossed $3 trillion for the first time and overtook Apple to become the world's second most valuable public company behind Microsoft.
+  sources:
+    - type: news
+      title: Nvidia hits $3 trillion market cap on back of AI boom (CNBC)
+      url: https://www.cnbc.com/2024/06/05/nvidia-briefly-passes-3-trillion-market-cap-on-back-of-ai-boom.html
+- id: 2024-06-06-kling-video-model
+  date: 2024-06-06
+  category: model
+  importance: 4
+  region: cn
+  org: 快手
+  tags:
+    - 可灵
+    - 文生视频
+    - 快手
+    - DiT
+  title:
+    zh: 快手上线视频生成大模型可灵，可生成 2 分钟 1080p 视频
+    en: Kuaishou launches Kling, a text-to-video model generating two-minute 1080p clips
+  summary:
+    zh: 快手自研视频生成大模型“可灵”（Kling）上线，采用 DiT 架构、自研 3D VAE 与时空联合注意力机制，可生成最长 2 分钟、1080p、30fps 视频并支持多种宽高比；文生视频功能当日在快影 App 开放邀测。
+    en: Kuaishou launched Kling, its in-house video generation model built on a DiT architecture with a proprietary 3D VAE and spatiotemporal attention, capable of generating 1080p, 30fps videos up to two minutes long in various aspect ratios; text-to-video testing opened in the KuaiYing app the same day.
+  sources:
+    - type: official
+      title: Kuaishou Unveils Proprietary Video Generation Model 'Kling;' Testing Now Available（快手官方新闻稿，PR Newswire）
+      url: https://www.prnewswire.com/news-releases/kuaishou-unveils-proprietary-video-generation-model-kling-testing-now-available-302168757.html
+    - type: news
+      title: 快手发布视频生成大模型“可灵” 已开放邀测体验（新华网）
+      url: https://www.news.cn/tech/20240606/7354b890fce346ebb67e4fab0dbd7d60/c.html
+    - type: news
+      title: 快手上线类Sora视频大模型 可生成2分钟视频（财新）
+      url: https://www.caixin.com/2024-06-06/102203890.html
+- id: 2024-06-07-qwen2-open-source
+  date: 2024-06-07
+  category: opensource
+  importance: 4
+  region: cn
+  org: 阿里巴巴, 阿里云
+  tags:
+    - Qwen2
+    - 通义千问
+    - 开源
+    - 阿里云
+  title:
+    zh: 阿里云开源 Qwen2 系列，72B 模型超越 Llama-3-70B
+    en: Alibaba Cloud open-sources Qwen2, with 72B model beating Llama-3-70B
+  summary:
+    zh: 阿里云通义千问开源 Qwen2 系列，涵盖 0.5B、1.5B、7B、57B-A14B（MoE）与 72B 五个尺寸，在 27 种新增语言上增强并支持最高 128K 上下文；除 72B 外均采用 Apache 2.0 许可，Qwen2-72B 在 MMLU（84.2）、HumanEval（64.6）等基准上超过 Llama-3-70B。
+    en: Alibaba Cloud's Qwen team open-sourced Qwen2 in five sizes (0.5B, 1.5B, 7B, 57B-A14B MoE and 72B), trained on 27 additional languages with up to 128K context; all but the 72B variant use Apache 2.0, and Qwen2-72B tops Llama-3-70B on benchmarks such as MMLU (84.2) and HumanEval (64.6).
+  sources:
+    - type: official
+      title: Hello Qwen2（Qwen 官方博客）
+      url: https://qwenlm.github.io/blog/qwen2/
+    - type: repo
+      title: QwenLM/Qwen2（GitHub）
+      url: https://github.com/QwenLM/Qwen2
+- id: 2024-06-10-apple-intelligence
+  date: 2024-06-10
+  category: model
+  importance: 4
+  region: us
+  org: Apple
+  tags:
+    - Apple Intelligence
+    - 端侧AI
+    - WWDC
+    - Siri
+  title:
+    zh: 苹果在 WWDC 2024 发布 Apple Intelligence
+    en: Apple introduces Apple Intelligence at WWDC 2024
+  summary:
+    zh: Apple Intelligence 深度集成于 iOS 18、iPadOS 18 与 macOS Sequoia，把端侧生成模型与个人上下文结合，并通过“私有云计算”（Private Cloud Compute）在苹果芯片服务器上处理复杂请求；首批能力包括全系统写作工具、图像生成、Genmoji 与升级版 Siri。
+    en: Apple Intelligence is built into iOS 18, iPadOS 18 and macOS Sequoia, combining on-device generative models with personal context and using Private Cloud Compute on Apple silicon servers for heavier requests; initial features include systemwide Writing Tools, image generation, Genmoji and a more capable Siri.
+  sources:
+    - type: official
+      title: Introducing Apple Intelligence for iPhone, iPad, and Mac
+      url: https://www.apple.com/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/
+- id: 2024-06-11-mistral-600m-series-b
+  date: 2024-06-11
+  category: business
+  importance: 3
+  region: eu
+  org: Mistral AI
+  tags:
+    - Mistral
+    - 融资
+    - 欧洲AI
+  title:
+    zh: 法国 Mistral AI 完成 6 亿欧元 B 轮融资
+    en: France's Mistral AI raises €600 million in Series B
+  summary:
+    zh: 成立一周年的 Mistral AI 完成 6 亿欧元（约 6.4 亿美元）B 轮融资，由 General Catalyst 领投，NVIDIA、三星、Salesforce、a16z、Lightspeed 等参投；据 TechCrunch 与 FT 报道，本轮含约 4.68 亿欧元股权和 1.32 亿欧元债务，估值约 58 亿欧元。
+    en: Mistral AI, marking its first anniversary, raised €600 million (about $640 million) in Series B funding led by General Catalyst with participation from NVIDIA, Samsung, Salesforce, a16z, Lightspeed and others; per TechCrunch and the FT, the round comprised about €468 million in equity and €132 million in debt at a valuation of roughly €5.8 billion.
+  sources:
+    - type: official
+      title: Tripling Down on Mistral AI (General Catalyst, lead investor)
+      url: https://www.generalcatalyst.com/stories/tripling-down-on-mistral-ai
+    - type: news
+      title: Paris-based AI startup Mistral AI raises $640M (TechCrunch)
+      url: https://techcrunch.com/2024/06/11/paris-based-ai-startup-mistral-ai-raises-640-million/
+- id: 2024-06-20-anthropic-claude-3-5-sonnet
+  date: 2024-06-20
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude
+    - Artifacts
+    - AI编程
+  title:
+    zh: Anthropic 发布 Claude 3.5 Sonnet 模型
+    en: Anthropic launches Claude 3.5 Sonnet and Artifacts
+  summary:
+    zh: Claude 3.5 Sonnet 运行速度为 Claude 3 Opus 的 2 倍，定价每百万输入/输出 token 3/15 美元，支持 200K 上下文；在内部 SWE-bench 评测中解决 64% 的问题（Opus 为 38%）。同时预览 Artifacts 功能，可在对话旁独立窗口实时查看和编辑生成的代码与文档。
+    en: Claude 3.5 Sonnet runs at twice the speed of Claude 3 Opus, is priced at $3/$15 per million input/output tokens with a 200K context window, and solved 64% of problems in Anthropic's SWE-bench evaluation versus 38% for Opus; Anthropic also previewed Artifacts, a dedicated window for viewing and editing generated code and documents alongside the chat.
+  sources:
+    - type: official
+      title: Introducing Claude 3.5 Sonnet
+      url: https://www.anthropic.com/news/claude-3-5-sonnet
+- id: 2024-06-24-riaa-sues-suno-udio
+  date: 2024-06-24
+  category: policy
+  importance: 3
+  region: us
+  org: RIAA, Universal Music Group, Sony Music, Warner Records
+  tags:
+    - 版权诉讼
+    - 音乐生成
+    - Suno
+    - Udio
+  title:
+    zh: RIAA 代表三大唱片公司起诉 AI 音乐公司 Suno 与 Udio
+    en: RIAA and major labels sue AI music firms Suno and Udio for copyright infringement
+  summary:
+    zh: 代表环球、索尼与华纳的 RIAA 分别在马萨诸塞州联邦法院起诉 Suno、在纽约南区联邦法院起诉 Udio（Uncharted Labs），指控其大规模未经授权复制受版权保护的录音用于训练和生成音乐，并寻求禁令及每件作品最高 15 万美元的法定赔偿。
+    en: The RIAA, on behalf of Universal, Sony and Warner, sued Suno in the District of Massachusetts and Udio (Uncharted Labs) in the Southern District of New York, alleging mass unauthorized copying of copyrighted sound recordings for training and generating music, and seeking injunctions plus statutory damages of up to $150,000 per work.
+  sources:
+    - type: gov
+      title: Complaint, UMG Recordings et al. v. Uncharted Labs (Udio), S.D.N.Y. (filed 06/24/2024)
+      url: https://www.riaa.com/wp-content/uploads/2024/06/Udio-Complaint-6.24.241.pdf
+    - type: gov
+      title: Complaint, UMG Recordings et al. v. Suno, D. Mass. (filed 06/24/2024)
+      url: https://www.riaa.com/wp-content/uploads/2024/06/Suno-complaint-file-stamped20.pdf
+- id: 2024-07-04-shanghai-ai-governance-declaration
+  date: 2024-07-04
+  category: policy
+  importance: 4
+  region: cn
+  org: 外交部, 上海市
+  tags:
+    - 全球治理
+    - 上海宣言
+    - 世界人工智能大会
+  title:
+    zh: 2024 世界人工智能大会发布《人工智能全球治理上海宣言》
+    en: WAIC 2024 releases Shanghai Declaration on Global AI Governance
+  summary:
+    zh: 2024 世界人工智能大会暨人工智能全球治理高级别会议在上海开幕并发表《人工智能全球治理上海宣言》，提出促进人工智能发展、维护人工智能安全、构建人工智能治理体系、加强社会参与、提升生活品质与社会福祉五项主张，支持联合国在人工智能治理中发挥主渠道作用。
+    en: The 2024 World AI Conference in Shanghai issued the Shanghai Declaration on Global AI Governance, setting out five pillars (development, safety, governance, public participation and social well-being) and backing the UN as the main channel for international AI governance.
+  sources:
+    - type: gov
+      title: 人工智能全球治理上海宣言（全文，中国政府网）
+      url: https://www.gov.cn/yaowen/liebiao/202407/content_6961358.htm
+    - type: gov
+      title: 人工智能全球治理上海宣言（全文，中华人民共和国外交部）
+      url: https://www.mfa.gov.cn/wjb_673085/zzjg_673183/jks_674633/fywj_674643/202407/t20240704_11448293.shtml
+- id: 2024-07-23-meta-llama-3-1-405b
+  date: 2024-07-23
+  category: opensource
+  importance: 4
+  region: us
+  org: Meta
+  tags:
+    - Llama
+    - 开源权重
+    - 405B
+    - 长上下文
+  title:
+    zh: Meta 发布 Llama 3.1 405B，首个前沿级开源权重模型
+    en: Meta releases Llama 3.1 405B, the first frontier-level open-weight model
+  summary:
+    zh: Llama 3.1 系列包含 8B、70B 与 405B 三档，上下文窗口扩展至 128K、支持 8 种语言，预训练数据超 15 万亿 token；Meta 称 405B 是首个在通用知识、数学、工具调用与多语言翻译上可与顶级闭源模型匹敌的开放权重模型，并以 Llama 3.1 社区许可发布。
+    en: Llama 3.1 comes in 8B, 70B and 405B sizes with a 128K context window, support for eight languages and over 15 trillion pretraining tokens; Meta called 405B the first openly available model rivaling top closed models in general knowledge, math, tool use and multilingual translation, released under the Llama 3.1 Community License.
+  sources:
+    - type: official
+      title: "Introducing Llama 3.1: Our most capable models to date"
+      url: https://ai.meta.com/blog/meta-llama-3-1/
+    - type: repo
+      title: Meta Llama 3.1 Model Card
+      url: https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md
+- id: 2024-07-24-mistral-large-2
+  date: 2024-07-24
+  category: opensource
+  importance: 3
+  region: eu
+  org: Mistral AI
+  tags:
+    - Mistral
+    - 开源权重
+    - MoE
+    - 代码
+  title:
+    zh: Mistral AI 发布 1230 亿参数的 Mistral Large 2
+    en: Mistral AI releases Mistral Large 2 with 123 billion parameters
+  summary:
+    zh: Mistral Large 2 拥有 1230 亿参数与 128K 上下文窗口，支持 80 多种编程语言，预训练版本 MMLU 准确率 84.0%；以 Mistral 研究许可（Mistral Research License）发布，允许研究和非商业使用，商业自部署需另购许可。
+    en: Mistral Large 2 has 123 billion parameters, a 128K context window, support for 80+ coding languages and 84.0% MMLU accuracy for the pretrained model; it is released under the Mistral Research License for research and non-commercial use, with commercial self-deployment requiring a commercial license.
+  sources:
+    - type: official
+      title: Mistral Large 2
+      url: https://mistral.ai/news/mistral-large-2407/
+- id: 2024-07-25-baichuan-5b-series-a
+  date: 2024-07-25
+  category: business
+  importance: 4
+  region: cn
+  org: 百川智能
+  tags:
+    - 百川智能
+    - 融资
+    - 医疗大模型
+    - 估值
+  title:
+    zh: 百川智能完成 50 亿元 A 轮融资，以 200 亿元估值开启 B 轮
+    en: Baichuan AI closes RMB 5 billion Series A, opens Series B at RMB 20 billion valuation
+  summary:
+    zh: 百川智能确认完成 A 轮融资，总金额 50 亿元，投资方包括阿里、小米、腾讯、亚投资本、中金以及北京、上海、深圳国资产业基金；公司以 200 亿元投前估值开启 B 轮融资，成立以来已发布 12 款大模型，战略聚焦 AI 医疗。
+    en: Baichuan AI confirmed a RMB 5 billion Series A from Alibaba, Xiaomi, Tencent, CICC and state-backed funds in Beijing, Shanghai and Shenzhen, and said it will start Series B fundraising at a RMB 20 billion pre-money valuation; it has released 12 models and focuses on AI healthcare.
+  sources:
+    - type: news
+      title: 又融50亿！百川智能成国内第三家估值200亿元大模型独角兽（财联社）
+      url: https://www.cls.cn/detail/1744649
+    - type: news
+      title: 百川智能完成50亿元A轮融资，大模型独角兽排队融资、估值飙升（第一财经）
+      url: https://www.yicai.com/news/102205958.html
+- id: 2024-07-25-deepmind-alphaproof-imo-silver
+  date: 2024-07-25
+  category: research
+  importance: 4
+  region: uk
+  org: Google DeepMind
+  tags:
+    - 数学推理
+    - AlphaProof
+    - AlphaGeometry
+    - IMO
+  title:
+    zh: DeepMind 数学 AI 在 IMO 2024 达到银牌水平
+    en: DeepMind's AlphaProof and AlphaGeometry 2 reach silver-medal level at IMO 2024
+  summary:
+    zh: AlphaProof（基于强化学习与 Lean 形式化证明）与 AlphaGeometry 2 在 IMO 2024 六道题中解出四道，总分 42 分中得 28 分，距金牌线 29 分仅 1 分，达到银牌顶尖水平；AlphaGeometry 2 在收到形式化题目后 19 秒内解出第 4 题。
+    en: AlphaProof (reinforcement learning with Lean formal proofs) and AlphaGeometry 2 solved four of six IMO 2024 problems for 28 out of 42 points, one point shy of the 29-point gold threshold and at the top end of silver-medal level; AlphaGeometry 2 solved Problem 4 within 19 seconds of receiving its formalization.
+  sources:
+    - type: official
+      title: AI achieves silver-medal standard solving International Mathematical Olympiad problems
+      url: https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/
+- id: 2024-08-01-eu-ai-act-enters-into-force
+  date: 2024-08-01
+  category: policy
+  importance: 5
+  region: eu
+  org: European Union
+  tags:
+    - 欧盟AI法案
+    - 监管
+    - 风险分级
+  title:
+    zh: 欧盟《人工智能法案》正式生效
+    en: The EU AI Act enters into force
+  summary:
+    zh: 全球首部综合性 AI 监管法规《欧盟人工智能法案》于 2024 年 8 月 1 日生效，按风险将 AI 系统分为最低、特定透明度、高和不可接受四级：不可接受风险系统（如政府社会评分）将被禁止，高风险系统须满足风险管理、数据质量与人类监督等要求，违规最高可处全球年营业额 7% 或 3500 万欧元罚款。
+    en: "The EU AI Act, the first comprehensive AI regulation, entered into force on August 1, 2024, with a risk-based framework spanning minimal, transparency, high and unacceptable risk: unacceptable-risk systems such as government social scoring are banned, high-risk systems must meet risk-management, data-quality and human-oversight requirements, and fines can reach €35 million or 7% of global annual turnover."
+  sources:
+    - type: gov
+      title: AI Act enters into force (European Commission)
+      url: https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en
+- id: 2024-08-05-moonshot-300m-funding
+  date: 2024-08-05
+  category: business
+  importance: 4
+  region: cn
+  org: 月之暗面, 腾讯
+  tags:
+    - 月之暗面
+    - 融资
+    - 腾讯
+    - 估值
+  title:
+    zh: 月之暗面再融超 3 亿美元，估值升至 33 亿美元
+    en: Moonshot AI raises over $300 million at $3.3 billion valuation
+  summary:
+    zh: 据彭博社报道，月之暗面完成超 3 亿美元新一轮融资，腾讯、高榕创投等新投资方参与，阿里继续跟投，投后估值由 2 月的 25 亿美元升至 33 亿美元；月之暗面与腾讯均未对融资消息置评。
+    en: Bloomberg reported that Moonshot AI closed a round of more than $300 million joined by Tencent, Gaorong Capital and existing backer Alibaba, lifting its post-money valuation from $2.5 billion in February to $3.3 billion; Moonshot and Tencent declined to comment.
+  sources:
+    - type: news
+      title: 腾讯首度出手 月之暗面时隔半年再获融资 估值突破230亿（财联社）
+      url: https://www.cls.cn/detail/1756050
+    - type: news
+      title: 大模型“烧钱战”升级：月之暗面被指再获3亿美元融资，估值超200亿元领跑“六小龙”（每日经济新闻）
+      url: https://www.nbd.com.cn/articles/2024-08-06/3494728.html
+- id: 2024-08-13-xai-grok-2-beta
+  date: 2024-08-13
+  category: model
+  importance: 3
+  region: us
+  org: xAI
+  tags:
+    - Grok
+    - 多模态
+    - 推理
+  title:
+    zh: xAI 发布 Grok-2 与 Grok-2 mini 测试版
+    en: xAI releases Grok-2 and Grok-2 mini in beta
+  summary:
+    zh: Grok-2 具备文本与视觉理解能力并接入 𝕏 实时信息，Grok-2 mini 主打速度与性价比；早期版本以化名 sus-column-r 在 LMArena 测试，Elo 1281 高于 Claude 3.5 Sonnet 的 1271，MMLU 87.5%、GPQA 56.0%、HumanEval 88.4%，先向 𝕏 Premium 与 Premium+ 用户开放。
+    en: Grok-2 adds vision understanding and real-time 𝕏 information, with Grok-2 mini as a faster, cheaper sibling; an early version tested anonymously as sus-column-r on LMArena scored Elo 1281, above Claude 3.5 Sonnet's 1271, with 87.5% MMLU, 56.0% GPQA and 88.4% HumanEval, rolling out first to 𝕏 Premium and Premium+ users.
+  sources:
+    - type: official
+      title: Grok-2 Beta Release
+      url: https://spacexsi.com/news/grok-2
+- id: 2024-09-04-ssi-one-billion-funding
+  date: 2024-09-04
+  category: business
+  importance: 3
+  region: us
+  org: Safe Superintelligence (SSI)
+  tags:
+    - SSI
+    - 融资
+    - Ilya Sutskever
+  title:
+    zh: Ilya Sutskever 的 SSI 融资 10 亿美元
+    en: Ilya Sutskever's Safe Superintelligence raises $1 billion
+  summary:
+    zh: OpenAI 前首席科学家 Ilya Sutskever 联合创办的 Safe Superintelligence（SSI）完成 10 亿美元融资，投资方包括 a16z、红杉资本、DST Global、SV Angel 与 NFDG；公司当时仅约 10 名员工、尚无产品，知情人士称估值达 50 亿美元。
+    en: Safe Superintelligence (SSI), co-founded by former OpenAI chief scientist Ilya Sutskever, raised $1 billion from investors including a16z, Sequoia Capital, DST Global, SV Angel and NFDG; with about 10 employees and no product at the time, sources said it was valued at $5 billion.
+  sources:
+    - type: news
+      title: OpenAI co-founder Ilya Sutskever raises $1 billion for his new AI firm (CNBC)
+      url: https://www.cnbc.com/2024/09/04/openai-co-founder-ilya-sutskever-raises-1-billion-for-his-new-ai-firm.html
+    - type: news
+      title: Ilya Sutskever's startup Safe Superintelligence raises $1B (TechCrunch)
+      url: https://techcrunch.com/2024/09/04/ilya-sutskevers-startup-safe-super-intelligence-raises-1b/
+- id: 2024-09-09-ai-safety-governance-framework
+  date: 2024-09-09
+  category: policy
+  importance: 4
+  region: cn
+  org: 全国网络安全标准化技术委员会
+  tags:
+    - AI安全
+    - 治理框架
+    - 网安标委
+  title:
+    zh: 《人工智能安全治理框架》1.0 版发布
+    en: China releases AI Safety Governance Framework 1.0
+  summary:
+    zh: 全国网络安全标准化技术委员会在 2024 年国家网络安全宣传周主论坛发布《人工智能安全治理框架》1.0 版，围绕模型算法、数据和系统安全等内生风险，以及网络域、现实域、认知域、伦理域等应用风险，提出技术应对措施、综合治理措施和四类主体的安全开发应用指引。
+    en: The National Technical Committee 260 released AI Safety Governance Framework 1.0 at the 2024 China Cybersecurity Week, addressing intrinsic risks in model, data and system security plus application risks across cyber, physical, cognitive and ethical domains, with technical responses, governance measures and guidelines for developers, providers, users and the public.
+  sources:
+    - type: gov
+      title: 《人工智能安全治理框架》1.0版发布（中央网络安全和信息化委员会办公室）
+      url: https://www.cac.gov.cn/2024-09/09/c_1727567886199789.htm
+    - type: official
+      title: 《人工智能安全治理框架》1.0版发布（全国网络安全标准化技术委员会）
+      url: https://www.tc260.org.cn/tc260/xwdt1/202409/ca4adb6f32474a57a3e504023780a638.shtml
+- id: 2024-09-12-openai-o1-preview
+  date: 2024-09-12
+  category: model
+  importance: 5
+  region: us
+  org: OpenAI
+  tags:
+    - o1
+    - 推理模型
+    - 思维链
+    - o1-mini
+  title:
+    zh: OpenAI 发布推理模型 o1-preview 与 o1-mini
+    en: OpenAI introduces its o1 reasoning model series with o1-preview and o1-mini
+  summary:
+    zh: o1 系列让模型在回答前先进行长链条思考，首发 o1-preview 与更便宜、擅长编程的 o1-mini（价格比 o1-preview 低 80%）；在 IMO 数学资格考试中 o1 解决 83% 的题目（GPT-4o 仅 13%），Codeforces 竞赛达到第 89 百分位。
+    en: The o1 series spends more time thinking before responding, debuting with o1-preview and the cheaper, coding-focused o1-mini (80% cheaper than o1-preview); on an IMO math qualifying exam o1 solved 83% of problems versus 13% for GPT-4o, and reached the 89th percentile in Codeforces contests.
+  sources:
+    - type: official
+      title: Introducing OpenAI o1-preview
+      url: https://openai.com/index/introducing-openai-o1-preview/
+- id: 2024-09-14-ai-content-labeling-draft
+  date: 2024-09-14
+  category: policy
+  importance: 3
+  region: cn
+  org: 国家互联网信息办公室
+  tags:
+    - AI标识
+    - 内容标识
+    - 征求意见
+    - 网信办
+  title:
+    zh: 网信办就 AI 生成合成内容标识办法公开征求意见
+    en: CAC seeks public comment on draft rules for labeling AI-generated content
+  summary:
+    zh: 国家网信办就《人工智能生成合成内容标识办法（征求意见稿）》公开征求意见，拟要求服务提供者对生成合成的文本、音频、图片、视频、虚拟场景添加显式标识，并在文件元数据中添加隐式标识；传播平台须核验并提示，意见反馈截止 2024 年 10 月 14 日。
+    en: The Cyberspace Administration of China released draft measures requiring providers to add explicit labels to AI-generated text, audio, images, video and virtual scenes and implicit labels in file metadata, with platforms required to verify and flag such content; comments were due by October 14, 2024.
+  sources:
+    - type: gov
+      title: 国家互联网信息办公室关于《人工智能生成合成内容标识办法（征求意见稿）》公开征求意见的通知
+      url: https://www.cac.gov.cn/2024-09/14/c_1728000676244628.htm
+    - type: news
+      title: 国家网信办就人工智能生成合成内容标识办法公开征求意见（新华网）
+      url: http://www.news.cn/politics/20240914/3b20c93489044817b1bd2afb32c942e8/c.html
+- id: 2024-09-17-gaiip-ai-infrastructure-partnership
+  date: 2024-09-17
+  category: compute
+  importance: 4
+  region: us
+  org: BlackRock, Global Infrastructure Partners, Microsoft, MGX
+  tags:
+    - 数据中心
+    - 算力投资
+    - 基础设施
+  title:
+    zh: 贝莱德、微软等组建 GAIIP，拟撬动 1000 亿美元 AI 基建投资
+    en: BlackRock, Microsoft, GIP and MGX form GAIIP with up to $100 billion AI infrastructure potential
+  summary:
+    zh: 四方成立全球人工智能基础设施投资伙伴关系（GAIIP），计划先从投资者处募集 300 亿美元私募股权资本，计入债务融资后最多可动员 1000 亿美元投资，主要投向美国的新建与扩建数据中心及配套电力设施，NVIDIA 提供支持，MGX 为阿布扎比主权背景投资机构。
+    en: The Global AI Infrastructure Investment Partnership (GAIIP) will initially seek to raise $30 billion in private equity capital, mobilizing up to $100 billion including debt, chiefly for new and expanded US data centers and power infrastructure, with NVIDIA supporting the effort and Abu Dhabi-backed MGX as a founding partner.
+  sources:
+    - type: official
+      title: BlackRock, Global Infrastructure Partners, Microsoft and MGX launch new AI partnership (Microsoft Source)
+      url: https://news.microsoft.com/source/2024/09/17/blackrock-global-infrastructure-partners-microsoft-and-mgx-launch-new-ai-partnership-to-invest-in-data-centers-and-supporting-power-infrastructure/
+- id: 2024-09-19-qwen2-5-open-source
+  date: 2024-09-19
+  category: opensource
+  importance: 4
+  region: cn
+  org: 阿里巴巴, 阿里云
+  tags:
+    - Qwen2.5
+    - 通义千问
+    - 开源
+    - 阿里云
+  title:
+    zh: 阿里云开源 Qwen2.5 系列，累计上架逾 100 个模型
+    en: Alibaba Cloud open-sources Qwen2.5, with over 100 models released
+  summary:
+    zh: 阿里云在云栖大会开源 Qwen2.5 系列，包括 0.5B–72B 七档稠密语言模型及 Qwen2.5-Coder、Qwen2.5-Math、Qwen2-VL-72B 等，累计上架超过 100 个模型；全系在 18T tokens 上预训练，支持 128K 上下文与 29 种以上语言，Qwen2.5-72B-Instruct 在 MATH（83.1）、Arena-Hard（81.2）等基准上超过 Llama-3.1-405B。
+    en: At its Apsara Conference, Alibaba Cloud open-sourced Qwen2.5, including seven dense LLMs from 0.5B to 72B plus Qwen2.5-Coder, Qwen2.5-Math and Qwen2-VL-72B, taking its total open releases past 100 models; pre-trained on 18T tokens with 128K context and 29+ languages, Qwen2.5-72B-Instruct beats Llama-3.1-405B on benchmarks such as MATH (83.1) and Arena-Hard (81.2).
+  sources:
+    - type: official
+      title: "Qwen2.5: A Party of Foundation Models!（Qwen 官方博客）"
+      url: https://qwenlm.github.io/blog/qwen2.5/
+    - type: official
+      title: 阿里云推出全新AI模型并焕新AI计算基础设施（阿里云新闻稿）
+      url: https://www.alibabacloud.com/zh/press-room/alibaba-cloud-unveils-new-ai-models-and-revamped
+- id: 2024-09-29-newsom-vetoes-sb-1047
+  date: 2024-09-29
+  category: policy
+  importance: 4
+  region: us
+  org: State of California
+  tags:
+    - SB 1047
+    - AI安全
+    - 州级立法
+    - 否决
+  title:
+    zh: 加州州长纽森否决前沿 AI 安全法案 SB 1047
+    en: California Governor Newsom vetoes frontier AI safety bill SB 1047
+  summary:
+    zh: 加州州长 Gavin Newsom 否决参议员 Scott Wiener 提出的 SB 1047（《前沿人工智能模型安全创新法案》）；该法案拟对大型前沿模型开发者及算力提供者施加安全测试与风险缓解义务并设立前沿模型委员会。纽森在否决信中指出法案仅以模型规模设限、未考虑系统实际部署场景与风险，同时宣布启动专家评估等替代举措。
+    en: California Governor Gavin Newsom vetoed SB 1047, the Safe and Secure Innovation for Frontier Artificial Intelligence Models Act, which would have imposed safety testing and risk-mitigation duties on developers of large frontier models and compute providers and created a Board of Frontier Models; his veto message argued the bill focused only on large-scale models regardless of actual deployment risk, and he announced alternative expert-led initiatives.
+  sources:
+    - type: gov
+      title: Governor Newsom announces new initiatives to advance safe and responsible AI, protect Californians
+      url: https://www.gov.ca.gov/2024/09/29/governor-newsom-announces-new-initiatives-to-advance-safe-and-responsible-ai-protect-californians/
+    - type: gov
+      title: SB 1047 Veto Message (Office of the Governor)
+      url: https://www.gov.ca.gov/wp-content/uploads/2024/09/SB-1047-Veto-Message.pdf
+- id: 2024-10-02-openai-6-6b-funding
+  date: 2024-10-02
+  category: business
+  importance: 5
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI
+    - 融资
+    - 估值
+  title:
+    zh: OpenAI 完成 66 亿美元新融资，投后估值 1570 亿美元
+    en: OpenAI raises $6.6 billion at a $157 billion post-money valuation
+  summary:
+    zh: OpenAI 宣布以 1570 亿美元投后估值完成 66 亿美元新融资，资金将用于加强前沿 AI 研究、扩大算力并继续开发工具；官方披露当时每周已有超过 2.5 亿人使用 ChatGPT。
+    en: OpenAI raised $6.6 billion at a $157 billion post-money valuation to double down on frontier AI research, expand compute capacity and build tools, disclosing that more than 250 million people used ChatGPT weekly at the time.
+  sources:
+    - type: official
+      title: New funding to scale the benefits of AI
+      url: https://openai.com/index/scale-the-benefits-of-ai/
+- id: 2024-10-08-nobel-physics-ai-pioneers
+  date: 2024-10-08
+  category: research
+  importance: 4
+  region: eu
+  org: Royal Swedish Academy of Sciences
+  tags:
+    - 诺贝尔奖
+    - 物理
+    - Hinton
+    - Hopfield
+  title:
+    zh: 2024 年诺贝尔物理学奖授予 Hopfield 与 Hinton
+    en: 2024 Nobel Prize in Physics awarded to Hopfield and Hinton
+  summary:
+    zh: 瑞典皇家科学院将 2024 年诺贝尔物理学奖授予普林斯顿大学的 John J. Hopfield 与多伦多大学的 Geoffrey Hinton，以表彰其“为利用人工神经网络实现机器学习奠定基础性发现与发明”；奖金 1100 万瑞典克朗由两人平分。
+    en: The Royal Swedish Academy of Sciences awarded the 2024 Nobel Prize in Physics to John J. Hopfield (Princeton) and Geoffrey Hinton (University of Toronto) 'for foundational discoveries and inventions that enable machine learning with artificial neural networks', sharing the 11 million SEK prize equally.
+  sources:
+    - type: official
+      title: "Press release: The Nobel Prize in Physics 2024"
+      url: https://www.nobelprize.org/prizes/physics/2024/press-release/
+- id: 2024-10-09-nobel-chemistry-alphafold
+  date: 2024-10-09
+  category: research
+  importance: 4
+  region: eu
+  org: Royal Swedish Academy of Sciences, Google DeepMind, University of Washington
+  tags:
+    - 诺贝尔奖
+    - 化学
+    - AlphaFold
+    - 蛋白质设计
+  title:
+    zh: 2024 年诺贝尔化学奖授予 Baker、Hassabis 与 Jumper
+    en: 2024 Nobel Prize in Chemistry awarded to Baker, Hassabis and Jumper
+  summary:
+    zh: 瑞典皇家科学院将 2024 年诺贝尔化学奖的一半授予华盛顿大学 David Baker，表彰其“计算蛋白质设计”；另一半授予 Google DeepMind 的 Demis Hassabis 与 John Jumper，表彰其“蛋白质结构预测”，两人主导开发的 AlphaFold2 已预测约 2 亿种蛋白质结构，被 190 个国家逾 200 万人使用。
+    en: The Royal Swedish Academy of Sciences awarded half the 2024 Nobel Prize in Chemistry to David Baker (University of Washington) 'for computational protein design' and the other half to Demis Hassabis and John Jumper of Google DeepMind 'for protein structure prediction'; their AlphaFold2 has predicted structures for some 200 million proteins and been used by over two million people in 190 countries.
+  sources:
+    - type: official
+      title: "Press release: The Nobel Prize in Chemistry 2024"
+      url: https://www.nobelprize.org/prizes/chemistry/2024/press-release/
+- id: 2024-10-24-feixing-2-compute-platform
+  date: 2024-10-24
+  category: compute
+  importance: 3
+  region: cn
+  org: 科大讯飞, 华为
+  tags:
+    - 飞星二号
+    - 国产算力
+    - 华为
+    - 智算中心
+  title:
+    zh: 科大讯飞联合华为启动国产智算平台“飞星二号”
+    en: iFlytek, Huawei and Hefei launch domestic 'Feixing-2' AI computing platform
+  summary:
+    zh: 科大讯飞、华为与合肥市大数据资产运营有限公司联合打造的国产超大规模智算平台“飞星二号”正式启动，为 2023 年 10 月 24 日上线的首个国产万卡算力集群“飞星一号”的升级；三方称一年内解决 500 余项基础软硬件与模型适配问题，支撑星火大模型在全国产算力上持续训练。
+    en: iFlytek, Huawei and Hefei Big Data Asset Operation Co. launched Feixing-2, an ultra-large domestic intelligent computing platform succeeding Feixing-1, the first domestic 10,000-card cluster that went live on October 24, 2023; the partners say they resolved over 500 hardware, software and model-adaptation issues in a year to train Spark models on fully domestic compute.
+  sources:
+    - type: filing
+      title: 科大讯飞投资者关系活动记录表（2024年10月25日）
+      url: http://static.cninfo.com.cn/finalpage/2024-10-27/1221531684.PDF
+    - type: news
+      title: 科大讯飞联手华为 国产超大规模智算平台“飞星二号”上线（中国日报网）
+      url: https://cn.chinadaily.com.cn/a/202410/24/WS671a3b45a310b59111d9fc62.html
+- id: 2024-10-24-iflytek-spark-4-turbo
+  date: 2024-10-24
+  category: model
+  importance: 3
+  region: cn
+  org: 科大讯飞
+  tags:
+    - 讯飞星火
+    - 科大讯飞
+    - 大模型
+    - 国产算力
+  title:
+    zh: 科大讯飞发布讯飞星火 4.0 Turbo，称数学与代码超 GPT-4o
+    en: iFlytek launches Spark 4.0 Turbo, claiming math and coding gains over GPT-4o
+  summary:
+    zh: 科大讯飞在 1024 开发者节发布讯飞星火 4.0 Turbo，称七大核心能力全面超过 GPT-4 Turbo，数学与代码能力超过 GPT-4o，在 14 项中英文主流测试集中 9 项排名第一，效率相对提升 50%；星火大模型基于全国产算力平台训练。
+    en: iFlytek launched Spark 4.0 Turbo at its 1024 Developer Festival, claiming it surpasses GPT-4 Turbo across seven core capabilities and beats GPT-4o on math and coding, ranking first in 9 of 14 mainstream Chinese and English benchmarks with a 50% relative efficiency gain; Spark is trained on a fully domestic computing platform.
+  sources:
+    - type: filing
+      title: 科大讯飞投资者关系活动记录表（2024年10月25日）
+      url: http://static.cninfo.com.cn/finalpage/2024-10-27/1221531684.PDF
+    - type: news
+      title: 讯飞星火4.0 Turbo正式发布，7项“第一”引领大模型规模化应用落地（C114通信网）
+      url: https://m.c114.com.cn/w16-1276299.html
+- id: 2024-11-05-hunyuan-large-open-source
+  date: 2024-11-05
+  category: opensource
+  importance: 3
+  region: cn
+  org: 腾讯
+  tags:
+    - 混元Large
+    - 腾讯
+    - MoE
+    - 开源
+  title:
+    zh: 腾讯开源混元 Large：389B 参数 MoE，支持 256K 上下文
+    en: Tencent open-sources Hunyuan-Large, a 389B-parameter MoE model
+  summary:
+    zh: 腾讯开源 MoE 大模型混元 Large（Hunyuan-A52B），总参数 389B、激活参数 52B，在 7T tokens（含约 1.5T 合成数据）上预训练，支持最高 256K 上下文（Instruct 版 128K），采用 GQA 与跨层注意力将 KV Cache 压缩至 MHA 的 5%；同期开源 3D 生成模型 Hunyuan3D-1.0。
+    en: Tencent open-sourced Hunyuan-Large (Hunyuan-A52B), a 389B-parameter MoE model activating 52B parameters and pre-trained on 7T tokens (about 1.5T synthetic), supporting up to 256K context (128K for the Instruct variant) and using GQA plus cross-layer attention to shrink its KV cache to 5% of MHA; it also released Hunyuan3D-1.0.
+  sources:
+    - type: repo
+      title: Tencent/Tencent-Hunyuan-Large（GitHub）
+      url: https://github.com/Tencent/Tencent-Hunyuan-Large
+    - type: paper
+      title: "Hunyuan-Large: An Open-Source MoE Model with 52 Billion Activated Parameters by Tencent（arXiv:2411.02265）"
+      url: https://arxiv.org/abs/2411.02265
+- id: 2024-11-12-baidu-world-2024
+  date: 2024-11-12
+  category: model
+  importance: 3
+  region: cn
+  org: 百度
+  tags:
+    - 百度
+    - 文心大模型
+    - iRAG
+    - 智能体
+  title:
+    zh: 百度世界大会：文心大模型日均调用量超 15 亿次
+    en: "Baidu World 2024: ERNIE daily calls top 1.5 billion, iRAG and Miaoda unveiled"
+  summary:
+    zh: 百度世界 2024 大会披露，截至 11 月初文心大模型日均调用量超过 15 亿次，较 5 月的 2 亿次增长 7.5 倍、较一年前首次披露的 5000 万次增长约 30 倍；李彦宏发布检索增强的文生图技术 iRAG 和无代码应用工具“秒哒”，并称文心智能体平台已聚集 15 万家企业、80 万名开发者。
+    en: At Baidu World 2024, Baidu said ERNIE's average daily API calls exceeded 1.5 billion by early November, up 7.5x from 200 million in May and about 30x from 50 million a year earlier; CEO Robin Li launched the retrieval-augmented text-to-image technology iRAG and the no-code app builder Miaoda, with Baidu's agent platform counting 150,000 enterprises and 800,000 developers.
+  sources:
+    - type: news
+      title: 百度发布文心iRAG和无代码“秒哒”两大AI技术（新华网）
+      url: http://www.news.cn/tech/20241112/041eaddb008049fdb7a9b93d7713c4f1/c.html
+    - type: news
+      title: 大模型怎么才叫“成了”？百度王海峰详解技术进阶（中国科学报）
+      url: https://news.sciencenet.cn/htmlnews/2024/11/533953.shtm
+- id: 2024-11-13-tencent-q3-capex
+  date: 2024-11-13
+  category: compute
+  importance: 3
+  region: cn
+  org: 腾讯
+  tags:
+    - 腾讯
+    - 资本开支
+    - GPU
+    - AI基础设施
+  title:
+    zh: 腾讯三季度资本开支 171 亿元，同比增 114%
+    en: Tencent's Q3 capex rises 114% to RMB 17.1 billion on GPU spending
+  summary:
+    zh: 腾讯 2024 年第三季度资本开支 170.94 亿元，同比增长 114%、环比增长 96%；其中运营性资本开支 147 亿元（同比 +122%），主要用于 GPU 投入。腾讯称 AI 算力相关的 GPU 服务收入快速增长，在 IaaS 收入中占比达双位数百分比，并将持续投资 AI 技术与基础设施。
+    en: Tencent's capital expenditure in Q3 2024 reached RMB 17.094 billion, up 114% year on year and 96% quarter on quarter; operating capex was RMB 14.7 billion (+122% YoY), mainly for GPU investment. Tencent said GPU-powered AI services revenue grew rapidly and represented a teens-percentage share of IaaS revenue.
+  sources:
+    - type: filing
+      title: 腾讯控股截至二零二四年九月三十日止三个月及九个月业绩公布（港交所）
+      url: https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1113/2024111300327.pdf
+    - type: official
+      title: 腾讯公布二零二四年第三季业绩（腾讯官网新闻稿）
+      url: https://static.www.tencent.com/uploads/2024/11/13/309f975d755016a10be34254968a1651.pdf
+- id: 2024-11-20-deepmind-alphaqubit
+  date: 2024-11-20
+  category: research
+  importance: 3
+  region: uk
+  org: Google DeepMind, Google Quantum AI
+  tags:
+    - 量子计算
+    - 量子纠错
+    - AlphaQubit
+  title:
+    zh: DeepMind 发布量子纠错解码器 AlphaQubit
+    en: Google DeepMind and Google Quantum AI unveil AlphaQubit quantum error decoder
+  summary:
+    zh: AlphaQubit 是基于 Transformer 的神经网络解码器，在 Nature 发表：在 Sycamore 量子处理器 49 个量子比特的表面码实验中，其错误率比张量网络解码器低 6%、比关联匹配解码器低 30%，并在最高码距 11（模拟 241 个量子比特）的模拟数据中保持领先。
+    en: "AlphaQubit is a Transformer-based neural-network decoder published in Nature: on surface-code experiments with 49 qubits on Google's Sycamore processor it makes 6% fewer errors than tensor-network decoders and 30% fewer than correlated matching, retaining its lead on simulated data up to code distance 11 (241 qubits)."
+  sources:
+    - type: official
+      title: AlphaQubit tackles one of quantum computing's biggest challenges
+      url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction/
+    - type: paper
+      title: Learning high-accuracy error decoding for quantum processors (Nature)
+      url: https://www.nature.com/articles/s41586-024-08148-8
+- id: 2024-11-20-nvidia-q3-fy2025-results
+  date: 2024-11-20
+  category: compute
+  importance: 4
+  region: us
+  org: NVIDIA
+  tags:
+    - NVIDIA
+    - 财报
+    - 数据中心
+    - 算力
+  title:
+    zh: NVIDIA 第三财季营收 351 亿美元，数据中心收入 308 亿美元
+    en: NVIDIA posts $35.1B quarterly revenue with $30.8B from data centers
+  summary:
+    zh: 截至 2024 年 10 月 27 日的 2025 财年第三季度，NVIDIA 营收 351 亿美元，同比增长 94%、环比增长 17%；数据中心营收 308 亿美元，同比增长 112%，占总营收约 88%；公司对第四季度营收指引为 375 亿美元（±2%）。
+    en: For the third quarter of fiscal 2025 ended October 27, 2024, NVIDIA reported revenue of $35.1 billion, up 94% year over year and 17% sequentially; data center revenue reached $30.8 billion, up 112% YoY and about 88% of total revenue, with fourth-quarter guidance of $37.5 billion (±2%).
+  sources:
+    - type: filing
+      title: NVIDIA Announces Financial Results for Third Quarter Fiscal 2025
+      url: https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2025
+- id: 2024-11-22-amazon-anthropic-4b
+  date: 2024-11-22
+  category: business
+  importance: 4
+  region: us
+  org: Amazon, Anthropic
+  tags:
+    - Anthropic
+    - Amazon
+    - 投资
+    - Trainium
+  title:
+    zh: 亚马逊再向 Anthropic 投资 40 亿美元，累计 80 亿美元
+    en: Amazon invests another $4 billion in Anthropic, bringing total to $8 billion
+  summary:
+    zh: 亚马逊宣布向 Anthropic 追加 40 亿美元投资，使其对 Anthropic 的累计投资达到 80 亿美元；Anthropic 将 AWS 指定为首要云服务商与首要训练伙伴，并使用 AWS Trainium 与 Inferentia 芯片训练和部署其最大基础模型，亚马逊仍保持少数股东身份。
+    en: Amazon agreed to invest an additional $4 billion in Anthropic, bringing its total investment to $8 billion; Anthropic named AWS its primary cloud provider and primary training partner and will use AWS Trainium and Inferentia chips to train and deploy its largest models, with Amazon remaining a minority investor.
+  sources:
+    - type: official
+      title: Amazon and Anthropic deepen strategic collaboration
+      url: https://www.aboutamazon.com/news/aws/amazon-invests-additional-4-billion-anthropic-ai
+    - type: official
+      title: Powering the next generation of AI development with AWS (Anthropic)
+      url: https://www.anthropic.com/news/anthropic-amazon-trainium
+- id: 2024-11-24-cac-algorithm-campaign
+  date: 2024-11-24
+  category: policy
+  importance: 3
+  region: cn
+  org: 中央网信办, 工业和信息化部, 公安部, 市场监管总局
+  tags:
+    - 清朗
+    - 算法治理
+    - 专项行动
+    - 网信办
+  title:
+    zh: 四部门开展“清朗·网络平台算法典型问题治理”专项行动
+    en: China launches campaign against typical algorithm problems on internet platforms
+  summary:
+    zh: 中央网信办、工信部、公安部、市场监管总局四部门部署开展“清朗·网络平台算法典型问题治理”专项行动（至 2025 年 2 月 14 日），重点整治同质化推送造成“信息茧房”、操纵榜单、大数据“杀熟”等问题，要求平台提升生成合成信息检测识别能力、算法“应备尽备”。
+    en: Four Chinese regulators launched a campaign running through February 14, 2025 to clean up typical algorithm problems on internet platforms, targeting filter bubbles, manipulated trending lists and personalized pricing, while requiring platforms to improve detection of AI-generated content and register algorithms as required.
+  sources:
+    - type: gov
+      title: 关于开展“清朗·网络平台算法典型问题治理”专项行动的通知（中央网信办）
+      url: https://www.cac.gov.cn/2024-11/24/c_1734143936205514.htm
+    - type: gov
+      title: 关于开展“清朗·网络平台算法典型问题治理”专项行动的通知（中国政府网）
+      url: https://www.gov.cn/zhengce/zhengceku/202411/content_6989143.htm
+- id: 2024-11-25-anthropic-model-context-protocol
+  date: 2024-11-25
+  category: opensource
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - MCP
+    - 开源协议
+    - Agent
+    - 工具调用
+  title:
+    zh: Anthropic 开源模型上下文协议 MCP
+    en: Anthropic open-sources the Model Context Protocol (MCP)
+  summary:
+    zh: Anthropic 开源 Model Context Protocol（MCP），为 AI 助手连接数据源与工具提供统一开放标准，以取代碎片化的定制集成；同时发布面向 Google Drive、Slack、GitHub、Git、Postgres 与 Puppeteer 的预置服务器，Block、Apollo、Zed、Replit、Codeium 与 Sourcegraph 等为早期采用者。
+    en: Anthropic open-sourced the Model Context Protocol (MCP), a universal open standard for connecting AI assistants to data sources and tools in place of fragmented custom integrations; it shipped pre-built servers for Google Drive, Slack, GitHub, Git, Postgres and Puppeteer, with early adopters including Block, Apollo, Zed, Replit, Codeium and Sourcegraph.
+  sources:
+    - type: official
+      title: Introducing the Model Context Protocol
+      url: https://www.anthropic.com/news/model-context-protocol
+- id: 2024-12-02-bis-export-controls-china
+  date: 2024-12-02
+  category: policy
+  importance: 4
+  region: us
+  org: U.S. Department of Commerce, Bureau of Industry and Security (BIS)
+  tags:
+    - 出口管制
+    - 芯片
+    - HBM
+    - 实体清单
+  title:
+    zh: 美国 BIS 发布对华半导体出口管制新规，首次管制 HBM
+    en: US BIS unveils new China semiconductor export controls, including first HBM curbs
+  summary:
+    zh: 美国商务部工业与安全局（BIS）发布新一轮出口管制：新增对 24 类半导体制造设备与 3 类软件工具的限制，首次将高带宽内存（HBM）纳入管制，并将 140 家实体列入实体清单、修改 14 家实体条目；规则自 2024 年 12 月 2 日生效，部分要求合规日期为 12 月 31 日。
+    en: The US Commerce Department's BIS issued new export controls adding restrictions on 24 types of semiconductor manufacturing equipment and 3 software tools, imposing first-ever controls on high-bandwidth memory (HBM), adding 140 entities to the Entity List and modifying 14 entries; the rules took effect December 2, 2024, with a December 31, 2024 compliance date for some provisions.
+  sources:
+    - type: gov
+      title: Commerce Strengthens Export Controls to Restrict China's Capability to Produce Advanced Semiconductors for Military Applications
+      url: https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military
+- id: 2024-12-05-openai-o1-chatgpt-pro
+  date: 2024-12-05
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - o1
+    - ChatGPT Pro
+    - 推理模型
+  title:
+    zh: OpenAI 推出完整版 o1 与每月 200 美元的 ChatGPT Pro
+    en: OpenAI launches full o1 model and $200-per-month ChatGPT Pro
+  summary:
+    zh: OpenAI 结束 o1 预览，向 ChatGPT Plus 与 Team 用户开放完整版 o1（支持图像推理）；同时推出每月 200 美元的 ChatGPT Pro 订阅，包含 o1、o1-mini、GPT-4o 与 Advanced Voice 的无限制使用，以及调用更多算力思考的 o1 pro mode。
+    en: OpenAI moved o1 out of preview for ChatGPT Plus and Team users with image reasoning, and introduced ChatGPT Pro at $200 per month, including unlimited access to o1, o1-mini, GPT-4o and Advanced Voice plus o1 pro mode, which uses more compute to think harder on the hardest problems.
+  sources:
+    - type: official
+      title: Introducing ChatGPT Pro
+      url: https://openai.com/index/introducing-chatgpt-pro/
+    - type: paper
+      title: OpenAI o1 System Card (December 5, 2024)
+      url: https://openai.com/index/openai-o1-system-card/
+- id: 2024-12-09-openai-sora-public-launch
+  date: 2024-12-09
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - Sora
+    - 文生视频
+    - Sora Turbo
+  title:
+    zh: OpenAI 上线 Sora 正式版，最长 20 秒 1080p 视频
+    en: OpenAI launches Sora publicly with Sora Turbo, up to 20-second 1080p videos
+  summary:
+    zh: OpenAI 将视频生成模型从研究预览推向独立产品 sora.com，向 ChatGPT Plus 与 Pro 用户开放；新版 Sora Turbo 显著快于 2 月预览版，支持最高 1080p、最长 20 秒、横屏/竖屏/方形比例，可延展、混剪与融合素材；Plus 每月可生成最多 50 条 480p 视频，Pro 额度为其 10 倍。
+    en: OpenAI moved Sora from research preview to a standalone product at sora.com for ChatGPT Plus and Pro users; the faster Sora Turbo generates videos up to 1080p and 20 seconds in widescreen, vertical or square formats with extend, remix and blend tools, with Plus allowing up to 50 480p videos per month and Pro offering 10x more usage.
+  sources:
+    - type: official
+      title: Sora is here
+      url: https://openai.com/index/sora-is-here/
+- id: 2024-12-11-google-gemini-2-0
+  date: 2024-12-11
+  category: model
+  importance: 4
+  region: us
+  org: Google, Google DeepMind
+  tags:
+    - Gemini
+    - 智能体
+    - 多模态
+    - Flash
+  title:
+    zh: Google 发布 Gemini 2.0，首发 Gemini 2.0 Flash
+    en: Google launches Gemini 2.0, starting with Gemini 2.0 Flash
+  summary:
+    zh: Google 发布面向“智能体时代”的 Gemini 2.0，支持原生图像与音频输出及原生工具调用；Gemini 2.0 Flash 实验版即日起向开发者、可信测试者及所有 Gemini 用户开放，Google 同时以 Project Astra、Project Mariner 与 Jules 探索智能体应用。
+    en: Google launched Gemini 2.0 for the 'agentic era' with native image and audio output and native tool use; the experimental Gemini 2.0 Flash model became available to developers, trusted testers and all Gemini users the same day, alongside agentic explorations Project Astra, Project Mariner and Jules.
+  sources:
+    - type: official
+      title: "Introducing Gemini 2.0: our new AI model for the agentic era"
+      url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/
+- id: 2024-12-17-zhipu-3b-funding
+  date: 2024-12-17
+  category: business
+  importance: 4
+  region: cn
+  org: 智谱AI
+  tags:
+    - 智谱
+    - 融资
+    - GLM
+    - 估值
+  title:
+    zh: 智谱完成新一轮 30 亿元融资，新战投与国资加入
+    en: Zhipu AI raises RMB 3 billion in new funding round
+  summary:
+    zh: 智谱宣布完成新一轮 30 亿元融资，新投资方包括多家战投及国资，君联资本等老股东继续跟投；9 月中关村科学城公司刚以投前 200 亿元估值领投上一轮。智谱称 2024 年商业化收入增长超 100%，MaaS 平台日均 tokens 消耗量增长 150 倍，智谱清言用户超 2500 万。
+    en: Zhipu AI announced a new RMB 3 billion funding round from strategic and state-backed investors with existing backer Legend Capital reinvesting, after Zhongguancun Science City led a round at a RMB 20 billion pre-money valuation in September; Zhipu said 2024 commercialization revenue grew over 100%, MaaS daily token use rose 150x and Qingyan app users exceeded 25 million.
+  sources:
+    - type: news
+      title: GPT革命｜智谱AI完成新一轮30亿元融资 新战投和国资加入（财新）
+      url: https://www.caixin.com/2024-12-17/102268861.html
+    - type: news
+      title: 智谱完成新一轮30亿元融资，2024年前11月商业化收入增超100%（央广网）
+      url: https://finance.cnr.cn/zghq/20241217/t20241217_527012079.shtml
+- id: 2024-12-18-doubao-vision-model
+  date: 2024-12-18
+  category: model
+  importance: 3
+  region: cn
+  org: 字节跳动, 火山引擎
+  tags:
+    - 豆包
+    - 视觉理解
+    - 火山引擎
+    - 多模态
+  title:
+    zh: 火山引擎发布豆包视觉理解模型，定价 0.003 元/千 tokens
+    en: Volcano Engine launches Doubao vision model at RMB 0.003 per thousand tokens
+  summary:
+    zh: 火山引擎 Force 大会发布豆包视觉理解模型，输入价格 0.003 元/千 tokens、较行业均价低 85%，1 元可处理 284 张 720P 图片；豆包大模型 12 月日均 tokens 使用量超过 4 万亿，较 5 月发布时增长超 33 倍，豆包通用模型 Pro 新版本对齐 GPT-4o、价格为后者的 1/8。
+    en: At its Force conference, Volcano Engine launched the Doubao vision understanding model at RMB 0.003 per thousand input tokens, 85% below the industry average, enough to process 284 720p images for one yuan; Doubao models handled more than 4 trillion tokens per day in December, over 33x the May launch level, and the new Doubao Pro matches GPT-4o at one-eighth its price.
+  sources:
+    - type: news
+      title: 字节跳动发布豆包视觉理解、3D生成等新模型，加速多模态应用落地（新华网）
+      url: http://www.news.cn/tech/20241218/c7f8bb79005e4f3f8e4508620df9bbd4/c.html
+    - type: news
+      title: 单价0.003元！视觉理解模型定价，首次进入“厘时代”（证券时报）
+      url: https://www.stcn.com/article/detail/1457567.html
+- id: 2024-12-23-xai-6b-series-c
+  date: 2024-12-23
+  category: business
+  importance: 4
+  region: us
+  org: xAI
+  tags:
+    - xAI
+    - 融资
+    - Colossus
+    - 算力
+  title:
+    zh: xAI 完成 60 亿美元 C 轮融资，NVIDIA 与 AMD 参投
+    en: xAI closes $6 billion Series C with NVIDIA and AMD participating
+  summary:
+    zh: xAI 宣布完成 60 亿美元 C 轮融资，投资方包括 a16z、BlackRock、Fidelity、Kingdom Holdings、Lightspeed、MGX、Morgan Stanley、QIA、Sequoia、Valor 等，战略投资方 NVIDIA 与 AMD 亦参与；官方披露 Colossus 超算以 10 万颗 NVIDIA Hopper GPU 在 122 天内建成投运，并计划扩至 20 万颗，Grok 3 正在训练中。
+    en: xAI closed a $6 billion Series C with investors including a16z, BlackRock, Fidelity, Kingdom Holdings, Lightspeed, MGX, Morgan Stanley, QIA, Sequoia and Valor, plus strategic investors NVIDIA and AMD; it said its Colossus supercomputer with 100,000 NVIDIA Hopper GPUs was fully operational in 122 days and will double to 200,000 GPUs, while Grok 3 is in training.
+  sources:
+    - type: official
+      title: xAI raises $6B Series C
+      url: https://spacexsi.com/news/series-c
+- id: 2024-12-26-deepseek-v3
+  date: 2024-12-26
+  category: opensource
+  importance: 5
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V3
+    - MoE
+    - 开源
+    - 低成本训练
+  title:
+    zh: DeepSeek 开源 671B MoE 模型 DeepSeek-V3
+    en: DeepSeek releases DeepSeek-V3, a 671B MoE trained for $5.576 million
+  summary:
+    zh: DeepSeek 上线并开源 DeepSeek-V3：671B 总参数、每 token 激活 37B 的 MoE 模型，在 14.8T tokens 上预训练，支持 128K 上下文，采用 FP8 混合精度训练；全流程仅用 278.8 万 H800 GPU 小时，按 2 美元/GPU 小时折算训练成本 557.6 万美元，评测与 GPT-4o、Claude-3.5-Sonnet 相当并超越 Qwen2.5-72B、Llama-3.1-405B 等开源模型。
+    en: DeepSeek released and open-sourced DeepSeek-V3, a 671B-parameter MoE activating 37B parameters per token, pre-trained on 14.8T tokens with a 128K context and FP8 mixed-precision training; full training took 2.788 million H800 GPU hours, or about $5.576 million at $2 per GPU hour, with benchmarks matching GPT-4o and Claude-3.5-Sonnet and surpassing open models such as Qwen2.5-72B and Llama-3.1-405B.
+  sources:
+    - type: official
+      title: DeepSeek-V3 正式发布（DeepSeek 官网）
+      url: https://deepseek.com/news/deepseek-v3
+    - type: repo
+      title: deepseek-ai/DeepSeek-V3（GitHub）
+      url: https://github.com/deepseek-ai/DeepSeek-V3
+    - type: paper
+      title: DeepSeek-V3 Technical Report（arXiv:2412.19437）
+      url: https://arxiv.org/abs/2412.19437

@@ -1,0 +1,1295 @@
+# AI 时间线 · 2023 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2023-01-10-deep-synthesis-regulation
+  date: 2023-01-10
+  category: policy
+  importance: 3
+  region: cn
+  org: 国家互联网信息办公室, 工业和信息化部, 公安部
+  tags:
+    - 深度合成
+    - 算法备案
+    - 内容标识
+  title:
+    zh: 《互联网信息服务深度合成管理规定》正式施行
+    en: China's Deep Synthesis Regulation Takes Effect
+  summary:
+    zh: 国家网信办、工信部、公安部联合发布的《互联网信息服务深度合成管理规定》自2023年1月10日起施行（2022年12月11日公布），要求具有舆论属性或社会动员能力的深度合成服务提供者履行算法备案与安全评估手续，并对可能导致公众混淆的合成内容进行显著标识。
+    en: The Deep Synthesis Regulation, jointly issued by the Cyberspace Administration of China, the Ministry of Industry and Information Technology and the Ministry of Public Security, took effect on January 10, 2023, requiring providers to file algorithms, complete security assessments and clearly label synthetic content that may confuse the public.
+  sources:
+    - type: gov
+      title: 互联网信息服务深度合成管理规定（中国政府网）
+      url: http://www.gov.cn/zhengce/zhengceku/2022-12/12/content_5731431.htm
+- id: 2023-01-23-microsoft-openai-multibillion-investment
+  date: 2023-01-23
+  category: business
+  importance: 4
+  region: us
+  org: Microsoft, OpenAI
+  tags:
+    - 融资投资
+    - OpenAI
+    - 微软
+    - 云计算
+  title:
+    zh: 微软宣布与 OpenAI 延长多年期合作并追加数十亿美元投资
+    en: Microsoft extends OpenAI partnership with multibillion-dollar investment
+  summary:
+    zh: 微软宣布通过多年期、数十亿美元（multiyear, multibillion-dollar）投资延长与 OpenAI 的合作，覆盖 AI 超级计算与研究，Azure 继续作为 OpenAI 独家云服务商；多家媒体随后报道本轮投资规模约为 100 亿美元。
+    en: Microsoft announced a multiyear, multibillion-dollar investment (widely reported at about $10 billion) extending its partnership with OpenAI across AI supercomputing and research, with Azure remaining OpenAI's exclusive cloud provider.
+  sources:
+    - type: official
+      title: Microsoft and OpenAI extend partnership
+      url: https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/
+- id: 2023-02-27-meta-llama-paper
+  date: 2023-02-27
+  category: research
+  importance: 4
+  region: us
+  org: Meta AI
+  tags:
+    - 大语言模型
+    - LLaMA
+    - 论文
+  title:
+    zh: Meta 发表 LLaMA 论文：7B–65B 模型仅用公开数据训练
+    en: Meta posts LLaMA paper on 7B–65B language models trained on public data
+  summary:
+    zh: Meta AI 在 arXiv 发表 LLaMA 论文，发布 7B 至 65B 参数的基础语言模型，仅使用公开可获取的数据集训练；LLaMA-13B 在多数基准上超过 175B 的 GPT-3，LLaMA-65B 与 Chinchilla-70B、PaLM-540B 等竞品相当。
+    en: Meta AI posted the LLaMA paper on arXiv, presenting 7B–65B parameter foundation models trained exclusively on publicly available datasets; LLaMA-13B outperforms GPT-3 (175B) on most benchmarks and LLaMA-65B is competitive with Chinchilla-70B and PaLM-540B.
+  sources:
+    - type: paper
+      title: "LLaMA: Open and Efficient Foundation Language Models (arXiv:2302.13971)"
+      url: https://arxiv.org/abs/2302.13971
+- id: 2023-03-14-openai-gpt-4
+  date: 2023-03-14
+  category: model
+  importance: 5
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-4
+    - 多模态
+    - 大语言模型
+  title:
+    zh: OpenAI 发布 GPT-4：多模态大模型，模拟律师考试进前 10%
+    en: OpenAI releases GPT-4, a multimodal model in the top 10% on a simulated bar exam
+  summary:
+    zh: GPT-4 支持图像与文本输入、输出文本，在 26 项考试基准中表现接近人类，模拟律师考试约进入前 10%（GPT-3.5 约为后 10%）；API 初始提供 8,192 token 上下文及 32,768 token 的限量版本，输入价格 0.03 美元/千 token。
+    en: GPT-4 accepts image and text inputs and emits text, scoring around the top 10% of test takers on a simulated bar exam (GPT-3.5 was around the bottom 10%); the API launched with an 8,192-token context plus a limited 32,768-token version at $0.03 per 1K prompt tokens.
+  sources:
+    - type: official
+      title: GPT-4 (OpenAI)
+      url: https://openai.com/index/gpt-4-research/
+    - type: paper
+      title: GPT-4 Technical Report (arXiv:2303.08774)
+      url: https://arxiv.org/abs/2303.08774
+- id: 2023-03-16-baidu-ernie-bot
+  date: 2023-03-16
+  category: model
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - 文心一言
+    - 大语言模型
+    - 对话AI
+  title:
+    zh: 百度发布文心一言并开启邀请测试
+    en: Baidu Unveils ERNIE Bot and Opens Invite-Only Testing
+  summary:
+    zh: 百度在北京发布知识增强大语言模型文心一言，3月16日起向首批用户发放邀请测试码，企业客户可通过百度智能云申请接入，成为国内首个对标 ChatGPT 的大厂对话产品。
+    en: Baidu unveiled ERNIE Bot, its knowledge-enhanced large language model and generative AI product, on March 16, 2023, opening invitation-code testing to initial users and accepting enterprise applications through Baidu AI Cloud. It was the first ChatGPT-style product from a major Chinese tech company.
+  sources:
+    - type: official
+      title: Baidu Unveils ERNIE Bot, the Latest Generative AI Mastering Chinese Language and Multi-Modal Generation (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/baidu-unveils-ernie-bot-the-latest-generative-ai-mastering-chinese-language-and-multi-modal-generation-301774240.html
+- id: 2023-03-23-openai-chatgpt-plugins
+  date: 2023-03-23
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - ChatGPT
+    - 插件
+    - 代码解释器
+  title:
+    zh: OpenAI 为 ChatGPT 推出插件系统，开放联网与代码解释器
+    en: OpenAI launches ChatGPT plugins with browsing and a code interpreter
+  summary:
+    zh: ChatGPT 获得初始插件支持：联网浏览（由 Bing 提供）、代码解释器（Python 沙箱）以及 Expedia、Klarna、Shopify、Wolfram、Zapier 等第三方插件，使模型能够获取实时信息、运行计算并调用外部服务。
+    en: "ChatGPT gained initial plugin support: web browsing powered by Bing, a Python code interpreter, and third-party plugins from Expedia, Klarna, Shopify, Wolfram, Zapier and others, letting the model retrieve live information, run computations and call external services."
+  sources:
+    - type: official
+      title: ChatGPT plugins (OpenAI)
+      url: https://openai.com/index/chatgpt-plugins/
+- id: 2023-04-05-meta-segment-anything
+  date: 2023-04-05
+  category: research
+  importance: 4
+  region: us
+  org: Meta AI
+  tags:
+    - Segment Anything
+    - 图像分割
+    - 基础模型
+  title:
+    zh: Meta 发布 Segment Anything：1100 万图像、10 亿掩码
+    en: Meta unveils Segment Anything with 1B masks on 11M images
+  summary:
+    zh: Meta AI 在 arXiv 发表 Segment Anything（SAM）论文，提出可提示的图像分割基础模型，并通过数据收集闭环构建了当时最大的分割数据集 SA-1B，包含 1,100 万张授权与隐私合规图像上的超过 10 亿个掩码，可零样本迁移到新图像分布与任务。
+    en: Meta AI posted the Segment Anything (SAM) paper on arXiv, introducing a promptable segmentation foundation model and SA-1B, the largest segmentation dataset to date with over 1 billion masks on 11 million licensed and privacy-respecting images, transferring zero-shot to new image distributions and tasks.
+  sources:
+    - type: paper
+      title: Segment Anything (arXiv:2304.02643)
+      url: https://arxiv.org/abs/2304.02643
+- id: 2023-04-11-alibaba-tongyi-qianwen
+  date: 2023-04-11
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Alibaba Group
+  tags:
+    - 通义千问
+    - 大语言模型
+    - 阿里云
+  title:
+    zh: 阿里云发布大语言模型通义千问
+    en: Alibaba Cloud Unveils Tongyi Qianwen LLM
+  summary:
+    zh: 阿里云在2023阿里云峰会上正式发布大语言模型通义千问（4月7日已开启企业邀测），支持中英文多轮对话、文案与代码生成，并宣布率先接入钉钉、天猫精灵，后续将融入阿里全系业务。
+    en: Alibaba Cloud formally launched its large language model Tongyi Qianwen at the 2023 Alibaba Cloud Summit on April 11 (enterprise invitation testing began April 7). The model supports Chinese-English dialogue, copywriting and code generation, with initial integration into DingTalk and Tmall Genie ahead of a rollout across Alibaba's businesses.
+  sources:
+    - type: official
+      title: Alibaba Cloud Unveils New AI Model to Support Enterprises' Intelligence Transformation
+      url: https://www.alibabacloud.com/blog/alibaba-cloud-unveils-new-ai-model-to-support-enterprises-intelligence-transformation_599877
+- id: 2023-05-06-iflytek-spark-v1
+  date: 2023-05-06
+  category: model
+  importance: 3
+  region: cn
+  org: iFlytek
+  tags:
+    - 讯飞星火
+    - 认知大模型
+    - 科大讯飞
+  title:
+    zh: 科大讯飞发布讯飞星火认知大模型
+    en: iFlytek Launches Spark Cognitive LLM
+  summary:
+    zh: 科大讯飞在合肥发布讯飞星火认知大模型，展示文本生成、语言理解、知识问答、逻辑推理、数学能力、代码能力、多模态能力七大能力，并称中文文本生成、知识问答、数学三项已超越 ChatGPT；同步发布教育、办公、汽车、数字员工四大行业应用成果。
+    en: iFlytek launched its Spark Cognitive LLM in Hefei, demonstrating seven capabilities spanning text generation, language understanding, knowledge Q&A, reasoning, math, coding and multimodality. The company said it already surpassed ChatGPT in Chinese text generation, knowledge Q&A and math, and announced applications for education, office, automotive and digital-employee scenarios.
+  sources:
+    - type: official
+      title: 科大讯飞发布星火认知大模型，深度赋能教育等四大领域（科大讯飞智慧教育）
+      url: https://edu.iflytek.com/about-us/news/company-news/83.html
+- id: 2023-05-10-google-palm-2
+  date: 2023-05-10
+  category: model
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - PaLM 2
+    - Google
+    - 大语言模型
+  title:
+    zh: Google 发布 PaLM 2：四档尺寸，覆盖 100 多种语言
+    en: Google unveils PaLM 2 in four sizes, trained on over 100 languages
+  summary:
+    zh: 在 2023 年 Google I/O 上，Google 发布 PaLM 2 大语言模型，提供 Gecko、Otter、Bison、Unicorn 四个尺寸，训练覆盖 100 多种语言并强化推理与编程能力，已驱动 Bard 以及 25 项以上 Google 产品与功能。
+    en: At Google I/O 2023, Google introduced PaLM 2 in four sizes — Gecko, Otter, Bison and Unicorn — trained on more than 100 languages with stronger reasoning and coding, powering Bard and more than 25 Google products and features.
+  sources:
+    - type: official
+      title: "Google AI: What to know about the PaLM 2 large language model"
+      url: https://blog.google/technology/ai/google-palm-2-ai-large-language-model/
+- id: 2023-05-15-c-eval-benchmark
+  date: 2023-05-15
+  category: research
+  importance: 3
+  region: cn
+  org: Shanghai Jiao Tong University, Tsinghua University, University of Edinburgh
+  tags:
+    - C-Eval
+    - 评测基准
+    - 中文大模型
+  title:
+    zh: 中文评测基准 C-Eval 论文发布
+    en: "C-Eval: First Comprehensive Chinese Evaluation Suite for LLMs"
+  summary:
+    zh: 上海交通大学、清华大学、爱丁堡大学等机构发布中文基础模型评测集 C-Eval，覆盖52个学科和初中、高中、大学、专业四个难度级别；论文评测显示，当时仅 GPT-4 的平均准确率超过60%。
+    en: Researchers from Shanghai Jiao Tong University, Tsinghua University, the University of Edinburgh and other institutions released C-Eval, a Chinese evaluation suite spanning 52 disciplines across middle-school, high-school, college and professional difficulty levels. Only GPT-4 exceeded 60% average accuracy at the time.
+  sources:
+    - type: paper
+      title: "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models (arXiv:2305.08322)"
+      url: https://arxiv.org/abs/2305.08322
+- id: 2023-05-29-stanford-dpo
+  date: 2023-05-29
+  category: research
+  importance: 3
+  region: us
+  org: Stanford University
+  tags:
+    - DPO
+    - 偏好对齐
+    - 强化学习
+  title:
+    zh: 斯坦福提出 DPO：无需强化学习的偏好对齐算法
+    en: Stanford researchers propose DPO, aligning language models without RL
+  summary:
+    zh: Rafael Rafailov 等斯坦福研究者在 arXiv 发表 Direct Preference Optimization（DPO），把带 KL 约束的强化学习对齐目标转化为简单的分类损失，无需训练奖励模型或使用 PPO 等强化学习算法即可让语言模型对齐人类偏好，在情绪控制、摘要和对话任务上达到或超过 RLHF。
+    en: Rafael Rafailov and Stanford co-authors posted Direct Preference Optimization (DPO) on arXiv, turning the KL-constrained RLHF objective into a simple classification loss so language models can be aligned to preferences without a reward model or reinforcement learning, matching or exceeding RLHF on sentiment control, summarization and dialogue.
+  sources:
+    - type: paper
+      title: "Direct Preference Optimization: Your Language Model is Secretly a Reward Model (arXiv:2305.18290)"
+      url: https://arxiv.org/abs/2305.18290
+- id: 2023-05-30-nvidia-trillion-market-cap
+  date: 2023-05-30
+  category: compute
+  importance: 5
+  region: us
+  org: NVIDIA
+  tags:
+    - 英伟达
+    - GPU
+    - 市值
+    - 数据中心
+  title:
+    zh: 英伟达盘中市值首破 1 万亿美元，Q2 营收指引达 110 亿美元
+    en: Nvidia briefly tops $1 trillion market value after $11 billion guidance
+  summary:
+    zh: 受 Q1 FY2024 数据中心营收 42.8 亿美元创纪录、Q2 营收指引 110 亿美元（±2%）提振，英伟达 5 月 30 日开盘市值首次突破 1 万亿美元，成为首家市值达万亿美元的半导体公司，当日收涨 3% 至 401.11 美元，市值约 9,900 亿美元。
+    en: Fueled by record Q1 FY2024 data center revenue of $4.28 billion and an $11.00 billion Q2 outlook, Nvidia crossed a $1 trillion market capitalization at the open on May 30, becoming the first semiconductor company to do so, before closing up 3% at $401.11 (about $990 billion).
+  sources:
+    - type: official
+      title: NVIDIA Announces Financial Results for First Quarter Fiscal 2024
+      url: https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2024
+    - type: news
+      title: Nvidia crosses into $1 trillion market cap before giving back gains (CNBC)
+      url: https://www.cnbc.com/2023/05/30/nvidia-on-track-to-hit-1-trillion-market-cap-when-market-opens.html
+- id: 2023-06-09-baai-wudao-3
+  date: 2023-06-09
+  category: research
+  importance: 3
+  region: cn
+  org: BAAI
+  tags:
+    - 悟道3.0
+    - Aquila
+    - FlagEval
+    - 智源研究院
+  title:
+    zh: 智源研究院发布并开源“悟道3.0”大模型系列
+    en: BAAI Releases Fully Open-Sourced Wudao 3.0 Model Series
+  summary:
+    zh: 2023北京智源大会上，智源研究院发布“悟道3.0”并全面开源，包括“悟道·天鹰”Aquila 7B/33B 中英双语语言模型（含 AquilaChat、AquilaCode-7B）、FlagEval 天秤评测体系（22个数据集、84433道题）以及“悟道·视界”6项视觉大模型成果。
+    en: At the 2023 Beijing Conference on Artificial Intelligence, BAAI released and fully open-sourced Wudao 3.0, including the bilingual Aquila 7B/33B language models (with AquilaChat and AquilaCode-7B), the FlagEval evaluation system covering 22 datasets and 84,433 questions, and six vision foundation models under Wudao Vision.
+  sources:
+    - type: official
+      title: 2023北京智源大会｜“悟道3.0”大模型系列问世，这次不拼参数，开源开放成为主角（智源社区）
+      url: https://hub.baai.ac.cn/view/27398
+    - type: news
+      title: 2023北京智源大会：人工智能顶级专家对话 发布系列大模型（中新网）
+      url: https://www.chinanews.com.cn/cj/2023/06-10/10022650.shtml
+- id: 2023-06-13-amd-instinct-mi300x
+  date: 2023-06-13
+  category: compute
+  importance: 3
+  region: us
+  org: AMD
+  tags:
+    - AMD
+    - MI300X
+    - HBM3
+    - AI 芯片
+  title:
+    zh: AMD 发布 Instinct MI300X：192GB HBM3 专攻大模型
+    en: AMD unveils Instinct MI300X with 192GB HBM3 for large models
+  summary:
+    zh: AMD 公布 Instinct MI300X 加速器细节：CDNA 3 架构、192GB HBM3 显存（H100 为 80GB）、5.2TB/s 带宽，单卡可运行 400 亿参数的 Falcon-40B，八卡 Instinct 平台合计 1.5TB HBM3，将于 2023 年第三季度向关键客户送样。
+    en: "AMD detailed the Instinct MI300X: CDNA 3 architecture, 192GB of HBM3 (versus 80GB on H100) at 5.2TB/s, enough to fit a 40B-parameter Falcon-40B on a single GPU, with an eight-GPU Instinct platform holding 1.5TB of HBM3, sampling to key customers in Q3 2023."
+  sources:
+    - type: official
+      title: AMD Expands Leadership Data Center Portfolio with New EPYC CPUs and Shares Details on Next-Generation AMD Instinct Accelerator
+      url: https://www.amd.com/en/newsroom/press-releases/2023-6-13-amd-expands-leadership-data-center-portfolio-with-.html
+- id: 2023-06-26-databricks-acquires-mosaicml
+  date: 2023-06-26
+  category: business
+  importance: 3
+  region: us
+  org: Databricks, MosaicML
+  tags:
+    - 并购
+    - Databricks
+    - 生成式 AI
+  title:
+    zh: Databricks 以约 13 亿美元收购 MosaicML
+    en: Databricks to acquire MosaicML for about $1.3 billion
+  summary:
+    zh: Databricks 宣布签署最终协议，以约 13 亿美元（含留任激励）收购生成式 AI 平台 MosaicML；后者开源的 MPT-7B 下载量已超过 330 万次，并刚发布 MPT-30B，交易完成后 MosaicML 整个团队（含研究团队）将加入 Databricks。
+    en: Databricks signed a definitive agreement to acquire generative AI platform MosaicML for approximately $1.3 billion including retention packages; MosaicML's open MPT-7B has over 3.3 million downloads and its recently released MPT-30B and full team will join Databricks.
+  sources:
+    - type: official
+      title: Databricks Signs Definitive Agreement to Acquire MosaicML, a Leading Generative AI Platform
+      url: https://www.databricks.com/company/newsroom/press-releases/databricks-signs-definitive-agreement-acquire-mosaicml-leading-generative-ai-platform
+- id: 2023-06-29-meituan-acquires-light-year
+  date: 2023-06-29
+  category: business
+  importance: 4
+  region: cn
+  org: Meituan, Light Year
+  tags:
+    - 并购
+    - 光年之外
+    - 美团
+    - AGI
+  title:
+    zh: 美团约20.65亿元收购光年之外全部权益
+    en: Meituan Acquires Light Year for About RMB 2.065 Billion
+  summary:
+    zh: 美团公告以约20.65亿元总代价收购王慧文创办的 AGI 公司光年之外全部权益，包括境外现金2.3367亿美元、承担境内债务3.6692亿元及现金1元；截至公告日光年之外集团净现金约2.85亿美元，旗下含大模型公司一流科技。
+    en: Meituan agreed to acquire full ownership of Wang Huiwen's AGI startup Light Year for total consideration of about RMB 2.065 billion, consisting of US$233.67 million in offshore cash, RMB 366.92 million of assumed onshore debt and RMB 1. The group, which includes LLM developer OneFlow, held about US$285 million in net cash.
+  sources:
+    - type: filing
+      title: Connected transactions in relation to the acquisition of the entire interest in Light Year (HKEXnews)
+      url: https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0629/2023062900828.pdf
+    - type: filing
+      title: 有关收购光年之外全部权益的关连交易（巨潮资讯）
+      url: https://static.cninfo.com.cn/finalpage/2023-06-29/1217167121.PDF
+- id: 2023-07-05-pangu-weather-nature
+  date: 2023-07-05
+  category: research
+  importance: 4
+  region: cn
+  org: Huawei Cloud
+  tags:
+    - 盘古气象
+    - AI for Science
+    - Nature
+  title:
+    zh: 盘古气象大模型成果登上《自然》正刊
+    en: Huawei's Pangu-Weather Paper Published in Nature
+  summary:
+    zh: 华为云盘古气象大模型论文《Accurate medium-range global weather forecasting with 3D neural networks》在《自然》正刊发表，为首个精度超过传统数值预报方法的 AI 预报模型，预报速度较传统方法提升约1万倍，可在10秒内生成全球7天预报。
+    en: Huawei Cloud's Pangu-Weather paper, 'Accurate medium-range global weather forecasting with 3D neural networks', was published in Nature. It was the first AI forecasting model to outperform traditional numerical weather prediction in accuracy while running roughly 10,000 times faster, producing a global 7-day forecast in about 10 seconds.
+  sources:
+    - type: paper
+      title: Accurate medium-range global weather forecasting with 3D neural networks (Nature 619)
+      url: https://www.nature.com/articles/s41586-023-06185-3
+    - type: official
+      title: AI重塑千行百业 华为云发布盘古大模型3.0和昇腾AI云服务（华为云）
+      url: https://www.huaweicloud.com/news/2023/20230707171403928.html
+- id: 2023-07-07-huawei-pangu-3
+  date: 2023-07-07
+  category: model
+  importance: 4
+  region: cn
+  org: Huawei Cloud, Huawei
+  tags:
+    - 盘古大模型
+    - 行业大模型
+    - 昇腾
+    - 华为云
+  title:
+    zh: 华为云发布盘古大模型3.0
+    en: Huawei Cloud Launches Pangu Models 3.0
+  summary:
+    zh: 华为开发者大会2023（Cloud）上，华为云发布盘古大模型3.0，采用“5+N+X”三层架构，提供100亿、380亿、710亿和1000亿参数系列化基础模型；同日昇腾AI云服务单集群2000P Flops在乌兰察布和贵安上线，千卡训练30天长稳率达90%。
+    en: At HUAWEI Developer Conference 2023 (Cloud), Huawei Cloud launched Pangu Models 3.0 with a '5+N+X' three-tier architecture and foundation models at 10 billion, 38 billion, 71 billion and 100 billion parameters. Ascend AI Cloud Service clusters providing 2,000 PFLOPS went live in Ulanqab and Gui'an, with a 30-day stability rate of 90% for thousand-card training.
+  sources:
+    - type: official
+      title: AI重塑千行百业 华为云发布盘古大模型3.0和昇腾AI云服务（华为云）
+      url: https://www.huaweicloud.com/news/2023/20230707171403928.html
+- id: 2023-07-11-anthropic-claude-2
+  date: 2023-07-11
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude 2
+    - 长上下文
+    - Anthropic
+  title:
+    zh: Anthropic 发布 Claude 2：10 万 token 上下文
+    en: Anthropic launches Claude 2 with a 100K-token context window
+  summary:
+    zh: Claude 2 向 API 用户与 claude.ai 测试版开放，单次提示支持最多 100K token 输入并可生成更长文档；模拟律师考试选择题得分 76.5%（Claude 1.3 为 73.0%），Codex HumanEval 从 56.0% 提升至 71.2%，GSM8K 达 88.0%。
+    en: Claude 2 opened to API users and the claude.ai beta with up to 100K tokens of input per prompt and longer outputs; it scored 76.5% on the Bar exam multiple-choice section (up from 73.0%), raised Codex HumanEval from 56.0% to 71.2%, and reached 88.0% on GSM8K.
+  sources:
+    - type: official
+      title: Claude 2 (Anthropic)
+      url: https://www.anthropic.com/news/claude-2
+- id: 2023-07-13-china-genai-interim-measures
+  date: 2023-07-13
+  category: policy
+  importance: 4
+  region: cn
+  org: Cyberspace Administration of China, NDRC, Ministry of Education, MOST, MIIT, MPS, NRTA
+  tags:
+    - 生成式AI
+    - 监管
+    - 算法备案
+    - 安全评估
+  title:
+    zh: 《生成式人工智能服务管理暂行办法》公布
+    en: China Publishes Interim Measures for Generative AI Services
+  summary:
+    zh: 国家网信办等七部门公布《生成式人工智能服务管理暂行办法》，共24条，自2023年8月15日起施行，对生成式人工智能服务实行包容审慎和分类分级监管，明确安全评估、算法备案、训练数据合规与生成内容标识等要求。
+    en: Seven Chinese regulators jointly published the Interim Measures for the Administration of Generative AI Services. The 24-article rule took effect on August 15, 2023, establishing tiered and category-based oversight and requiring security assessments, algorithm filing, lawful training data and content labeling.
+  sources:
+    - type: gov
+      title: 生成式人工智能服务管理暂行办法（中国政府网）
+      url: https://www.gov.cn/zhengce/zhengceku/202307/content_6891752.htm
+- id: 2023-07-13-ftc-investigates-openai
+  date: 2023-07-13
+  category: policy
+  importance: 4
+  region: us
+  org: U.S. Federal Trade Commission, OpenAI
+  tags:
+    - FTC
+    - 调查
+    - 消费者保护
+    - ChatGPT
+  title:
+    zh: 美国 FTC 对 OpenAI 展开调查，发出 20 页民事调查要求
+    en: U.S. FTC opens investigation into OpenAI with a 20-page demand
+  summary:
+    zh: 美国联邦贸易委员会（FTC）向 OpenAI 发出 20 页民事调查要求（CID），依据《FTC 法案》第 5 条调查其在数据隐私与安全、以及 ChatGPT 生成关于个人的虚假或贬损性陈述等声誉损害风险方面，是否从事不公平或欺骗性行为；该文件由《华盛顿邮报》率先披露，CNBC 证实其真实性。
+    en: The U.S. Federal Trade Commission sent OpenAI a 20-page civil investigative demand to examine whether it engaged in unfair or deceptive privacy or data-security practices, or practices creating risks of consumer harm including reputational harm, under Section 5 of the FTC Act; The Washington Post first published the document and CNBC confirmed its authenticity.
+  sources:
+    - type: news
+      title: FTC investigating ChatGPT-maker OpenAI for possible consumer harm (CNBC)
+      url: https://www.cnbc.com/2023/07/13/chatgpt-owner-openai-is-being-investigated-by-ftc.html
+- id: 2023-07-18-meta-llama-2
+  date: 2023-07-18
+  category: opensource
+  importance: 5
+  region: us
+  org: Meta, Microsoft
+  tags:
+    - Llama 2
+    - 开源模型
+    - Meta
+  title:
+    zh: Meta 发布开源 Llama 2：7B–70B，免费商用
+    en: Meta releases Llama 2 in 7B, 13B and 70B sizes, free for commercial use
+  summary:
+    zh: Meta 发布 Llama 2，提供 7B、13B、70B 三种规模及对话版 Llama 2-Chat，基于 2 万亿 token 训练、上下文长度 4,096，免费供研究与商业使用；微软成为首选合作伙伴，模型同步上线 Azure AI 模型目录、AWS 与 Hugging Face。
+    en: Meta released Llama 2 in 7B, 13B and 70B sizes plus the Llama 2-Chat dialogue models, trained on 2 trillion tokens with a 4,096-token context and free for research and commercial use; Microsoft became preferred partner, with availability on Azure AI, AWS and Hugging Face.
+  sources:
+    - type: official
+      title: Meta and Microsoft Introduce the Next Generation of Llama
+      url: https://about.fb.com/news/2023/07/llama-2/
+    - type: paper
+      title: "Llama 2: Open Foundation and Fine-Tuned Chat Models (arXiv:2307.09288)"
+      url: https://arxiv.org/abs/2307.09288
+- id: 2023-07-26-stability-sdxl-1
+  date: 2023-07-26
+  category: opensource
+  importance: 4
+  region: uk
+  org: Stability AI
+  tags:
+    - SDXL
+    - 文生图
+    - 开源模型
+  title:
+    zh: Stability AI 开源 SDXL 1.0 图像模型
+    en: Stability AI releases the open SDXL 1.0 image model
+  summary:
+    zh: Stability AI 发布开放模型 SDXL 1.0，包含 3.5B 参数基础模型与 6.6B 参数的两模型集成管线，称其为当时参数规模最大的开放图像模型之一，可通过 Stability API、Amazon Bedrock、Clipdrop 与 GitHub 获取。
+    en: Stability AI released SDXL 1.0 as an open model with a 3.5B-parameter base and a 6.6B-parameter two-model ensemble pipeline, calling it one of the largest open image models, available through the Stability API, Amazon Bedrock, Clipdrop and GitHub.
+  sources:
+    - type: official
+      title: Announcing SDXL 1.0 (Stability AI)
+      url: https://stability.ai/news/stable-diffusion-sdxl-1-announcement
+- id: 2023-08-03-alibaba-qwen-7b
+  date: 2023-08-03
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen
+    - 通义千问
+    - 开源大模型
+  title:
+    zh: 阿里云开源通义千问70亿参数模型 Qwen-7B
+    en: Alibaba Cloud Open-Sources 7B Qwen Model
+  summary:
+    zh: 阿里云开源通义千问70亿参数模型 Qwen-7B，基于2.4万亿 tokens 中英文数据预训练，支持最高32K上下文与工具调用；这是通义千问系列首个开源模型，此后阿里陆续开源14B、72B及多模态版本。
+    en: Alibaba Cloud open-sourced Qwen-7B, a 7-billion-parameter model pre-trained on 2.4 trillion tokens of Chinese and English data with up to 32K context and tool-use capabilities. It was the first open-weight model in the Qwen family, later expanded to 14B, 72B and multimodal variants.
+  sources:
+    - type: repo
+      title: "QwenLM/Qwen: The official repo of Qwen (通义千问) chat & pretrained large language model (GitHub)"
+      url: https://github.com/QwenLM/Qwen
+- id: 2023-08-17-bytedance-doubao-beta
+  date: 2023-08-17
+  category: model
+  importance: 3
+  region: cn
+  org: ByteDance
+  tags:
+    - 豆包
+    - 云雀大模型
+    - 字节跳动
+    - AI助手
+  title:
+    zh: 字节跳动 AI 对话产品“豆包”启动对外测试
+    en: ByteDance Launches Public Beta of AI Chatbot Doubao
+  summary:
+    zh: 字节跳动首个 AI 对话产品“豆包”于8月17日传出对外测试并于次日获项目组确认；其底层大模型“云雀”于8月31日成为首批通过备案、面向公众开放的8款大模型之一。
+    en: ByteDance's first AI chatbot, Doubao, began external testing on August 17, 2023, and the project team confirmed the product a day later. Its underlying Yunque LLM was among the first eight models cleared under China's filing regime on August 31.
+  sources:
+    - type: news
+      title: 字节上线AI对话产品“豆包”（经济观察网）
+      url: http://m.eeo.com.cn/2023/0818/601827.shtml
+    - type: news
+      title: 5家大模型官宣上线！百度商汤智谱百川MiniMax领跑，传11家已获批（智东西）
+      url: https://zhidx.com/p/393307.html
+- id: 2023-08-29-huawei-mate-60-pro
+  date: 2023-08-29
+  category: compute
+  importance: 4
+  region: cn
+  org: Huawei
+  tags:
+    - 麒麟9000S
+    - Mate 60 Pro
+    - 国产芯片
+    - 盘古大模型
+  title:
+    zh: 华为 Mate 60 Pro 未发先售，接入盘古大模型
+    en: Huawei Sells Mate 60 Pro Before Launch, Integrating Pangu LLM
+  summary:
+    zh: 华为以“先锋计划”在商城提前开售 Mate 60 Pro（12GB+512GB 售价6999元），该机为全球首款支持卫星通话的大众智能手机并接入盘古大模型；华为未公布处理器信息，第三方跑分软件识别其芯片为麒麟9000S。
+    en: Huawei unexpectedly put its Mate 60 Pro on sale via a 'Pioneer Program' on August 29, 2023, priced at RMB 6,999 for the 12GB+512GB version. The phone, the first mass-market handset with satellite calling, integrates Huawei's Pangu LLM; Huawei did not disclose the processor, but third-party benchmarking tools identified it as the Kirin 9000S.
+  sources:
+    - type: news
+      title: 华为Mate 60 Pro手机未发先售 下载速率达到5G标准（财新网）
+      url: https://www.caixin.com/2023-08-30/102098153.html
+    - type: news
+      title: 华为Mate60 Pro未发先开售 今日起部分消费者可提前体验（证券时报）
+      url: https://www.stcn.com/article/detail/962906.html
+- id: 2023-08-31-first-batch-genai-filing
+  date: 2023-08-31
+  category: policy
+  importance: 4
+  region: cn
+  org: Baidu, ByteDance, Zhipu AI, Chinese Academy of Sciences, Baichuan Intelligence, SenseTime, MiniMax, Shanghai AI Laboratory
+  tags:
+    - 大模型备案
+    - 生成式AI
+    - 持牌上线
+  title:
+    zh: 首批8款大模型通过备案并向公众开放
+    en: China's First Batch of 8 LLMs Cleared for Public Services
+  summary:
+    zh: 依据《生成式人工智能服务管理暂行办法》，百度文心一言、字节云雀、智谱GLM、中科院紫东太初、百川智能、商汤日日新、MiniMax ABAB、上海AI实验室书生通用共8款大模型首批完成备案，自8月31日起陆续向全社会开放服务。
+    en: "Under China's Interim Measures for Generative AI Services, eight LLMs completed the first round of filings and began opening to the general public from August 31, 2023: Baidu's ERNIE Bot, ByteDance's Yunque, Zhipu's GLM, CAS's Zidong Taichu, Baichuan, SenseTime's SenseNova, MiniMax's ABAB and Shanghai AI Lab's Intern model family."
+  sources:
+    - type: news
+      title: 文心一言、百川智能宣布向全社会开放（经济观察网）
+      url: http://www.eeo.com.cn/2023/0831/603412.shtml
+    - type: news
+      title: 百度字节等 8 家公司大模型产品通过生成式人工智能备案，可上线向公众提供服务（IT之家）
+      url: https://www.ithome.com/0/715/938.htm
+- id: 2023-09-06-baichuan-2
+  date: 2023-09-06
+  category: opensource
+  importance: 3
+  region: cn
+  org: Baichuan Intelligence
+  tags:
+    - Baichuan 2
+    - 百川智能
+    - 开源大模型
+  title:
+    zh: 百川智能开源 Baichuan 2 大模型
+    en: Baichuan Intelligence Open-Sources Baichuan 2 Models
+  summary:
+    zh: 百川智能开源新一代 Baichuan 2 系列，包含7B、13B 的 Base 与 Chat 版本以及 Chat 版 4bit 量化模型，基于2.6万亿 tokens 中英文高质量语料训练，权重对学术研究完全开放，开发者邮件申请并获官方商用许可后可免费商用。
+    en: Baichuan Intelligence open-sourced its second-generation Baichuan 2 models, including 7B and 13B Base and Chat versions plus 4-bit quantized Chat models, trained on 2.6 trillion tokens of high-quality Chinese and English data. Weights are fully open for academic research, with free commercial use available after email application and official approval.
+  sources:
+    - type: repo
+      title: "baichuan-inc/Baichuan2: A series of large language models developed by Baichuan Intelligent Technology (GitHub)"
+      url: https://github.com/baichuan-inc/Baichuan2
+    - type: paper
+      title: "Baichuan 2: Open Large-scale Language Models (arXiv:2309.10305)"
+      url: https://arxiv.org/abs/2309.10305
+- id: 2023-09-07-tencent-hunyuan
+  date: 2023-09-07
+  category: model
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - 腾讯混元
+    - 通用大模型
+    - 腾讯云
+  title:
+    zh: 腾讯发布自研通用大模型“混元”
+    en: Tencent Unveils Hunyuan Foundation Model
+  summary:
+    zh: 在2023腾讯全球数字生态大会上，腾讯发布全链路自研的通用大语言模型混元，拥有超千亿参数、预训练语料超2万亿 tokens，并通过腾讯云对外开放；腾讯云、腾讯会议、腾讯文档、微信搜一搜等超过50个腾讯业务和产品已接入测试。
+    en: At the 2023 Tencent Global Digital Ecosystem Summit, Tencent unveiled Hunyuan, its in-house general-purpose LLM with more than 100 billion parameters trained on over 2 trillion tokens of data, and made it available via Tencent Cloud. More than 50 Tencent products and businesses, including Tencent Cloud, Tencent Meeting, Tencent Docs and WeChat Search, were testing the model.
+  sources:
+    - type: official
+      title: 来了，腾讯正式发布自研大模型混元！（腾讯云开发者社区）
+      url: https://cloud.tencent.com/developer/article/2332825
+- id: 2023-09-19-deepmind-alphamissense
+  date: 2023-09-19
+  category: research
+  importance: 4
+  region: uk
+  org: Google DeepMind
+  tags:
+    - AlphaFold
+    - 生命科学
+    - 基因突变
+  title:
+    zh: DeepMind 发布 AlphaMissense：分类 7100 万个错义突变
+    en: DeepMind's AlphaMissense classifies 71 million missense variants
+  summary:
+    zh: 基于 AlphaFold 微调的 AlphaMissense 在《Science》发表，对 19,233 个 canonical 人类蛋白上全部 7,100 万个可能的错义突变打分，在以 ClinVar 达到 90% 精确度的阈值下将 89% 的突变归类为可能致病（32%）或可能良性（57%），预测目录免费开放。
+    en: AlphaMissense, fine-tuned from AlphaFold and published in Science, scored all 71 million possible missense variants across 19,233 canonical human proteins, classifying 89% as likely pathogenic (32%) or likely benign (57%) at a threshold yielding 90% precision on ClinVar, with predictions released freely.
+  sources:
+    - type: official
+      title: A catalogue of genetic mutations to help pinpoint the cause of diseases (Google DeepMind)
+      url: https://deepmind.google/blog/a-catalogue-of-genetic-mutations-to-help-pinpoint-the-cause-of-diseases/
+- id: 2023-09-20-huawei-atlas-900-supercluster
+  date: 2023-09-20
+  category: compute
+  importance: 4
+  region: cn
+  org: Huawei
+  tags:
+    - 昇腾
+    - Atlas 900 SuperCluster
+    - AI算力
+    - 华为
+  title:
+    zh: 华为发布昇腾集群 Atlas 900 SuperCluster
+    en: Huawei Launches Atlas 900 SuperCluster AI Computing Cluster
+  summary:
+    zh: 华为全联接大会2023上，华为发布全新架构的昇腾 AI 计算集群 Atlas 900 SuperCluster，可支持超万亿参数大模型训练；借助800GE端口交换机，两层网络即可实现2250节点（等效18000张卡）无收敛组网，并同步提出全面智能化（All Intelligence）战略与 CANN 7.0。
+    en: At HUAWEI CONNECT 2023, Huawei launched the Atlas 900 SuperCluster, a new Ascend AI computing cluster designed to train models with over one trillion parameters. Using 800GE switches, two network tiers can connect 2,250 nodes (equivalent to 18,000 cards) without oversubscription; Huawei also introduced its All Intelligence strategy and CANN 7.0.
+  sources:
+    - type: official
+      title: 华为汪涛：使能百模千态，赋能千行万业，加速行业智能化（华为）
+      url: https://www.huawei.com/cn/news/2023/9/huaweiconnect2023-supercluster
+- id: 2023-09-20-openai-dall-e-3
+  date: 2023-09-20
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - DALL·E 3
+    - 文生图
+    - ChatGPT
+  title:
+    zh: OpenAI 发布 DALL·E 3：原生集成 ChatGPT
+    en: OpenAI announces DALL·E 3, built natively into ChatGPT
+  summary:
+    zh: DALL·E 3 在提示遵循与细节呈现上较 DALL·E 2 显著改进，并原生构建于 ChatGPT 之上，由 ChatGPT 自动扩写和细化提示词；内置拒绝在世艺术家风格与公众人物姓名、允许创作者退出训练等控制，10 月起向 ChatGPT Plus/Enterprise 与 API 开放。
+    en: DALL·E 3 improves prompt following and detail over DALL·E 2 and is built natively into ChatGPT, which expands short prompts into detailed ones; it declines living-artist styles and named public figures and lets creators opt out of training, rolling out to ChatGPT Plus/Enterprise and the API from October.
+  sources:
+    - type: official
+      title: DALL·E 3 (OpenAI)
+      url: https://openai.com/index/dall-e-3/
+    - type: paper
+      title: Improving Image Generation with Better Captions (OpenAI)
+      url: https://cdn.openai.com/papers/dall-e-3.pdf
+- id: 2023-09-21-microsoft-365-copilot
+  date: 2023-09-21
+  category: model
+  importance: 4
+  region: us
+  org: Microsoft
+  tags:
+    - Copilot
+    - Microsoft 365
+    - 办公
+  title:
+    zh: 微软发布 Microsoft 365 Copilot，11 月 1 日企业版商用
+    en: Microsoft unveils Microsoft 365 Copilot, GA for enterprises on Nov 1
+  summary:
+    zh: 微软宣布统一 Copilot 体验，覆盖 Windows 11、Microsoft 365、Bing 与 Edge：Copilot in Windows 于 9 月 26 日推送，Microsoft 365 Copilot 携 Microsoft 365 Chat 于 11 月 1 日面向企业全面可用，定价 30 美元/用户/月；Windows 11 更新包含 150 多项新功能，Bing 将接入 DALL·E 3。
+    en: "Microsoft unified Copilot across Windows 11, Microsoft 365, Bing and Edge: Copilot in Windows rolled out Sept 26, and Microsoft 365 Copilot with Microsoft 365 Chat reached enterprise GA on Nov 1 at $30 per user per month; the Windows 11 update added 150+ features and Bing added DALL·E 3."
+  sources:
+    - type: official
+      title: Announcing Microsoft Copilot, your everyday AI companion
+      url: https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/
+    - type: official
+      title: Announcing Copilot for Microsoft 365 general availability and Microsoft 365 Chat
+      url: https://www.microsoft.com/en-us/copilot/blog/2023/09/21/announcing-microsoft-365-copilot-general-availability-and-microsoft-365-chat/
+- id: 2023-09-25-amazon-anthropic-investment
+  date: 2023-09-25
+  category: business
+  importance: 4
+  region: us
+  org: Amazon, Anthropic
+  tags:
+    - Anthropic
+    - 亚马逊
+    - 投资
+    - AWS
+  title:
+    zh: 亚马逊拟向 Anthropic 投资至多 40 亿美元
+    en: Amazon to invest up to $4 billion in Anthropic
+  summary:
+    zh: 亚马逊宣布向 Anthropic 投资至多 40 亿美元并取得少数股权；AWS 成为 Anthropic 关键工作负载的主要云服务商，Anthropic 将使用 AWS Trainium 与 Inferentia 芯片训练和部署未来基础模型，并通过 Amazon Bedrock 向 AWS 客户提供模型。
+    en: Amazon agreed to invest up to $4 billion for a minority stake in Anthropic; AWS becomes Anthropic's primary cloud provider for mission-critical workloads, Anthropic will use Trainium and Inferentia chips to build, train and deploy future models, and its models will be offered to AWS customers via Amazon Bedrock.
+  sources:
+    - type: official
+      title: Amazon and Anthropic announce strategic collaboration to advance generative AI
+      url: https://www.aboutamazon.com/news/company-news/amazon-aws-anthropic-ai
+    - type: official
+      title: Expanding access to safer AI with Amazon (Anthropic)
+      url: https://www.anthropic.com/news/anthropic-amazon
+- id: 2023-09-25-openai-gpt-4v-voice-vision
+  date: 2023-09-25
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-4V
+    - 多模态
+    - 语音
+  title:
+    zh: ChatGPT 上线语音与图像能力，图像理解由 GPT-4V 驱动
+    en: ChatGPT adds voice and image input powered by GPT-4V
+  summary:
+    zh: OpenAI 开始向 Plus 与 Enterprise 用户分批推出 ChatGPT 的语音对话与图像输入功能，支持拍照提问、识别与推理图像内容（即 GPT-4V(ision)），并同步发布 GPT-4V(ision) 系统卡。
+    en: OpenAI began rolling out voice conversations and image input to ChatGPT Plus and Enterprise users, enabling photo-based questions and image reasoning via GPT-4V(ision), alongside the GPT-4V(ision) system card.
+  sources:
+    - type: official
+      title: ChatGPT can now see, hear, and speak (OpenAI)
+      url: https://openai.com/index/chatgpt-can-now-see-hear-and-speak/
+    - type: official
+      title: GPT-4V(ision) system card (OpenAI)
+      url: https://openai.com/index/gpt-4v-system-card/
+- id: 2023-09-27-mistral-7b
+  date: 2023-09-27
+  category: opensource
+  importance: 4
+  region: eu
+  org: Mistral AI
+  tags:
+    - Mistral
+    - 开源模型
+    - Apache 2.0
+  title:
+    zh: Mistral AI 发布 Mistral 7B，Apache 2.0 开源
+    en: Mistral AI releases Mistral 7B under Apache 2.0
+  summary:
+    zh: 法国初创公司 Mistral AI 发布 7.3B 参数的 Mistral 7B，采用分组查询注意力（GQA）与滑动窗口注意力（SWA），支持 8K 上下文，在全部基准上超过 Llama 2 13B 并在多项上超过 Llama 1 34B，以 Apache 2.0 许可无限制开放。
+    en: French startup Mistral AI released Mistral 7B, a 7.3B-parameter model with grouped-query attention, sliding-window attention and an 8K context that outperforms Llama 2 13B on all benchmarks and Llama 1 34B on many, released without restrictions under Apache 2.0.
+  sources:
+    - type: official
+      title: Mistral 7B (Mistral AI)
+      url: https://mistral.ai/news/announcing-mistral-7b/
+- id: 2023-10-09-moonshot-kimi-chat
+  date: 2023-10-09
+  category: model
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - Kimi
+    - 长上下文
+    - 月之暗面
+  title:
+    zh: 月之暗面发布支持20万汉字上下文的 Kimi Chat
+    en: Moonshot AI Launches Kimi Chat with 200,000-Character Context
+  summary:
+    zh: 月之暗面（Moonshot AI）宣布推出智能助手 Kimi Chat 并开启内测，支持约20万汉字无损上下文输入，为当时可产品化的大模型服务中最长上下文长度，约为 Claude-100k 的2.5倍、GPT-4-32k 的8倍；其在千亿参数下实现了无损长程注意力机制。
+    en: Moonshot AI launched the Kimi Chat assistant in closed beta with roughly 200,000 Chinese characters of lossless context, the longest among productized LLM services at the time and about 2.5 times Claude-100k and 8 times GPT-4-32k, achieved with lossless long-range attention at the 100-billion-parameter scale.
+  sources:
+    - type: official
+      title: Moonshot AI大模型服务Kimi Chat开始内测，火山引擎提供训练推理加速解决方案（火山引擎）
+      url: https://volcengine.com/docs/6359/1158257
+- id: 2023-10-17-baichuan-300m-funding
+  date: 2023-10-17
+  category: business
+  importance: 3
+  region: cn
+  org: Baichuan Intelligence, Alibaba, Tencent, Xiaomi
+  tags:
+    - 融资
+    - 百川智能
+    - 独角兽
+    - 大模型
+  title:
+    zh: 百川智能完成3亿美元 A1 轮融资
+    en: Baichuan Intelligence Raises $300 Million in A1 Round
+  summary:
+    zh: 百川智能宣布完成3亿美元 A1 轮战略融资，阿里、腾讯、小米、深创投等参投；加上成立之初的5000万美元天使轮，累计融资3.5亿美元，成立约半年即跻身独角兽行列。
+    en: Baichuan Intelligence announced a US$300 million A1 strategic round backed by Alibaba, Tencent, Xiaomi, Shenzhen Capital Group and others. Together with a US$50 million angel round, the company founded in April 2023 had raised US$350 million and reached unicorn status within about six months.
+  sources:
+    - type: news
+      title: GPT革命｜百川智能再获3亿美元融资 阿里腾讯小米等参投（财新网）
+      url: https://www.caixin.com/2023-10-17/102117541.html
+    - type: news
+      title: 百川智能完成3亿美元A1轮融资 阿里腾讯小米参投（经济观察网）
+      url: http://www.eeo.com.cn/2023/1017/609176.shtml
+- id: 2023-10-17-baidu-ernie-4
+  date: 2023-10-17
+  category: model
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - 文心大模型4.0
+    - 文心一言
+    - 百度世界大会
+  title:
+    zh: 百度发布文心大模型4.0
+    en: Baidu Launches ERNIE 4.0 Foundation Model
+  summary:
+    zh: 百度世界大会2023上，李彦宏发布文心大模型4.0并开启邀测，称其在理解、生成、逻辑、记忆四大能力上全面提升，“综合能力与GPT-4相比毫不逊色”；文心一言自8月31日全面开放以来用户达4500万、开发者5.4万。
+    en: At Baidu World 2023, Robin Li launched ERNIE 4.0 and opened invitation testing, claiming across-the-board gains in understanding, generation, reasoning and memory that rival GPT-4. Since ERNIE Bot opened to the public on August 31, it had reached 45 million users and 54,000 developers.
+  sources:
+    - type: official
+      title: Baidu Launches ERNIE 4.0 Foundation Model, Leading a New Wave of AI-Native Applications (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/baidu-launches-ernie-4-0-foundation-model-leading-a-new-wave-of-ai-native-applications-301958681.html
+    - type: news
+      title: 文心大模型4.0问世 李彦宏：我们即将进入一个AI原生的时代（新华网）
+      url: https://www.news.cn/tech/20231017/2cedc897b9ca482fb577784eec793dac/c.html
+- id: 2023-10-17-bis-china-chip-export-controls
+  date: 2023-10-17
+  category: policy
+  importance: 5
+  region: us
+  org: U.S. Department of Commerce, BIS
+  tags:
+    - 出口管制
+    - AI 芯片
+    - 实体清单
+  title:
+    zh: 美国升级对华 AI 芯片出口管制，新增性能密度门槛
+    en: U.S. tightens AI chip export controls on China, adding performance-density threshold
+  summary:
+    zh: 美国商务部 BIS 于 10 月 17 日发布两项临时最终规则，更新 2022 年 10 月 7 日对华先进计算与半导体设备出口管制：调整受限芯片参数并新增“性能密度”门槛，对总部位于中国的公司实施全球范围许可要求，并将摩尔线程、壁仞科技等 13 家中国实体列入实体清单（10 月 25 日联邦公报刊登，原定 11 月 17 日生效）。10 月 23 日美方通知英伟达相关许可要求立即生效，影响 A100、A800、H100、H800 及 L40S 出货。
+    en: "On October 17, 2023, the U.S. Commerce Department's BIS issued two interim final rules updating its October 2022 controls on advanced computing and semiconductor equipment for China: it revised restricted chip parameters, added a new performance-density threshold, imposed a worldwide licensing requirement on companies headquartered in China, and added 13 Chinese entities including Moore Threads and Biren to the Entity List (published in the Federal Register on October 25, originally due to take effect November 17). On October 23 the U.S. government told NVIDIA the licensing requirements were effective immediately, affecting shipments of A100, A800, H100, H800 and L40S products."
+  sources:
+    - type: gov
+      title: "Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use (Federal Register, 88 FR 73458)"
+      url: https://www.federalregister.gov/documents/2023/10/25/2023-23055/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and-semiconductor
+    - type: filing
+      title: NVIDIA Corporation Form 8-K (October 24, 2023, Item 8.01)
+      url: https://www.sec.gov/Archives/edgar/data/1045810/000104581023000221/nvda-20231023.htm
+    - type: gov
+      title: Commerce Strengthens Restrictions on Advanced Computing Semiconductors, Semiconductor Manufacturing Equipment, and Supercomputing Items to Countries of Concern (BIS)
+      url: https://www.bis.gov/press-release/commerce-strengthens-restrictions-advanced-computing-semiconductors-semiconductor-manufacturing-equipment
+- id: 2023-10-18-global-ai-governance-initiative
+  date: 2023-10-18
+  category: policy
+  importance: 3
+  region: cn
+  org: Ministry of Foreign Affairs of China
+  tags:
+    - 全球AI治理
+    - 人工智能治理
+    - 一带一路
+  title:
+    zh: 中国提出《全球人工智能治理倡议》
+    en: China Proposes Global AI Governance Initiative
+  summary:
+    zh: 在第三届“一带一路”国际合作高峰论坛开幕式上，中方提出《全球人工智能治理倡议》，围绕人工智能发展、安全、治理三方面提出以人为本、智能向善、建立风险等级测试评估体系、在联合国框架下讨论成立国际人工智能治理机构等主张。
+    en: At the opening of the third Belt and Road Forum for International Cooperation, China proposed the Global AI Governance Initiative, calling for human-centered and 'AI for good' development, risk-tier testing and evaluation systems, and discussion of an international AI governance institution under the UN framework.
+  sources:
+    - type: gov
+      title: 外交部发言人就《全球人工智能治理倡议》答记者问（中华人民共和国外交部）
+      url: https://www.mfa.gov.cn/web/fyrbt_673021/dhdw_673027/202310/t20231018_11162801.shtml
+    - type: gov
+      title: 全球人工智能治理倡议（中华人民共和国外交部）
+      url: https://www.mfa.gov.cn/ziliao_674904/1179_674909/202310/t20231020_11164831.shtml
+- id: 2023-10-20-zhipu-25b-funding
+  date: 2023-10-20
+  category: business
+  importance: 3
+  region: cn
+  org: Zhipu AI, Alibaba, Tencent, Meituan, Ant Group, Xiaomi
+  tags:
+    - 融资
+    - 智谱AI
+    - 估值
+    - 大模型
+  title:
+    zh: 智谱AI 年内累计融资超25亿元，估值超100亿元
+    en: Zhipu AI Raises Over RMB 2.5 Billion in 2023 at Over RMB 10 Billion Valuation
+  summary:
+    zh: 智谱AI宣布2023年已累计获得超25亿元人民币融资，投资方包括社保基金中关村自主创新基金、美团、蚂蚁、阿里、腾讯、小米、金山、顺为、Boss直聘、好未来、红杉、高瓴等；财新报道其投后估值已超过100亿元。
+    en: Zhipu AI said it had raised more than RMB 2.5 billion in 2023 from investors including the national social security fund's Zhongguancun fund, Meituan, Ant Group, Alibaba, Tencent, Xiaomi, Kingsoft, Shunwei, Boss Zhipin, TAL, HongShan and Hillhouse. Caixin reported its post-money valuation exceeded RMB 10 billion.
+  sources:
+    - type: news
+      title: GPT革命｜智谱AI今年已累计融资25亿元 当前估值超过100亿元（财新网）
+      url: https://www.caixin.com/2023-10-20/102118742.html
+    - type: official
+      title: 专注基座大模型，智谱AI已完成超25亿人民币融资｜顺为系（顺为资本）
+      url: https://shunwei.com/news/2559
+- id: 2023-10-27-chatglm3-open-source
+  date: 2023-10-27
+  category: opensource
+  importance: 3
+  region: cn
+  org: Zhipu AI, Tsinghua University KEG
+  tags:
+    - ChatGLM3
+    - 开源大模型
+    - 智谱AI
+    - Agent
+  title:
+    zh: 智谱AI 与清华开源 ChatGLM3-6B 系列
+    en: Zhipu AI and Tsinghua Open-Source ChatGLM3-6B Series
+  summary:
+    zh: 在2023中国计算机大会（CNCC）上，智谱AI与清华大学KEG实验室开源 ChatGLM3-6B、ChatGLM3-6B-Base 与 ChatGLM3-6B-32K 三款模型，默认支持8K、长文本版支持32K上下文，原生支持工具调用、代码解释器与 Agent 任务，权重对学术研究开放、登记后可免费商用。
+    en: At CNCC 2023, Zhipu AI and Tsinghua's KEG lab open-sourced ChatGLM3-6B, ChatGLM3-6B-Base and ChatGLM3-6B-32K, with 8K context by default and 32K in the long-context version. The models natively support function calling, a code interpreter and agent tasks, with weights open for academic research and free commercial use after registration.
+  sources:
+    - type: repo
+      title: "THUDM/ChatGLM3: ChatGLM3 series: Open Bilingual Chat LLMs (GitHub)"
+      url: https://github.com/THUDM/ChatGLM3
+    - type: news
+      title: 正面硬刚OpenAI！智谱AI推出第三代基座模型，功能对标GPT-4V，代码解释器随便玩（量子位）
+      url: https://www.qbitai.com/2023/10/93519.html
+- id: 2023-10-30-biden-ai-executive-order
+  date: 2023-10-30
+  category: policy
+  importance: 5
+  region: us
+  org: The White House
+  tags:
+    - 行政令
+    - 拜登
+    - AI 安全
+    - 美国
+  title:
+    zh: 拜登签署第 14110 号行政令，建立美国 AI 安全与治理框架
+    en: Biden signs Executive Order 14110 on safe, secure and trustworthy AI
+  summary:
+    zh: 美国总统拜登签署第 14110 号行政令《安全、可靠和可信地开发与使用人工智能》，确立 8 项指导原则，要求双用途基础模型开发者向商务部报告并共享安全测试结果，指示 NIST 制定红队测试标准、DHS 评估关键基础设施风险，并推进 AI 生成内容标识与来源认证。
+    en: President Biden signed Executive Order 14110, establishing eight guiding principles and requiring developers of dual-use foundation models to report to Commerce and share safety test results, while directing NIST to develop red-teaming standards, DHS to assess critical-infrastructure risks, and agencies to advance content provenance and labeling.
+  sources:
+    - type: gov
+      title: Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence (Executive Order 14110, 88 FR 75191)
+      url: https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence
+- id: 2023-11-01-bletchley-declaration
+  date: 2023-11-01
+  category: policy
+  importance: 4
+  region: uk
+  org: UK Government
+  tags:
+    - AI 安全
+    - 峰会
+    - 前沿模型
+    - 国际治理
+  title:
+    zh: 英国 AI 安全峰会开幕，28 国与欧盟签署《布莱切利宣言》
+    en: UK AI Safety Summit opens as 28 countries and the EU sign the Bletchley Declaration
+  summary:
+    zh: 首届全球 AI 安全峰会在英国布莱切利园举行，28 个国家及欧盟签署《布莱切利宣言》，就前沿 AI 在网络安全、生物技术与虚假信息等领域的风险形成共同认识，同意支持国际前沿 AI 安全科学研究网络，并确定韩国在 6 个月内举办线上后续会议、法国承办 2024 年线下峰会。
+    en: At the first global AI Safety Summit at Bletchley Park, 28 countries plus the EU signed the Bletchley Declaration, recognizing frontier-AI risks in cybersecurity, biotechnology and disinformation, agreeing to support an international research network, with Korea hosting a virtual follow-up within six months and France the next in-person summit in 2024.
+  sources:
+    - type: gov
+      title: The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023
+      url: https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023
+    - type: gov
+      title: Countries agree to safe and responsible development of frontier AI in landmark Bletchley Declaration
+      url: https://www.gov.uk/government/news/countries-agree-to-safe-and-responsible-development-of-frontier-ai-in-landmark-bletchley-declaration
+- id: 2023-11-02-deepseek-coder
+  date: 2023-11-02
+  category: opensource
+  importance: 3
+  region: cn
+  org: DeepSeek, High-Flyer
+  tags:
+    - DeepSeek Coder
+    - 代码大模型
+    - 开源
+    - 深度求索
+  title:
+    zh: DeepSeek 开源代码大模型 DeepSeek Coder
+    en: DeepSeek Open-Sources DeepSeek Coder Models
+  summary:
+    zh: 幻方量化旗下深度求索（DeepSeek）发布首个模型系列 DeepSeek Coder 并全量开源，参数覆盖1.3B至33B（含 Base 与 Instruct 版本），在2万亿 tokens（87%代码、13%自然语言）上从零训练，支持16K窗口与项目级代码补全，免费商用。
+    en: High-Flyer's DeepSeek released its first model family, DeepSeek Coder, fully open-sourced from 1.3B to 33B parameters in Base and Instruct versions. The models were trained from scratch on 2 trillion tokens (87% code, 13% natural language) with a 16K window for project-level code completion, and are free for commercial use.
+  sources:
+    - type: repo
+      title: "deepseek-ai/DeepSeek-Coder: DeepSeek Coder: Let the Code Write Itself (GitHub)"
+      url: https://github.com/deepseek-ai/DeepSeek-Coder
+    - type: official
+      title: 可能是最强的开源代码大模型！深度求索发布 DeepSeek Coder（DeepSeek 官方微信公众号）
+      url: https://mp.weixin.qq.com/s/63Z6lGB_WgFox_Lgjwvm2w
+    - type: news
+      title: 量化巨头发布第一代大模型：免费商用，完全开源（澎湃新闻）
+      url: https://www.thepaper.cn/newsDetail_forward_25168992
+- id: 2023-11-06-lingyiwanwu-yi
+  date: 2023-11-06
+  category: opensource
+  importance: 3
+  region: cn
+  org: 01.AI, Alibaba Cloud
+  tags:
+    - Yi-34B
+    - 零一万物
+    - 开源大模型
+    - 李开复
+  title:
+    zh: 零一万物开源 Yi-34B/6B，估值超10亿美元
+    en: 01.AI Open-Sources Yi-34B/6B at Over $1 Billion Valuation
+  summary:
+    zh: 李开复创办的零一万物发布并开源 Yi 系列大模型，包含34B与6B两个版本且已在 Hugging Face 等平台上线；据财新报道，Yi-34B 在英文预训练开源模型榜单以70.72分排名第一，超过 LLaMA2-70B 的67.35分，公司同时完成由阿里云领投的新一轮融资，估值超10亿美元。
+    en: Kai-Fu Lee's 01.AI released and open-sourced its Yi models in 34B and 6B versions. Caixin reported that Yi-34B topped an English pre-trained open-model leaderboard with 70.72, above LLaMA2-70B's 67.35, while the startup completed a new round led by Alibaba Cloud at a valuation above US$1 billion.
+  sources:
+    - type: news
+      title: GPT革命｜李开复AI公司发开源大模型 阿里云领投估值超10亿美元（财新网）
+      url: https://www.caixin.com/2023-11-07/102125355.html
+    - type: repo
+      title: "01-ai/Yi: A series of large language models trained from scratch by developers at 01.AI (GitHub)"
+      url: https://github.com/01-ai/Yi
+- id: 2023-11-06-openai-devday-gpt-4-turbo
+  date: 2023-11-06
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-4 Turbo
+    - DevDay
+    - API
+    - GPT Store
+  title:
+    zh: OpenAI DevDay 发布 GPT-4 Turbo：128K 上下文
+    en: OpenAI DevDay launches GPT-4 Turbo with a 128K context window
+  summary:
+    zh: OpenAI 在首届开发者大会 DevDay 发布 GPT-4 Turbo，上下文扩展至 128K（约 300 页文本），知识截止更新至 2023 年 4 月，输入/输出价格降至每千 token 0.01/0.03 美元；同时推出 Assistants API、GPT-4 Turbo with Vision、DALL·E 3 API、TTS 与 GPT Store 计划。
+    en: At its first DevDay, OpenAI launched GPT-4 Turbo with a 128K context (over 300 pages), knowledge through April 2023, and lower pricing of $0.01 per 1K input and $0.03 per 1K output tokens, alongside the Assistants API, GPT-4 Turbo with Vision, the DALL·E 3 API, TTS and plans for a GPT Store.
+  sources:
+    - type: official
+      title: New models and developer products announced at DevDay (OpenAI)
+      url: https://openai.com/index/new-models-and-developer-products-announced-at-devday/
+- id: 2023-11-15-microsoft-maia-100-cobalt-100
+  date: 2023-11-15
+  category: compute
+  importance: 4
+  region: us
+  org: Microsoft
+  tags:
+    - Maia 100
+    - 自研芯片
+    - Azure
+    - Cobalt 100
+  title:
+    zh: 微软发布首款自研 AI 芯片 Maia 100 与 CPU Cobalt 100
+    en: Microsoft unveils its first custom AI chip Maia 100 and Cobalt 100 CPU
+  summary:
+    zh: 在 Ignite 大会上，微软发布首代自研 AI 加速器 Azure Maia 100（5nm 工艺、1,050 亿晶体管，用于 OpenAI 模型、Bing、GitHub Copilot 与 ChatGPT 等训练和推理）以及 64 位 128 核 Arm 架构 Azure Cobalt 100 CPU（性能较现有 Azure Arm 芯片提升至多 40%），将于 2024 年初开始部署。
+    en: At Ignite, Microsoft unveiled Azure Maia 100, its first custom AI accelerator (5nm, 105 billion transistors, for training and inference of OpenAI models, Bing, GitHub Copilot and ChatGPT), and Azure Cobalt 100, a 64-bit 128-core Arm CPU delivering up to 40% better performance than current Azure Arm chips, rolling out in early 2024.
+  sources:
+    - type: official
+      title: Microsoft Azure delivers purpose-built cloud infrastructure in the era of AI
+      url: https://azure.microsoft.com/en-us/blog/microsoft-azure-delivers-purpose-built-cloud-infrastructure-in-the-era-of-ai/
+- id: 2023-11-17-openai-board-fires-altman
+  date: 2023-11-17
+  category: business
+  importance: 5
+  region: us
+  org: OpenAI
+  tags:
+    - Sam Altman
+    - 公司治理
+    - 董事会
+    - 微软
+  title:
+    zh: OpenAI 董事会罢免 CEO Altman，五天后达成协议让其复职
+    en: OpenAI's board ousts Sam Altman; he agrees to return five days later
+  summary:
+    zh: 11 月 17 日 OpenAI 董事会宣布 Sam Altman 卸任 CEO 并离开董事会，CTO Mira Murati 出任临时 CEO；在员工与投资方压力下，11 月 21 日至 22 日双方达成原则性协议由 Altman 重返 CEO，新初始董事会由 Bret Taylor（主席）、Larry Summers 与 Adam D'Angelo 组成，Greg Brockman 回归任总裁。
+    en: On Nov 17 OpenAI's board said Sam Altman would depart as CEO and leave the board, naming CTO Mira Murati interim CEO; after pressure from employees and investors, an agreement in principle on Nov 21–22 brought Altman back with a new initial board of Bret Taylor (chair), Larry Summers and Adam D'Angelo, and Greg Brockman returning as president.
+  sources:
+    - type: official
+      title: OpenAI announces leadership transition
+      url: https://openai.com/index/openai-announces-leadership-transition/
+    - type: news
+      title: OpenAI brings Sam Altman back as CEO less than a week after he was fired by board (CNBC)
+      url: https://www.cnbc.com/2023/11/22/openai-brings-sam-altman-back-as-ceo-days-after-ouster.html
+    - type: official
+      title: Sam Altman returns as CEO, OpenAI has a new initial board
+      url: https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/
+- id: 2023-11-29-deepseek-llm-67b
+  date: 2023-11-29
+  category: opensource
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek LLM
+    - 开源大模型
+    - 67B
+    - 深度求索
+  title:
+    zh: DeepSeek 开源 67B 通用大模型 DeepSeek LLM
+    en: DeepSeek Open-Sources 67B DeepSeek LLM
+  summary:
+    zh: 深度求索开源 DeepSeek LLM 系列，包含7B与67B的 Base 和 Chat 版本，在2万亿 tokens 中英文数据上从零训练，上下文长度4096；67B 采用分组查询注意力（GQA）架构，官方称其推理、代码、数学与中文理解能力优于 Llama2-70B。
+    en: DeepSeek open-sourced the DeepSeek LLM family, including 7B and 67B Base and Chat models trained from scratch on 2 trillion tokens of Chinese and English data with a 4,096-token context. The 67B model uses grouped-query attention, and DeepSeek reported that the 67B base model outperformed Llama2-70B in reasoning, coding, math and Chinese comprehension.
+  sources:
+    - type: repo
+      title: "deepseek-ai/DeepSeek-LLM: DeepSeek LLM: Let there be answers (GitHub)"
+      url: https://github.com/deepseek-ai/DeepSeek-LLM
+- id: 2023-11-30-openai-tender-offer-86b
+  date: 2023-11-30
+  category: business
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI
+    - 估值
+    - 要约收购
+    - Thrive Capital
+  title:
+    zh: OpenAI 员工要约收购按 860 亿美元估值推进
+    en: OpenAI employee tender offer proceeds at an $86 billion valuation
+  summary:
+    zh: 据知情人士向 CNBC 透露，在 Altman 回归后，OpenAI 员工股份要约收购恢复推进，估值约 860 亿美元，约为 2023 年 4 月上一轮约 280 亿美元估值的 3 倍；交易由 Thrive Capital 领投，员工参与决定截止日延长至 2024 年 1 月 5 日。
+    en: Sources told CNBC that OpenAI's employee tender offer was back on track after Altman's return at a valuation of about $86 billion, roughly three times its previous April 2023 round at around $28 billion; Thrive Capital leads the deal and the deadline for employees was extended to Jan 5, 2024.
+  sources:
+    - type: news
+      title: OpenAI tender offer is on track for January despite leadership fracas, sources say (CNBC)
+      url: https://www.cnbc.com/2023/11/30/openai-tender-offer-on-track-despite-leadership-fracas-sources.html
+- id: 2023-12-01-alibaba-qwen-72b
+  date: 2023-12-01
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen-72B
+    - Qwen-1.8B
+    - Qwen-Audio
+    - 开源大模型
+  title:
+    zh: 阿里云开源 Qwen-72B，实现全尺寸全模态开源
+    en: Alibaba Cloud Open-Sources Qwen-72B, Qwen-1.8B and Qwen-Audio
+  summary:
+    zh: 阿里云在通义千问发布会上开源720亿参数模型 Qwen-72B，以及18亿参数端侧模型 Qwen-1.8B 和音频模型 Qwen-Audio；Qwen-72B 基于3万亿 tokens 训练、支持32K上下文，至此通义千问开源矩阵覆盖1.8B、7B、14B、72B 及视觉、音频多模态模型。
+    en: Alibaba Cloud open-sourced the 72-billion-parameter Qwen-72B alongside the 1.8-billion-parameter edge model Qwen-1.8B and the audio model Qwen-Audio. Trained on 3 trillion tokens with 32K context, Qwen-72B completed an open-source lineup spanning 1.8B, 7B, 14B and 72B language models plus vision and audio models.
+  sources:
+    - type: news
+      title: GPT革命｜阿里开源大模型发布720亿参数 四个参数模型开源（财新网）
+      url: https://www.caixin.com/2023-12-01/102141777.html
+    - type: official
+      title: 通义千问720亿参数模型开源，适配企业级、科研级高性能应用（阿里云开发者社区）
+      url: https://developer.aliyun.com/article/1387585
+- id: 2023-12-01-mamba-selective-state-spaces
+  date: 2023-12-01
+  category: research
+  importance: 3
+  region: us
+  org: Carnegie Mellon University, Princeton University
+  tags:
+    - Mamba
+    - 状态空间模型
+    - 模型架构
+  title:
+    zh: Mamba 论文发布：选择性状态空间模型实现线性时间序列建模
+    en: Mamba paper introduces selective state space models for linear-time sequence modeling
+  summary:
+    zh: Albert Gu 与 Tri Dao 在 arXiv 发表 Mamba，提出选择性状态空间模型（S6），在保持 Transformer 级建模质量的同时实现随序列长度线性扩展，长序列推理吞吐比 Transformer 高 5 倍，并在语言、音频与基因组序列任务上达到当时最优。
+    en: Albert Gu and Tri Dao posted Mamba on arXiv, introducing selective state space models (S6) that match Transformer quality with linear scaling in sequence length and up to 5x higher inference throughput on long sequences, achieving state-of-the-art results on language, audio and genomics tasks.
+  sources:
+    - type: paper
+      title: "Mamba: Linear-Time Sequence Modeling with Selective State Spaces (arXiv:2312.00752)"
+      url: https://arxiv.org/abs/2312.00752
+- id: 2023-12-06-google-gemini-1
+  date: 2023-12-06
+  category: model
+  importance: 5
+  region: us
+  org: Google, Google DeepMind
+  tags:
+    - Gemini
+    - 多模态
+    - Google DeepMind
+  title:
+    zh: Google 发布 Gemini 1.0：Ultra 版 MMLU 90.0%
+    en: Google launches Gemini 1.0; Gemini Ultra scores 90.0% on MMLU
+  summary:
+    zh: Google DeepMind 发布首代多模态模型 Gemini 1.0，分为 Ultra、Pro、Nano 三档；Gemini Ultra 在 MMLU 上得分 90.0%，成为首个在该基准上超越人类专家的模型，Gemini Pro 即日起在 Bard 与 Vertex AI 提供，Nano 落地 Pixel 8 Pro。
+    en: Google DeepMind launched Gemini 1.0 in Ultra, Pro and Nano sizes; Gemini Ultra scored 90.0% on MMLU, the first model to outperform human experts on the benchmark, while Gemini Pro became available in Bard and Vertex AI and Nano came to Pixel 8 Pro.
+  sources:
+    - type: official
+      title: "Introducing Gemini: Google's most capable AI model yet"
+      url: https://blog.google/technology/ai/google-gemini-ai/
+- id: 2023-12-09-eu-ai-act-political-agreement
+  date: 2023-12-09
+  category: policy
+  importance: 5
+  region: eu
+  org: European Parliament, Council of the European Union
+  tags:
+    - 欧盟 AI 法案
+    - 监管
+    - 通用 AI
+  title:
+    zh: 欧盟就《人工智能法案》达成政治协议，全球首部横向 AI 立法
+    en: EU reaches political deal on the AI Act, the first horizontal AI law
+  summary:
+    zh: 经约 37 小时谈判，欧洲议会与欧盟理事会就《人工智能法案》达成临时政治协议：按风险分级监管，禁止社会评分、无差别抓取人脸图像、工作场所情绪识别等应用，对通用 AI 模型设立透明度与系统性风险义务，违规最高罚款 3,500 万欧元或全球年营收 7%，并设立欧盟 AI 办公室。
+    en: "After roughly 37 hours of talks, the European Parliament and Council reached a provisional deal on the AI Act: a risk-based regime banning social scoring, untargeted facial scraping and workplace emotion recognition, with transparency and systemic-risk duties for general-purpose AI models, fines of up to €35 million or 7% of global turnover, and a new EU AI Office."
+  sources:
+    - type: gov
+      title: "Artificial Intelligence Act: deal on comprehensive rules for trustworthy AI (European Parliament)"
+      url: https://www.europarl.europa.eu/news/en/press-room/20231206IPR15699/artificial-intelligence-act-deal-on-comprehensive-rules-for-trustworthy-ai
+- id: 2023-12-11-mistral-mixtral-8x7b
+  date: 2023-12-11
+  category: opensource
+  importance: 4
+  region: eu
+  org: Mistral AI
+  tags:
+    - Mixtral
+    - MoE
+    - 开源模型
+    - Apache 2.0
+  title:
+    zh: Mistral AI 开源 Mixtral 8x7B：46.7B 稀疏 MoE
+    en: Mistral AI releases Mixtral 8x7B, a 46.7B sparse mixture-of-experts model
+  summary:
+    zh: Mixtral 8x7B 是由 8 个专家组成的稀疏混合专家模型，总参数 46.7B、每 token 仅激活 12.9B，支持 32K 上下文，以 Apache 2.0 开源；在多数基准上超过 Llama 2 70B 并与 GPT-3.5 相当或更优，推理速度比 Llama 2 70B 快 6 倍。
+    en: Mixtral 8x7B is an eight-expert sparse mixture-of-experts model with 46.7B total parameters and 12.9B active per token, a 32K context and an Apache 2.0 license; it outperforms Llama 2 70B on most benchmarks, matches or beats GPT-3.5, and runs up to 6x faster than Llama 2 70B.
+  sources:
+    - type: official
+      title: Mixtral of experts (Mistral AI)
+      url: https://mistral.ai/news/mixtral-of-experts/
+    - type: paper
+      title: Mixtral of Experts (arXiv:2401.04088)
+      url: https://arxiv.org/abs/2401.04088
+- id: 2023-12-27-nyt-sues-openai-microsoft
+  date: 2023-12-27
+  category: policy
+  importance: 4
+  region: us
+  org: The New York Times, OpenAI, Microsoft
+  tags:
+    - 版权诉讼
+    - 纽约时报
+    - 训练数据
+  title:
+    zh: 《纽约时报》起诉 OpenAI 与微软，指控侵权训练 AI
+    en: The New York Times sues OpenAI and Microsoft over AI copyright infringement
+  summary:
+    zh: 《纽约时报》向纽约南区联邦法院起诉 OpenAI 与微软，指控其未经许可使用数百万篇时报文章训练 GPT 等模型并生成竞争性内容，构成版权侵权，索赔“数十亿美元的法定与实际损失”，成为首家就核心版权问题起诉这两家公司的大型美国媒体。
+    en: The New York Times sued OpenAI and Microsoft in the Southern District of New York, alleging that millions of its articles were used without permission to train AI models that now compete with it, seeking billions of dollars in statutory and actual damages as the first major U.S. media outlet to sue the companies over copyright.
+  sources:
+    - type: filing
+      title: The New York Times Company v. Microsoft Corporation, OpenAI, Inc. et al. — Complaint (S.D.N.Y., Dec. 27, 2023)
+      url: https://nytco-assets.nytimes.com/2023/12/NYT%5FComplaint%5FDec2023.pdf
