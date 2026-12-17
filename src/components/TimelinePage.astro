@@ -264,7 +264,7 @@ function searchBlob(e: (typeof events)[number]) {
                             {e.tags.length > 0 && (
                               <span class="tags">
                                 {e.tags.map((tag) => (
-                                  <span class="tag">#{tag}</span>
+                                  <button class="tag" type="button" data-tag={tag} title={locale === 'zh' ? `筛选 #${tag}` : `Filter by #${tag}`}>#{tag}</button>
                                 ))}
                               </span>
                             )}
@@ -466,6 +466,17 @@ function searchBlob(e: (typeof events)[number]) {
           state.q = norm(input.value);
           apply();
         }, 100);
+      });
+
+      // click a tag to filter by it
+      timeline.addEventListener('click', (ev) => {
+        const tag = ev.target.closest('.tag');
+        if (!tag) return;
+        input.value = tag.dataset.tag || '';
+        state.q = norm(input.value);
+        apply();
+        const top = document.querySelector('.timeline-section');
+        if (top) top.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
 
       // order toggle

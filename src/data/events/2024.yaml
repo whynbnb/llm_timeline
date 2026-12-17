@@ -1,5 +1,32 @@
 # AI 时间线 · 2024 年事件
 # 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2024-01-11-deepseekmoe-16b
+  date: 2024-01-11
+  category: research
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeekMoE
+    - MoE
+    - 稀疏架构
+    - 开源
+  title:
+    zh: DeepSeek 提出细粒度与共享专家 MoE 架构 DeepSeekMoE
+    en: DeepSeek introduces DeepSeekMoE with fine-grained and shared experts
+  summary:
+    zh: DeepSeek 发表 DeepSeekMoE 论文并开源 16B 模型（Base 与 Chat）：提出细粒度专家切分（将专家拆为 mN 个并激活 mK 个）与共享专家隔离（K_s 个常开专家）两大策略，16.4B 总参数、每 token 激活约 2.8B，在 2T 中英文 tokens 上从零训练、上下文 4096，以约 40% 计算量达到与 LLaMA2 7B 相当的性能，可在单张 40GB GPU 部署且权重允许商用。论文报告的 145B 版本仅用 28.5%（甚至 18.2%）计算量即可媲美 DeepSeek 67B。
+    en: DeepSeek published the DeepSeekMoE paper and open-sourced the 16B Base and Chat models, combining fine-grained expert segmentation (splitting experts into mN and activating mK) with shared-expert isolation (K_s always-on experts). The 16.4B-parameter model activates about 2.8B parameters per token, was trained from scratch on 2T English and Chinese tokens with a 4096-token context, matches LLaMA2 7B with roughly 40% of its compute, fits on a single 40GB GPU and permits commercial use; the paper's 145B-scale version matches DeepSeek 67B using only 28.5% (possibly 18.2%) of the compute.
+  sources:
+    - type: paper
+      title: "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models（arXiv:2401.06066）"
+      url: https://arxiv.org/abs/2401.06066
+    - type: repo
+      title: "deepseek-ai/DeepSeek-MoE: DeepSeekMoE (GitHub)"
+      url: https://github.com/deepseek-ai/DeepSeek-MoE
+    - type: repo
+      title: deepseek-ai/deepseek-moe-16b-base（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/deepseek-moe-16b-base
 - id: 2024-01-16-zhipu-glm4
   date: 2024-01-16
   category: model
@@ -39,8 +66,8 @@
     zh: DeepSeek 开源 DeepSeekMath 7B，提出 GRPO 算法
     en: DeepSeek releases DeepSeekMath 7B and introduces the GRPO algorithm
   summary:
-    zh: DeepSeek 公开 7B 数学模型 DeepSeekMath 及论文：在 120B 数学相关 tokens 上继续预训练，不使用外部工具在 MATH 基准取得 51.7%，64 样本自洽达 60.9%，接近 GPT-4 与 Gemini-Ultra；论文提出 GRPO 强化学习算法并开源模型权重。
-    en: "DeepSeek released DeepSeekMath 7B and its paper: continued pre-training on 120B math-related tokens, it scores 51.7% on MATH without tools (60.9% with 64-sample self-consistency), approaching GPT-4 and Gemini-Ultra; the paper introduces the GRPO reinforcement learning algorithm."
+    zh: DeepSeek 公开 7B 数学模型 DeepSeekMath 及论文：以 DeepSeek-Coder-Base-v1.5 7B 为基座，在 120B 数学相关 tokens（从 3550 万数学网页筛选，另混入自然语言与代码数据）上继续预训练（README 称总训练 500B tokens），不使用外部工具在 MATH 基准取得 51.7%，64 样本自洽达 60.9%，接近 GPT-4 与 Gemini-Ultra。论文提出 GRPO 强化学习算法——省去 PPO 的价值（critic）模型、以同一问题多次采样的组内平均奖励作为基线，降低训练资源占用，并开源 Base、Instruct 与 RL 权重（允许商用）。
+    en: "DeepSeek released DeepSeekMath 7B and its paper: starting from DeepSeek-Coder-Base-v1.5 7B, it is continually pre-trained on 120B math-related tokens mined from 35.5 million web pages plus natural-language and code data (the README cites 500B tokens in total), scoring 51.7% on MATH without tools and 60.9% with 64-sample self-consistency, approaching GPT-4 and Gemini-Ultra. The paper introduces GRPO, a PPO variant that drops the critic model and uses the average reward of a group of sampled outputs as the baseline to cut training resources; Base, Instruct and RL weights are open-sourced and permit commercial use."
   sources:
     - type: paper
       title: "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models（arXiv:2402.03300）"
@@ -48,6 +75,9 @@
     - type: repo
       title: deepseek-ai/DeepSeek-Math（GitHub）
       url: https://github.com/deepseek-ai/DeepSeek-Math
+    - type: repo
+      title: deepseek-ai/deepseek-math-7b-instruct（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/deepseek-math-7b-instruct
 - id: 2024-02-15-google-gemini-1-5-pro
   date: 2024-02-15
   category: model
@@ -156,6 +186,33 @@
     - type: gov
       title: 政府工作报告（2024年3月5日，中国政府网）
       url: https://www.gov.cn/yaowen/liebiao/202403/content_6939153.htm
+- id: 2024-03-11-deepseek-vl
+  date: 2024-03-11
+  category: opensource
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-VL
+    - 视觉语言模型
+    - 多模态
+    - 开源
+  title:
+    zh: DeepSeek 开源视觉语言模型系列 DeepSeek-VL
+    en: DeepSeek open-sources DeepSeek-VL vision-language models in 1.3B and 7B sizes
+  summary:
+    zh: DeepSeek 开源 DeepSeek-VL 视觉语言模型家族，含 1.3B 与 7B 的 Base 和 Chat 版本，序列长度 4096；采用 SigLIP-L（384×384）与 SAM-B（1024×1024）组成的混合视觉编码器，覆盖网页截图、PDF、OCR、图表与科学文献等真实场景，官方称同规模下在多项视觉语言基准达到 SOTA 或具竞争力并保持语言能力，权重允许商用。
+    en: DeepSeek open-sourced the DeepSeek-VL family in 1.3B and 7B Base and Chat variants with a 4096-token sequence length; a hybrid vision encoder pairs SigLIP-L at 384×384 for semantics with SAM-B at 1024×1024 for fine detail, targeting web screenshots, PDFs, OCR, charts and scientific literature. DeepSeek reported state-of-the-art or competitive vision-language results at comparable model sizes while retaining strong language performance, and the weights permit commercial use.
+  sources:
+    - type: repo
+      title: "deepseek-ai/DeepSeek-VL: DeepSeek-VL: Towards Real-World Vision-Language Understanding (GitHub)"
+      url: https://github.com/deepseek-ai/DeepSeek-VL
+    - type: paper
+      title: "DeepSeek-VL: Towards Real-World Vision-Language Understanding（arXiv:2403.05525）"
+      url: https://arxiv.org/abs/2403.05525
+    - type: repo
+      title: deepseek-ai/deepseek-vl-7b-chat（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/deepseek-vl-7b-chat
 - id: 2024-03-12-cognition-devin
   date: 2024-03-12
   category: opensource
@@ -350,8 +407,8 @@
     zh: DeepSeek 开源 DeepSeek-V2：236B MoE 与 MLA
     en: DeepSeek open-sources DeepSeek-V2, a 236B-parameter MoE model with MLA
   summary:
-    zh: DeepSeek 开源 DeepSeek-V2：总参数 236B、每 token 激活 21B 的 MoE 模型，支持 128K 上下文，在 8.1T tokens 上预训练；采用 MLA（多头潜在注意力）与 DeepSeekMoE，相比 DeepSeek 67B 节省 42.5% 训练成本、KV 缓存减少 93.3%、最大生成吞吐提升 5.76 倍。
-    en: DeepSeek released DeepSeek-V2, a 236B-parameter MoE model activating 21B parameters per token with a 128K context, pre-trained on 8.1T tokens; its MLA and DeepSeekMoE architectures cut training costs by 42.5%, shrink the KV cache by 93.3% and raise peak generation throughput 5.76x versus DeepSeek 67B.
+    zh: DeepSeek 开源 DeepSeek-V2：总参数 236B、每 token 激活 21B 的 MoE 模型，支持 128K 上下文，在 8.1T tokens 上预训练；模型共 60 层、隐藏维度 5120，采用 MLA（128 个注意力头、KV 压缩维度 512）与 DeepSeekMoE（除首层外每层 2 个共享专家 + 160 个路由专家，每 token 激活 6 个路由专家）。相比 DeepSeek 67B，每万亿 tokens 训练仅需 172.8K H800 GPU 小时（67B 为 300.6K），节省 42.5% 训练成本、KV 缓存减少 93.3%、最大生成吞吐提升 5.76 倍；8×H800 部署下输入/输出吞吐超 10 万/5 万 tokens/s，权重允许商用。
+    en: DeepSeek released DeepSeek-V2, a 236B-parameter MoE model activating 21B parameters per token with a 128K context, pre-trained on 8.1T tokens; its 60-layer, 5120-hidden-dimension model uses MLA (128 heads, KV compression dimension 512) and DeepSeekMoE (2 shared plus 160 routed experts per MoE layer except the first, with 6 routed experts activated per token). Versus DeepSeek 67B, it needs 172.8K H800 GPU hours per trillion training tokens (vs 300.6K), cutting training cost by 42.5%, shrinking the KV cache by 93.3% and boosting peak generation throughput 5.76x; on 8×H800 it exceeds 100K input and 50K output tokens/s, and the weights permit commercial use.
   sources:
     - type: repo
       title: deepseek-ai/DeepSeek-V2（GitHub）
@@ -359,6 +416,36 @@
     - type: paper
       title: "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model（arXiv:2405.04434）"
       url: https://arxiv.org/abs/2405.04434
+    - type: repo
+      title: deepseek-ai/DeepSeek-V2（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V2
+    - type: official
+      title: DeepSeek 发布全球最强开源 MoE 模型（DeepSeek 官方微信公众号，新浪财经转载）
+      url: https://finance.sina.cn/fund/sm/2024-05-06/detail-inauihut8907902.d.html?vt=4
+- id: 2024-05-06-deepseek-v2-api-pricing
+  date: 2024-05-06
+  category: business
+  importance: 4
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V2
+    - API 定价
+    - 价格战
+    - 开源
+  title:
+    zh: DeepSeek-V2 API 定价 1 元/2 元，掀起大模型价格战
+    en: DeepSeek prices V2 API at RMB 1/2 per million tokens, sparking a price war
+  summary:
+    zh: DeepSeek 随 DeepSeek-V2 上线 API 开放平台，32K 上下文定价为每百万 tokens 输入 1 元、输出 2 元，官方称仅为 GPT-4-Turbo 的近 1%，新注册用户另赠 1000 万输入/500 万输出 tokens。此后不到半月，智谱 AI、字节跳动、阿里云、百度、腾讯云等相继降价或将部分模型免费，界面新闻等媒体将 DeepSeek 视为本轮中国大模型价格战的开端。
+    en: Alongside DeepSeek-V2, DeepSeek opened its API platform with 32K-context pricing of RMB 1 per million input tokens and RMB 2 per million output tokens, saying it was about 1% of GPT-4-Turbo's price, and gave new users 10 million input and 5 million output tokens in credits. Within two weeks Zhipu AI, ByteDance, Alibaba Cloud, Baidu and Tencent Cloud had cut prices or made some models free, and outlets such as Jiemian traced China's LLM price war back to DeepSeek.
+  sources:
+    - type: official
+      title: DeepSeek 发布全球最强开源 MoE 模型（DeepSeek 官方微信公众号，新浪财经转载）
+      url: https://finance.sina.cn/fund/sm/2024-05-06/detail-inauihut8907902.d.html?vt=4
+    - type: news
+      title: 商业头条No.26｜大模型大甩卖（界面新闻）
+      url: https://www.jiemian.com/article/11232331.html
 - id: 2024-05-08-google-deepmind-alphafold-3
   date: 2024-05-08
   category: research
@@ -426,6 +513,33 @@
     - type: news
       title: 字节跳动发布豆包大模型，日均处理千亿级Tokens（新华网）
       url: https://www.news.cn/tech/20240515/0cbd896c16e14a398c26f4195a360410/c.html
+- id: 2024-05-16-deepseek-v2-lite
+  date: 2024-05-16
+  category: opensource
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V2-Lite
+    - MoE
+    - MLA
+    - 开源
+  title:
+    zh: DeepSeek 开源轻量 MoE 模型 DeepSeek-V2-Lite
+    en: DeepSeek open-sources DeepSeek-V2-Lite, a 16B MoE with 2.4B active parameters
+  summary:
+    zh: DeepSeek 开源 DeepSeek-V2-Lite 及其 SFT 对话版：总参数 16B（15.7B）、每 token 激活 2.4B，支持 32K 上下文，在 5.7T tokens 上从零预训练；采用 MLA 与 DeepSeekMoE（27 层、每 MoE 层 64 个路由专家 + 2 个共享专家，每 token 激活 6 个路由专家），可在单张 40GB GPU 上以 BF16 部署；Base 版 MMLU 58.3、C-Eval 60.3、GSM8K 41.1，优于 DeepSeek 7B 与 DeepSeekMoE 16B。
+    en: "DeepSeek open-sourced DeepSeek-V2-Lite and its SFT chat variant: 16B total (15.7B) parameters with 2.4B activated per token, a 32K context and from-scratch pre-training on 5.7T tokens. It uses MLA and DeepSeekMoE (27 layers, 64 routed plus 2 shared experts per MoE layer, 6 routed experts activated per token), runs in BF16 on a single 40GB GPU, and its base model scores 58.3 on MMLU, 60.3 on C-Eval and 41.1 on GSM8K, beating DeepSeek 7B and DeepSeekMoE 16B."
+  sources:
+    - type: repo
+      title: "deepseek-ai/DeepSeek-V2: DeepSeek-V2-Lite 发布说明与模型卡（GitHub）"
+      url: https://github.com/deepseek-ai/DeepSeek-V2
+    - type: repo
+      title: deepseek-ai/DeepSeek-V2-Lite（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite
+    - type: repo
+      title: deepseek-ai/DeepSeek-V2-Lite-Chat（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V2-Lite-Chat
 - id: 2024-05-17-colorado-ai-act
   date: 2024-05-17
   category: policy
@@ -446,6 +560,27 @@
     - type: gov
       title: SB24-205 Consumer Protections for Artificial Intelligence (Colorado General Assembly)
       url: https://leg.colorado.gov/bills/sb24-205
+- id: 2024-05-23-deepseek-prover
+  date: 2024-05-23
+  category: research
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-Prover
+    - 定理证明
+    - Lean 4
+    - 合成数据
+  title:
+    zh: DeepSeek 提出 DeepSeek-Prover 定理证明模型
+    en: DeepSeek introduces DeepSeek-Prover, trained on 8 million synthetic Lean 4 proofs
+  summary:
+    zh: DeepSeek 发表 DeepSeek-Prover 论文：从高中与本科数学竞赛题出发构建 800 万条带证明的 Lean 4 形式化陈述，微调 DeepSeekMath 7B 后，在 Lean 4 miniF2F 测试上 64 样本整证明生成准确率 46.3%、累计达 52%，超过 GPT-4 的 23.0% 与树搜索强化学习基线的 41.0%；在 FIMO 基准证明 5/148 题，而 GPT-4 一题未证。
+    en: DeepSeek published DeepSeek-Prover, which generates 8 million Lean 4 formal statements with proofs from high-school and undergraduate competition problems and fine-tunes DeepSeekMath 7B on them. The model reaches 46.3% whole-proof accuracy with 64 samples and 52% cumulatively on the Lean 4 miniF2F test, above GPT-4 (23.0%) and a tree-search RL baseline (41.0%), and proves 5 of 148 FIMO problems while GPT-4 proves none.
+  sources:
+    - type: paper
+      title: "DeepSeek-Prover: Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data（arXiv:2405.14333）"
+      url: https://arxiv.org/abs/2405.14333
 - id: 2024-05-24-big-fund-phase3
   date: 2024-05-24
   category: compute
@@ -585,6 +720,33 @@
     - type: news
       title: Paris-based AI startup Mistral AI raises $640M (TechCrunch)
       url: https://techcrunch.com/2024/06/11/paris-based-ai-startup-mistral-ai-raises-640-million/
+- id: 2024-06-14-deepseek-coder-v2
+  date: 2024-06-14
+  category: opensource
+  importance: 4
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-Coder-V2
+    - 代码大模型
+    - MoE
+    - 开源
+  title:
+    zh: DeepSeek 开源 Coder-V2：236B MoE 代码模型
+    en: DeepSeek releases DeepSeek-Coder-V2, a 236B MoE code model
+  summary:
+    zh: DeepSeek 开源 DeepSeek-Coder-V2（236B 总参数/21B 激活）及 Lite 版（16B/2.4B），均含 Base 与 Instruct：在 DeepSeek-V2 中间 checkpoint 上额外预训练 6T tokens，支持语言从 86 种扩至 338 种、上下文从 16K 扩至 128K；236B Instruct 版 HumanEval 90.2%、MBPP+ 76.2%、LiveCodeBench 43.4%、Aider 73.7%，代码与数学基准超过 GPT-4-Turbo、Claude 3 Opus 与 Gemini 1.5 Pro。
+    en: DeepSeek open-sourced DeepSeek-Coder-V2 in 236B total/21B active and 16B/2.4B Lite sizes, each with base and instruct variants, by further pre-training an intermediate DeepSeek-V2 checkpoint on 6T additional tokens. It expands programming-language coverage from 86 to 338 and context from 16K to 128K; the 236B Instruct model scores 90.2% on HumanEval, 76.2% on MBPP+, 43.4% on LiveCodeBench and 73.7% on Aider, beating GPT-4-Turbo, Claude 3 Opus and Gemini 1.5 Pro on coding and math benchmarks.
+  sources:
+    - type: repo
+      title: "deepseek-ai/DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence (GitHub)"
+      url: https://github.com/deepseek-ai/DeepSeek-Coder-V2
+    - type: paper
+      title: "DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence（arXiv:2406.11931）"
+      url: https://arxiv.org/abs/2406.11931
+    - type: repo
+      title: deepseek-ai/DeepSeek-Coder-V2-Instruct（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Instruct
 - id: 2024-06-20-anthropic-claude-3-5-sonnet
   date: 2024-06-20
   category: model
@@ -742,6 +904,30 @@
     - type: official
       title: AI achieves silver-medal standard solving International Mathematical Olympiad problems
       url: https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/
+- id: 2024-07-25-deepseek-api-upgrade
+  date: 2024-07-25
+  category: model
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek API
+    - Function Calling
+    - FIM
+    - 开发者工具
+  title:
+    zh: DeepSeek API 升级：新增函数调用、JSON 输出与 FIM 补全
+    en: DeepSeek API adds function calling, JSON output and FIM completion
+  summary:
+    zh: DeepSeek API 发布重大更新：/chat/completions 新增 JSON Output、Function Calling（单次最多 128 个函数、支持并行调用）、Chat Prefix Completion（Beta）与 8K max_tokens（Beta），并新开 /completions 接口提供 FIM（Fill-In-the-Middle）补全（Beta）；其中 JSON 输出、函数调用与 FIM 补全兼容 OpenAI API 格式，全部功能对 deepseek-chat 与 deepseek-coder 两个模型开放。
+    en: "DeepSeek upgraded its API: /chat/completions gained JSON Output, Function Calling (up to 128 functions per call with parallel calls), Chat Prefix Completion (Beta) and 8K max_tokens (Beta), while a new /completions endpoint added Fill-In-the-Middle completion (Beta). JSON Output, Function Calling and FIM completion are compatible with OpenAI's API format, and all features are available to both deepseek-chat and deepseek-coder."
+  sources:
+    - type: official
+      title: DeepSeek API Upgrade（DeepSeek API Docs）
+      url: https://api-docs.deepseek.com/news/news0725
+    - type: official
+      title: DeepSeek API Upgrade（DeepSeek 官网）
+      url: https://www.deepseek.com/en/news/api-upgrade/
 - id: 2024-08-01-eu-ai-act-enters-into-force
   date: 2024-08-01
   category: policy
@@ -762,6 +948,30 @@
     - type: gov
       title: AI Act enters into force (European Commission)
       url: https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en
+- id: 2024-08-02-deepseek-context-caching
+  date: 2024-08-02
+  category: model
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - 上下文缓存
+    - DeepSeek API
+    - 推理成本
+    - MLA
+  title:
+    zh: DeepSeek API 上线硬盘上下文缓存，缓存命中降价九成
+    en: DeepSeek API launches disk-based context caching, cutting cached-input price by 90%
+  summary:
+    zh: DeepSeek API 上线 Context Caching on Disk：将可复用上下文缓存在分布式硬盘阵列，缓存命中部分收费 0.014 美元/百万 tokens（未命中 0.14 美元/百万，约降一个数量级、最高省 90%），按 64 tokens 为存储单元；官方称其可能是全球首个在 API 服务中大规模应用硬盘缓存的 LLM 厂商，128K 长 prompt 首 token 延迟从 13 秒降至 500 毫秒，系统按日均 1 万亿 tokens 设计且不限流、不限并发。
+    en: DeepSeek's API introduced Context Caching on Disk, storing reusable context on distributed disk arrays and charging $0.014 per million cache-hit tokens versus $0.14 per million cache-miss tokens, an order-of-magnitude cut saving users up to 90%, with 64-token cache units. DeepSeek said it appears to be the first LLM provider globally to deploy extensive disk caching in API services, noting that first-token latency for a 128K prompt drops from 13s to 500ms and that the service is designed for 1 trillion tokens per day with no rate or concurrency limits.
+  sources:
+    - type: official
+      title: DeepSeek API introduces Context Caching on Disk, cutting prices by an order of magnitude（DeepSeek API Docs）
+      url: https://api-docs.deepseek.com/news/news0802
+    - type: official
+      title: DeepSeek API introduces Context Caching on Disk（DeepSeek 官网）
+      url: https://www.deepseek.com/en/news/context-caching/
 - id: 2024-08-05-moonshot-300m-funding
   date: 2024-08-05
   category: business
@@ -806,6 +1016,33 @@
     - type: official
       title: Grok-2 Beta Release
       url: https://spacexsi.com/news/grok-2
+- id: 2024-08-15-deepseek-prover-v1-5
+  date: 2024-08-15
+  category: research
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-Prover
+    - Lean 4
+    - 强化学习
+    - 开源
+  title:
+    zh: DeepSeek 开源 7B 定理证明模型 Prover-V1.5
+    en: DeepSeek open-sources DeepSeek-Prover-V1.5, a 7B Lean 4 prover
+  summary:
+    zh: DeepSeek 开源 7B 定理证明模型 DeepSeek-Prover-V1.5，发布 Base、SFT 与 RL 三档权重：基于 DeepSeekMath-Base，经监督微调、证明助手反馈强化学习（RLPAF）与内在奖励驱动的蒙特卡洛树搜索 RMaxTS 训练，在 Lean 4 miniF2F-test 达 63.5%、ProofNet 达 25.3%，较 Prover-V1 的 50.0% 显著提升。
+    en: DeepSeek open-sourced DeepSeek-Prover-V1.5, a 7B Lean 4 theorem prover released in Base, SFT and RL variants. Built on DeepSeekMath-Base, it adds supervised fine-tuning, reinforcement learning from proof-assistant feedback (RLPAF) and RMaxTS, an intrinsic-reward-driven Monte Carlo tree search, reaching 63.5% on miniF2F-test and 25.3% on ProofNet versus 50.0% for Prover-V1 on miniF2F-test.
+  sources:
+    - type: paper
+      title: "DeepSeek-Prover-V1.5: Harnessing Proof Assistant Feedback for Reinforcement Learning and Monte-Carlo Tree Search（arXiv:2408.08152）"
+      url: https://arxiv.org/abs/2408.08152
+    - type: repo
+      title: deepseek-ai/DeepSeek-Prover-V1.5（GitHub）
+      url: https://github.com/deepseek-ai/DeepSeek-Prover-V1.5
+    - type: repo
+      title: deepseek-ai/DeepSeek-Prover-V1.5-RL（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/DeepSeek-Prover-V1.5-RL
 - id: 2024-09-04-ssi-one-billion-funding
   date: 2024-09-04
   category: business
@@ -829,6 +1066,33 @@
     - type: news
       title: Ilya Sutskever's startup Safe Superintelligence raises $1B (TechCrunch)
       url: https://techcrunch.com/2024/09/04/ilya-sutskevers-startup-safe-super-intelligence-raises-1b/
+- id: 2024-09-05-deepseek-v2-5
+  date: 2024-09-05
+  category: opensource
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V2.5
+    - 开源
+    - 代码模型
+    - 模型合并
+  title:
+    zh: DeepSeek 发布并开源 V2.5：合并通用与代码模型
+    en: DeepSeek releases and open-sources V2.5, merging its chat and coder models
+  summary:
+    zh: DeepSeek 发布并开源 DeepSeek-V2.5：将 DeepSeek-V2-Chat-0628 与 DeepSeek-Coder-V2-0724 合并为一个沿用 236B 总参数/21B 激活 V2 架构的模型，API 端 deepseek-chat 与 deepseek-coder 统一指向该模型并保留函数调用、FIM 与 JSON 输出；通用指标 AlpacaEval 2.0 达 50.52%、ArenaHard 76.3%、MT-Bench 9.02、AlignBench 8.04，代码 HumanEval 89%、LiveCodeBench（1–9 月）41%，内部安全总分从 74.4% 升至 82.6%、安全溢出率从 11.3% 降至 4.6%。
+    en: DeepSeek released and open-sourced DeepSeek-V2.5, merging DeepSeek-V2-Chat-0628 and DeepSeek-Coder-V2-0724 into one model on the 236B-total/21B-active V2 architecture; both deepseek-chat and deepseek-coder API names now point to it and keep function calling, FIM and JSON output. General scores reached 50.52% on AlpacaEval 2.0, 76.3% on ArenaHard, 9.02 on MT-Bench and 8.04 on AlignBench, with 89% on HumanEval and 41% on LiveCodeBench (Jan–Sep); on DeepSeek's internal safety evaluation the overall score rose from 74.4% to 82.6% while the spillover rate fell from 11.3% to 4.6%.
+  sources:
+    - type: official
+      title: "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities（DeepSeek API Docs）"
+      url: https://api-docs.deepseek.com/news/news0905
+    - type: official
+      title: "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities（DeepSeek 官网）"
+      url: https://www.deepseek.com/en/news/deepseek-v2-5/
+    - type: repo
+      title: deepseek-ai/DeepSeek-V2.5（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V2.5
 - id: 2024-09-09-ai-safety-governance-framework
   date: 2024-09-09
   category: policy
@@ -1027,6 +1291,33 @@
     - type: official
       title: "Press release: The Nobel Prize in Chemistry 2024"
       url: https://www.nobelprize.org/prizes/chemistry/2024/press-release/
+- id: 2024-10-17-janus
+  date: 2024-10-17
+  category: research
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - Janus
+    - 多模态
+    - 统一理解与生成
+    - 开源
+  title:
+    zh: DeepSeek 发布 Janus：解耦视觉编码的统一多模态模型
+    en: DeepSeek unveils Janus, a unified multimodal model with decoupled visual encoding
+  summary:
+    zh: DeepSeek 发布 Janus 并开源 1.3B 权重：在同一 Transformer 中把多模态理解的视觉编码（SigLIP-L，384×384）与图像生成的视觉编码（VQ tokenizer，16 倍下采样、16384 码本）解耦，缓解两种任务对视觉表征粒度需求的冲突；模型基于 DeepSeek-LLM-1.3B-Base，在 MMBench、SEED-Bench、POPE 上分别取得 69.4、63.7、87.0，超过此前统一模型并在部分基准媲美专用模型，代码 MIT、权重允许商用。
+    en: DeepSeek released Janus and open-sourced its 1.3B weights, decoupling visual encoding for multimodal understanding (SigLIP-L at 384×384) from image generation (a VQ tokenizer with 16× downsampling and a 16,384-entry codebook) within a single transformer to resolve the granularity conflict between the two tasks. Built on DeepSeek-LLM-1.3B-Base, it scores 69.4 on MMBench, 63.7 on SEED-Bench and 87.0 on POPE, beating prior unified models and matching or exceeding task-specific models on several benchmarks; code is MIT-licensed and weights permit commercial use.
+  sources:
+    - type: paper
+      title: "Janus: Decoupling Visual Encoding for Unified Multimodal Understanding and Generation（arXiv:2410.13848）"
+      url: https://arxiv.org/abs/2410.13848
+    - type: repo
+      title: "deepseek-ai/Janus: Janus-Series: Unified Multimodal Understanding and Generation Models (GitHub)"
+      url: https://github.com/deepseek-ai/Janus
+    - type: repo
+      title: deepseek-ai/Janus-1.3B（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/Janus-1.3B
 - id: 2024-10-24-feixing-2-compute-platform
   date: 2024-10-24
   category: compute
@@ -1123,6 +1414,33 @@
     - type: news
       title: 大模型怎么才叫“成了”？百度王海峰详解技术进阶（中国科学报）
       url: https://news.sciencenet.cn/htmlnews/2024/11/533953.shtm
+- id: 2024-11-13-janusflow
+  date: 2024-11-13
+  category: research
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - JanusFlow
+    - 整流流
+    - 多模态
+    - 开源
+  title:
+    zh: DeepSeek 发布 JanusFlow：自回归与整流流统一模型
+    en: DeepSeek releases JanusFlow, unifying autoregression and rectified flow
+  summary:
+    zh: DeepSeek 发布并开源 JanusFlow（1.3B）：在 LLM 框架内直接训练整流流（rectified flow）图像生成器，将自回归语言模型与整流流统一于单一模型而无需复杂架构改动，并解耦理解与生成编码器、在统一训练中对齐两者表征；官方称其在各领域达到与专用模型相当或更优的性能，并显著超过现有统一方法，代码 MIT、权重允许商用。
+    en: DeepSeek released and open-sourced JanusFlow (1.3B), which trains a rectified-flow image generator directly inside the LLM framework to unify autoregressive language modeling and rectified flow without complex architectural changes, while decoupling the understanding and generation encoders and aligning their representations during unified training. DeepSeek reports comparable or superior performance to specialized models in each domain and large gains over existing unified approaches; code is MIT-licensed and weights permit commercial use.
+  sources:
+    - type: paper
+      title: "JanusFlow: Harmonizing Autoregression and Rectified Flow for Unified Multimodal Understanding and Generation（arXiv:2411.07975）"
+      url: https://arxiv.org/abs/2411.07975
+    - type: repo
+      title: "deepseek-ai/Janus: Janus-Series（GitHub）"
+      url: https://github.com/deepseek-ai/Janus
+    - type: repo
+      title: deepseek-ai/JanusFlow-1.3B（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/JanusFlow-1.3B
 - id: 2024-11-13-tencent-q3-capex
   date: 2024-11-13
   category: compute
@@ -1170,6 +1488,33 @@
     - type: paper
       title: Learning high-accuracy error decoding for quantum processors (Nature)
       url: https://www.nature.com/articles/s41586-024-08148-8
+- id: 2024-11-20-deepseek-r1-lite-preview
+  date: 2024-11-20
+  category: model
+  importance: 4
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-R1
+    - 推理模型
+    - 思维链
+    - 强化学习
+  title:
+    zh: DeepSeek 上线 R1-Lite-Preview 推理预览版
+    en: DeepSeek launches R1-Lite-Preview reasoning model
+  summary:
+    zh: DeepSeek 在网页端上线推理模型 DeepSeek-R1-Lite-Preview（仅支持网页使用，暂不支持 API，权重未公开）：以强化学习训练并实时展示完整的反思与验证思维链，官方测得 AIME 2024 pass@1 52.5%、MATH 91.6%、Codeforces 1450 分，超过 OpenAI o1-preview 的 44.6%、85.5%、1428 分，但 LiveCodeBench 51.6%、GPQA Diamond 58.5%、ZebraLogic 56.6% 低于 o1-preview 的 53.6%、73.3%、71.4%；AIME 多数投票准确率随思维链延长从 22.7% 升至 66.7%，官方预告正式版 R1 将完全开源并公开技术报告与 API。
+    en: DeepSeek launched DeepSeek-R1-Lite-Preview on its web chat (no API or weights yet), an RL-trained reasoning model that streams its full reflective and verification chain of thought in real time. DeepSeek reports 52.5% pass@1 on AIME 2024, 91.6% on MATH and a 1450 Codeforces rating, above OpenAI o1-preview (44.6%, 85.5%, 1428), while trailing it on LiveCodeBench (51.6% vs 53.6%), GPQA Diamond (58.5% vs 73.3%) and ZebraLogic (56.6% vs 71.4%); AIME majority-voting accuracy rises from 22.7% to 66.7% as reasoning grows longer, and DeepSeek said the full R1 would be open-sourced with a technical report and API.
+  sources:
+    - type: official
+      title: "DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!（DeepSeek API Docs）"
+      url: https://api-docs.deepseek.com/news/news1120
+    - type: official
+      title: "DeepSeek-R1-Lite-Preview is Now Live: Unleashing Supercharged Reasoning Power!（DeepSeek 官网）"
+      url: https://www.deepseek.com/en/news/r1-lite-preview/
+    - type: official
+      title: DeepSeek 推理模型预览版上线，解密 o1 推理过程（DeepSeek 官网）
+      url: https://www.deepseek.com/news/r1-lite-preview/
 - id: 2024-11-20-nvidia-q3-fy2025-results
   date: 2024-11-20
   category: compute
@@ -1324,6 +1669,33 @@
     - type: official
       title: Sora is here
       url: https://openai.com/index/sora-is-here/
+- id: 2024-12-10-deepseek-v2-5-1210
+  date: 2024-12-10
+  category: opensource
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V2.5
+    - 联网搜索
+    - 开源
+    - 模型更新
+  title:
+    zh: DeepSeek 发布 V2.5-1210 并开源，网页端上线联网搜索
+    en: DeepSeek releases V2.5-1210 with web search and open weights
+  summary:
+    zh: DeepSeek 发布 DeepSeek-V2.5-1210 并开源权重，同时网页端上线 Internet Search 实时联网搜索，V2.5 系列随之收官（官方称 V2 系列自 5 月以来完成 5 次重要更新）：MATH-500 从 74.8% 升至 82.8%，LiveCodeBench（2024-08 至 2024-12）从 29.2% 升至 34.38%，写作、推理、角色扮演与文件上传、网页摘要体验同步优化。
+    en: DeepSeek released and open-sourced DeepSeek-V2.5-1210 while adding live Internet Search to its web chat, closing the V2.5 series after what it called five impactful V2 updates since May. MATH-500 rose from 74.8% to 82.8% and LiveCodeBench (Aug–Dec 2024) from 29.2% to 34.38%, with improvements in writing, reasoning, role-play, file upload and webpage summarization.
+  sources:
+    - type: official
+      title: DeepSeek-V2.5-1210 Release（DeepSeek API Docs）
+      url: https://api-docs.deepseek.com/news/news1210
+    - type: official
+      title: "DeepSeek V2.5: The Grand Finale（DeepSeek 官网）"
+      url: https://www.deepseek.com/en/news/v2-5-final/
+    - type: repo
+      title: deepseek-ai/DeepSeek-V2.5-1210（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V2.5-1210
 - id: 2024-12-11-google-gemini-2-0
   date: 2024-12-11
   category: model
@@ -1345,6 +1717,33 @@
     - type: official
       title: "Introducing Gemini 2.0: our new AI model for the agentic era"
       url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/
+- id: 2024-12-13-deepseek-vl2
+  date: 2024-12-13
+  category: opensource
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-VL2
+    - 多模态
+    - MoE
+    - 开源
+  title:
+    zh: DeepSeek 开源 MoE 视觉语言模型系列 DeepSeek-VL2
+    en: DeepSeek open-sources DeepSeek-VL2, a family of MoE vision-language models
+  summary:
+    zh: DeepSeek 开源 DeepSeek-VL2 系列（Tiny、Small、VL2）：语言模型总参数 3B/16B/27B、激活参数 0.57B/2.4B/4.1B，加上 0.4B SigLIP-SO400M 视觉编码器后合计激活 1.0B/2.8B/4.5B，序列长度 4096；采用动态分块（dynamic tiling）高分辨率编码与 MLA+DeepSeekMoE，最大版在 MMBench(en) 得 83.1、MMMU 51.1、MathVista 62.8、OCRBench 811，Small 版 OCRBench 达 834。
+    en: "DeepSeek open-sourced the DeepSeek-VL2 family (Tiny, Small and VL2): language models of 3B/16B/27B total parameters activating 0.57B/2.4B/4.1B, or 1.0B/2.8B/4.5B activated including a 0.4B SigLIP-SO400M vision encoder, with a 4096-token sequence length. It combines dynamic tiling for high-resolution images with MLA and DeepSeekMoE; the largest model scores 83.1 on MMBench (en), 51.1 on MMMU, 62.8 on MathVista and 811 on OCRBench, while the Small model reaches 834 on OCRBench."
+  sources:
+    - type: paper
+      title: "DeepSeek-VL2: Mixture-of-Experts Vision-Language Models for Advanced Multimodal Understanding（arXiv:2412.10302）"
+      url: https://arxiv.org/abs/2412.10302
+    - type: repo
+      title: "deepseek-ai/DeepSeek-VL2: Mixture-of-Experts Vision-Language Models for Advanced Multimodal Understanding (GitHub)"
+      url: https://github.com/deepseek-ai/DeepSeek-VL2
+    - type: repo
+      title: deepseek-ai/deepseek-vl2（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/deepseek-vl2
 - id: 2024-12-17-zhipu-3b-funding
   date: 2024-12-17
   category: business
@@ -1429,15 +1828,21 @@
     zh: DeepSeek 开源 671B MoE 模型 DeepSeek-V3
     en: DeepSeek releases DeepSeek-V3, a 671B MoE trained for $5.576 million
   summary:
-    zh: DeepSeek 上线并开源 DeepSeek-V3：671B 总参数、每 token 激活 37B 的 MoE 模型，在 14.8T tokens 上预训练，支持 128K 上下文，采用 FP8 混合精度训练；全流程仅用 278.8 万 H800 GPU 小时，按 2 美元/GPU 小时折算训练成本 557.6 万美元，评测与 GPT-4o、Claude-3.5-Sonnet 相当并超越 Qwen2.5-72B、Llama-3.1-405B 等开源模型。
-    en: DeepSeek released and open-sourced DeepSeek-V3, a 671B-parameter MoE activating 37B parameters per token, pre-trained on 14.8T tokens with a 128K context and FP8 mixed-precision training; full training took 2.788 million H800 GPU hours, or about $5.576 million at $2 per GPU hour, with benchmarks matching GPT-4o and Claude-3.5-Sonnet and surpassing open models such as Qwen2.5-72B and Llama-3.1-405B.
+    zh: DeepSeek 上线并开源 DeepSeek-V3（Base 与 Chat）：671B 总参数、每 token 激活 37B 的 MoE 模型（61 层、256 个路由专家 + 1 个共享专家、每 token 激活 8 个路由专家），在 14.8T tokens 上预训练，支持 128K 上下文，采用 FP8 混合精度、无辅助损失负载均衡与多 token 预测（MTP，HF 权重共 685B，含 14B MTP 模块）。在 2048 张 H800 上全流程仅耗 278.8 万 GPU 小时（预训练 266.4 万 + 上下文扩展 11.9 万 + 后训练 0.5 万），按 2 美元/GPU 小时计训练成本 557.6 万美元；Chat 版 MMLU 88.5、MMLU-Pro 75.9、GPQA-Diamond 59.1、MATH-500 90.2、LiveCodeBench 40.5、SWE-bench Verified 42.0，与 GPT-4o、Claude-3.5-Sonnet 相当并超越 Qwen2.5-72B、Llama-3.1-405B。API 生成速度 60 tokens/s（V2 的 3 倍），2025 年 2 月 8 日前维持 V2 价格，此后每百万 tokens 输入 0.27 美元（缓存命中 0.07）、输出 1.10 美元；代码 MIT、权重采用允许商用的 DeepSeek Model License。
+    en: "DeepSeek released and open-sourced DeepSeek-V3 (Base and Chat): a 671B-parameter MoE model activating 37B parameters per token (61 layers, 256 routed plus 1 shared expert, 8 routed experts activated per token), pre-trained on 14.8T tokens with a 128K context and trained in FP8 mixed precision with auxiliary-loss-free load balancing and multi-token prediction (685B total on Hugging Face including a 14B MTP module). On 2,048 H800 GPUs full training took 2.788 million GPU hours (2.664M pre-training + 119K context extension + 5K post-training), or $5.576 million at $2 per GPU hour; the Chat model scores 88.5 on MMLU, 75.9 on MMLU-Pro, 59.1 on GPQA-Diamond, 90.2 on MATH-500, 40.5 on LiveCodeBench and 42.0 on SWE-bench Verified, matching GPT-4o and Claude-3.5-Sonnet and surpassing Qwen2.5-72B and Llama-3.1-405B. The API generates 60 tokens/s (3x V2), keeps V2 pricing until February 8, 2025 and then charges $0.27 per million input tokens (cache miss), $0.07 cache hit and $1.10 output; code is MIT-licensed and the weights use the commercial-use-permitting DeepSeek Model License."
   sources:
     - type: official
       title: DeepSeek-V3 正式发布（DeepSeek 官网）
       url: https://deepseek.com/news/deepseek-v3
+    - type: official
+      title: Introducing DeepSeek-V3（DeepSeek API Docs）
+      url: https://api-docs.deepseek.com/news/news1226
     - type: repo
       title: deepseek-ai/DeepSeek-V3（GitHub）
       url: https://github.com/deepseek-ai/DeepSeek-V3
+    - type: repo
+      title: deepseek-ai/DeepSeek-V3（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V3
     - type: paper
       title: DeepSeek-V3 Technical Report（arXiv:2412.19437）
       url: https://arxiv.org/abs/2412.19437

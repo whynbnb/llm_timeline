@@ -164,6 +164,33 @@
     - type: official
       title: Alibaba Cloud Unveils New AI Model to Support Enterprises' Intelligence Transformation
       url: https://www.alibabacloud.com/blog/alibaba-cloud-unveils-new-ai-model-to-support-enterprises-intelligence-transformation_599877
+- id: 2023-04-14-high-flyer-agi-lab
+  date: 2023-04-14
+  category: business
+  importance: 3
+  region: cn
+  org: High-Flyer, DeepSeek
+  tags:
+    - 深度求索
+    - 幻方量化
+    - 公司成立
+    - 梁文锋
+  title:
+    zh: 幻方量化宣布设立独立 AGI 研究组织，即 DeepSeek 前身
+    en: High-Flyer announces an independent AGI research lab that becomes DeepSeek
+  summary:
+    zh: 幻方量化 4 月 14 日公告将集中资源成立新的独立研究组织探索 AGI；该组织即深度求索（DeepSeek），其运营主体杭州深度求索人工智能基础技术研究有限公司于 2023 年 7 月 17 日注册成立，注册资本 1000 万元（实缴 1000 万元），法定代表人裴湉，由幻方量化实控人梁文锋创办。
+    en: High-Flyer announced on April 14 that it would devote resources to a new independent research organization exploring AGI; that organization became DeepSeek, whose operating entity Hangzhou DeepSeek AI was incorporated on July 17, 2023 with RMB 10 million in registered and paid-in capital, legal representative Pei Tian and High-Flyer controller Liang Wenfeng as founder.
+  sources:
+    - type: official
+      title: 幻方：将成立新的独立的研究组织探索AGI的本质（幻方量化公告，新浪财经转载）
+      url: https://finance.sina.com.cn/stock/roll/2023-04-14/doc-imyqknma0188189.shtml
+    - type: news
+      title: 量化巨头发布第一代大模型：免费商用，完全开源（澎湃新闻）
+      url: https://www.thepaper.cn/newsDetail_forward_25168992
+    - type: news
+      title: DeepSeek开发公司工商信息变更：新增互联网信息服务（澎湃新闻）
+      url: https://www.thepaper.cn/newsDetail_forward_30173445
 - id: 2023-05-06-iflytek-spark-v1
   date: 2023-05-06
   category: model
@@ -1018,12 +1045,18 @@
     zh: DeepSeek 开源代码大模型 DeepSeek Coder
     en: DeepSeek Open-Sources DeepSeek Coder Models
   summary:
-    zh: 幻方量化旗下深度求索（DeepSeek）发布首个模型系列 DeepSeek Coder 并全量开源，参数覆盖1.3B至33B（含 Base 与 Instruct 版本），在2万亿 tokens（87%代码、13%自然语言）上从零训练，支持16K窗口与项目级代码补全，免费商用。
-    en: High-Flyer's DeepSeek released its first model family, DeepSeek Coder, fully open-sourced from 1.3B to 33B parameters in Base and Instruct versions. The models were trained from scratch on 2 trillion tokens (87% code, 13% natural language) with a 16K window for project-level code completion, and are free for commercial use.
+    zh: 幻方量化旗下深度求索（DeepSeek）发布首个模型系列 DeepSeek Coder 并全量开源，参数覆盖 1.3B 至 33B（含 Base 与 Instruct 版本），在 2 万亿 tokens（87% 代码、13% 自然语言）上从零训练，采用 16K 窗口与填空（fill-in-the-blank）任务支持项目级代码补全，模型允许免费商用。据 2024 年 1 月论文，DeepSeek-Coder-Base 33B 在 8 种语言 HumanEval 平均 50.3%（Python 56.1%）、MBPP 66.0%，超过 CodeLlama-34B（41.0%、55.2%）；Instruct 33B 在 HumanEval Python 达 79.3%（GPT-3.5-Turbo 为 76.2%）。
+    en: High-Flyer's DeepSeek released its first model family, DeepSeek Coder, fully open-sourced from 1.3B to 33B parameters in Base and Instruct versions and trained from scratch on 2 trillion tokens (87% code, 13% natural language) with a 16K window and a fill-in-the-blank task for project-level completion; commercial use is free under its model license. According to the January 2024 paper, DeepSeek-Coder-Base 33B averages 50.3% on HumanEval across eight languages (56.1% Python) and 66.0% on MBPP, above CodeLlama-34B (41.0%, 55.2%), while Instruct 33B reaches 79.3% on HumanEval Python versus 76.2% for GPT-3.5-Turbo.
   sources:
     - type: repo
       title: "deepseek-ai/DeepSeek-Coder: DeepSeek Coder: Let the Code Write Itself (GitHub)"
       url: https://github.com/deepseek-ai/DeepSeek-Coder
+    - type: paper
+      title: "DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence（arXiv:2401.14196）"
+      url: https://arxiv.org/abs/2401.14196
+    - type: repo
+      title: deepseek-ai/deepseek-coder-33b-instruct（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/deepseek-coder-33b-instruct
     - type: official
       title: 可能是最强的开源代码大模型！深度求索发布 DeepSeek Coder（DeepSeek 官方微信公众号）
       url: https://mp.weixin.qq.com/s/63Z6lGB_WgFox_Lgjwvm2w
@@ -1138,12 +1171,18 @@
     zh: DeepSeek 开源 67B 通用大模型 DeepSeek LLM
     en: DeepSeek Open-Sources 67B DeepSeek LLM
   summary:
-    zh: 深度求索开源 DeepSeek LLM 系列，包含7B与67B的 Base 和 Chat 版本，在2万亿 tokens 中英文数据上从零训练，上下文长度4096；67B 采用分组查询注意力（GQA）架构，官方称其推理、代码、数学与中文理解能力优于 Llama2-70B。
-    en: DeepSeek open-sourced the DeepSeek LLM family, including 7B and 67B Base and Chat models trained from scratch on 2 trillion tokens of Chinese and English data with a 4,096-token context. The 67B model uses grouped-query attention, and DeepSeek reported that the 67B base model outperformed Llama2-70B in reasoning, coding, math and Chinese comprehension.
+    zh: 深度求索开源 DeepSeek LLM 系列，包含 7B 与 67B 的 Base 和 Chat 版本，在 2 万亿 tokens 中英文数据上从零训练，上下文长度 4096；67B 采用分组查询注意力（GQA），配套论文给出 7B/67B 缩放律结论，官方称 67B Base 在推理、代码、数学与中文理解上优于 Llama2-70B（MMLU 71.3 对 69.0、HumanEval 42.7 对 28.7、GSM8K 63.4 对 58.4）。Chat 版经 SFT + DPO 对齐，67B Chat 的 HumanEval 达 73.8、GSM8K 84.1、MATH 32.6，官方称其在中文能力与开放式评测上超过 GPT-3.5。
+    en: DeepSeek open-sourced the DeepSeek LLM family, including 7B and 67B Base and Chat models trained from scratch on 2 trillion tokens of Chinese and English data with a 4,096-token context. The 67B model uses grouped-query attention (GQA), and DeepSeek reported that the 67B base model outperformed Llama2-70B in reasoning, coding, math and Chinese comprehension (MMLU 71.3 vs 69.0, HumanEval 42.7 vs 28.7, GSM8K 63.4 vs 58.4); the companion paper presents scaling-law findings for the 7B and 67B configurations. The Chat models are aligned with SFT and DPO, and 67B Chat scores 73.8 on HumanEval, 84.1 on GSM8K and 32.6 on MATH, with DeepSeek claiming it surpasses GPT-3.5 in Chinese and in open-ended evaluations.
   sources:
     - type: repo
       title: "deepseek-ai/DeepSeek-LLM: DeepSeek LLM: Let there be answers (GitHub)"
       url: https://github.com/deepseek-ai/DeepSeek-LLM
+    - type: paper
+      title: "DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（arXiv:2401.02954）"
+      url: https://arxiv.org/abs/2401.02954
+    - type: repo
+      title: deepseek-ai/deepseek-llm-67b-chat（Hugging Face 模型卡）
+      url: https://huggingface.co/deepseek-ai/deepseek-llm-67b-chat
 - id: 2023-11-30-openai-tender-offer-86b
   date: 2023-11-30
   category: business

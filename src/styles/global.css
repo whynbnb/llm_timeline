@@ -932,9 +932,23 @@ html[data-theme='light'] .icon-sun {
 }
 
 .tag {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  font-family: inherit;
   font-size: 0.76rem;
+  line-height: 1.5;
   color: var(--text-faint);
   font-weight: 500;
+  transition: color 0.15s ease;
+}
+
+.tag:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .event-sources {

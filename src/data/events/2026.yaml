@@ -109,8 +109,8 @@
     zh: DeepSeek 与北大提出 Engram 条件记忆模块
     en: DeepSeek and Peking University introduce Engram conditional memory
   summary:
-    zh: DeepSeek 与北京大学团队发布论文《Conditional Memory via Scalable Lookup》，提出与 MoE 条件计算互补的「条件记忆」稀疏维度 Engram，通过 O(1) 哈希 N-gram 查找完成静态知识检索，并给出神经计算与静态记忆之间的 U 型稀疏分配缩放律；27B 规模模型在等参数等 FLOPs 下全面超越 MoE 基线，MMLU +3.4、BBH +5.0，Multi-Query NIAH 从84.2升至97.0。
-    en: DeepSeek and Peking University researchers published “Conditional Memory via Scalable Lookup”, introducing Engram, a conditional-memory sparsity axis complementary to MoE that performs O(1) hashed N-gram lookup for static knowledge. A 27B-scale model outperformed an iso-parameter, iso-FLOPs MoE baseline across domains (MMLU +3.4, BBH +5.0) and lifted Multi-Query NIAH from 84.2 to 97.0.
+    zh: DeepSeek 与北京大学团队发布论文《Conditional Memory via Scalable Lookup》，提出与 MoE 条件计算互补的「条件记忆」稀疏维度 Engram，通过 O(1) 哈希 N-gram 查找完成静态知识检索，并给出神经计算与静态记忆之间的 U 型稀疏分配缩放律。27B 规模模型在等参数等 FLOPs 下全面超越 MoE 基线：MMLU +3.4、CMMLU +4.0、BBH +5.0、ARC-Challenge +3.7、HumanEval +3.0、MATH +2.4，Multi-Query NIAH 从 84.2 升至 97.0；该模块已用于 V4.1-Flash（196B 参数 Engram 条件记忆）。
+    en: DeepSeek and Peking University researchers published “Conditional Memory via Scalable Lookup”, introducing Engram, a conditional-memory sparsity axis complementary to MoE that performs O(1) hashed N-gram lookup for static knowledge, along with a U-shaped scaling law for allocating sparsity between neural computation and static memory. A 27B-scale model outperformed an iso-parameter, iso-FLOPs MoE baseline across domains (MMLU +3.4, CMMLU +4.0, BBH +5.0, ARC-Challenge +3.7, HumanEval +3.0, MATH +2.4) and lifted Multi-Query NIAH from 84.2 to 97.0; a 196B-parameter Engram memory is used in V4.1-Flash.
   sources:
     - type: paper
       title: "Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models (arXiv:2601.07372)"
@@ -214,6 +214,32 @@
     - type: news
       title: 大模型公司阶跃星辰融资超50亿元 旷视创始人印奇任董事长（财新网）
       url: https://companies.caixin.com/2026-01-26/102407918.html
+- id: 2026-01-27-deepseek-ocr-2
+  date: 2026-01-27
+  category: research
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-OCR 2
+    - DeepEncoder V2
+    - 视觉因果流
+  title:
+    zh: DeepSeek 开源 OCR 2，视觉 token 可按语义重排
+    en: DeepSeek releases DeepSeek-OCR 2 with DeepEncoder V2
+  summary:
+    zh: DeepSeek-OCR 2 提出 DeepEncoder V2，用可学习的因果流查询按图像语义动态重排视觉 token（每次 256–1120 个）而非固定光栅顺序，以两级 1D 因果推理实现 2D 图像理解。在 OmniDocBench v1.5 上得分 91.09%，较 DeepSeek-OCR 的 87.36% 提升 3.73 个百分点，权重以 Apache 2.0 许可开源。
+    en: DeepSeek-OCR 2 introduces DeepEncoder V2, which uses learnable causal-flow queries to reorder visual tokens (256–1120 per image) by image semantics instead of fixed raster order, approaching 2D understanding through two cascaded 1D causal structures. It scores 91.09% on OmniDocBench v1.5, up 3.73 points from DeepSeek-OCR's 87.36%, with Apache-2.0 licensed weights.
+  sources:
+    - type: repo
+      title: "deepseek-ai/DeepSeek-OCR-2: Visual Causal Flow (GitHub)"
+      url: https://github.com/deepseek-ai/DeepSeek-OCR-2
+    - type: paper
+      title: "DeepSeek-OCR 2: Visual Causal Flow (arXiv:2601.20552)"
+      url: https://arxiv.org/abs/2601.20552
+    - type: repo
+      title: deepseek-ai/DeepSeek-OCR-2 (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-OCR-2
 - id: 2026-01-27-moonshot-kimi-k2-5
   date: 2026-01-27
   category: model
@@ -472,6 +498,27 @@
     - type: official
       title: "Google Blog: Gemini 3.1 Pro: A smarter model for your most complex tasks"
       url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/
+- id: 2026-02-25-deepseek-dualpath
+  date: 2026-02-25
+  category: research
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DualPath
+    - KV Cache
+    - 推理系统
+    - 存储带宽
+  title:
+    zh: DeepSeek 提出 DualPath，破解 Agent 推理 KV 存储瓶颈
+    en: DeepSeek's DualPath breaks the KV-cache storage bandwidth bottleneck
+  summary:
+    zh: "论文《DualPath: Breaking the Storage Bandwidth Bottleneck in Agentic LLM Inference》在传统存储到预填充路径之外新增存储到解码路径，将 KV Cache 先加载至解码引擎、再经计算网络 RDMA 传至预填充引擎，并用全局调度器动态平衡负载。在三个模型的生产级 Agent 负载上，离线吞吐最高提升 1.87 倍、在线服务吞吐平均提升 1.96 倍且不违反 SLO。"
+    en: The DualPath paper adds a storage-to-decode path alongside the traditional storage-to-prefill path, loading KV cache into decode engines and forwarding it to prefill engines via RDMA over the compute network, with a global scheduler balancing load. On production agentic workloads across three models it improves offline throughput by up to 1.87x and online serving throughput by 1.96x on average without violating SLOs.
+  sources:
+    - type: paper
+      title: "DualPath: Breaking the Storage Bandwidth Bottleneck in Agentic LLM Inference (arXiv:2602.21548)"
+      url: https://arxiv.org/abs/2602.21548
 - id: 2026-03-13-15th-five-year-plan-ai
   date: 2026-03-13
   category: policy
@@ -727,6 +774,27 @@
     - type: gov
       title: 《人工智能拟人化互动服务管理暂行办法》答记者问（中央网信办）
       url: https://www.cac.gov.cn/2026-04/10/c_1777558395284407.htm
+- id: 2026-04-21-questmobile-deepseek-mau
+  date: 2026-04-21
+  category: business
+  importance: 3
+  region: cn
+  org: DeepSeek, QuestMobile
+  tags:
+    - DeepSeek App
+    - 月活用户
+    - QuestMobile
+    - 排名
+  title:
+    zh: QuestMobile：DeepSeek App 3 月月活 1.27 亿
+    en: "QuestMobile: DeepSeek app ranks third in China with 127M monthly users"
+  summary:
+    zh: QuestMobile 2026 年一季度报告显示，截至 2026 年 3 月国内 AI 原生 App 月活达 4.46 亿，豆包、千问、DeepSeek 以 3.45 亿、1.66 亿、1.27 亿居前三，DeepSeek 被千问反超降至第三。一季度 DeepSeek 月人均使用 41.7 次、平均活跃率 21%。
+    en: QuestMobile's Q1 2026 report puts China's AI-native app users at 446 million in March 2026, with Doubao (345M), Qwen (166M) and DeepSeek (127M) leading; Qwen overtook DeepSeek for second. DeepSeek users averaged 41.7 sessions per month with a 21% average activity rate in the quarter.
+  sources:
+    - type: news
+      title: QuestMobile2026年一季度AI应用洞察（QuestMobile 研究院）
+      url: https://www.questmobile.cn/research/report/2046482337382842370/
 - id: 2026-04-23-openai-gpt-5-5
   date: 2026-04-23
   category: model
@@ -763,8 +831,8 @@
     zh: DeepSeek-V4 预览版上线并开源，标配百万上下文
     en: DeepSeek releases open-weight V4 preview with 1M-token context
   summary:
-    zh: DeepSeek 上线并开源 DeepSeek-V4 预览版，V4-Pro 为1.6万亿总参数/490亿激活参数，V4-Flash 为2840亿总参数/130亿激活参数，均支持100万 Token 上下文与思考/非思考模式，权重采用 MIT 许可；采用 Token 维度压缩结合 DSA 稀疏注意力、mHC 流形约束超连接与 Muon 优化器，官方称 Agentic Coding 达开源最佳、世界知识仅略逊于 Gemini-3.1-Pro，旧接口 deepseek-chat 与 deepseek-reasoner 将于2026年7月24日停用。
-    en: "DeepSeek launched and open-sourced the DeepSeek-V4 preview: V4-Pro with 1.6T total/49B active parameters and V4-Flash with 284B total/13B active, both with 1M-token context and thinking/non-thinking modes under MIT. It combines token-wise compression with DeepSeek Sparse Attention, mHC and the Muon optimizer; DeepSeek claims open-source SOTA agentic coding and world knowledge second only to Gemini-3.1-Pro."
+    zh: DeepSeek 上线并开源 DeepSeek-V4 预览版：V4-Pro 为 1.6 万亿总参数/490 亿激活，V4-Flash 为 2840 亿总参数/130 亿激活，均支持 100 万 Token 上下文与思考/非思考模式（Non-think、Think High、Think Max），在超过 32T tokens 上预训练，权重采用 MIT 许可（专家参数 FP4、其余多为 FP8）。架构上结合压缩稀疏注意力 CSA 与高度压缩注意力 HCA、mHC 流形约束超连接和 Muon 优化器，1M 上下文中 V4-Pro 单 token 推理 FLOPs 仅为 V3.2 的 27%、KV Cache 为 10%；V4-Pro-Max 在 Codeforces 得 3206、SWE-bench Verified 80.6，官方称 Agentic Coding 达开源最佳、世界知识仅略逊于 Gemini-3.1-Pro。发布时 API 定价（每百万输入未命中/输出）V4-Pro 为 1.74/3.48 美元（缓存命中 0.145 美元）、V4-Flash 为 0.14/0.28 美元（缓存命中 0.028 美元），旧接口 deepseek-chat 与 deepseek-reasoner 于 2026 年 7 月 24 日停用。
+    en: "DeepSeek launched and open-sourced the DeepSeek-V4 preview: V4-Pro with 1.6T total/49B active parameters and V4-Flash with 284B total/13B active, both with 1M-token context and Non-think/Think High/Think Max modes, pretrained on more than 32T tokens under MIT with FP4 expert and mostly FP8 other weights. It combines Compressed Sparse Attention (CSA) and Heavily Compressed Attention (HCA), mHC and the Muon optimizer; at 1M context V4-Pro needs only 27% of V3.2's single-token inference FLOPs and 10% of its KV cache. V4-Pro-Max scores 3206 on Codeforces and 80.6 on SWE-bench Verified, with DeepSeek claiming open-source SOTA agentic coding and world knowledge second only to Gemini-3.1-Pro. Launch API prices per million cache-miss input/output tokens were $1.74/$3.48 for V4-Pro (cache hit $0.145) and $0.14/$0.28 for V4-Flash (cache hit $0.028); deepseek-chat and deepseek-reasoner were set to retire on July 24, 2026."
   sources:
     - type: official
       title: DeepSeek-V4 预览版：迈入百万上下文普惠时代（DeepSeek）
@@ -773,8 +841,17 @@
       title: DeepSeek-V4 Preview Release（DeepSeek API Docs）
       url: https://api-docs.deepseek.com/news/news260424/
     - type: paper
-      title: DeepSeek-V4 Technical Report (arXiv:2606.19348)
+      title: "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence (arXiv:2606.19348)"
       url: https://arxiv.org/abs/2606.19348
+    - type: repo
+      title: deepseek-ai/DeepSeek-V4-Pro (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro
+    - type: repo
+      title: deepseek-ai/DeepSeek-V4-Flash (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash
+    - type: news
+      title: DeepSeek V4—almost on the frontier, a fraction of the price (Simon Willison)
+      url: https://simonwillison.net/2026/apr/24/deepseek-v4/
 - id: 2026-05-06-anthropic-spacex-colossus
   date: 2026-05-06
   category: compute
@@ -1089,9 +1166,21 @@
     zh: DeepSeek 完成首轮外部融资，规模约510亿元
     en: DeepSeek closes first external round of about RMB 51 billion
   summary:
-    zh: 据 The Information 及国内媒体报道，DeepSeek 完成成立以来首轮外部融资，规模约510亿元人民币（逾70亿美元），投后估值接近4000亿元人民币、超过500亿美元；创始人梁文锋出资约200亿元为最大单一出资方，腾讯出资约100亿元，宁德时代体系约50亿元，网易、京东、IDG 资本等参投，外部投资者资金通过梁文锋管理的有限合伙平台持股，不享有投票权。
-    en: DeepSeek closed its first external funding round of about RMB 51 billion (over $7 billion), at a post-money valuation near RMB 400 billion (over $50 billion), per The Information and Chinese media. Founder Liang Wenfeng contributed about RMB 20 billion as the largest backer, followed by Tencent (~RMB 10 billion) and CATL-related entities (~RMB 5 billion); outside capital sits in a Liang-managed partnership without voting rights.
+    zh: 据 Reuters、The Information 及国内媒体报道，DeepSeek 完成成立以来首轮外部融资，募资逾 500 亿元人民币（约 74 亿美元），估值超过 500 亿美元；7 月安徽开润股份有限公司公告显示，其参与投资的基金以 29 亿元获得 DeepSeek 0.8265% 间接权益，隐含估值 3508.8 亿元（约 518 亿美元）。投资结构上，外部投资者资金进入创始人梁文锋管理的有限合伙、锁定五年且不享有投票权，国家人工智能产业投资基金是唯一直接入股并保留投票权与不受锁定约束的例外；梁文锋出资约 200 亿元为最大单一出资方，腾讯出资约 100 亿元，宁德时代体系约 50 亿元，网易、京东、IDG 资本等参投。
+    en: DeepSeek closed its first external funding round of more than RMB 50 billion (about $7.4 billion) at a valuation above $50 billion, per Reuters, The Information and Chinese media. A July filing by Anhui Korrun showed a fund it backed paid RMB 2.9 billion for a 0.8265% indirect stake, implying a RMB 350.88 billion (about $51.8 billion) valuation. Outside capital sits in a limited partnership managed by founder Liang Wenfeng with a five-year lock-up and no voting rights, except China's National AI Industry Investment Fund, which invested directly and kept voting rights without the lock-up; Liang contributed about RMB 20 billion, Tencent about RMB 10 billion and CATL-related entities about RMB 5 billion, with NetEase, JD.com and IDG Capital among other backers.
   sources:
+    - type: news
+      title: DeepSeek Closes Record $7 Billion-Plus Funding with Unusual Deal Structure (The Information)
+      url: https://www.theinformation.com/articles/deepseek-closes-record-7-billion-plus-funding-unusual-deal-structure
+    - type: news
+      title: "The Information: DeepSeek raises $7.4bn at $50bn-plus valuation (Silicon Republic)"
+      url: https://www.siliconrepublic.com/business/the-information-deepseek-raises-7-4bn-at-50bn-plus-valuation
+    - type: news
+      title: DeepSeek Reaches $52 Billion Valuation in Round Backed by Tencent, CATL (Caixin Global)
+      url: https://www.caixinglobal.com/2026-07-17/deepseek-reaches-52-billion-valuation-in-round-backed-by-tencent-catl-102465358.html
+    - type: news
+      title: 官宣投资DeepSeek，间接持股万分之一，“箱包第一股”直奔涨停（京报网）
+      url: https://news.bjd.com.cn/2026/07/17/11870458.shtml
     - type: news
       title: “不是你想投，梁文锋就会要你的钱”，DeepSeek融资510亿元（每日经济新闻）
       url: https://www.nbd.com.cn/articles/2026-06-18/4431313.html
@@ -1122,6 +1211,33 @@
     - type: news
       title: "CNBC: SpaceX to acquire the AI coding startup Cursor for $60 billion"
       url: https://www.cnbc.com/2026/06/16/spacex-spcx-cursor-acquisition-ipo.html
+- id: 2026-06-26-deepseek-dspark
+  date: 2026-06-26
+  category: opensource
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DSpark
+    - 投机解码
+    - 推理加速
+    - 开源
+  title:
+    zh: DeepSeek 开源投机解码框架 DSpark，单用户生成最高提速 85%
+    en: DeepSeek open-sources DSpark speculative decoding, boosting per-user speed up to 85%
+  summary:
+    zh: DeepSeek 开源投机解码框架 DSpark、训练评测代码库 DeepSpec 及 DSpark/Eagle3/DFlash 草稿模型检查点（MIT），采用半自回归草稿架构与置信度调度验证。在 V4 线上流量中，相较 MTP-1 基线在相同聚合吞吐下将单用户生成速度提升：V4-Flash 60%–85%、V4-Pro 57%–78%；在 80 / 35 tokens/s/用户 的 SLA 下聚合吞吐分别提升 51% 与 52%，该模块已内置于后续 V4 正式版与 V4.1-Flash。
+    en: DeepSeek open-sourced DSpark, its speculative decoding framework, with the DeepSpec training/evaluation codebase and MIT-licensed DSpark, Eagle3 and DFlash draft checkpoints; it pairs a semi-autoregressive drafter with confidence-scheduled verification. On live V4 traffic it raises per-user generation speeds over the MTP-1 baseline by 60–85% for V4-Flash and 57–78% for V4-Pro at matched aggregate throughput, and improves aggregate throughput by 51% (80 tokens/s/user SLA) and 52% (35 tokens/s/user SLA); the module ships inside later official V4 releases and V4.1-Flash.
+  sources:
+    - type: repo
+      title: "deepseek-ai/DeepSpec: training and evaluating speculative decoding (GitHub)"
+      url: https://github.com/deepseek-ai/DeepSpec
+    - type: paper
+      title: "DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation (arXiv:2607.05147)"
+      url: https://arxiv.org/abs/2607.05147
+    - type: repo
+      title: deepseek-ai/DeepSeek-V4-Pro-DSpark (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-DSpark
 - id: 2026-07-06-tencent-hunyuan-hy3
   date: 2026-07-06
   category: model
@@ -1335,6 +1451,30 @@
     - type: official
       title: Investigating three real-world incidents in our cybersecurity evaluations
       url: https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals
+- id: 2026-07-31-deepseek-v4-flash-0731
+  date: 2026-07-31
+  category: model
+  importance: 4
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V4-Flash
+    - 正式版
+    - MIT
+    - Agent
+  title:
+    zh: DeepSeek 发布 V4-Flash 正式版，Agent 基准大幅提升
+    en: DeepSeek releases official V4-Flash-0731 with major agentic gains
+  summary:
+    zh: DeepSeek-V4-Flash 正式版（0731）以公测形式上线 API，保持预览版 284B 总参数/13B 激活与 1M 上下文，仅重新后训练并附带 DSpark 投机解码模块。Terminal Bench 2.1 从 61.8 升至 82.7、DeepSWE 7.3→54.4、Cybergym 38.7→76.7、Toolathlon-Verified 49.7→70.3、DSBench-FullStack 37.0→68.7，原生支持 Responses API 与 Codex，权重以 MIT 许可开源。
+    en: The official DeepSeek-V4-Flash-0731 entered public beta on the API with the same 284B-total/13B-active architecture and 1M context as the preview, re-post-trained and fitted with a DSpark speculative decoding module. It lifts Terminal Bench 2.1 from 61.8 to 82.7, DeepSWE from 7.3 to 54.4, Cybergym from 38.7 to 76.7, Toolathlon-Verified from 49.7 to 70.3 and DSBench-FullStack from 37.0 to 68.7, adds native Responses API and Codex support, and ships MIT-licensed weights.
+  sources:
+    - type: official
+      title: "Change Log: 2026-07-31 DeepSeek-V4-Flash Update (DeepSeek API Docs)"
+      url: https://api-docs.deepseek.com/updates
+    - type: repo
+      title: deepseek-ai/DeepSeek-V4-Flash-0731 (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731
 - id: 2026-08-01-openai-ten-advances-mathematics
   date: 2026-08-01
   category: research
@@ -1383,6 +1523,63 @@
     - type: news
       title: 寒武纪：上半年净利润23.11亿元，同比增122.61%（证券时报/人民财讯）
       url: https://www.stcn.com/article/detail/4064724.html
+- id: 2026-08-13-deepseek-harness-open-source
+  date: 2026-08-13
+  category: opensource
+  importance: 4
+  region: cn
+  org: DeepSeek, 北京大学
+  tags:
+    - DeepSeek Harness
+    - AI Agent
+    - Cordis
+    - 开源
+  title:
+    zh: DeepSeek 开源 Agent 运行时 Harness，采用 MIT 许可
+    en: DeepSeek open-sources DeepSeek Harness agent runtime under MIT
+  summary:
+    zh: DeepSeek 以 MIT 许可开源 Agent 运行时 DeepSeek Harness v0.1（命令行 dsh，Node.js），基于与北京大学合作的 Cordis 插件内核，模型、工具、会话、沙箱、Agent 循环与 UI 全部为可替换插件（默认部署约 159 个插件），提供标准、PTC、极简、创造四种模式。发布次日（8 月 14 日）已获 7.26 万星、6200 fork，到 2026 年 12 月中旬约 29.6 万星、3.7 万 fork，其极简模式被用于 V4 系列的官方基准评测。
+    en: DeepSeek open-sourced DeepSeek Harness v0.1 under MIT, a Node.js agent runtime built on the Cordis plugin kernel (co-developed with Peking University) in which models, tools, sessions, sandboxes, the agent loop and the UI are all swappable plugins (about 159 in a default deployment), with Standard, PTC, Minimal and Creator modes. The repo reached 72.6k GitHub stars and 6.2k forks the day after launch and stood at roughly 296k stars and 37k forks by mid-December 2026, and its minimal mode is used for DeepSeek's official V4 benchmarks.
+  sources:
+    - type: repo
+      title: "deepseek-ai/deepseek-harness: Everything is a Plugin (GitHub)"
+      url: https://github.com/deepseek-ai/deepseek-harness
+    - type: official
+      title: DeepSeek Harness（DeepSeek）
+      url: https://www.deepseek.com/en/harness/
+    - type: news
+      title: DeepSeek Open-Sources Harness, an All-Plugin Agent Runtime (NYU Shanghai RITS)
+      url: https://rits.shanghai.nyu.edu/ai/deepseek-harness-cordis-everything-is-a-plugin/
+- id: 2026-08-13-deepseek-v4-pro-ga
+  date: 2026-08-13
+  category: model
+  importance: 4
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V4-Pro
+    - 正式版
+    - 峰谷定价
+    - Responses API
+  title:
+    zh: DeepSeek 发布 V4-Pro 正式版，并改行峰谷定价
+    en: DeepSeek ships V4-Pro GA and moves its API to peak/off-peak pricing
+  summary:
+    zh: DeepSeek-V4-Pro 正式版（0813）上线 App、Web 与 API，保持 1.6T 总参数/49B 激活与 1M 上下文并附带 DSpark 模块；Terminal Bench 2.1 从 72.1 升至 87.9、DeepSWE 12.8→62.7、Cybergym 52.7→83.3、Toolathlon-Verified 55.9→74.1，新增 low/high/max 三档思考强度与原生 OpenAI Responses API。自 2026-08-16 16:00 UTC 起改行峰谷定价（谷时为峰时一半）：V4-Pro 谷/峰缓存命中 0.022/0.044、未命中 0.66/1.32、输出 1.98/3.96 美元，V4-Flash 为 0.007/0.014、0.22/0.44、0.66/1.32 美元。
+    en: "DeepSeek-V4-Pro-0813 reached general availability across app, web and API with the same 1.6T-total/49B-active architecture, 1M context and a DSpark module. It lifts Terminal Bench 2.1 from 72.1 to 87.9, DeepSWE from 12.8 to 62.7, Cybergym from 52.7 to 83.3 and Toolathlon-Verified from 55.9 to 74.1, and adds low/high/max reasoning effort plus native OpenAI Responses API support. From 16:00 UTC on Aug 16, 2026 API pricing became peak/off-peak (off-peak at half price): per million tokens, V4-Pro costs $0.022/$0.044 cache-hit, $0.66/$1.32 cache-miss and $1.98/$3.96 output, and V4-Flash $0.007/$0.014, $0.22/$0.44 and $0.66/$1.32."
+  sources:
+    - type: official
+      title: DeepSeek-V4-Pro GA Release (DeepSeek API Docs)
+      url: https://api-docs.deepseek.com/news/news260813/
+    - type: repo
+      title: deepseek-ai/DeepSeek-V4-Pro-0813 (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813
+    - type: official
+      title: "Change Log: 2026-08-13 DeepSeek-V4-Pro Update (DeepSeek API Docs)"
+      url: https://api-docs.deepseek.com/updates
+    - type: official
+      title: Models & Pricing (DeepSeek API Docs)
+      url: https://api-docs.deepseek.com/quick_start/pricing
 - id: 2026-08-17-openai-ports-pike-8gw
   date: 2026-08-17
   category: compute
@@ -1461,6 +1658,30 @@
     - type: news
       title: 阿里巴巴宣布：800亿港元，拟配售新股（证券时报）
       url: https://www.stcn.com/article/detail/4102779.html
+- id: 2026-08-21-deepseek-v4-flash-vision-exp
+  date: 2026-08-21
+  category: model
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - 多模态
+    - 视觉理解
+    - DeepSeek-V4
+    - 实验模型
+  title:
+    zh: DeepSeek 上线 V4-Flash-Vision-Exp 视觉理解实验模型
+    en: DeepSeek launches V4-Flash-Vision-Exp experimental vision model
+  summary:
+    zh: DeepSeek 上线首个 V4 系列多模态实验模型 DeepSeek-V4-Flash-Vision-Exp（模型名 deepseek-v4-flash-vision-exp），在 V4-Flash 架构上加入视觉模块并继续训练。纯文本 Agent 能力保持相当（Terminal Bench 2.1 83.9、DeepSWE 59.3），视觉 Agent 基准提升（ApexBench 36.5、Chartography 64.3、Agents' Last Exam 27.3），API 定价与 V4-Flash 相同。
+    en: DeepSeek launched DeepSeek-V4-Flash-Vision-Exp (model ID deepseek-v4-flash-vision-exp), its first experimental multimodal model in the V4 family, adding a vision module to V4-Flash and continuing training. Text-only agent performance holds up (Terminal Bench 2.1 83.9, DeepSWE 59.3) while multimodal agent benchmarks jump (ApexBench 36.5, Chartography 64.3, Agents' Last Exam 27.3), at the same API price as V4-Flash.
+  sources:
+    - type: official
+      title: "Change Log: 2026-08-21 DeepSeek-V4-Flash-Vision-Exp Release (DeepSeek API Docs)"
+      url: https://api-docs.deepseek.com/updates
+    - type: repo
+      title: deepseek-ai/DeepSeek-V4-Flash-Vision-Exp (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp
 - id: 2026-08-23-alibaba-hk-8-billion-placing
   date: 2026-08-23
   category: business
@@ -1575,15 +1796,51 @@
     zh: DeepSeek 发布 V4.1-Flash：552B 原生多模态
     en: DeepSeek releases V4.1-Flash, a 552B natively multimodal model
   summary:
-    zh: DeepSeek 发布 V4.1-Flash，为全新架构家族中最小模型，采用多模态 MoE 架构，主干参数552B，支持100万 Token 上下文与原生视觉理解；通过因果编解码器（CED）架构，解码每 Token 激活16B、预填充仅激活8B，全局 KV Cache 降至每 Token 890字节、约为 V4-Flash 的1/4；API 模型名改为 deepseek-flash，官方公布 GPQA Diamond 90.9、Codeforces 3471、Terminal-Bench 2.1 90.6 等成绩。
-    en: "DeepSeek released DeepSeek-V4.1-Flash, the smallest model in its new architecture family: a multimodal MoE with a 552B backbone, 1M-token context and native visual understanding. Its Causal Encoder-Decoder design activates 16B parameters per token in decode and 8B in prefill, cutting the always-in-HBM KV cache to 890 bytes per token (about one-quarter of V4-Flash's); it is served as deepseek-flash, with GPQA Diamond 90.9, Codeforces rating 3471 and Terminal-Bench 2.1 90.6."
+    zh: DeepSeek 发布全新架构家族中最小模型 DeepSeek-V4.1-Flash：多模态 MoE，主干 552B 参数、1M 上下文，在 45T tokens 多模态语料上从头预训练。其采用 40 层因果编解码器（CED，20 层编码器+20 层解码器），预填充每 Token 仅激活 8B、解码激活 16B；CSA2 跨层复用与 FP4 KV 缓存使常驻 HBM 的全局 KV Cache 降至每 Token 890 字节（约为 V4-Flash 的 1/4），持久 KV 占用约 1/8，并内置 196B 参数的 Engram 条件记忆与 DSpark 投机解码。API 模型名改为 deepseek-flash，思考强度支持 1–100 连续调节，价格降至谷/峰每百万输入缓存命中 0.003/0.006、未命中 0.15/0.30、输出 0.60/1.20 美元；官方成绩包括 GPQA Diamond 90.9、HLE 36.8（纯文本 39.1）、Codeforces 3471、Terminal-Bench 2.1 90.6、DeepSWE v1.1 74.2、CyberGym 88.1，V4-Flash 与 V4-Flash-Vision-Exp 同时退役，V4-Pro 在用户需求下继续提供。
+    en: "DeepSeek released DeepSeek-V4.1-Flash, the smallest model in its new architecture family: a multimodal MoE with a 552B backbone, 1M context and pretraining from scratch on a 45T-token multimodal corpus. Its 40-layer Causal Encoder-Decoder (20 encoder + 20 decoder layers) activates 16B parameters per token in decode and only 8B in prefill, while CSA2 cross-layer reuse and FP4 KV caching cut the always-in-HBM global KV cache to 890 bytes per token (about one-quarter of V4-Flash's) and persistent KV cache to about one-eighth; it includes a 196B-parameter Engram memory and DSpark speculative decoding. It is served as deepseek-flash with reasoning effort adjustable from 1 to 100, at off-peak/peak prices of $0.003/$0.006 cache-hit, $0.15/$0.30 cache-miss and $0.60/$1.20 output per million tokens, with GPQA Diamond 90.9, HLE 36.8 (39.1 text-only), Codeforces 3471, Terminal-Bench 2.1 90.6, DeepSWE v1.1 74.2 and CyberGym 88.1; V4-Flash and V4-Flash-Vision-Exp were retired, while V4-Pro continues after user demand."
   sources:
     - type: official
-      title: DeepSeek-V4.1-Flash Release（DeepSeek API Change Log）
+      title: "DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient (DeepSeek)"
+      url: https://www.deepseek.com/en/news/deepseek-v4-1-flash/
+    - type: official
+      title: "Change Log: 2026-09-10 DeepSeek-V4.1-Flash Release (DeepSeek API Docs)"
       url: https://api-docs.deepseek.com/updates
     - type: paper
       title: "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression (arXiv:2609.19969)"
       url: https://arxiv.org/abs/2609.19969
+    - type: repo
+      title: deepseek-ai/DeepSeek-V4.1-Flash (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash
+    - type: official
+      title: Models & Pricing (DeepSeek API Docs)
+      url: https://api-docs.deepseek.com/quick_start/pricing
+- id: 2026-09-24-deepseek-arr-1b
+  date: 2026-09-24
+  category: business
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - 营收
+    - API
+    - 毛利率
+    - 估值
+  title:
+    zh: 报道：DeepSeek 年化收入达 10 亿美元
+    en: "Report: DeepSeek annualised revenue run rate reaches $1 billion"
+  summary:
+    zh: 据 The Information 援引知情人士，DeepSeek 年化收入运行速率已达到 10 亿美元、较数月前翻倍以上，创始人梁文锋在近期投资者会议上披露该数字。该媒体 8 月还报道，2026 年前 7 个月 DeepSeek 营收约 4.75 亿元（约 10 倍于 2025 年全年）、净亏损约 7.15 亿元，综合毛利率 44.6%、API 业务毛利率 82.9%。
+    en: The Information reported that DeepSeek's annualised revenue run rate reached $1 billion, more than double its level a few months earlier, citing people familiar with the matter; the figure was shared by founder Liang Wenfeng at a recent investor meeting. Its August report said DeepSeek booked about RMB 475 million in revenue in January–July 2026 (roughly 10x all of 2025) with a net loss of about RMB 715 million, a 44.6% overall gross margin and an 82.9% API gross margin.
+  sources:
+    - type: news
+      title: DeepSeek's Revenue Reaches $70 Million as of July, Tenfold Jump from 2025 (The Information)
+      url: https://www.theinformation.com/articles/deepseeks-revenue-reaches-70-million-july-tenfold-jump-2025
+    - type: news
+      title: DeepSeek revenue already nearly 10 times last year; API gross margin 82.9 percent (DigitalToday)
+      url: https://www.digitaltoday.co.kr/en/view/96900/deepseek-revenue-already-nearly-10-times-last-year-api-gross-margin-82-9-percent
+    - type: news
+      title: DeepSeek doubles its annual revenue to $1 billion on the eve of its IPO (36Kr)
+      url: https://eu.36kr.com/en/p/3998096784562053
 - id: 2026-09-29-white-house-accord-super-intelligence
   date: 2026-09-29
   category: policy
@@ -1608,6 +1865,33 @@
     - type: news
       title: How does Trump's White House AI accord work?
       url: https://www.aljazeera.com/economy/2026/9/30/how-does-trumps-white-house-ai-accord-work
+- id: 2026-09-30-deepseek-ascend-kernels
+  date: 2026-09-30
+  category: compute
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - 华为昇腾
+    - DeepGEMM
+    - DeepEP
+    - 国产算力
+  title:
+    zh: DeepSeek 开源昇腾版 DeepGEMM 与 DeepEP
+    en: DeepSeek open-sources Ascend ports of DeepGEMM and DeepEP
+  summary:
+    zh: DeepSeek 开源面向华为昇腾 950 系列 NPU 的算子库 DeepGEMM-Ascend 与通信库 DeepEP-Ascend：前者 API 兼容 DeepGEMM，支持 BF16/FP8/FP4 GEMM、MQA logits 与 MegaMoE；后者提供 MoE 专家并行 all-to-all、FP8 dispatch 与延迟 epilogue，在昇腾 950DT 上 EP8 的 dispatch 达 373–375 GB/s、combine 达 345–347 GB/s；其昇腾内核通过 9 月上旬开源的运行时编译库 DeepJIT 编译。
+    en: "DeepSeek open-sourced DeepGEMM-Ascend and DeepEP-Ascend for Huawei Ascend 950 NPUs: the former is API-compatible with DeepGEMM and supports BF16/FP8/FP4 GEMM, MQA logits and MegaMoE, while the latter provides MoE expert-parallel all-to-all with FP8 dispatch and deferred epilogues, reaching 373–375 GB/s dispatch and 345–347 GB/s combine at EP8 on Ascend 950DT; its Ascend kernels are compiled at runtime through DeepJIT, open-sourced in early September."
+  sources:
+    - type: repo
+      title: deepseek-ai/DeepGEMM-Ascend (GitHub)
+      url: https://github.com/deepseek-ai/DeepGEMM-Ascend
+    - type: repo
+      title: deepseek-ai/DeepEP-Ascend (GitHub)
+      url: https://github.com/deepseek-ai/DeepEP-Ascend
+    - type: repo
+      title: deepseek-ai/DeepJIT (GitHub)
+      url: https://github.com/deepseek-ai/DeepJIT
 - id: 2026-10-07-nvidia-nemotron-imo-ioi-recipe
   date: 2026-10-07
   category: opensource
@@ -1701,6 +1985,80 @@
     - type: repo
       title: meta-models/Muse-Spark-Open-816B-A42B（Hugging Face 模型卡）
       url: https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B
+- id: 2026-10-17-deepseek-v4-1-flash-1017
+  date: 2026-10-17
+  category: model
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V4.1-Flash
+    - 版本更新
+    - 搜索API
+  title:
+    zh: DeepSeek 升级 V4.1-Flash-1017 并开放自研搜索 API
+    en: DeepSeek updates V4.1-Flash to 1017 and opens its in-house search API
+  summary:
+    zh: DeepSeek-V4.1-Flash 升级至 DeepSeek-V4.1-Flash-1017（deepseek-flash 调用方式与价格不变）：HLE 由 36.8 升至 42.6、Terminal-Bench 4.0 31.2→42.3、DeepSWE v1.1 74.2→77.0、ProgramBench 20.3→29.1、Apex Bench v1.1 72.1、Automation-Bench 60.5，同时缩短任务耗时与输出长度。同日开放自研搜索引擎的 Search 与 Fetch API（每千次成功请求 0.75 美元），官方称其索引数千亿网页、日均处理数亿次搜索请求。
+    en: DeepSeek-V4.1-Flash was upgraded to DeepSeek-V4.1-Flash-1017 under the same deepseek-flash API name and pricing, lifting HLE from 36.8 to 42.6, Terminal-Bench 4.0 from 31.2 to 42.3, DeepSWE v1.1 from 74.2 to 77.0 and ProgramBench from 20.3 to 29.1 (plus Apex Bench 72.1 and Automation-Bench 60.5) while cutting runtime and output length. The same day DeepSeek opened Search and Fetch APIs for its in-house search engine at $0.75 per 1,000 successful requests, saying it indexes hundreds of billions of pages and handles hundreds of millions of queries daily.
+  sources:
+    - type: official
+      title: "Change Log: 2026-10-17 DeepSeek-V4.1-Flash-1017 Update / Opening up the in-house search API (DeepSeek API Docs)"
+      url: https://api-docs.deepseek.com/updates
+    - type: repo
+      title: deepseek-ai/DeepSeek-V4.1-Flash-1017 (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
+    - type: official
+      title: "Models & Pricing: Search & Fetch API Pricing (DeepSeek API Docs)"
+      url: https://api-docs.deepseek.com/quick_start/pricing
+- id: 2026-10-20-deepseek-deepinfer-open-source
+  date: 2026-10-20
+  category: opensource
+  importance: 4
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepInfer
+    - 推理框架
+    - 开源
+    - 昇腾
+  title:
+    zh: DeepSeek 开源生产级推理框架 DeepInfer
+    en: DeepSeek open-sources DeepInfer, its production inference framework
+  summary:
+    zh: DeepSeek 以 Apache 2.0 许可开源支撑其大规模生产服务的推理框架 DeepInfer（最初主要基于 vLLM 构建），本次开源面向离线推理，支持 DeepSeek-V4.1-Flash，可运行于 NVIDIA SM100 GPU 与华为昇腾 950 NPU。其包含 FlashMLA、DeepGEMM、DeepEP 等优化内核、DSpark 投机解码与置信度调度验证、SWA bounded replay、异步调度、批次不变推理、确定性采样与结构化输出，但不含 KV Cache 系统、PD 分离与跨副本负载均衡。
+    en: DeepSeek open-sourced DeepInfer under Apache 2.0, the inference framework powering its large-scale production services and originally built mainly on vLLM; this release covers offline inference for DeepSeek-V4.1-Flash on NVIDIA SM100 GPUs and Huawei Ascend 950 NPUs, bundling optimized kernels (FlashMLA, DeepGEMM, DeepEP and more), DSpark speculative decoding, SWA bounded replay, asynchronous scheduling, batch-invariant inference, deterministic sampling and structured outputs, while omitting a KV-cache system, prefill/decode disaggregation and cross-replica load balancing.
+  sources:
+    - type: repo
+      title: "deepseek-ai/DeepInfer: High-performance, large-scale inference framework for DeepSeek models (GitHub)"
+      url: https://github.com/deepseek-ai/DeepInfer
+- id: 2026-10-22-deepseek-second-funding
+  date: 2026-10-22
+  category: business
+  importance: 4
+  region: cn
+  org: DeepSeek
+  tags:
+    - 融资
+    - 估值
+    - 腾讯
+    - 宁德时代
+  title:
+    zh: DeepSeek 完成第二轮融资约 1000 亿元，估值超 6000 亿元
+    en: DeepSeek raises about RMB 100 billion in second round at over RMB 600 billion valuation
+  summary:
+    zh: 据路透社报道，DeepSeek 新一轮融资募资约 1000 亿元人民币（约 150 亿美元），为原定 500 亿元目标的两倍，投资方超过 15 家，腾讯与宁德时代为最大出资方，新投资方包括兆易创新、美团、吉利与美的，博裕、CPE、君联与 IDG 参投；融资前估值 5000 亿元。11 月下旬工商变更显示持股平台新增 31 名合伙人（含中国移动、中国电信、小红书、携程、vivo、立讯精密、长鑫存储等），媒体依据工商信息报道本轮合计募资 1055 亿元、投后估值 6078 亿元（约 910 亿美元，未经公司确认）。
+    en: "Reuters reported that DeepSeek raised about RMB 100 billion (roughly $15 billion) in its latest round, double its original RMB 50 billion target, from more than 15 investors: Tencent and CATL were the largest backers, joined by new investors GigaDevice, Meituan, Geely and Midea plus Boyu, CPE, Legend Capital and IDG. The pre-money valuation was RMB 500 billion. A late-November business-registration change added 31 partners to its holding platform (including China Mobile, China Telecom, Xiaohongshu, Trip.com, vivo, Luxshare and CXMT), with media citing the filing to report RMB 105.5 billion raised and a RMB 607.8 billion post-money valuation (about $91 billion, unconfirmed by the company)."
+  sources:
+    - type: news
+      title: DeepSeek wrapping up $15 billion fundraising to fuel AI race, sources say (Reuters via KSL.com)
+      url: https://www.ksl.com/article/51639460/deepseek-wrapping-up-15-billion-fundraising-to-fuel-ai-race
+    - type: news
+      title: DeepSeek最新估值或达6078亿元（PANews）
+      url: https://www.panewslab.com/zh/articles/01a208d4-a4e5-7523-900e-1b1f4bc0670c
+    - type: news
+      title: DeepSeek Reportedly Valued at Up to RMB607.8B in Latest Funding Round (AASTOCKS)
+      url: https://www.aaastocks.com/en/mobile/News.aspx?NewsID=NOW.1556160&NewsSource=HK6&NewsType=
 - id: 2026-10-26-anthropic-s1-compute-commitments
   date: 2026-10-26
   category: compute
@@ -1822,7 +2180,7 @@
       title: Introducing Claude Fable 5.2 and Claude Mythos 5.2
       url: https://www.anthropic.com/news/claude-fable-and-mythos-5-2
 - id: 2026-11-12-nvidia-huang-resigns-reinstated
-  date: "2026-11-12"
+  date: 2026-11-12
   category: business
   importance: 4
   region: us
@@ -1845,6 +2203,33 @@
     - type: official
       title: NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director
       url: https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director
+- id: 2026-11-13-deepseek-app-apis
+  date: 2026-11-13
+  category: model
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - 应用API
+    - 联网搜索
+    - 文件输入
+    - 语音
+  title:
+    zh: DeepSeek 开放全套应用 API：联网搜索、文件、语音
+    en: DeepSeek opens full app APIs for web search, files, voice and safety
+  summary:
+    zh: DeepSeek 将 App 对话能力开放给开发者：deepseek-flash 在 Messages、Responses 与 Chat Completions 接口中支持联网搜索、深度思考搜索、文件输入（PDF/Office/图片解析）、URL 阅读与模型安全校验，并将 Search/Fetch、OCR、ASR、TTS 作为独立 API 提供。定价为 Search 与 Fetch 每千次成功请求 0.75 美元、文件解析/OCR 每千页 0.225 美元、TTS 每万字符 0.45 美元、ASR 每小时 0.116 美元；自 2026 年 11 月 18 日 12:00（北京时间）起服务端搜索与抓取工具调用不再单独计费而按模型 token 计费，并开源可导入历史对话的演示客户端 chat-demo。
+    en: "DeepSeek opened its app capabilities to developers: deepseek-flash now supports web search, deep-thinking search, file input (PDF/Office/images), URL reading and a model safety check across the Messages, Responses and Chat Completions APIs, with Search/Fetch, OCR, ASR and TTS also available as standalone APIs. List prices are $0.75 per 1,000 Search or Fetch requests, $0.225 per 1,000 pages parsed/OCR'd, $0.45 per 10,000 TTS characters and $0.116 per hour of ASR; from 12:00 Beijing time on Nov 18, 2026 server-side search/fetch tool calls are billed as model tokens rather than separately, and DeepSeek open-sourced a chat-demo client that can import chat history."
+  sources:
+    - type: official
+      title: "Change Log: 2026-11-13 Releasing the full suite of application APIs (DeepSeek API Docs)"
+      url: https://api-docs.deepseek.com/updates
+    - type: official
+      title: "Models & Pricing: Search & Fetch, File Parsing & OCR, Speech (DeepSeek API Docs)"
+      url: https://api-docs.deepseek.com/quick_start/pricing
+    - type: repo
+      title: deepseek-ai/chat-demo (GitHub)
+      url: https://github.com/deepseek-ai/chat-demo
 - id: 2026-11-16-alibaba-qwen4-max
   date: 2026-11-16
   category: model
@@ -2040,6 +2425,81 @@
     - type: news
       title: 腾讯 AI 登上《Nature》主刊（腾讯新闻）
       url: https://news.qq.com/rain/a/20261126A0H5Z400
+- id: 2026-12-01-deepseek-deepinfer-ascend
+  date: 2026-12-01
+  category: compute
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - 昇腾950DT
+    - DeepInfer
+    - 推理优化
+    - 国产算力
+  title:
+    zh: DeepSeek 开源 DeepInfer 昇腾生产级推理代码
+    en: DeepSeek open-sources production-grade DeepInfer code for Huawei Ascend
+  summary:
+    zh: DeepSeek 开源 DeepInfer 面向华为昇腾平台的生产级推理优化代码，称其在昇腾上实现世界一流水平的低延迟与成本效率，并已在生产中承载 V4.1-Flash 的大规模用户流量。在昇腾 950DT-PC16 上，该实现实现首 token 中位延迟 277 毫秒、单卡输出 138 tokens/s、每卡每小时收入 118 元（约 17.7 美元）。
+    en: DeepSeek open-sourced production-grade DeepInfer inference optimizations for Huawei Ascend, claiming world-class low latency and cost efficiency on Ascend and that the code already carries large-scale V4.1-Flash production traffic. On Ascend 950DT-PC16 it reports a 277 ms median first-token latency, 138 output tokens/s and RMB 118 (about $17.7) revenue per card per hour.
+  sources:
+    - type: repo
+      title: deepseek-ai/DeepInfer（GitHub，2026-11-28 更新日志与 12-01 提交）
+      url: https://github.com/deepseek-ai/DeepInfer
+    - type: news
+      title: DeepSeek Opens a Way to Run Its AI Models on Huawei Chips (Caixin Global)
+      url: https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html
+- id: 2026-12-03-deepseek-systemic-risk-policy
+  date: 2026-12-03
+  category: policy
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - AI安全
+    - 开源权重
+    - 系统性风险
+    - 治理
+  title:
+    zh: DeepSeek 发布系统性风险政策：L3 级模型须留安全裕度方可开源
+    en: DeepSeek publishes systemic-risk policy gating frontier open-weight releases
+  summary:
+    zh: DeepSeek 在透明度中心发布《DeepSeek AI Systemic Risk Management Policy Summary》，将网络攻击、化生风险、有害操纵与失控四类风险按能力分 L1–L3 三档：L1 可直接服务并开源，L2 需红线分析、缓解措施与 AI 科技伦理委员会批准，达到前沿水平的 L3 模型只有在红线分析得出有内部记录的安全裕度时才能发布权重。所有开源候选模型须在关闭服务端防护后重新评测，现有 MIT 权重不受影响；该文件数小时内从透明度中心撤下、原 PDF 随后返回 404，路透社等媒体于 12 月 3 日报道此事。
+    en: "DeepSeek published a “DeepSeek AI Systemic Risk Management Policy Summary” on its Transparency Center, tiering cyber-offense, chemical/biological, harmful-manipulation and loss-of-control risk from L1 to L3: L1 models may be served and released; L2 requires red-line analysis, mitigations and approval from its AI technology ethics committee; and L3 (frontier-level) weights may only be released if red-line analysis documents an internal margin of safety. All open-weight candidates must be re-evaluated with service-layer safeguards disabled, existing MIT weights are unaffected, and the document was removed from the site within hours with its PDF URL later returning 404; Reuters reported the policy on Dec 3."
+  sources:
+    - type: official
+      title: DeepSeek AI Systemic Risk Management Policy Summary（互联网档案馆快照，原 PDF 链接已下线）
+      url: https://web.archive.org/web/20261203151014/https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf
+    - type: news
+      title: DeepSeek sets safety conditions for releasing its most capable model weights (TechNode)
+      url: https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/
+- id: 2026-12-10-deepseek-star-ipo-plan
+  date: 2026-12-10
+  category: business
+  importance: 4
+  region: cn
+  org: DeepSeek
+  tags:
+    - IPO
+    - 科创板
+    - 估值
+    - 上交所
+  title:
+    zh: 路透：DeepSeek 拟科创板 IPO，目标估值约 2500 亿美元
+    en: "Reuters: DeepSeek targets about $250 billion valuation in Shanghai STAR IPO"
+  summary:
+    zh: 路透社援引两名知情人士报道，DeepSeek 拟在上交所科创板 IPO 中寻求约 2500 亿美元估值，计划在 2027 年 2 月 6 日（农历新年假期开始）前提交申请，预计经加速审核后于 2027 年年中挂牌。报道称其 10 月融资后估值超 6000 亿元（约 900 亿美元）、6 月首轮融资时估值 3513 亿元（约 526 亿美元），并提及 The Information 9 月报道其年化收入约 10 亿美元；DeepSeek 未回应置评请求，时间表与估值尚未最终确定。
+    en: Reuters reported, citing two people, that DeepSeek is seeking a valuation of around $250 billion in a Shanghai STAR Market IPO and aims to file by Feb 6, 2027 (the start of the Lunar New Year holiday), targeting a listing around mid-2027 under an expedited review. The report said DeepSeek was valued at over RMB 600 billion (about $90 billion) after its October round versus RMB 351.3 billion (about $52.6 billion) in June, and noted The Information's September report of roughly $1 billion in annualised revenue; DeepSeek did not comment and the timetable and valuation are not final.
+  sources:
+    - type: news
+      title: DeepSeek Reportedly Targets IPO Valuation of ~USD250B, Nearly Tripling from October (AASTOCKS)
+      url: https://www.aastocks.com/en/mobile/news.aspx?newsid=NOW.1559094&newssource=AAFN&newstype=71
+    - type: news
+      title: DeepSeek Weighs Roughly $250 Billion Valuation for Shanghai STAR Market IPO (VCPost)
+      url: https://vcpost.com/articles/131309/20261215/deepseek-weighs-roughly-250-billion-valuation-shanghai-star-market-ipo-nearly-triple-its-october.htm
+    - type: news
+      title: "DeepSeek targets $250b valuation for Shanghai IPO: sources (Tech in Asia)"
+      url: https://www.techinasia.com/news/deepseek-targets-250b-valuation-shanghai-ipo-sources
 - id: 2026-12-11-gpt-6-3-astra
   date: 2026-12-11
   category: model
@@ -2067,6 +2527,33 @@
     - type: official
       title: GPT-6.3 Astra Model | OpenAI API
       url: https://developers.openai.com/api/docs/models/gpt-6.3-astra
+- id: 2026-12-14-deepseek-v4-1-flash-1214
+  date: 2026-12-14
+  category: model
+  importance: 4
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V4.1-Flash
+    - 昇腾950DT
+    - Computer Use
+    - 开源权重
+  title:
+    zh: DeepSeek 发布 V4.1-Flash-1214，昇腾英伟达联合训练
+    en: DeepSeek releases V4.1-Flash-1214 trained jointly on Nvidia and Ascend 950DT
+  summary:
+    zh: DeepSeek 将 deepseek-flash 升级至 DeepSeek-V4.1-Flash-1214，称该版本通过英伟达 GPU 与昇腾 950DT 联合训练，API 调用方式与价格保持不变。相较 1017 版，Terminal Bench 4.1 由 39.2 升至 61.1、Terminal Bench Science 0.1 由 11.3 升至 46.5、OSWorld V2.1（离线 82 题）由 74.9 升至 83.3、THU-ResearchMath 由 42.7 升至 65.7、SWE-sweep 由 4.9 升至 13.1，并以并行工具调用缩短端到端耗时，强化长程 Computer Use 与算子/框架编写等自我改进能力；权重以 MIT 许可在 Hugging Face 与 ModelScope 开源。
+    en: DeepSeek upgraded deepseek-flash to DeepSeek-V4.1-Flash-1214, which it says was trained jointly on Nvidia GPUs and Ascend 950DT with unchanged API access and pricing. Versus 1017, Terminal Bench 4.1 rises from 39.2 to 61.1, Terminal Bench Science 0.1 from 11.3 to 46.5, OSWorld V2.1 (82-task offline subset) from 74.9 to 83.3, THU-ResearchMath from 42.7 to 65.7 and SWE-sweep from 4.9 to 13.1; parallel tool calls cut end-to-end task time, long-horizon Computer Use improves, and MIT-licensed weights are on Hugging Face and ModelScope.
+  sources:
+    - type: official
+      title: "Change Log: 2026-12-14 DeepSeek-V4.1-Flash-1214 Update (DeepSeek API Docs)"
+      url: https://api-docs.deepseek.com/updates
+    - type: official
+      title: "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort (DeepSeek API Docs)"
+      url: https://api-docs.deepseek.com/news/news261214/
+    - type: repo
+      title: deepseek-ai/DeepSeek-V4.1-Flash-1214 (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
 - id: 2026-12-14-openai-skydive
   date: 2026-12-14
   category: model
