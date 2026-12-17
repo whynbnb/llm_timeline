@@ -1,0 +1,44 @@
+# AI 时间线 · 2012 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2012-07-03-dropout-paper
+  date: 2012-07-03
+  category: research
+  importance: 4
+  region: ca
+  org: University of Toronto
+  tags:
+    - 论文
+    - Dropout
+    - 正则化
+    - 深度学习
+  title:
+    zh: Hinton 团队发表 Dropout 论文，提出随机失活正则化
+    en: "Hinton's group posts the Dropout paper on preventing co-adaptation"
+  summary:
+    zh: Geoffrey Hinton、Nitish Srivastava、Alex Krizhevsky、Ilya Sutskever 与 Ruslan Salakhutdinov 发表《Improving neural networks by preventing co-adaptation of feature detectors》，提出训练时随机让一半特征检测器失活的 Dropout 方法，显著抑制过拟合，在语音识别与目标识别任务上刷新纪录；Dropout 随后被 AlexNet 采用并成为深度学习标准组件。
+    en: "Geoffrey Hinton, Nitish Srivastava, Alex Krizhevsky, Ilya Sutskever and Ruslan Salakhutdinov posted \"Improving neural networks by preventing co-adaptation of feature detectors\", introducing dropout — randomly omitting half of the feature detectors during training — which reduced overfitting and set new speech and object recognition records; AlexNet adopted it and it became a standard deep learning component."
+  sources:
+    - type: paper
+      title: "Improving neural networks by preventing co-adaptation of feature detectors (arXiv:1207.0580)"
+      url: https://arxiv.org/abs/1207.0580
+- id: 2012-12-03-alexnet-nips-paper
+  date: 2012-12-03
+  category: research
+  importance: 5
+  region: ca
+  org: University of Toronto
+  tags:
+    - 论文
+    - AlexNet
+    - 卷积神经网络
+    - GPU
+  title:
+    zh: AlexNet 赢得 ImageNet 2012：两块 GTX 580 训练 5–6 天
+    en: "AlexNet wins ImageNet 2012, trained on two GTX 580 GPUs"
+  summary:
+    zh: "Krizhevsky、Sutskever 与 Hinton 的 8 层卷积网络（5 卷积 + 3 全连接，约 6,000 万参数、65 万神经元）在 2 块 NVIDIA GTX 580 3GB 显卡上用 ReLU、Dropout 与数据增强训练 120 万张图像约 5–6 天；其 ILSVRC-2012 提交（7 模型集成，其中 2 个在 ImageNet Fall 2011 上预训练）取得 15.3% top-5 错误率，远低于第二名 26.2%（单模型 18.2%）；论文发表于 NIPS 2012，被视为深度学习与 GPU 训练时代的开端。"
+    en: "Krizhevsky, Sutskever and Hinton's eight-layer convolutional network (five convolutional and three fully connected layers, about 60 million parameters and 650,000 neurons) trained on 1.2 million ImageNet images for five to six days on two NVIDIA GTX 580 3GB GPUs using ReLU, dropout and data augmentation; its ILSVRC-2012 entry, an ensemble of seven models (two pre-trained on the ImageNet Fall 2011 release), won with a 15.3% top-5 error rate versus 26.2% for the runner-up (a single model scored 18.2%); the NIPS 2012 paper is widely seen as the start of the deep learning and GPU training era."
+  sources:
+    - type: paper
+      title: ImageNet Classification with Deep Convolutional Neural Networks (NeurIPS 2012)
+      url: https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html

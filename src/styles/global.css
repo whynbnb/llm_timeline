@@ -3510,3 +3510,26 @@ html[data-theme='light'] .ecard:hover {
     width: 100%;
   }
 }
+
+/* Multi-decade timeline: keep the year quick-jump row usable on phones */
+@media (max-width: 760px) {
+  .axis-jumps {
+    flex: 1 1 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    min-width: 0;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .axis-jumps::-webkit-scrollbar {
+    display: none;
+  }
+
+  .axis-jumps-label,
+  .axis-jump {
+    flex: none;
+  }
+}

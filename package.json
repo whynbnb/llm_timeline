@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "AI 时间线：2023 年至今国内外 AI 关键事件双语数据源与静态文档站",
+  "description": "AI 时间线：1986 年至今国内外 AI 关键事件双语数据源与静态文档站",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

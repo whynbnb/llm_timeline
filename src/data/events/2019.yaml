@@ -1,0 +1,113 @@
+# AI 时间线 · 2019 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2019-02-14-gpt-2-release
+  date: 2019-02-14
+  category: model
+  importance: 5
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-2
+    - 大语言模型
+    - 分阶段发布
+    - OpenAI
+  title:
+    zh: OpenAI 发布 GPT-2：15 亿参数，因滥用风险分阶段开源
+    en: "OpenAI releases GPT-2, a 1.5B-parameter model, in staged release"
+  summary:
+    zh: OpenAI 发布 GPT-2：15 亿参数、比 GPT 大 10 倍以上，在 800 万网页、40GB 文本（WebText）上训练，可生成连贯长文，并在 Winograd Schema、LAMBADA、WikiText-103 等零样本基准上刷新纪录；出于滥用风险，OpenAI 最初只开放 1.17 亿参数小模型，随后以 3.45 亿、7.62 亿、15 亿参数分阶段发布，引发对大模型负责任发布的广泛讨论。
+    en: "OpenAI released GPT-2, a 1.5-billion-parameter language model with over 10 times the parameters and data of GPT, trained on 8 million web pages (40GB of WebText); it generated coherent long-form text and set zero-shot records on Winograd Schema, LAMBADA, WikiText-103 and other benchmarks. Citing misuse risks, OpenAI initially released only a 117-million-parameter version and later opened 345M, 762M and 1.5B models in stages, sparking debate over responsible release of large models."
+  sources:
+    - type: official
+      title: Better language models and their implications (OpenAI)
+      url: https://openai.com/index/better-language-models/
+    - type: paper
+      title: Language Models are Unsupervised Multitask Learners (OpenAI)
+      url: https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
+- id: 2019-04-19-ernie-paper
+  date: 2019-04-19
+  category: research
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - 论文
+    - ERNIE
+    - 预训练
+    - 中文NLP
+  title:
+    zh: 百度发表 ERNIE 论文：知识增强预训练刷新 5 项中文 NLP 任务
+    en: Baidu posts ERNIE paper on knowledge-enhanced pre-training
+  summary:
+    zh: "百度孙宇、王硕寰等发表《ERNIE: Enhanced Representation through Knowledge Integration》，在 BERT 掩码策略基础上加入实体级与短语级掩码，让模型学习词、短语与实体之间的语义关系；在自然语言推断、语义相似度、命名实体识别、情感分析与问答 5 项中文 NLP 任务上取得当时最优结果，ERNIE 后来发展为百度的文心大模型系列。"
+    en: "Yu Sun, Shuohuan Wang and Baidu colleagues posted \"ERNIE: Enhanced Representation through Knowledge Integration\", adding entity-level and phrase-level masking to BERT-style pre-training so the model learns relations among words, phrases and entities; it achieved state of the art on five Chinese NLP tasks — natural language inference, semantic similarity, named entity recognition, sentiment analysis and question answering — and ERNIE grew into Baidu's Wenxin model family."
+  sources:
+    - type: paper
+      title: "ERNIE: Enhanced Representation through Knowledge Integration (arXiv:1904.09223)"
+      url: https://arxiv.org/abs/1904.09223
+- id: 2019-08-23-huawei-ascend-910
+  date: 2019-08-23
+  category: compute
+  importance: 4
+  region: cn
+  org: Huawei
+  tags:
+    - AI芯片
+    - 昇腾910
+    - 华为
+    - MindSpore
+  title:
+    zh: 华为发布昇腾 910：FP16 算力 256 TFLOPS、功耗 310W
+    en: Huawei launches Ascend 910 AI processor and MindSpore framework
+  summary:
+    zh: 华为在深圳发布昇腾 910 AI 处理器与全场景 AI 计算框架 MindSpore：昇腾 910 半精度（FP16）算力 256 TFLOPS、整数精度（INT8）512 TOPS，最大功耗 310W，面向 AI 训练；华为称在 ResNet-50 训练中与 MindSpore 配合比主流训练卡配 TensorFlow 快约 2 倍，该芯片后来在 2021 年用于训练 2000 亿参数的 PanGu-α。
+    en: "Huawei launched the Ascend 910 AI processor and its MindSpore AI framework in Shenzhen: Ascend 910 delivers 256 TFLOPS in FP16 and 512 TOPS in INT8 at a maximum 310W, aimed at AI training, and Huawei said a ResNet-50 training setup with MindSpore was about twice as fast as mainstream training cards running TensorFlow; the chip later trained the 200-billion-parameter PanGu-α model."
+  sources:
+    - type: official
+      title: Huawei Launches Ascend 910 and MindSpore (MindSpore)
+      url: https://www.mindspore.cn/news/en/172
+    - type: official
+      title: Ascend 910 and MindSpore launch (Huawei Enterprise)
+      url: https://e.huawei.com/en/news/2019/8/ascend-910-mindspore
+- id: 2019-09-17-megatron-lm-paper
+  date: 2019-09-17
+  category: research
+  importance: 4
+  region: us
+  org: NVIDIA
+  tags:
+    - 论文
+    - Megatron-LM
+    - 模型并行
+    - 大模型
+  title:
+    zh: NVIDIA 发表 Megatron-LM：8 路模型并行训练 83 亿参数模型
+    en: "NVIDIA posts Megatron-LM, training 8.3B-parameter models with model parallelism"
+  summary:
+    zh: "NVIDIA 发表《Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism》，提出可在 PyTorch 中直接实现的层内张量模型并行，在 512 块 GPU 上训练出 83 亿参数 Transformer 语言模型，端到端持续达到 15.1 PetaFLOPs、扩展效率 76%；Megatron-LM 系列工作开启了大模型张量并行与分布式训练的工程路线。"
+    en: "NVIDIA posted \"Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism\", introducing intra-layer tensor model parallelism implementable in native PyTorch; it trained Transformer language models up to 8.3 billion parameters on 512 GPUs, sustaining 15.1 PetaFLOPs end-to-end with 76% scaling efficiency, and launched the Megatron line of large-model distributed training work."
+  sources:
+    - type: paper
+      title: "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism (arXiv:1909.08053)"
+      url: https://arxiv.org/abs/1909.08053
+- id: 2019-10-23-t5-paper
+  date: 2019-10-23
+  category: research
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - 论文
+    - T5
+    - 迁移学习
+    - Google
+  title:
+    zh: Google 发表 T5 论文：统一文本到文本框架与 C4 数据集
+    en: "Google posts T5, a unified text-to-text Transformer"
+  summary:
+    zh: Colin Raffel 等 Google 研究者发表《Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer》，把所有 NLP 任务统一为“文本到文本”格式，系统比较预训练目标、架构与数据规模，发布 750GB 的 Colossal Clean Crawled Corpus（C4）以及 110 亿参数的 T5-11B；T5 在摘要、问答、分类等任务上刷新多项 SOTA，并开源数据、模型与代码。
+    en: "Colin Raffel and Google colleagues posted \"Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer\", casting every NLP task as text-to-text and systematically comparing pre-training objectives, architectures and datasets; they released the 750GB Colossal Clean Crawled Corpus (C4) and the 11-billion-parameter T5-11B, which set state-of-the-art results on summarization, question answering and classification, along with data, models and code."
+  sources:
+    - type: paper
+      title: "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (arXiv:1910.10683)"
+      url: https://arxiv.org/abs/1910.10683

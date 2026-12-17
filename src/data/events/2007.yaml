@@ -1,0 +1,26 @@
+# AI 时间线 · 2007 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2007-06-26-cuda-1-0
+  date: 2007-06-26
+  category: compute
+  importance: 4
+  region: us
+  org: NVIDIA
+  tags:
+    - GPU
+    - CUDA
+    - 并行计算
+    - NVIDIA
+  title:
+    zh: NVIDIA 发布 CUDA 1.0，GPU 通用计算走向开发者
+    en: "NVIDIA releases CUDA 1.0, bringing general-purpose GPU computing to developers"
+  summary:
+    zh: NVIDIA 发布 CUDA Toolkit 与 SDK 1.0，提供面向 GPU 的 C 编译器、PTX 中间指令以及 CUBLAS、CUFFT 库，支持 GeForce 8800 与 Quadro FX 等 G80 显卡；开发者可绕过图形 API 直接用 C 语言做大规模并行计算，为后来 AlexNet 等深度学习模型用 GPU 训练铺平道路。
+    en: "NVIDIA released the CUDA Toolkit and SDK 1.0, adding a C compiler, PTX intermediate code, CUBLAS and CUFFT for G80-class GeForce 8800 and Quadro FX GPUs; developers could program GPUs in C for general-purpose parallel computing without going through a graphics API, paving the way for GPU-trained deep learning such as AlexNet."
+  sources:
+    - type: official
+      title: CUDA 1.0 Released (NVIDIA Developer Forums)
+      url: https://forums.developer.nvidia.com/t/cuda-1-0-released/982
+    - type: official
+      title: CUDA 1.0 Toolkit Archive (NVIDIA)
+      url: https://developer.nvidia.com/content/cuda-10

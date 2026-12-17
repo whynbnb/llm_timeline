@@ -1,0 +1,131 @@
+# AI 时间线 · 2017 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2017-05-10-nvidia-volta-v100
+  date: 2017-05-10
+  category: compute
+  importance: 4
+  region: us
+  org: NVIDIA
+  tags:
+    - GPU
+    - NVIDIA
+    - Volta
+    - Tensor Core
+  title:
+    zh: NVIDIA 发布 Volta 与 Tesla V100：640 个 Tensor Core，120 TFLOPS
+    en: NVIDIA launches Volta and Tesla V100 with 640 Tensor Cores
+  summary:
+    zh: NVIDIA 在 GTC 2017 发布第七代 GPU 架构 Volta 及首款产品 Tesla V100：210 亿晶体管，首次加入 640 个 Tensor Core，深度学习性能达 120 TFLOPS，配备 900 GB/s HBM2 显存，峰值 TFLOPS 为 Pascal 的 5 倍；Volta 把矩阵乘加单元做成专用硬件，成为大模型训练算力的关键基石。
+    en: "At GTC 2017 NVIDIA launched Volta, its seventh-generation GPU architecture, and the Tesla V100: 21 billion transistors, 640 Tensor Cores delivering 120 TFLOPS of deep learning performance, 900 GB/s HBM2 memory and five times the peak teraflops of Pascal; by adding dedicated matrix-multiply hardware, Volta became a key building block for large-model training."
+  sources:
+    - type: official
+      title: NVIDIA Launches Revolutionary Volta GPU Platform (NVIDIA Newsroom)
+      url: https://nvidianews.nvidia.com/news/nvidia-launches-revolutionary-volta-gpu-platform-fueling-next-era-of-ai-and-high-performance-computing
+- id: 2017-06-12-attention-is-all-you-need
+  date: 2017-06-12
+  category: research
+  importance: 5
+  region: us
+  org: "Google Brain, Google Research, University of Toronto"
+  tags:
+    - 论文
+    - Transformer
+    - 自注意力
+    - Google
+  title:
+    zh: Google 发表 Transformer 论文：仅用注意力机制
+    en: "Google posts 'Attention Is All You Need', introducing the Transformer"
+  summary:
+    zh: "Vaswani 等 8 位作者（Google Brain、Google Research 与多伦多大学）发表《Attention Is All You Need》，完全抛弃循环与卷积，仅用多头自注意力与前馈网络构建编码器—解码器架构；base 模型 6,500 万参数、8 块 NVIDIA P100 训练 12 小时，big 模型 2.13 亿参数训练 3.5 天，在 WMT 2014 英德翻译上达到 28.4 BLEU（比此前最好结果含集成模型高 2 BLEU 以上），英法单模型 41.0 BLEU（arXiv 后续版本记为 41.8）；Transformer 成为 GPT、BERT 及此后几乎所有大语言模型的基础架构。"
+    en: "Vaswani and seven co-authors from Google Brain, Google Research and the University of Toronto posted \"Attention Is All You Need\", dropping recurrence and convolution entirely in favour of multi-head self-attention and feed-forward layers in an encoder-decoder architecture; the 65-million-parameter base model trained in 12 hours on eight NVIDIA P100 GPUs and the 213-million-parameter big model in 3.5 days, reaching 28.4 BLEU on WMT 2014 English-German (over 2 BLEU above the best prior results including ensembles) and 41.0 BLEU on English-French (41.8 in later arXiv versions); the Transformer became the architecture behind GPT, BERT and nearly all later large language models."
+  sources:
+    - type: paper
+      title: "Attention Is All You Need (arXiv:1706.03762)"
+      url: https://arxiv.org/abs/1706.03762
+    - type: paper
+      title: Attention Is All You Need (NeurIPS 2017)
+      url: https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html
+- id: 2017-06-12-human-preference-rl-paper
+  date: 2017-06-12
+  category: research
+  importance: 4
+  region: global
+  org: "OpenAI, DeepMind"
+  tags:
+    - 论文
+    - RLHF
+    - 强化学习
+    - 人类反馈
+  title:
+    zh: DeepMind 与 OpenAI 发表人类偏好强化学习论文，奠定 RLHF 基础
+    en: "DeepMind and OpenAI post human-preference RL paper, a precursor to RLHF"
+  summary:
+    zh: "Paul Christiano、Jan Leike、Tom B. Brown 等来自 OpenAI 与 DeepMind 的作者发表《Deep reinforcement learning from human preferences》，让智能体从人类对轨迹片段的成对偏好中学习奖励模型，在 Atari 游戏与模拟机器人运动任务上仅用不到 1% 的人类反馈即可训练出复杂行为；该工作为后来的 RLHF 对齐技术奠定基础。"
+    en: "Paul Christiano, Jan Leike, Tom B. Brown and colleagues from OpenAI and DeepMind posted \"Deep reinforcement learning from human preferences\", learning a reward model from pairwise human comparisons of trajectory segments; agents solved Atari and simulated robot locomotion tasks while requesting feedback on less than 1% of interactions, laying groundwork for what became RLHF."
+  sources:
+    - type: paper
+      title: "Deep reinforcement learning from human preferences (arXiv:1706.03741)"
+      url: https://arxiv.org/abs/1706.03741
+- id: 2017-07-20-china-new-generation-ai-plan
+  date: 2017-07-20
+  category: policy
+  importance: 5
+  region: cn
+  org: 国务院
+  tags:
+    - 政策
+    - 人工智能规划
+    - 三步走
+    - 中国
+  title:
+    zh: 国务院印发《新一代人工智能发展规划》，提出三步走目标
+    en: "China's State Council issues the New Generation AI Development Plan"
+  summary:
+    zh: "国务院印发《新一代人工智能发展规划》（国发〔2017〕35 号，成文 7 月 8 日，7 月 20 日公开发布），提出三步走目标：到 2020 年人工智能总体技术与应用与世界先进水平同步、核心产业规模超 1,500 亿元；2025 年部分技术与应用世界领先、核心产业规模超 4,000 亿元；2030 年理论、技术与应用总体世界领先、核心产业规模超 1 万亿元。"
+    en: "China's State Council issued the New Generation AI Development Plan (Guofa [2017] No. 35), dated 8 July and published on 20 July 2017, setting three goals: by 2020 overall AI technology and applications to be level with advanced countries with a core industry above RMB 150 billion; by 2025 some technologies to lead globally with a core industry above RMB 400 billion; and by 2030 overall theory, technology and applications to lead the world with a core industry above RMB 1 trillion."
+  sources:
+    - type: gov
+      title: 国务院关于印发新一代人工智能发展规划的通知（中国政府网）
+      url: https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm
+- id: 2017-07-20-ppo-paper
+  date: 2017-07-20
+  category: research
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - 论文
+    - PPO
+    - 强化学习
+    - OpenAI
+  title:
+    zh: OpenAI 发表 PPO 论文，成为强化学习与 RLHF 常用算法
+    en: "OpenAI posts the PPO paper, later a staple of RLHF"
+  summary:
+    zh: John Schulman 等 OpenAI 研究者发表《Proximal Policy Optimization Algorithms》，提出带裁剪代理目标的近端策略优化（PPO），在保留 TRPO 稳定性的同时实现更简单、样本效率更高，在 Atari 与模拟机器人任务上优于其他在线策略梯度方法；PPO 后来成为 InstructGPT、ChatGPT 等模型进行 RLHF 训练的默认算法。
+    en: "John Schulman and OpenAI colleagues posted \"Proximal Policy Optimization Algorithms\", introducing PPO with a clipped surrogate objective that keeps the stability of TRPO while being simpler and more sample-efficient, outperforming other online policy-gradient methods on Atari and simulated robot tasks; PPO later became the default RL algorithm for RLHF in InstructGPT and ChatGPT."
+  sources:
+    - type: paper
+      title: "Proximal Policy Optimization Algorithms (arXiv:1707.06347)"
+      url: https://arxiv.org/abs/1707.06347
+- id: 2017-12-05-alphazero-paper
+  date: 2017-12-05
+  category: research
+  importance: 4
+  region: uk
+  org: DeepMind
+  tags:
+    - 论文
+    - AlphaZero
+    - 强化学习
+    - DeepMind
+  title:
+    zh: DeepMind 发表 AlphaZero 论文：通用自我对弈 24 小时超越国际象棋程序
+    en: "DeepMind posts AlphaZero, mastering chess, shogi and Go by self-play"
+  summary:
+    zh: DeepMind 发表《Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm》，提出从零开始、仅知规则的通用算法 AlphaZero；从随机落子起步，在 24 小时内通过自我对弈达到国际象棋、将棋与围棋的超人类水平，并分别击败各自的世界冠军程序；相关成果随后于 2018 年 12 月发表在《Science》。
+    en: "DeepMind posted \"Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm\", introducing AlphaZero, a single tabula-rasa algorithm given only the rules of each game; starting from random play, it reached superhuman level in chess, shogi and Go within 24 hours of self-play and defeated a world-champion program in each, with the work later published in Science in December 2018."
+  sources:
+    - type: paper
+      title: "Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm (arXiv:1712.01815)"
+      url: https://arxiv.org/abs/1712.01815

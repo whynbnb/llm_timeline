@@ -37,6 +37,7 @@ export const CATEGORY_KEYS = Object.keys(CATEGORIES) as Category[];
 export const REGIONS = {
   cn: { zh: '中国', en: 'China' },
   us: { zh: '美国', en: 'United States' },
+  ca: { zh: '加拿大', en: 'Canada' },
   eu: { zh: '欧盟', en: 'European Union' },
   uk: { zh: '英国', en: 'United Kingdom' },
   jp: { zh: '日本', en: 'Japan' },

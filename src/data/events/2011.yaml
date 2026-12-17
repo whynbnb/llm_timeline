@@ -1,0 +1,23 @@
+# AI 时间线 · 2011 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2011-12-29-google-brain-large-scale-unsupervised
+  date: 2011-12-29
+  category: research
+  importance: 4
+  region: us
+  org: "Google, Stanford University"
+  tags:
+    - 论文
+    - 无监督学习
+    - Google Brain
+    - 大规模训练
+  title:
+    zh: Google 发表 10 亿参数无监督学习论文，用 1.6 万 CPU 核心训练 3 天
+    en: "Google paper trains a billion-connection model on 16,000 CPU cores"
+  summary:
+    zh: "Quoc Le 等 Google 研究者发表《Building High-Level Features Using Large Scale Unsupervised Learning》，用 9 层局部连接稀疏自编码器（10 亿连接）在 1,000 台机器、16,000 个 CPU 核心上训练 3 天，处理 1,000 万张 200×200 无标注图像，模型自发学出人脸检测器等高层特征；论文后发表于 ICML 2012，是 Google 早期大规模深度学习代表作。"
+    en: "Quoc Le and Google colleagues posted \"Building High-Level Features Using Large Scale Unsupervised Learning\", training a nine-layer locally connected sparse autoencoder with 1 billion connections for three days on 1,000 machines (16,000 CPU cores) over 10 million unlabeled 200x200 images; the model learned high-level detectors such as faces without labels, and the work was presented at ICML 2012."
+  sources:
+    - type: paper
+      title: "Building high-level features using large scale unsupervised learning (arXiv:1112.6209)"
+      url: https://arxiv.org/abs/1112.6209

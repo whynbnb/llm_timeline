@@ -1,0 +1,155 @@
+# AI 时间线 · 2020 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2020-01-23-scaling-laws-paper
+  date: 2020-01-23
+  category: research
+  importance: 5
+  region: us
+  org: OpenAI
+  tags:
+    - 论文
+    - Scaling Laws
+    - 缩放定律
+    - OpenAI
+  title:
+    zh: OpenAI 发表 Scaling Laws 论文：性能随参数、数据与算力呈幂律提升
+    en: OpenAI posts Scaling Laws for Neural Language Models
+  summary:
+    zh: Jared Kaplan 等 OpenAI 研究者发表《Scaling Laws for Neural Language Models》，在跨越 7 个数量级的实验中总结出语言模型交叉熵损失随参数量、数据量与训练算力呈平滑幂律下降，而网络宽度、深度等架构细节影响较小；论文还给出固定算力预算下的最优分配，成为 GPT-3 及此后大模型“规模优先”路线的理论依据。
+    en: "Jared Kaplan and OpenAI colleagues posted \"Scaling Laws for Neural Language Models\", showing across more than seven orders of magnitude that language-model cross-entropy loss falls as a smooth power law in model size, dataset size and training compute, while architectural details such as width and depth matter little; it also derived compute-optimal allocation under a fixed budget, providing the rationale for the scale-first path of GPT-3 and later large models."
+  sources:
+    - type: paper
+      title: "Scaling Laws for Neural Language Models (arXiv:2001.08361)"
+      url: https://arxiv.org/abs/2001.08361
+- id: 2020-05-14-nvidia-a100
+  date: 2020-05-14
+  category: compute
+  importance: 4
+  region: us
+  org: NVIDIA
+  tags:
+    - GPU
+    - NVIDIA
+    - A100
+    - Ampere
+  title:
+    zh: NVIDIA 发布 A100：7nm 制程、540 亿晶体管、AI 性能提升 20 倍
+    en: "NVIDIA unveils A100, a 7nm Ampere GPU with 54 billion transistors"
+  summary:
+    zh: NVIDIA 在 GTC 2020 发布首款 Ampere 架构 GPU A100：7nm 制程、超过 540 亿晶体管，第三代 Tensor Core 新增 TF32 支持，官方称 AI 训练与推理性能较前代最高提升 20 倍；支持最多 7 个实例的多实例 GPU（MIG）分区，40GB HBM2 显存带宽 1.55TB/s，同期发布 8 卡 DGX A100（5 PFLOPS AI 算力）；A100 成为 2020–2023 年大模型训练的主力显卡。
+    en: "At GTC 2020 NVIDIA announced the A100, its first Ampere-architecture GPU: a 7nm chip with more than 54 billion transistors, third-generation Tensor Cores with TF32, and up to 20x the AI performance of its predecessor; it supported up to seven isolated Multi-Instance GPU partitions, carried 40GB of HBM2 at 1.55TB/s, and launched alongside the eight-GPU DGX A100 at 5 petaflops of AI performance, becoming the workhorse for large-model training in the early 2020s."
+  sources:
+    - type: official
+      title: "NVIDIA's New Ampere Data Center GPU in Full Production (NVIDIA Newsroom)"
+      url: https://nvidianews.nvidia.com/news/nvidias-new-ampere-data-center-gpu-in-full-production
+    - type: official
+      title: NVIDIA Ampere Architecture In-Depth (NVIDIA Technical Blog)
+      url: https://developer.nvidia.com/blog/nvidia-ampere-architecture-in-depth/
+- id: 2020-05-28-gpt-3-paper
+  date: 2020-05-28
+  category: research
+  importance: 5
+  region: us
+  org: OpenAI
+  tags:
+    - 论文
+    - GPT-3
+    - 少样本学习
+    - 大语言模型
+  title:
+    zh: OpenAI 发表 GPT-3 论文：1750 亿参数，少样本学习接近微调 SOTA
+    en: "OpenAI posts GPT-3 paper: 175B parameters and few-shot learning"
+  summary:
+    zh: "Tom Brown 等 OpenAI 研究者发表《Language Models are Few-Shot Learners》，发布 1,750 亿参数的自回归语言模型 GPT-3（参数量为此前最大非稀疏模型的 10 倍），在 3,000 亿 token 上训练，无需梯度更新、仅凭提示中的少量示例即可完成翻译、问答、完形等任务，部分基准接近甚至超过微调 SOTA；论文同时记录其生成偏见与滥用风险。"
+    en: "Tom Brown and OpenAI colleagues posted \"Language Models are Few-Shot Learners\", introducing GPT-3, a 175-billion-parameter autoregressive language model with 10 times the parameters of any previous non-sparse model, trained on 300 billion tokens; without gradient updates, it performed many tasks from just a few examples in the prompt, sometimes matching or approaching fine-tuned state of the art, while the paper also documented bias and misuse risks."
+  sources:
+    - type: paper
+      title: "Language Models are Few-Shot Learners (arXiv:2005.14165)"
+      url: https://arxiv.org/abs/2005.14165
+- id: 2020-06-11-openai-api
+  date: 2020-06-11
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI API
+    - GPT-3
+    - 商业化
+    - 开发者
+  title:
+    zh: OpenAI 发布 GPT-3 API：通用“文本进、文本出”接口
+    en: OpenAI launches the GPT-3 API in private beta
+  summary:
+    zh: OpenAI 发布 API 产品，把 GPT-3 系列模型封装为通用“文本输入、文本输出”接口，支持少样本提示、在自有数据上微调以及从用户反馈中学习；API 初始以私有测试版开放，供开发者申请接入，OpenAI 称 API 既可覆盖研发成本，也能通过审核与使用政策限制骚扰、垃圾信息等明显有害用途。
+    en: "OpenAI launched an API exposing its GPT-3 family behind a general-purpose \"text in, text out\" interface, with few-shot prompting, fine-tuning on custom data and learning from user feedback; initially in private beta by application, it was meant to help cover research costs while OpenAI reviewed use cases and policed clearly harmful uses such as harassment and spam."
+  sources:
+    - type: official
+      title: OpenAI API (OpenAI)
+      url: https://openai.com/index/openai-api/
+- id: 2020-06-19-ddpm-paper
+  date: 2020-06-19
+  category: research
+  importance: 4
+  region: us
+  org: UC Berkeley
+  tags:
+    - 论文
+    - 扩散模型
+    - DDPM
+    - 图像生成
+  title:
+    zh: Ho 等发表 DDPM 论文：扩散模型生成 CIFAR-10 FID 3.17
+    en: "Ho, Jain and Abbeel post the DDPM paper on denoising diffusion"
+  summary:
+    zh: Jonathan Ho、Ajay Jain 与 Pieter Abbeel 发表《Denoising Diffusion Probabilistic Models》（DDPM），把扩散概率模型与去噪分数匹配联系起来，通过加权变分下界训练逐步去噪的生成模型；在无条件 CIFAR-10 生成上取得 Inception Score 9.46 与 FID 3.17，在 256×256 LSUN 上质量接近 ProgressiveGAN，并开源代码；DDPM 成为 DALL·E 2、Imagen、Stable Diffusion 等图像生成系统的基础。
+    en: "Jonathan Ho, Ajay Jain and Pieter Abbeel posted \"Denoising Diffusion Probabilistic Models\" (DDPM), connecting diffusion probabilistic models to denoising score matching and training a weighted variational bound; it reached an Inception Score of 9.46 and state-of-the-art FID of 3.17 on unconditional CIFAR-10 and matched ProgressiveGAN on 256x256 LSUN, with code released, laying the foundation for DALL·E 2, Imagen and Stable Diffusion."
+  sources:
+    - type: paper
+      title: "Denoising Diffusion Probabilistic Models (arXiv:2006.11239)"
+      url: https://arxiv.org/abs/2006.11239
+- id: 2020-10-22-vit-paper
+  date: 2020-10-22
+  category: research
+  importance: 4
+  region: us
+  org: "Google Research, Google Brain"
+  tags:
+    - 论文
+    - ViT
+    - Transformer
+    - 计算机视觉
+  title:
+    zh: Google 发表 ViT 论文：纯 Transformer 直接处理 16×16 图像块
+    en: "Google posts ViT, a pure Transformer for image patches"
+  summary:
+    zh: "Alexey Dosovitskiy 等 Google Research 研究者发表《An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale》，把图像切成 16×16 像素块并线性嵌入后直接送入标准 Transformer，无需卷积；在 JFT-300M 等大规模数据上预训练后，ViT-H/14 在 518 分辨率微调下取得 88.55% ImageNet top-1 准确率，预训练算力显著低于同类卷积网络，把 Transformer 从 NLP 推向视觉。"
+    en: "Alexey Dosovitskiy and Google Research colleagues posted \"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale\", splitting images into 16x16 patches and feeding them directly to a standard Transformer without convolutions; pre-trained on large datasets such as JFT-300M and fine-tuned at 518 resolution, ViT-H/14 reached 88.55% top-1 accuracy on ImageNet with substantially less pre-training compute than comparable CNNs, carrying Transformers from NLP into vision."
+  sources:
+    - type: paper
+      title: "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (arXiv:2010.11929)"
+      url: https://arxiv.org/abs/2010.11929
+- id: 2020-11-30-alphafold-2-casp14
+  date: 2020-11-30
+  category: research
+  importance: 5
+  region: uk
+  org: DeepMind
+  tags:
+    - 论文
+    - AlphaFold
+    - 蛋白质折叠
+    - DeepMind
+  title:
+    zh: DeepMind 的 AlphaFold 2 在 CASP14 达到 92.4 GDT，攻克蛋白质折叠难题
+    en: "AlphaFold 2 scores 92.4 GDT at CASP14, solving protein folding"
+  summary:
+    zh: DeepMind 在 CASP14 评估中公布 AlphaFold 2：所有目标的中位 GDT 得分 92.4（相当于约 1.6 埃平均误差，接近实验方法水平），在最难的自由建模类别中位 GDT 为 87.0；系统使用约 16 个 TPUv3（128 个 TPUv3 核心）、基于约 17 万个已知蛋白结构训练，被 CASP 组织者称为 50 年蛋白质折叠难题的解决方案；方法论文于 2021 年 7 月发表在《自然》。
+    en: "DeepMind's AlphaFold 2 achieved a median GDT score of 92.4 across all CASP14 targets, corresponding to roughly 1.6 angstrom average error and comparable to experimental methods, and 87.0 in the hardest free-modelling category; trained on about 170,000 known protein structures using roughly 16 TPUv3 boards (128 TPUv3 cores), it was described by CASP organisers as a solution to the 50-year protein-folding problem, and its methods paper appeared in Nature in July 2021."
+  sources:
+    - type: official
+      title: "AlphaFold: a solution to a 50-year-old grand challenge in biology (DeepMind)"
+      url: https://deepmind.google/discover/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/
+    - type: paper
+      title: "Highly accurate protein structure prediction with AlphaFold (Nature 596, 583–589)"
+      url: https://www.nature.com/articles/s41586-021-03819-2

@@ -1,0 +1,23 @@
+# AI 时间线 · 1997 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 1997-11-01-lstm-paper
+  date: 1997-11-01
+  category: research
+  importance: 4
+  region: eu
+  org: Technical University of Munich
+  tags:
+    - 论文
+    - LSTM
+    - 循环神经网络
+    - 序列建模
+  title:
+    zh: Hochreiter 与 Schmidhuber 发表 LSTM 论文
+    en: Hochreiter and Schmidhuber publish the LSTM paper
+  summary:
+    zh: Sepp Hochreiter 与 Jürgen Schmidhuber 在《Neural Computation》1997 年 11 月号发表《Long Short-Term Memory》，提出带输入门、输出门与恒定误差轮盘的循环网络结构，缓解梯度消失问题，使循环网络能学习长序列依赖；这一结构在 Transformer 出现前长期是序列建模的主流方案。
+    en: "Sepp Hochreiter and Jürgen Schmidhuber published \"Long Short-Term Memory\" in the November 1997 issue of Neural Computation, introducing gated recurrent units and a constant error carousel that mitigate vanishing gradients and enable learning over long sequences; LSTM became the dominant sequence model before Transformers."
+  sources:
+    - type: paper
+      title: "Long Short-Term Memory (Neural Computation 9(8): 1735–1780)"
+      url: https://doi.org/10.1162/neco.1997.9.8.1735

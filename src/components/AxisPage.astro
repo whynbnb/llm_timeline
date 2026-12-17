@@ -340,15 +340,23 @@ const clientI18n = {
         .sort((a, b) => a.t - b.t);
       const TOTAL = events.length;
 
-      const domainStart = Date.UTC(2023, 0, 1);
-      const domainEnd = Date.UTC(2027, 0, 1);
+      const firstYear = new Date(events[0].t).getUTCFullYear();
+      const lastYear = new Date(events[events.length - 1].t).getUTCFullYear();
+      const domainStart = Date.UTC(firstYear, 0, 1);
+      const domainEnd = Date.UTC(lastYear + 1, 0, 1);
       const DOMAIN = domainEnd - domainStart;
       const DAY = 86400000;
       const HOUR = 3600000;
       const MIN_SPAN = 12 * HOUR;
+      const INITIAL_YEARS = 10;
 
+      // Open on the most recent decade; "Fit all" and the year chips reach earlier history.
       let vs = domainStart;
       let ve = domainEnd;
+      if (lastYear - firstYear + 1 > INITIAL_YEARS) {
+        vs = Math.max(domainStart, Date.UTC(lastYear - INITIAL_YEARS + 1, 0, 1));
+        ve = domainEnd;
+      }
       let animId = 0;
       let hoverId = null;
       let selectedId = null;
@@ -534,6 +542,9 @@ const clientI18n = {
         { unit: 'month', step: 3 },
         { unit: 'month', step: 6 },
         { unit: 'year', step: 1 },
+        { unit: 'year', step: 2 },
+        { unit: 'year', step: 5 },
+        { unit: 'year', step: 10 },
       ];
       function approxMs(c) {
         if (c.unit === 'hour') return c.step * HOUR;
@@ -568,11 +579,10 @@ const clientI18n = {
         return Date.UTC(d.getUTCFullYear() + c.step, 0, 1);
       }
       function chooseTicks(spanDays, pxPerDay) {
-        if (spanDays >= 1050) return { unit: 'year', step: 1 };
         for (const c of CANDS) {
           if ((approxMs(c) / DAY) * pxPerDay >= 76) return c;
         }
-        return { unit: 'year', step: 1 };
+        return { unit: 'year', step: 10 };
       }
       function tickLabel(t, c) {
         const d = new Date(t);
@@ -687,8 +697,10 @@ const clientI18n = {
             ctx.moveTo(x, plotB);
             ctx.lineTo(x, plotB + 5);
             ctx.stroke();
+            const tickText = tickLabel(t, cfg);
+            const half = Math.min(ctx.measureText(tickText).width / 2, plotW / 2 - 2);
             ctx.fillStyle = p.faint;
-            ctx.fillText(tickLabel(t, cfg), Math.min(Math.max(x, plotL + 24), plotR - 24), plotB + 11);
+            ctx.fillText(tickText, Math.min(Math.max(x, plotL + half), plotR - half), plotB + 11);
           }
           t = nextTick(t, cfg);
         }
@@ -845,9 +857,18 @@ const clientI18n = {
         mctx.fillStyle = p.faint;
         mctx.textAlign = 'left';
         mctx.textBaseline = 'top';
-        for (let y = 2023; y <= 2026; y++) {
+        const years = lastYear - firstYear + 1;
+        const rawStep = Math.max(1, Math.ceil((years * 56) / Math.max(1, MW)));
+        const labelStep = rawStep <= 1 ? 1 : rawStep <= 2 ? 2 : rawStep <= 5 ? 5 : rawStep <= 10 ? 10 : 20;
+        for (let y = firstYear; y <= lastYear; y += labelStep) {
           const x = ((Date.UTC(y, 0, 1) - domainStart) / DOMAIN) * MW;
-          if (x > 2 && x < MW - 30) mctx.fillText(String(y), x + 3, 3);
+          if (y === lastYear && x > MW - 34) {
+            mctx.textAlign = 'right';
+            mctx.fillText(String(y), MW - 8, 3);
+            mctx.textAlign = 'left';
+          } else if (x >= 0 && x <= MW - 28) {
+            mctx.fillText(String(y), Math.max(2, x + 3), 3);
+          }
         }
         let x1 = ((vs - domainStart) / DOMAIN) * MW;
         let x2 = ((ve - domainStart) / DOMAIN) * MW;

@@ -2,7 +2,7 @@
 
 English | [中文](README.zh-CN.md)
 
-A bilingual (English / Chinese) archive of key AI events from 2023 to today: a **structured YAML dataset + Astro static site**, built into plain static HTML that also works offline.
+A bilingual (English / Chinese) archive of key AI events from 1986 to today: a **structured YAML dataset + Astro static site**, built into plain static HTML that also works offline.
 
 **Live site:** https://whynbnb.github.io/llm_timeline/
 
@@ -13,13 +13,14 @@ A bilingual (English / Chinese) archive of key AI events from 2023 to today: a *
 
 ## Dataset
 
-**600 events · 1,208 source links · 87% primary sources** (as of 2026-12-17)
+**672 events · 1,296 source links · 88% primary sources** (as of 2026-12-17)
 
-- **Years:** 2023 (93) · 2024 (138) · 2025 (154) · 2026 (215)
-- **Categories:** `model` 289 · `opensource` 96 · `business` 62 · `policy` 61 · `research` 57 · `compute` 35
-- **Regions:** US 396 · China 161 · UK 23 · EU 16 · Global 3 · Korea 1
-- **Sources:** official blogs/announcements 691 · repos 146 · papers 121 · government 71 · filings 25 · media 154
+- **Years:** 2023 (93) · 2024 (138) · 2025 (154) · 2026 (215) · historical foundations 1986–2022 (72)
+- **Categories:** `model` 293 · `research` 111 · `opensource` 100 · `business` 63 · `policy` 63 · `compute` 42
+- **Regions:** US 442 · China 167 · UK 31 · EU 19 · Global 7 · Canada 5 · Korea 1
+- **Sources:** official blogs/announcements 717 · papers 178 · media 154 · repos 148 · government 74 · filings 25
 - **Deep coverage:** Google / DeepMind, OpenAI, Anthropic, Meta, DeepSeek, xAI (Grok) — every model release and key event from 2023–2026
+- **Historical foundations (1986–2022, 72 entries):** backpropagation, LSTM, LeNet, CUDA and general-purpose GPU computing, ImageNet, AlexNet, ResNet, Transformer (Attention Is All You Need), BERT, GPT-1/2/3, Chinchilla, InstructGPT, ChatGPT, Stable Diffusion and more — 57 of their sources are papers
 
 Data principles:
 
@@ -32,8 +33,8 @@ Full field reference: [`docs/SCHEMA.md`](docs/SCHEMA.md).
 
 ## Features
 
-- **Timeline & Card views** (`/`, `/en/`): year/month grouping, milestone cards spanning two columns, detail modal with all sources, full-text search, multi-select filters (category, region, year, importance), quick-pick company chips, clickable `#tags`, dark/light theme.
-- **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 600-point timeline with smooth zoom/pan, adaptive ticks (year → hour), minimap, hover tooltips, detail panel, **lanes / mixed** dot layouts, compact filter bar, and ascending 2023 → 2026 jump buttons.
+- **Timeline & Card views** (`/`, `/en/`): year/month grouping (1986–2026), milestone cards spanning two columns, detail modal with all sources, full-text search, multi-select filters (category, region, year, importance), quick-pick topic and company chips, clickable `#tags`, dark/light theme.
+- **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 672-point timeline opening on the most recent decade (2017–2026), with smooth zoom/pan, adaptive ticks (5-year → hour), minimap, hover tooltips, detail panel, **lanes / mixed** dot layouts, compact filter bar, and ascending 1986 → 2026 jump buttons; **Fit all** shows the full 1986–2026 span.
 - **Offline ready:** double-click `dist/index.html` after building — CSS is inlined and all links are relative.
 
 ## Tech Stack
@@ -54,7 +55,7 @@ npm run check-links    # source link reachability (optional --limit 20, --proxy 
 
 ## Contributing
 
-1. Insert the event in date order into `src/data/events/<year>.yaml` following [`docs/SCHEMA.md`](docs/SCHEMA.md).
+1. Insert the event in date order into `src/data/events/<year>.yaml` following [`docs/SCHEMA.md`](docs/SCHEMA.md); for historical papers prefer the original Nature / Science / NeurIPS / arXiv pages.
 2. Open and verify a **primary source**; use `type: news` only when none exists.
 3. Write precise facts: actor + action + version / parameters / amount / valuation / benchmark.
 4. Run `npm run validate && npm run build`, then open a PR.
@@ -74,7 +75,7 @@ Pushes to `main` trigger [`.github/workflows/deploy.yml`](.github/workflows/depl
 ├── src/
 │   ├── components/TimelinePage.astro   # timeline + card views
 │   ├── components/AxisPage.astro       # zoomable time axis
-│   ├── data/events/2023–2026.yaml      # dataset
+│   ├── data/events/1986–2026.yaml      # dataset
 │   ├── layouts/BaseLayout.astro
 │   ├── lib/                            # schema / i18n / data loading
 │   ├── pages/                          # /, /en/, /axis/, /en/axis/

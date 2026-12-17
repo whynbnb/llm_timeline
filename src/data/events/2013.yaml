@@ -1,0 +1,44 @@
+# AI 时间线 · 2013 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2013-01-16-word2vec-paper
+  date: 2013-01-16
+  category: research
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - 论文
+    - word2vec
+    - 词向量
+    - NLP
+  title:
+    zh: Google 发表 word2vec 论文：1.6B 词训练词向量不到一天
+    en: "Google posts word2vec paper, learning word vectors from 1.6B words in under a day"
+  summary:
+    zh: Tomas Mikolov、Kai Chen、Greg Corrado 与 Jeffrey Dean 发表《Efficient Estimation of Word Representations in Vector Space》，提出 CBOW 与 Skip-gram 两种模型，在 16 亿词数据集上不到一天即可学到高质量词向量，在词相似度任务上大幅超越此前神经网络方法；词向量成为 NLP 表示学习的基础工具。
+    en: "Tomas Mikolov, Kai Chen, Greg Corrado and Jeffrey Dean posted \"Efficient Estimation of Word Representations in Vector Space\", introducing CBOW and Skip-gram models that learned high-quality word vectors from a 1.6-billion-word corpus in under a day and greatly outperformed earlier neural methods on word similarity; word embeddings became a foundational NLP tool."
+  sources:
+    - type: paper
+      title: "Efficient Estimation of Word Representations in Vector Space (arXiv:1301.3781)"
+      url: https://arxiv.org/abs/1301.3781
+- id: 2013-12-20-vae-paper
+  date: 2013-12-20
+  category: research
+  importance: 4
+  region: eu
+  org: University of Amsterdam
+  tags:
+    - 论文
+    - VAE
+    - 生成模型
+    - 变分推断
+  title:
+    zh: Kingma 与 Welling 发表 VAE 论文，提出变分自编码器
+    en: "Kingma and Welling post the VAE paper, introducing variational autoencoders"
+  summary:
+    zh: Diederik Kingma 与 Max Welling 发表《Auto-Encoding Variational Bayes》，提出重参数化技巧与变分自编码器（VAE），让带连续隐变量的概率模型可以用随机梯度高效训练；VAE 与 GAN、扩散模型并列成为生成模型的重要路线，也是 Stable Diffusion 中图像压缩器的前身技术。
+    en: "Diederik Kingma and Max Welling posted \"Auto-Encoding Variational Bayes\", introducing the reparameterization trick and variational autoencoders (VAEs), which made continuous latent-variable models trainable with stochastic gradients; VAEs became a major generative-model family alongside GANs and diffusion models."
+  sources:
+    - type: paper
+      title: "Auto-Encoding Variational Bayes (arXiv:1312.6114)"
+      url: https://arxiv.org/abs/1312.6114

@@ -1,0 +1,23 @@
+# AI 时间线 · 2009 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2009-06-20-imagenet-cvpr-paper
+  date: 2009-06-20
+  category: research
+  importance: 5
+  region: us
+  org: "Princeton University, Stanford University"
+  tags:
+    - 论文
+    - ImageNet
+    - 数据集
+    - 计算机视觉
+  title:
+    zh: 李飞飞团队发表 ImageNet 论文：1200 万张标注图像
+    en: "Fei-Fei Li's team publishes ImageNet paper with millions of labeled images"
+  summary:
+    zh: "李飞飞、邓嘉等人在 CVPR 2009 发表《ImageNet: A Large-Scale Hierarchical Image Database》，基于 WordNet 构建包含 1,200 多万张图像、2 万多个类别的分层图像数据库；ImageNet 及随后的 ILSVRC 竞赛成为深度学习图像识别的核心基准，直接催生了 AlexNet。"
+    en: "Fei-Fei Li, Jia Deng and colleagues published \"ImageNet: A Large-Scale Hierarchical Image Database\" at CVPR 2009, building a WordNet-based hierarchy of more than 12 million images across over 20,000 categories; ImageNet and its ILSVRC challenge became the benchmark that drove deep learning in computer vision and set the stage for AlexNet."
+  sources:
+    - type: paper
+      title: "ImageNet: A Large-Scale Hierarchical Image Database (CVPR 2009)"
+      url: https://doi.org/10.1109/CVPR.2009.5206848

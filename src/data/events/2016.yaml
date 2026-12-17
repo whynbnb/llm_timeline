@@ -1,0 +1,86 @@
+# AI 时间线 · 2016 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2016-01-27-alphago-nature-paper
+  date: 2016-01-27
+  category: research
+  importance: 5
+  region: uk
+  org: DeepMind
+  tags:
+    - 论文
+    - AlphaGo
+    - 强化学习
+    - 围棋
+  title:
+    zh: DeepMind 在《自然》发表 AlphaGo 论文：5–0 击败欧洲围棋冠军
+    en: "DeepMind's AlphaGo paper in Nature"
+  summary:
+    zh: DeepMind 在《自然》发表《Mastering the game of Go with deep neural networks and tree search》，描述结合策略网络、价值网络与蒙特卡洛树搜索的 AlphaGo；系统在 2015 年 10 月以 5–0 击败欧洲围棋冠军樊麾，Nature 论文于 2016 年 1 月 27 日上线，被视为深度强化学习在复杂博弈中的突破。
+    en: "DeepMind published \"Mastering the game of Go with deep neural networks and tree search\" in Nature, describing AlphaGo's combination of policy networks, a value network and Monte Carlo tree search; the system had beaten European Go champion Fan Hui 5–0 in October 2015, a landmark for deep reinforcement learning in complex games."
+  sources:
+    - type: paper
+      title: "Mastering the game of Go with deep neural networks and tree search (Nature 529, 484–489)"
+      url: https://www.nature.com/articles/nature16961
+- id: 2016-03-15-alphago-beats-lee-sedol
+  date: 2016-03-15
+  category: research
+  importance: 5
+  region: uk
+  org: DeepMind
+  tags:
+    - AlphaGo
+    - 李世石
+    - 强化学习
+    - 里程碑
+  title:
+    zh: AlphaGo 4–1 击败李世石，五番棋落幕
+    en: AlphaGo defeats Lee Sedol 4–1 in the five-game match
+  summary:
+    zh: 在首尔举行的 Google DeepMind 挑战赛中，AlphaGo 以 4–1 击败 18 个世界冠军头衔得主李世石，第五局于 3 月 15 日结束；第二局 AlphaGo 下出人类落子概率约万分之一的“第 37 手”，第四局李世石以“第 78 手”扳回一局；DeepMind 将 100 万美元奖金捐给 UNICEF 与 STEM、围棋公益组织。
+    en: "In the Google DeepMind Challenge Match in Seoul, AlphaGo defeated 18-time world champion Lee Sedol 4–1, with the fifth and final game on 15 March 2016; its Move 37 in game two and Lee's Move 78 in game four were each estimated at roughly a one-in-10,000 chance of human play, and DeepMind donated the $1 million prize to UNICEF, STEM and Go organisations."
+  sources:
+    - type: official
+      title: What we learned in Seoul with AlphaGo (Google)
+      url: https://blog.google/innovation-and-ai/products/what-we-learned-in-seoul-with-alphago
+- id: 2016-04-05-nvidia-dgx-1
+  date: 2016-04-05
+  category: compute
+  importance: 4
+  region: us
+  org: NVIDIA
+  tags:
+    - GPU
+    - NVIDIA
+    - DGX-1
+    - 深度学习
+  title:
+    zh: NVIDIA 发布 DGX-1：8 块 P100、170 TFLOPS 的深度学习超算
+    en: "NVIDIA unveils DGX-1, an 8-GPU deep learning supercomputer"
+  summary:
+    zh: "NVIDIA 在 GTC 2016 发布首款专为深度学习设计的 DGX-1 系统：8 块 Tesla P100 GPU（每块 16GB HBM2）、512GB 内存、7TB SSD，FP16 峰值 170 TFLOPS，整机 3U、功耗 3,200W，官方称吞吐相当于 250 台 x86 服务器，售价 12.9 万美元，2016 年 6 月起在美国发货。"
+    en: "At GTC 2016 NVIDIA unveiled DGX-1, the first system designed specifically for deep learning: eight Tesla P100 GPUs with 16GB HBM2 each, 512GB of system memory and 7TB of SSD storage, delivering 170 TFLOPS in FP16 in a 3U, 3,200W chassis that NVIDIA said matched 250 x86 servers; it was priced at $129,000 and shipped in the US from June 2016."
+  sources:
+    - type: official
+      title: "NVIDIA Launches World's First Deep Learning Supercomputer (NVIDIA Newsroom)"
+      url: https://nvidianews.nvidia.com/news/nvidia-launches-world-s-first-deep-learning-supercomputer-6622436
+- id: 2016-05-18-google-tpu
+  date: 2016-05-18
+  category: compute
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - TPU
+    - ASIC
+    - Google
+    - 算力
+  title:
+    zh: Google 公布自研 TPU：推理能效高一个数量级
+    en: Google reveals its TPU custom chip for machine learning
+  summary:
+    zh: Google 在 I/O 2016 首次公开张量处理单元（TPU）：一款为 TensorFlow 定制的 ASIC，已在数据中心运行一年多，Google 称其机器学习性能功耗比高出一个数量级，约等于把技术快进 7 年，并采用更低精度计算；TPU 已用于 RankBrain、街景，并支撑了 AlphaGo 与李世石的比赛。
+    en: "At I/O 2016 Google revealed the Tensor Processing Unit (TPU), a custom ASIC tailored for TensorFlow that had already run in its data centres for over a year; Google claimed an order-of-magnitude better performance per watt for machine learning, roughly seven years of Moore's Law progress, partly by tolerating lower precision, and said TPUs powered RankBrain, Street View and AlphaGo's match against Lee Sedol."
+  sources:
+    - type: official
+      title: Google supercharges machine learning tasks with TPU custom chip (Google Cloud Blog)
+      url: https://cloud.google.com/blog/products/ai-machine-learning/google-supercharges-machine-learning-tasks-with-custom-chip

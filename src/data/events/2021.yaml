@@ -1,0 +1,257 @@
+# AI 时间线 · 2021 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2021-01-05-clip
+  date: 2021-01-05
+  category: research
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - 论文
+    - CLIP
+    - 多模态
+    - 零样本
+  title:
+    zh: OpenAI 发布 CLIP：4 亿图文对训练，零样本 ImageNet 追平 ResNet-50
+    en: "OpenAI introduces CLIP, trained on 400M image-text pairs"
+  summary:
+    zh: OpenAI 发布 CLIP（对比语言—图像预训练）模型与论文：在互联网收集的 4 亿图文对上用对比学习预训练，把自然语言作为分类器，无需微调即可零样本迁移到 30 多个视觉数据集，在 ImageNet 零样本准确率上追平使用 128 万标注样本训练的原始 ResNet-50；CLIP 使用 ViT-L/14 视觉编码器，最佳模型在 256 块 GPU 上训练两周，并开源代码与权重。
+    en: "OpenAI introduced CLIP (Contrastive Language-Image Pre-training), trained with a contrastive objective on 400 million image-text pairs from the internet; using natural language as a zero-shot classifier, it transferred to over 30 vision datasets without dataset-specific training and matched the original ResNet-50's ImageNet accuracy without using its 1.28 million labelled examples. The best CLIP model used a ViT-L/14 image encoder, trained on 256 GPUs for two weeks, and OpenAI released code and weights."
+  sources:
+    - type: official
+      title: "CLIP: Connecting text and images (OpenAI)"
+      url: https://openai.com/index/clip/
+    - type: paper
+      title: "Learning Transferable Visual Models From Natural Language Supervision (arXiv:2103.00020)"
+      url: https://arxiv.org/abs/2103.00020
+- id: 2021-01-05-dall-e
+  date: 2021-01-05
+  category: research
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - DALL·E
+    - 文本生成图像
+    - 多模态
+    - OpenAI
+  title:
+    zh: OpenAI 发布 DALL·E：120 亿参数 GPT-3 从文本生成图像
+    en: "OpenAI introduces DALL·E, a 12B-parameter text-to-image model"
+  summary:
+    zh: 与 CLIP 同日，OpenAI 发布 DALL·E：一个 120 亿参数的 GPT-3 版本，在图文对上训练，可根据自然语言描述生成图像，展示出组合无关概念、绘制动物插图、理解透视与风格等能力；DALL·E 把自回归语言模型扩展到图像生成，为 2022 年的 DALL·E 2 与后续文生图热潮铺路。
+    en: "Alongside CLIP, OpenAI introduced DALL·E, a 12-billion-parameter version of GPT-3 trained on text-image pairs to generate images from natural language descriptions; it showed abilities such as combining unrelated concepts, drawing animal illustrations and handling perspective and style, extending autoregressive language models to image generation and paving the way for DALL·E 2 and the 2022 text-to-image boom."
+  sources:
+    - type: official
+      title: "DALL·E: Creating images from text (OpenAI)"
+      url: https://openai.com/index/dall-e/
+- id: 2021-01-11-switch-transformer-paper
+  date: 2021-01-11
+  category: research
+  importance: 4
+  region: us
+  org: Google Brain
+  tags:
+    - 论文
+    - MoE
+    - Switch Transformer
+    - Google
+  title:
+    zh: Google 发表 Switch Transformer：1.6 万亿参数稀疏模型
+    en: "Google posts Switch Transformer, scaling sparse models to 1.6T parameters"
+  summary:
+    zh: "William Fedus、Barret Zoph 与 Noam Shazeer 发表《Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity》，把 MoE 路由简化为每个 token 只选一个专家，基于 T5 将预训练速度提升最高 7 倍，并首次用 bfloat16 训练超大稀疏模型，预训练出最高 1.6 万亿参数的模型（2,048 个专家），相比 T5-XXL 取得约 4 倍加速；它推动了后续 MoE 大模型路线。"
+    en: "William Fedus, Barret Zoph and Noam Shazeer posted \"Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity\", simplifying MoE routing to send each token to a single expert; built on T5, it delivered up to 7x pre-training speedup, trained sparse models in bfloat16 and pre-trained models up to 1.6 trillion parameters with 2,048 experts, about 4x faster than T5-XXL, helping establish the MoE path for large models."
+  sources:
+    - type: paper
+      title: "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity (arXiv:2101.03961)"
+      url: https://arxiv.org/abs/2101.03961
+- id: 2021-03-18-glm-paper
+  date: 2021-03-18
+  category: research
+  importance: 4
+  region: cn
+  org: "清华大学, 北京智源人工智能研究院"
+  tags:
+    - 论文
+    - GLM
+    - 预训练
+    - 中文大模型
+  title:
+    zh: 清华与智源发表 GLM 论文：自回归空白填充的统一预训练框架
+    en: Tsinghua and BAAI post GLM paper on autoregressive blank infilling
+  summary:
+    zh: "清华大学知识工程实验室与北京智源人工智能研究院团队发表《GLM: General Language Model Pretraining with Autoregressive Blank Infilling》，提出融合自编码与自回归思想的通用语言模型 GLM，通过二维位置编码和任意顺序的空白填充，在自然语言理解、无条件生成与条件生成三类任务上优于 BERT、GPT 与 T5 的对应方案；GLM 后来发展为 ChatGLM/GLM 系列模型。"
+    en: "Tsinghua University's KEG Lab and BAAI posted \"GLM: General Language Model Pretraining with Autoregressive Blank Infilling\", a pretraining framework that combines autoencoding and autoregressive objectives using 2D positional encodings and blank infilling in arbitrary order; it outperformed BERT, GPT and T5-style baselines across natural language understanding, unconditional generation and conditional generation, and grew into the ChatGLM/GLM model family."
+  sources:
+    - type: paper
+      title: "GLM: General Language Model Pretraining with Autoregressive Blank Infilling (arXiv:2103.10360)"
+      url: https://arxiv.org/abs/2103.10360
+- id: 2021-04-26-pangu-alpha-paper
+  date: 2021-04-26
+  category: research
+  importance: 4
+  region: cn
+  org: 华为
+  tags:
+    - 论文
+    - PanGu-α
+    - 中文大模型
+    - 昇腾
+  title:
+    zh: 华为发表 PanGu-α 论文：2000 亿参数中文预训练模型
+    en: Huawei posts PanGu-α paper on 200B-parameter Chinese language models
+  summary:
+    zh: "华为等团队发表《PanGu-α: Large-scale Autoregressive Pretrained Chinese Language Models with Auto-parallel Computation》，基于 MindSpore 与 2,048 块昇腾 910 处理器，使用包含数据、算子级模型、流水线、优化器与重计算五个并行维度，训练出最高 2,000 亿参数的自回归中文预训练模型，使用 1.1TB 高质量中文语料；在文本摘要、问答、对话生成等零样本/少样本任务上表现优异，是中国大模型与国产算力结合的代表作。"
+    en: "Huawei and collaborators posted \"PanGu-α: Large-scale Autoregressive Pretrained Chinese Language Models with Auto-parallel Computation\", training autoregressive Chinese language models up to 200 billion parameters on 2,048 Ascend 910 processors with MindSpore, using five parallelism dimensions and 1.1TB of high-quality Chinese data; it showed strong zero-shot and few-shot performance on summarization, question answering and dialogue, representing China's early large-model work on domestic AI hardware."
+  sources:
+    - type: paper
+      title: "PanGu-α: Large-scale Autoregressive Pretrained Chinese Language Models with Auto-parallel Computation (arXiv:2104.12369)"
+      url: https://arxiv.org/abs/2104.12369
+- id: 2021-06-17-lora-paper
+  date: 2021-06-17
+  category: research
+  importance: 4
+  region: us
+  org: Microsoft
+  tags:
+    - 论文
+    - LoRA
+    - 微调
+    - 大模型
+  title:
+    zh: 微软发表 LoRA 论文：可训练参数减少 1 万倍
+    en: "Microsoft posts LoRA, cutting trainable parameters by 10,000x"
+  summary:
+    zh: "Edward Hu 等微软研究者发表《LoRA: Low-Rank Adaptation of Large Language Models》，冻结预训练权重并在 Transformer 每层注入低秩可训练矩阵；以 GPT-3 175B 为例，LoRA 把可训练参数减少 10,000 倍、GPU 显存需求降低 3 倍，同时在 RoBERTa、DeBERTa、GPT-2、GPT-3 等模型上保持或超过全量微调质量，且推理时不增加额外延迟；LoRA 成为开源社区最流行的大模型微调方法之一。"
+    en: "Edward Hu and Microsoft colleagues posted \"LoRA: Low-Rank Adaptation of Large Language Models\", freezing pre-trained weights and injecting trainable low-rank matrices into each Transformer layer; on GPT-3 175B, LoRA cut trainable parameters by 10,000 times and GPU memory by 3 times while matching or exceeding full fine-tuning on RoBERTa, DeBERTa, GPT-2 and GPT-3, with no additional inference latency, making it one of the most widely used fine-tuning methods."
+  sources:
+    - type: paper
+      title: "LoRA: Low-Rank Adaptation of Large Language Models (arXiv:2106.09685)"
+      url: https://arxiv.org/abs/2106.09685
+- id: 2021-06-29-github-copilot-preview
+  date: 2021-06-29
+  category: opensource
+  importance: 4
+  region: us
+  org: "GitHub, OpenAI"
+  tags:
+    - GitHub Copilot
+    - AI编程
+    - Codex
+    - 开发者工具
+  title:
+    zh: GitHub 发布 Copilot 技术预览：OpenAI Codex 驱动的 AI 编程助手
+    en: "GitHub launches Copilot technical preview, powered by OpenAI Codex"
+  summary:
+    zh: GitHub 发布 AI 结对编程工具 Copilot 的技术预览，基于 OpenAI Codex 模型，在编辑器内根据注释与代码上下文实时补全整行或整段代码，支持 Python、JavaScript、TypeScript、Ruby、Go 等多种语言；它被视为生成式 AI 进入主流软件开发工作流的标志性产品，2022 年 6 月转为正式商用。
+    en: "GitHub launched the technical preview of Copilot, an AI pair programmer powered by OpenAI Codex that suggests whole lines or blocks of code inline from comments and context across languages including Python, JavaScript, TypeScript, Ruby and Go; it became a landmark product for generative AI in mainstream software development and moved to paid general availability in June 2022."
+  sources:
+    - type: official
+      title: "Introducing GitHub Copilot: your AI pair programmer (GitHub Blog)"
+      url: https://github.blog/2021-06-29-introducing-github-copilot-ai-pair-programmer/
+- id: 2021-07-07-codex-paper
+  date: 2021-07-07
+  category: research
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - 论文
+    - Codex
+    - 代码生成
+    - OpenAI
+  title:
+    zh: "OpenAI 发表 Codex 论文：12B 模型 HumanEval 通过率 28.8%"
+    en: "OpenAI posts Codex paper: 12B model solves 28.8% of HumanEval"
+  summary:
+    zh: "OpenAI 发表《Evaluating Large Language Models Trained on Code》，发布基于 GPT 并在 GitHub 公开代码上微调的 120 亿参数 Codex 模型；在包含 164 道手写编程题的新基准 HumanEval 上，Codex 一次通过率为 28.8%，而 GPT-3 为 0%、GPT-J 为 11.4%，每题采样 100 次可达 70.2%；论文还讨论了长链条指令与变量绑定等局限，并说明生产版 Codex 驱动 GitHub Copilot。"
+    en: "OpenAI posted \"Evaluating Large Language Models Trained on Code\", introducing Codex, a 12-billion-parameter GPT model fine-tuned on public GitHub code; on the new 164-problem HumanEval benchmark it solved 28.8% of problems on one sample versus 0% for GPT-3 and 11.4% for GPT-J, rising to 70.2% with 100 samples per problem; the paper discussed limitations such as long chains of operations and noted that a production version powered GitHub Copilot."
+  sources:
+    - type: paper
+      title: "Evaluating Large Language Models Trained on Code (arXiv:2107.03374)"
+      url: https://arxiv.org/abs/2107.03374
+- id: 2021-08-16-foundation-models-report
+  date: 2021-08-16
+  category: research
+  importance: 4
+  region: us
+  org: Stanford University (HAI)
+  tags:
+    - 论文
+    - 基础模型
+    - 综述
+    - 斯坦福
+  title:
+    zh: 斯坦福发表 Foundation Models 报告：系统定义基础模型机遇与风险
+    en: Stanford posts the Foundation Models report defining the paradigm
+  summary:
+    zh: 斯坦福大学以人为本人工智能研究院（HAI）100 余位作者发表 200 多页报告《On the Opportunities and Risks of Foundation Models》，把在海量数据上训练、可适配广泛下游任务的模型（如 BERT、DALL·E、GPT-3）统一命名为“基础模型”，系统梳理其能力、技术原理、应用与公平性、滥用、法律伦理等社会影响；该报告让“foundation model”成为行业通用术语。
+    en: "Around 100 authors at Stanford HAI published the 200-plus-page report \"On the Opportunities and Risks of Foundation Models\", naming models such as BERT, DALL·E and GPT-3 \"foundation models\" because they are trained on broad data at scale and can adapt to many downstream tasks; it surveyed capabilities, technical principles, applications and societal risks from inequity and misuse to law and ethics, and popularised the term \"foundation model\"."
+  sources:
+    - type: paper
+      title: "On the Opportunities and Risks of Foundation Models (arXiv:2108.07258)"
+      url: https://arxiv.org/abs/2108.07258
+- id: 2021-09-03-flan-paper
+  date: 2021-09-03
+  category: research
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - 论文
+    - 指令微调
+    - FLAN
+    - Google
+  title:
+    zh: Google 发表 FLAN 论文：指令微调让 137B 模型零样本超越 GPT-3
+    en: "Google posts FLAN, showing instruction tuning boosts zero-shot learning"
+  summary:
+    zh: Jason Wei 等 Google 研究者发表《Finetuned Language Models Are Zero-Shot Learners》，提出指令微调（instruction tuning）：把 137B 参数预训练语言模型在 60 多个通过自然语言指令描述的任务上微调，得到 FLAN；在未见过的任务类型上，FLAN 在 25 个评估任务中的 20 个上零样本表现超过 175B 的 GPT-3，并在 ANLI、RTE、BoolQ 等任务上大幅超过少样本 GPT-3，为 InstructGPT 与 ChatGPT 的指令对齐奠定基础。
+    en: "Jason Wei and Google colleagues posted \"Finetuned Language Models Are Zero-Shot Learners\", introducing instruction tuning: fine-tuning a 137-billion-parameter pre-trained language model on more than 60 tasks described through natural-language instructions produced FLAN, which beat zero-shot GPT-3 175B on 20 of 25 held-out task types and outperformed few-shot GPT-3 by a large margin on ANLI, RTE, BoolQ and other tasks, laying groundwork for instruction-aligned models such as InstructGPT and ChatGPT."
+  sources:
+    - type: paper
+      title: "Finetuned Language Models Are Zero-Shot Learners (arXiv:2109.01652)"
+      url: https://arxiv.org/abs/2109.01652
+- id: 2021-12-08-gopher-paper
+  date: 2021-12-08
+  category: research
+  importance: 4
+  region: uk
+  org: DeepMind
+  tags:
+    - 论文
+    - Gopher
+    - 大语言模型
+    - DeepMind
+  title:
+    zh: DeepMind 发表 Gopher 论文：2800 亿参数模型评估 152 项任务
+    en: "DeepMind posts Gopher paper, a 280B-parameter model evaluated on 152 tasks"
+  summary:
+    zh: "DeepMind 发表《Scaling Language Models: Methods, Analysis & Insights from Training Gopher》，训练 2800 亿参数的 Transformer 语言模型 Gopher，并在 152 项多样化任务上系统评估规模效应：在大多数任务上取得当时最优，阅读理解、事实核查与毒性识别受益最明显，而逻辑与数学推理提升有限；论文还分析了训练数据、偏见与毒性，成为 Chinchilla 的直接前作。"
+    en: "DeepMind posted \"Scaling Language Models: Methods, Analysis & Insights from Training Gopher\", training the 280-billion-parameter Transformer language model Gopher and evaluating scale across 152 diverse tasks; it achieved state-of-the-art results on the majority, with the largest gains in reading comprehension, fact-checking and toxicity detection but less benefit for logical and mathematical reasoning, and its analysis of data, bias and toxicity led directly to Chinchilla."
+  sources:
+    - type: paper
+      title: "Scaling Language Models: Methods, Analysis & Insights from Training Gopher (arXiv:2112.11446)"
+      url: https://arxiv.org/abs/2112.11446
+- id: 2021-12-20-latent-diffusion-paper
+  date: 2021-12-20
+  category: research
+  importance: 4
+  region: eu
+  org: "LMU Munich, Runway"
+  tags:
+    - 论文
+    - 扩散模型
+    - 潜空间
+    - Stable Diffusion
+  title:
+    zh: LMU 慕尼黑与 Runway 发表潜空间扩散论文，成为 Stable Diffusion 基础
+    en: "LMU Munich and Runway post Latent Diffusion, the basis of Stable Diffusion"
+  summary:
+    zh: Robin Rombach 等来自慕尼黑大学与 Runway 的研究者发表《High-Resolution Image Synthesis with Latent Diffusion Models》，把扩散过程从像素空间移到预训练自编码器的潜空间，并引入交叉注意力条件机制，在保持 512×512 高分辨率生成质量的同时大幅降低训练与推理算力需求；该模型（LDM）是 Stable Diffusion 的直接技术基础，论文发表于 CVPR 2022。
+    en: "Robin Rombach and colleagues from LMU Munich and Runway posted \"High-Resolution Image Synthesis with Latent Diffusion Models\", moving the diffusion process from pixel space into the latent space of a pre-trained autoencoder and adding cross-attention conditioning; it cut training and inference compute while preserving high-resolution synthesis quality, became the direct technical basis of Stable Diffusion, and was published at CVPR 2022."
+  sources:
+    - type: paper
+      title: "High-Resolution Image Synthesis with Latent Diffusion Models (arXiv:2112.10752)"
+      url: https://arxiv.org/abs/2112.10752

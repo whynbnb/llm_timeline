@@ -1,0 +1,23 @@
+# AI 时间线 · 2006 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2006-07-28-deep-autoencoders-science
+  date: 2006-07-28
+  category: research
+  importance: 4
+  region: ca
+  org: University of Toronto
+  tags:
+    - 论文
+    - 深度学习
+    - 自编码器
+    - 预训练
+  title:
+    zh: Hinton 与 Salakhutdinov 在《科学》发表深度自编码器论文
+    en: Hinton and Salakhutdinov publish deep autoencoder paper in Science
+  summary:
+    zh: Geoffrey Hinton 与 Ruslan Salakhutdinov 在《Science》发表《Reducing the Dimensionality of Data with Neural Networks》，提出逐层预训练受限玻尔兹曼机再整体微调的深度自编码器，在 MNIST 手写数字与文档降维任务上优于 PCA 等传统方法，重新点燃了学界对深度神经网络的兴趣。
+    en: "Geoffrey Hinton and Ruslan Salakhutdinov published \"Reducing the Dimensionality of Data with Neural Networks\" in Science, presenting deep autoencoders initialized layer-by-layer with restricted Boltzmann machines and fine-tuned as a whole; the networks outperformed PCA on MNIST and document dimensionality reduction and helped revive interest in deep neural networks."
+  sources:
+    - type: paper
+      title: "Reducing the Dimensionality of Data with Neural Networks (Science 313, 504–507)"
+      url: https://www.science.org/doi/10.1126/science.1127647

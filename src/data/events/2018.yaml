@@ -1,0 +1,47 @@
+# AI 时间线 · 2018 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2018-06-11-gpt-1-paper
+  date: 2018-06-11
+  category: research
+  importance: 5
+  region: us
+  org: OpenAI
+  tags:
+    - 论文
+    - GPT-1
+    - 预训练
+    - OpenAI
+  title:
+    zh: OpenAI 发表 GPT 论文：1.17 亿参数 Transformer 生成式预训练
+    en: OpenAI posts the GPT paper on generative pre-training with Transformers
+  summary:
+    zh: OpenAI 发布《Improving Language Understanding by Generative Pre-Training》（GPT-1），用 12 层 Transformer 解码器（1.17 亿参数）在约 5GB 书籍文本 BooksCorpus 上做无监督语言建模预训练，再针对下游任务微调；在 GLUE 上取得 72.8 分（此前最优 68.9），12 个任务中有 9 个刷新 SOTA，确立了“生成式预训练 + 微调”的 GPT 路线。
+    en: "OpenAI released \"Improving Language Understanding by Generative Pre-Training\" (GPT-1), pre-training a 12-layer Transformer decoder with 117 million parameters on roughly 5GB of BooksCorpus text and then fine-tuning on downstream tasks; it reached 72.8 on GLUE versus a previous best of 68.9 and set new state of the art on 9 of 12 tasks, establishing the generative pre-training plus fine-tuning recipe behind GPT."
+  sources:
+    - type: paper
+      title: Improving Language Understanding by Generative Pre-Training (OpenAI)
+      url: https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf
+    - type: official
+      title: Improving language understanding with unsupervised learning (OpenAI)
+      url: https://openai.com/index/language-unsupervised/
+- id: 2018-10-11-bert-paper
+  date: 2018-10-11
+  category: research
+  importance: 5
+  region: us
+  org: Google AI Language
+  tags:
+    - 论文
+    - BERT
+    - 预训练
+    - NLP
+  title:
+    zh: Google 发表 BERT 论文：3.4 亿参数双向 Transformer 刷新 11 项 NLP 任务
+    en: "Google posts BERT, a bidirectional Transformer pre-training model"
+  summary:
+    zh: "Jacob Devlin 等 Google AI Language 研究者发表《BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding》，提出掩码语言模型与下一句预测，预训练双向 Transformer；BERT-Large 有 24 层、3.4 亿参数，在 BooksCorpus（8 亿词）与英文维基百科（25 亿词）上训练，刷新 11 项 NLP 任务，将 GLUE 提升至 80.5%（绝对提升 7.7 分）、SQuAD v1.1 F1 达 93.2。"
+    en: "Jacob Devlin and colleagues at Google AI Language posted \"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\", introducing masked language modelling and next-sentence prediction for bidirectional Transformer pre-training; BERT-Large has 24 layers and 340 million parameters and was trained on 800 million words of BooksCorpus plus 2.5 billion words of English Wikipedia, setting new state of the art on 11 NLP tasks with GLUE at 80.5% (+7.7 points absolute) and SQuAD v1.1 F1 of 93.2."
+  sources:
+    - type: paper
+      title: "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (arXiv:1810.04805)"
+      url: https://arxiv.org/abs/1810.04805

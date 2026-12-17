@@ -13,7 +13,7 @@ const dataDir = join(root, 'src/data/events');
 const quiet = process.argv.includes('--quiet');
 
 const CATEGORIES = new Set(['model', 'opensource', 'research', 'compute', 'policy', 'business']);
-const REGIONS = new Set(['cn', 'us', 'eu', 'uk', 'jp', 'kr', 'in', 'global']);
+const REGIONS = new Set(['cn', 'us', 'ca', 'eu', 'uk', 'jp', 'kr', 'in', 'global']);
 const SOURCE_TYPES = new Set(['official', 'paper', 'gov', 'filing', 'repo', 'news']);
 const ID_RE = /^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;

@@ -1,0 +1,131 @@
+# AI 时间线 · 2015 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2015-02-11-batchnorm-paper
+  date: 2015-02-11
+  category: research
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - 论文
+    - BatchNorm
+    - 归一化
+    - 深度学习
+  title:
+    zh: Google 发表 BatchNorm 论文，14 倍更少步数达到同等精度
+    en: Google posts Batch Normalization paper
+  summary:
+    zh: "Sergey Ioffe 与 Christian Szegedy 发表《Batch Normalization》，通过在训练中对每层输入做小批量归一化，允许使用更高学习率、降低对初始化的敏感度，在 ImageNet 上以 14 倍更少的训练步数达到同等精度，集成模型将 top-5 验证错误率降至 4.9%；BN 成为深度网络的标准组件。"
+    en: "Sergey Ioffe and Christian Szegedy posted \"Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift\", normalizing layer inputs per mini-batch to allow higher learning rates and less careful initialization; it matched prior ImageNet accuracy with 14 times fewer training steps and reached 4.9% top-5 validation error with an ensemble, becoming a standard deep network component."
+  sources:
+    - type: paper
+      title: "Batch Normalization (arXiv:1502.03167)"
+      url: https://arxiv.org/abs/1502.03167
+- id: 2015-02-25-dqn-nature-paper
+  date: 2015-02-25
+  category: research
+  importance: 5
+  region: uk
+  org: DeepMind
+  tags:
+    - 论文
+    - 强化学习
+    - DQN
+    - DeepMind
+  title:
+    zh: DeepMind 在《自然》发表 DQN：仅凭像素玩 49 款 Atari 游戏
+    en: "DeepMind's DQN paper in Nature learns 49 Atari games from pixels"
+  summary:
+    zh: DeepMind 的 Volodymyr Mnih 等在《自然》发表《Human-level control through deep reinforcement learning》，提出深度 Q 网络（DQN），结合卷积网络与 Q-learning，仅凭像素输入和游戏分数就在 49 款 Atari 游戏上达到接近人类专家的水平；论文奠定了深度强化学习的基础。
+    en: "Volodymyr Mnih and DeepMind colleagues published \"Human-level control through deep reinforcement learning\" in Nature, introducing the deep Q-network (DQN) that combined convolutional networks with Q-learning to reach human-expert-level play on 49 Atari games from raw pixels and game scores alone, laying the foundation of deep reinforcement learning."
+  sources:
+    - type: paper
+      title: "Human-level control through deep reinforcement learning (Nature 518, 529–533)"
+      url: https://www.nature.com/articles/nature14236
+- id: 2015-05-28-deep-learning-nature-review
+  date: 2015-05-28
+  category: research
+  importance: 4
+  region: global
+  org: "New York University, Université de Montréal, University of Toronto"
+  tags:
+    - 论文
+    - 深度学习
+    - 综述
+    - 图灵奖
+  title:
+    zh: LeCun、Bengio、Hinton 在《自然》发表深度学习综述
+    en: "LeCun, Bengio and Hinton publish deep learning review in Nature"
+  summary:
+    zh: Yann LeCun、Yoshua Bengio 与 Geoffrey Hinton 在《自然》发表综述《Deep learning》，系统总结表示学习、反向传播、卷积网络、循环网络与深度强化学习的基本原理与进展；这篇论文后来成为深度学习领域引用量最高的文献之一，三位作者于 2018 年共同获得图灵奖。
+    en: "Yann LeCun, Yoshua Bengio and Geoffrey Hinton published the Nature review \"Deep learning\", surveying representation learning, backpropagation, convolutional and recurrent networks and deep reinforcement learning; it became one of the most cited papers in the field, and the three authors shared the 2018 Turing Award."
+  sources:
+    - type: paper
+      title: "Deep learning (Nature 521, 436–444)"
+      url: https://www.nature.com/articles/nature14539
+- id: 2015-11-09-tensorflow-open-source
+  date: 2015-11-09
+  category: opensource
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - TensorFlow
+    - 开源框架
+    - Google
+    - 深度学习
+  title:
+    zh: Google 开源 TensorFlow：第二代机器学习系统
+    en: "Google open-sources TensorFlow, its second-generation ML system"
+  summary:
+    zh: Google 以 Apache 2.0 许可证开源第二代机器学习系统 TensorFlow，采用数据流图模型，提供 Python 前端与 C++ 后端，可在单机 GPU、CPU、移动设备到数千台数据中心服务器上运行；Google 称部分基准上比第一代 DistBelief 快 2 倍，构建和训练神经网络最高快 5 倍，它随后成为最广泛使用的深度学习框架之一。
+    en: "Google open-sourced TensorFlow, its second-generation machine learning system, under the Apache 2.0 license; built around dataflow graphs with a Python front end and C++ backend, it scales from a single GPU or phone to thousands of data-centre servers, and Google said it was twice as fast as DistBelief on some benchmarks and let it train neural networks up to five times faster. It went on to become one of the most widely used deep learning frameworks."
+  sources:
+    - type: official
+      title: "TensorFlow - Google's latest machine learning system, open sourced for everyone (Google Research Blog)"
+      url: https://research.google/blog/tensorflow-googles-latest-machine-learning-system-open-sourced-for-everyone/
+    - type: repo
+      title: tensorflow/tensorflow (Apache 2.0)
+      url: https://github.com/tensorflow/tensorflow
+- id: 2015-12-10-resnet-paper
+  date: 2015-12-10
+  category: research
+  importance: 5
+  region: cn
+  org: Microsoft Research Asia
+  tags:
+    - 论文
+    - ResNet
+    - 残差连接
+    - 计算机视觉
+  title:
+    zh: 何恺明等发表 ResNet：152 层残差网络夺冠 ILSVRC 2015
+    en: "He Kaiming et al. post ResNet, a 152-layer residual network"
+  summary:
+    zh: "微软亚洲研究院何恺明、张祥雨、任少卿与孙剑发表《Deep Residual Learning for Image Recognition》，提出残差连接解决深层网络退化问题，训练出最深 152 层的 ResNet（比 VGG 深 8 倍但复杂度更低），集成模型在 ImageNet 测试集取得 3.57% top-5 错误率，赢得 ILSVRC 2015 分类冠军；残差连接后来成为 Transformer 等模型的基础组件。"
+    en: "Kaiming He, Xiangyu Zhang, Shaoqing Ren and Jian Sun at Microsoft Research Asia posted \"Deep Residual Learning for Image Recognition\", introducing residual connections to train networks up to 152 layers deep (8x deeper than VGG with lower complexity); an ensemble reached 3.57% top-5 error on ImageNet and won ILSVRC 2015 classification, and residual connections became a building block of later architectures including Transformers."
+  sources:
+    - type: paper
+      title: "Deep Residual Learning for Image Recognition (arXiv:1512.03385)"
+      url: https://arxiv.org/abs/1512.03385
+- id: 2015-12-11-openai-founded
+  date: 2015-12-11
+  category: business
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI
+    - 成立
+    - 非营利
+    - 融资
+  title:
+    zh: OpenAI 成立：非营利 AI 研究机构，承诺 10 亿美元支持
+    en: OpenAI launches as a nonprofit with $1 billion in pledged support
+  summary:
+    zh: OpenAI 在官网发布《Introducing OpenAI》，宣布成立非营利人工智能研究机构，由 Sam Altman、Elon Musk、Greg Brockman 等发起，并获得包括 Reid Hoffman、Peter Thiel、Amazon Web Services、Infosys 与 YC Research 在内的出资方共 10 亿美元承诺支持，目标是推进安全且造福全人类的人工智能。
+    en: "OpenAI published \"Introducing OpenAI\", launching as a nonprofit artificial intelligence research company founded by Sam Altman, Elon Musk, Greg Brockman and others, with $1 billion in pledged support from backers including Reid Hoffman, Peter Thiel, Amazon Web Services, Infosys and YC Research, aimed at advancing safe AI that benefits humanity."
+  sources:
+    - type: official
+      title: Introducing OpenAI (OpenAI)
+      url: https://openai.com/index/introducing-openai/

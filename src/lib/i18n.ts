@@ -4,10 +4,10 @@ export const UI = {
   zh: {
     htmlLang: 'zh-CN',
     siteName: 'AI 时间线',
-    siteTagline: '2023 → 至今 · 国内外关键事件双语档案',
+    siteTagline: '1986 → 至今 · 国内外关键事件双语档案',
     heroTitle: 'AI 时间线',
     heroSubtitle:
-      '记录 2023 年以来全球与中国 AI 领域的重要事件，涵盖模型发布、开源工具、研究论文、算力硬件、政策监管与商业融资。每条尽量写清版本、金额、参数等具体信息，并附上一手来源。',
+      '记录 1986 年以来全球与中国 AI 领域的重要事件：从反向传播、GPU 通用计算与深度学习奠基，到 Transformer、GPT 系列与大模型浪潮。涵盖模型发布、开源工具、研究论文、算力硬件、政策监管与商业融资；每条尽量写清版本、金额、参数等具体信息，并附一手来源。',
     statEvents: '事件',
     statSources: '来源链接',
     statPrimary: '其中一手资料',
@@ -23,7 +23,7 @@ export const UI = {
     importanceMajor: '≥ 4 重大',
     importanceMilestone: '= 5 里程碑',
     quickLabel: '热门',
-    quickTopics: ['OpenAI', 'Anthropic', 'Google', 'Grok', 'DeepSeek', 'NVIDIA', 'Meta', 'Qwen'],
+    quickTopics: ['OpenAI', 'Anthropic', 'Google', 'Grok', 'DeepSeek', 'NVIDIA', 'Meta', 'Qwen', 'Transformer'],
     viewLabel: '视图切换',
     viewTimeline: '时间线',
     viewCards: '卡片',
@@ -39,7 +39,7 @@ export const UI = {
     axisTitle: 'AI 时间轴',
     axisEyebrow: '全部事件 · 一条可缩放的时间轴',
     axisSubtitle:
-      '把 2023 年以来的全部事件放在一条可以缩放的时间轴上。滚轮或双指放大到月、周甚至小时，点击任意圆点查看摘要与来源。',
+      '把 1986 年以来的全部事件放在一条可以缩放的时间轴上。滚轮或双指放大到月、周甚至小时，点击任意圆点查看摘要与来源。',
     axisHint: '滚轮 / 双指缩放 · 拖拽平移 · 双击放大 · 点击事件点查看详情',
     axisZoomIn: '放大',
     axisZoomOut: '缩小',
@@ -53,7 +53,7 @@ export const UI = {
     axisDetailHint: '点击事件点查看详情',
     axisAboutTitle: '关于时间轴视图',
     axisAbout: [
-      '横轴是时间（2023 年 1 月至 2026 年 12 月），纵轴按六个分类分为泳道，每个圆点代表一条事件。',
+      '横轴是时间（1986 年 1 月至 2026 年 12 月），纵轴按六个分类分为泳道，每个圆点代表一条事件。',
       '圆点越大表示越重要（3–5 级）；放大后会显示里程碑事件的标题，刻度从年自动细分到月、周、日、小时。',
       '工具栏可以切换泳道与混合两种排布。混合模式不分泳道，所有事件点按时间散落在同一张画布上，颜色仍对应分类。',
       '底部的缩略图显示整体分布和当前视野，可以点击或拖动。所有数据与主站共用同一份 YAML。',
@@ -81,6 +81,7 @@ export const UI = {
     regions: {
       cn: '中国',
       us: '美国',
+      ca: '加拿大',
       eu: '欧盟',
       uk: '英国',
       jp: '日本',
@@ -124,10 +125,10 @@ export const UI = {
   en: {
     htmlLang: 'en',
     siteName: 'AI Timeline',
-    siteTagline: '2023 → Present · A bilingual record of key AI events',
+    siteTagline: '1986 → Present · A bilingual record of key AI events',
     heroTitle: 'AI Timeline',
     heroSubtitle:
-      'A record of notable AI events around the world since 2023: model releases, open-source tools, research, compute and hardware, policy and funding. Entries aim to be specific — versions, amounts, benchmarks — and to link to primary sources.',
+      'A record of notable AI events around the world since 1986 — from backpropagation, general-purpose GPU computing and the deep learning foundations to the Transformer, GPT series and the LLM era: model releases, open-source tools, research papers, compute and hardware, policy and funding. Entries aim to be specific — versions, amounts, parameters, benchmarks — and to link to primary sources.',
     statEvents: 'Events',
     statSources: 'Source links',
     statPrimary: 'Primary sources',
@@ -143,7 +144,7 @@ export const UI = {
     importanceMajor: '≥ 4 Major',
     importanceMilestone: '= 5 Milestone',
     quickLabel: 'Topics',
-    quickTopics: ['OpenAI', 'Anthropic', 'Google', 'Grok', 'DeepSeek', 'NVIDIA', 'Meta', 'Qwen'],
+    quickTopics: ['OpenAI', 'Anthropic', 'Google', 'Grok', 'DeepSeek', 'NVIDIA', 'Meta', 'Qwen', 'Transformer'],
     viewLabel: 'View',
     viewTimeline: 'Timeline',
     viewCards: 'Cards',
@@ -159,7 +160,7 @@ export const UI = {
     axisTitle: 'AI Time Axis',
     axisEyebrow: 'All events · a zoomable time axis',
     axisSubtitle:
-      'Every event since 2023 on a single zoomable time axis. Scroll or pinch to zoom down to months, weeks or hours, and click any dot to read the summary and sources.',
+      'Every event since 1986 on a single zoomable time axis. Scroll or pinch to zoom down to months, weeks or hours, and click any dot to read the summary and sources.',
     axisHint: 'Scroll / pinch to zoom · drag to pan · double-click to zoom in · click a dot for details',
     axisZoomIn: 'Zoom in',
     axisZoomOut: 'Zoom out',
@@ -173,7 +174,7 @@ export const UI = {
     axisDetailHint: 'Click a dot for details',
     axisAboutTitle: 'About the time axis',
     axisAbout: [
-      'The horizontal axis is time (January 2023 – December 2026); the vertical axis splits into six category lanes, with one dot per event.',
+      'The horizontal axis is time (January 1986 – December 2026); the vertical axis splits into six category lanes, with one dot per event.',
       'Larger dots mark more important events (levels 3–5). Zoom in to reveal milestone titles; ticks refine from years down to months, weeks, days and hours.',
       'The toolbar switches between lane and mixed layouts. Mixed mode drops the lanes and scatters every dot across the canvas in time order, still coloured by category.',
       'The minimap below shows overall density and the current window — click or drag it to move around. All data comes from the same YAML files as the main site.',
@@ -201,6 +202,7 @@ export const UI = {
     regions: {
       cn: 'China',
       us: 'United States',
+      ca: 'Canada',
       eu: 'European Union',
       uk: 'United Kingdom',
       jp: 'Japan',

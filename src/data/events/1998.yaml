@@ -1,0 +1,23 @@
+# AI 时间线 · 1998 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 1998-11-01-lenet-5-paper
+  date: 1998-11-01
+  category: research
+  importance: 4
+  region: us
+  org: "AT&T Bell Laboratories"
+  tags:
+    - 论文
+    - 卷积神经网络
+    - LeNet
+    - 手写识别
+  title:
+    zh: LeCun 等发表 LeNet-5：卷积网络用于手写数字识别
+    en: "LeCun et al. publish LeNet-5, a CNN for handwritten digit recognition"
+  summary:
+    zh: Yann LeCun、Léon Bottou、Yoshua Bengio 与 Patrick Haffner 在《Proceedings of the IEEE》1998 年 11 月号发表《Gradient-Based Learning Applied to Document Recognition》，提出 7 层卷积网络 LeNet-5，用反向传播端到端训练手写数字与邮政编码识别，并给出 MNIST 数据集；卷积网络由此成为计算机视觉的基础架构。
+    en: "Yann LeCun, Léon Bottou, Yoshua Bengio and Patrick Haffner published \"Gradient-Based Learning Applied to Document Recognition\" in the November 1998 issue of Proceedings of the IEEE, introducing the seven-layer LeNet-5 convolutional network trained end-to-end with backpropagation for handwritten digits and zip codes and releasing the MNIST dataset."
+  sources:
+    - type: paper
+      title: "Gradient-Based Learning Applied to Document Recognition (Proceedings of the IEEE, 1998)"
+      url: http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf

@@ -1,0 +1,107 @@
+# AI 时间线 · 2014 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2014-06-10-gan-paper
+  date: 2014-06-10
+  category: research
+  importance: 5
+  region: ca
+  org: Université de Montréal
+  tags:
+    - 论文
+    - GAN
+    - 生成模型
+    - 对抗训练
+  title:
+    zh: Goodfellow 发表 GAN 论文：生成器与判别器对抗训练
+    en: Goodfellow posts the GAN paper on adversarial training
+  summary:
+    zh: Ian Goodfellow 等人在 arXiv 发表《Generative Adversarial Nets》，提出由生成器与判别器组成的对抗训练框架：生成器学习把噪声映射为样本，判别器判断样本真伪，二者在极小极大博弈中共同提升；GAN 让高保真图像生成成为研究热点，并衍生出 StyleGAN、CycleGAN 等大量模型。
+    en: "Ian Goodfellow and colleagues posted \"Generative Adversarial Nets\" on arXiv, introducing a framework that trains a generator and a discriminator in a minimax game: the generator maps noise to samples while the discriminator tries to tell real from fake; GANs made high-fidelity image generation a major research field and spawned models such as StyleGAN and CycleGAN."
+  sources:
+    - type: paper
+      title: "Generative Adversarial Nets (arXiv:1406.2661)"
+      url: https://arxiv.org/abs/1406.2661
+- id: 2014-09-01-bahdanau-attention-paper
+  date: 2014-09-01
+  category: research
+  importance: 4
+  region: ca
+  org: "Université de Montréal, Jacobs University Bremen"
+  tags:
+    - 论文
+    - 注意力机制
+    - 机器翻译
+    - NLP
+  title:
+    zh: Bahdanau 等发表注意力机制论文，突破固定长度编码瓶颈
+    en: Bahdanau et al. introduce attention for neural machine translation
+  summary:
+    zh: Dzmitry Bahdanau、Kyunghyun Cho 与 Yoshua Bengio 发表《Neural Machine Translation by Jointly Learning to Align and Translate》，在编码器—解码器中引入软注意力，让解码器每一步自动“检索”源句中最相关的部分，不再依赖固定长度向量；该工作成为后来 Transformer 自注意力机制的直接思想来源。
+    en: "Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio posted \"Neural Machine Translation by Jointly Learning to Align and Translate\", adding soft attention to encoder-decoder translation so the decoder automatically focuses on relevant parts of the source sentence instead of a fixed-length vector; it became the direct conceptual precursor to the Transformer's self-attention."
+  sources:
+    - type: paper
+      title: "Neural Machine Translation by Jointly Learning to Align and Translate (arXiv:1409.0473)"
+      url: https://arxiv.org/abs/1409.0473
+- id: 2014-09-10-seq2seq-paper
+  date: 2014-09-10
+  category: research
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - 论文
+    - Seq2Seq
+    - LSTM
+    - 机器翻译
+  title:
+    zh: Google 发表 Seq2Seq 论文：多层 LSTM 端到端翻译
+    en: Google posts Seq2Seq paper on end-to-end LSTM translation
+  summary:
+    zh: Ilya Sutskever、Oriol Vinyals 与 Quoc Le 发表《Sequence to Sequence Learning with Neural Networks》，用 4 层 LSTM 编码器—解码器直接建模序列到序列任务，在 WMT’14 英法翻译上取得 34.8 BLEU，并发现倒序输入源句能显著提升效果；Seq2Seq 框架成为机器翻译、对话与语音识别的主流范式。
+    en: "Ilya Sutskever, Oriol Vinyals and Quoc Le posted \"Sequence to Sequence Learning with Neural Networks\", using a four-layer LSTM encoder-decoder to map sequences to sequences directly; it reached 34.8 BLEU on WMT 2014 English-to-French translation and found that reversing the source sentence improved results, establishing the seq2seq framework for translation, dialogue and speech."
+  sources:
+    - type: paper
+      title: "Sequence to Sequence Learning with Neural Networks (arXiv:1409.3215)"
+      url: https://arxiv.org/abs/1409.3215
+- id: 2014-09-17-googlenet-paper
+  date: 2014-09-17
+  category: research
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - 论文
+    - GoogLeNet
+    - Inception
+    - 计算机视觉
+  title:
+    zh: Google 发表 GoogLeNet：22 层 Inception 网络夺冠 ILSVRC 2014
+    en: "Google posts GoogLeNet, a 22-layer Inception network"
+  summary:
+    zh: "Christian Szegedy 等 Google 研究者发表《Going Deeper with Convolutions》，提出 Inception 模块与 22 层的 GoogLeNet；论文称其参数量约为 AlexNet 的 1/12（约 700 万），最终提交以 7 模型集成在 ILSVRC 2014 分类任务夺冠，top-5 错误率 6.67%，同时赢得检测任务，成为 Google 早期卷积网络的代表作并启发了后续 Inception 系列。"
+    en: "Christian Szegedy and Google colleagues posted \"Going Deeper with Convolutions\", introducing the Inception module and the 22-layer GoogLeNet; the paper says it uses about 1/12 as many parameters as AlexNet (roughly 7 million), and its final seven-model ensemble won ILSVRC 2014 classification with a 6.67% top-5 error rate as well as the detection task, becoming a landmark Google convolutional network and the basis for later Inception models."
+  sources:
+    - type: paper
+      title: "Going Deeper with Convolutions (arXiv:1409.4842)"
+      url: https://arxiv.org/abs/1409.4842
+- id: 2014-12-22-adam-optimizer-paper
+  date: 2014-12-22
+  category: research
+  importance: 4
+  region: global
+  org: "University of Amsterdam, University of Toronto"
+  tags:
+    - 论文
+    - Adam
+    - 优化器
+    - 深度学习
+  title:
+    zh: Kingma 与 Ba 发表 Adam 优化器论文
+    en: Kingma and Ba post the Adam optimizer paper
+  summary:
+    zh: "Diederik Kingma 与 Jimmy Ba 发表《Adam: A Method for Stochastic Optimization》，提出结合动量与自适应学习率的一阶优化算法 Adam，只需一阶梯度、内存占用小且对超参数不敏感；Adam 后来成为训练 Transformer 与大语言模型最常用的优化器之一。"
+    en: "Diederik Kingma and Jimmy Ba posted \"Adam: A Method for Stochastic Optimization\", introducing an adaptive first-order optimizer that combines momentum with per-parameter learning rates, uses little memory and needs little tuning; Adam became one of the default optimizers for training Transformers and large language models."
+  sources:
+    - type: paper
+      title: "Adam: A Method for Stochastic Optimization (arXiv:1412.6980)"
+      url: https://arxiv.org/abs/1412.6980
