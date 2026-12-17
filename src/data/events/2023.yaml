@@ -41,6 +41,27 @@
     - type: official
       title: Microsoft and OpenAI extend partnership
       url: https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/
+- id: 2023-02-06-google-bard
+  date: 2023-02-06
+  category: model
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - Bard
+    - LaMDA
+    - 对话式AI
+    - Google
+  title:
+    zh: Google 发布 Bard：基于 LaMDA 的对话式 AI
+    en: Google unveils Bard, a LaMDA-powered conversational AI
+  summary:
+    zh: Google 宣布将实验性对话式 AI 服务 Bard 开放给可信测试者试用，基于自研 LaMDA 对话模型并连接网络信息，计划数周内向公众开放；同日 Google 还预览了 Search 的生成式 AI 功能。
+    en: Google opened its experimental conversational AI service Bard to trusted testers ahead of a wider launch in the coming weeks; powered by LaMDA and drawing on information from the web, it was announced alongside new generative AI features for Search.
+  sources:
+    - type: official
+      title: "Google AI updates: Bard and new AI features in Search"
+      url: https://blog.google/innovation-and-ai/technology/ai/bard-google-ai-search-updates/
 - id: 2023-02-27-meta-llama-paper
   date: 2023-02-27
   category: research
@@ -55,12 +76,79 @@
     zh: Meta 发表 LLaMA 论文：7B–65B 模型仅用公开数据训练
     en: Meta posts LLaMA paper on 7B–65B language models trained on public data
   summary:
-    zh: Meta AI 在 arXiv 发表 LLaMA 论文，发布 7B 至 65B 参数的基础语言模型，仅使用公开可获取的数据集训练；LLaMA-13B 在多数基准上超过 175B 的 GPT-3，LLaMA-65B 与 Chinchilla-70B、PaLM-540B 等竞品相当。
-    en: Meta AI posted the LLaMA paper on arXiv, presenting 7B–65B parameter foundation models trained exclusively on publicly available datasets; LLaMA-13B outperforms GPT-3 (175B) on most benchmarks and LLaMA-65B is competitive with Chinchilla-70B and PaLM-540B.
+    zh: Meta AI 在 arXiv 发表 LLaMA 论文，发布 7B、13B、33B、65B（实际 6.7B–65.2B）基础语言模型，仅使用公开可获取的数据集训练：7B/13B 使用 1.0T token、33B/65B 使用 1.4T token，开发过程使用 2,048 张 A100-80GB 约 5 个月；LLaMA-13B 在多数基准上超过 175B 的 GPT-3，LLaMA-65B 与 Chinchilla-70B、PaLM-540B 等竞品相当，权重面向研究社区发布。
+    en: "Meta AI posted the LLaMA paper on arXiv, presenting 7B, 13B, 33B and 65B (6.7B–65.2B actual) foundation models trained exclusively on publicly available datasets: 7B/13B used 1.0T tokens and 33B/65B used 1.4T tokens, developed over about five months on 2,048 A100-80GB GPUs; LLaMA-13B outperforms GPT-3 (175B) on most benchmarks and LLaMA-65B is competitive with Chinchilla-70B and PaLM-540B, with weights released to the research community."
   sources:
     - type: paper
       title: "LLaMA: Open and Efficient Foundation Language Models (arXiv:2302.13971)"
       url: https://arxiv.org/abs/2302.13971
+- id: 2023-03-01-openai-gpt-3-5-turbo-whisper-api
+  date: 2023-03-01
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-3.5 Turbo
+    - Whisper
+    - API
+    - 语音转写
+  title:
+    zh: OpenAI 开放 GPT-3.5 Turbo 与 Whisper API
+    en: OpenAI opens GPT-3.5 Turbo and Whisper APIs to developers
+  summary:
+    zh: OpenAI 将驱动 ChatGPT 的模型以 gpt-3.5-turbo 名义开放 API，定价每千 token 0.002 美元（每百万 token 2 美元），较既有 GPT-3.5 模型便宜 10 倍，并推出 gpt-3.5-turbo-0301 快照与独占实例选项。同时把开源 Whisper large-v2 语音转写模型接入 API，按每分钟 0.006 美元计费，支持 transcription 与 translation 两类端点。
+    en: OpenAI made the model behind ChatGPT available as gpt-3.5-turbo at $0.002 per 1K tokens ($2 per million tokens), 10x cheaper than its existing GPT-3.5 models, alongside the gpt-3.5-turbo-0301 snapshot and dedicated instances. It also added the open-source Whisper large-v2 speech-to-text model to the API at $0.006 per minute via transcription and translation endpoints.
+  sources:
+    - type: official
+      title: Introducing APIs for GPT-3.5 Turbo and Whisper (OpenAI)
+      url: https://openai.com/index/introducing-chatgpt-and-whisper-apis/
+- id: 2023-03-14-anthropic-claude-launch
+  date: 2023-03-14
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude
+    - Claude Instant
+    - Anthropic
+  title:
+    zh: Anthropic 发布 Claude 与 Claude Instant
+    en: Anthropic launches Claude and Claude Instant
+  summary:
+    zh: Anthropic 结束与 Notion、Quora、DuckDuckGo 等伙伴的封闭测试，通过聊天界面与开发者控制台 API 开放初代 Claude 及轻量版 Claude Instant：前者为主打高性能的旗舰模型，后者更轻、更快、更便宜，Claude 初始上下文窗口为 9K token。
+    en: After a closed alpha with partners including Notion, Quora and DuckDuckGo, Anthropic opened its first public Claude models through a chat interface and developer-console API — the high-performance Claude and the lighter, faster, cheaper Claude Instant — with an initial 9K-token context window for Claude.
+  sources:
+    - type: official
+      title: Introducing Claude (Anthropic)
+      url: https://www.anthropic.com/news/introducing-claude
+- id: 2023-03-14-google-med-palm-2
+  date: 2023-03-14
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Med-PaLM 2
+    - 医疗大模型
+    - PaLM 2
+  title:
+    zh: Google 发布 Med-PaLM 2：MedQA 准确率 85%+
+    en: Google introduces Med-PaLM 2 with expert-level medical exam scores
+  summary:
+    zh: 在年度健康活动 The Check Up 上，Google 公布医疗大模型 Med-PaLM 2，在 USMLE 风格 MedQA 上得分超过 85%，较 Med-PaLM 上一代提升约 18%，并在 MedMCQA 取得 72.3%；后续论文将最佳 MedQA 成绩提升至 86.5%。
+    en: At its annual The Check Up health event, Google unveiled Med-PaLM 2, its medical LLM scoring above 85% on USMLE-style MedQA (an ~18% improvement over Med-PaLM) and 72.3% on MedMCQA; the follow-up paper reports a best MedQA score of 86.5%.
+  sources:
+    - type: official
+      title: Our latest health AI research updates (The Check Up 2023)
+      url: https://blog.google/innovation-and-ai/technology/health/ai-llm-medpalm-research-thecheckup/
+    - type: paper
+      title: Towards Expert-Level Medical Question Answering with Large Language Models (arXiv:2305.09617)
+      url: https://arxiv.org/abs/2305.09617
+    - type: official
+      title: Sharing Google's Med-PaLM 2 medical large language model (Google Cloud Blog)
+      url: https://cloud.google.com/blog/topics/healthcare-life-sciences/sharing-google-med-palm-2-medical-large-language-model
 - id: 2023-03-14-openai-gpt-4
   date: 2023-03-14
   category: model
@@ -75,8 +163,8 @@
     zh: OpenAI 发布 GPT-4：多模态大模型，模拟律师考试进前 10%
     en: OpenAI releases GPT-4, a multimodal model in the top 10% on a simulated bar exam
   summary:
-    zh: GPT-4 支持图像与文本输入、输出文本，在 26 项考试基准中表现接近人类，模拟律师考试约进入前 10%（GPT-3.5 约为后 10%）；API 初始提供 8,192 token 上下文及 32,768 token 的限量版本，输入价格 0.03 美元/千 token。
-    en: GPT-4 accepts image and text inputs and emits text, scoring around the top 10% of test takers on a simulated bar exam (GPT-3.5 was around the bottom 10%); the API launched with an 8,192-token context plus a limited 32,768-token version at $0.03 per 1K prompt tokens.
+    zh: GPT-4 是接受图像与文本输入、输出文本的多模态大模型，在模拟律师资格考试（Uniform Bar Exam）中得分 298/400，约列前 10%（GPT-3.5 约后 10%），MMLU 86.4%、GSM-8K 92.0%、HumanEval 67.0%。API 初始提供 8,192 token 上下文的 gpt-4，每千 token 输入 0.03 美元、输出 0.06 美元（每百万 30/60 美元），另有限量 32,768 token 版本，图像输入当时仍属研究预览。
+    en: GPT-4 is a multimodal model that accepts image and text inputs and emits text, scoring 298/400 (~top 10%) on a simulated Uniform Bar Exam versus roughly the bottom 10% for GPT-3.5, with 86.4% on MMLU, 92.0% on GSM-8K and 67.0% on HumanEval. The API launched with an 8,192-token gpt-4 at $0.03 per 1K input and $0.06 per 1K output tokens ($30/$60 per million) plus a limited 32,768-token version, while image input remained a research preview.
   sources:
     - type: official
       title: GPT-4 (OpenAI)
@@ -84,6 +172,9 @@
     - type: paper
       title: GPT-4 Technical Report (arXiv:2303.08774)
       url: https://arxiv.org/abs/2303.08774
+    - type: official
+      title: GPT-4 model page (OpenAI API docs)
+      url: https://developers.openai.com/api/docs/models/gpt-4
 - id: 2023-03-16-baidu-ernie-bot
   date: 2023-03-16
   category: model
@@ -104,6 +195,26 @@
     - type: official
       title: Baidu Unveils ERNIE Bot, the Latest Generative AI Mastering Chinese Language and Multi-Modal Generation (PR Newswire)
       url: https://www.prnewswire.com/news-releases/baidu-unveils-ernie-bot-the-latest-generative-ai-mastering-chinese-language-and-multi-modal-generation-301774240.html
+- id: 2023-03-21-google-bard-waitlist
+  date: 2023-03-21
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Bard
+    - LaMDA
+    - 候补名单
+  title:
+    zh: Google Bard 开放美国与英国用户候补申请
+    en: Google opens Bard waitlist in the U.S. and U.K.
+  summary:
+    zh: Google 开始向美国和英国用户开放 Bard 访问申请，Bard 由轻量优化版 LaMDA 大模型驱动；Google 表示将随测试反馈持续换用更强模型，并逐步扩展到更多国家和地区与语言。
+    en: Google began rolling out waitlist access to Bard in the United States and the United Kingdom; the assistant runs on a lightweight, optimized version of LaMDA, and Google said it would update Bard with newer models and expand to more countries and languages.
+  sources:
+    - type: official
+      title: Sign up to try Bard from Google
+      url: https://blog.google/innovation-and-ai/products/try-bard/
 - id: 2023-03-23-openai-chatgpt-plugins
   date: 2023-03-23
   category: model
@@ -138,8 +249,8 @@
     zh: Meta 发布 Segment Anything：1100 万图像、10 亿掩码
     en: Meta unveils Segment Anything with 1B masks on 11M images
   summary:
-    zh: Meta AI 在 arXiv 发表 Segment Anything（SAM）论文，提出可提示的图像分割基础模型，并通过数据收集闭环构建了当时最大的分割数据集 SA-1B，包含 1,100 万张授权与隐私合规图像上的超过 10 亿个掩码，可零样本迁移到新图像分布与任务。
-    en: Meta AI posted the Segment Anything (SAM) paper on arXiv, introducing a promptable segmentation foundation model and SA-1B, the largest segmentation dataset to date with over 1 billion masks on 11 million licensed and privacy-respecting images, transferring zero-shot to new image distributions and tasks.
+    zh: Meta AI 在 arXiv 发表 Segment Anything（SAM）论文，提出可提示的图像分割基础模型，提供 ViT-B、ViT-L、ViT-H 三种图像编码器规模，在 256 张 A100 上训练 68 小时；通过数据收集闭环构建当时最大的分割数据集 SA-1B，包含 1,100 万张授权与隐私合规图像上的 11 亿个掩码，可零样本迁移到新图像分布与任务，模型与数据集同步开放，代码以 Apache 2.0 许可发布。
+    en: Meta AI posted the Segment Anything (SAM) paper on arXiv, introducing a promptable segmentation foundation model in ViT-B, ViT-L and ViT-H image-encoder sizes and trained on 256 A100 GPUs for 68 hours; its data-collection loop built SA-1B, the largest segmentation dataset to date with 1.1 billion masks on 11 million licensed and privacy-respecting images, transferring zero-shot to new image distributions and tasks, with the model and dataset released and code under Apache 2.0.
   sources:
     - type: paper
       title: Segment Anything (arXiv:2304.02643)
@@ -191,6 +302,32 @@
     - type: news
       title: DeepSeek开发公司工商信息变更：新增互联网信息服务（澎湃新闻）
       url: https://www.thepaper.cn/newsDetail_forward_30173445
+- id: 2023-04-14-meta-dinov2
+  date: 2023-04-14
+  category: opensource
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - DINOv2
+    - 视觉基础模型
+    - 自监督学习
+  title:
+    zh: Meta 开源 DINOv2：11 亿参数视觉基础模型
+    en: Meta releases DINOv2, a 1.1B-parameter self-supervised vision model
+  summary:
+    zh: Meta AI 发表并开源自监督视觉基础模型 DINOv2，使用 1.42 亿张精选图像构建的 LVD-142M 数据集训练，提供 ViT-S/B/L/g 多档模型，最大的 ViT-g/14 达 11 亿参数并在 ImageNet-1K 达到 86.5%；代码与权重以 Apache 2.0 许可开放。
+    en: Meta AI introduced and open-sourced DINOv2, a self-supervised vision foundation model trained on the 142M-image LVD-142M dataset; it spans ViT-S/B/L/g sizes, with the largest ViT-g/14 at 1.1B parameters reaching 86.5% on ImageNet-1K, and code and weights are released under Apache 2.0.
+  sources:
+    - type: paper
+      title: "DINOv2: Learning Robust Visual Features without Supervision (arXiv:2304.07193)"
+      url: https://arxiv.org/abs/2304.07193
+    - type: repo
+      title: "GitHub: facebookresearch/dinov2"
+      url: https://github.com/facebookresearch/dinov2
+    - type: repo
+      title: "Hugging Face: facebook/dinov2-giant"
+      url: https://huggingface.co/facebook/dinov2-giant
 - id: 2023-05-06-iflytek-spark-v1
   date: 2023-05-06
   category: model
@@ -211,6 +348,69 @@
     - type: official
       title: 科大讯飞发布星火认知大模型，深度赋能教育等四大领域（科大讯飞智慧教育）
       url: https://edu.iflytek.com/about-us/news/company-news/83.html
+- id: 2023-05-09-meta-imagebind
+  date: 2023-05-09
+  category: research
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - ImageBind
+    - 多模态
+    - 联合嵌入
+  title:
+    zh: Meta 发布 ImageBind：六模态统一嵌入空间
+    en: Meta unveils ImageBind, binding six modalities in one embedding space
+  summary:
+    zh: Meta AI 发布 ImageBind，仅用图像配对数据即可把图像、文本、音频、深度、热成像与 IMU 六种模态绑定到同一嵌入空间，支持跨模态检索、模态算术与跨模态生成等零样本能力；代码与 ImageBind huge 权重以 CC-BY-NC 4.0 许可开放，仅限研究用途。
+    en: Meta AI released ImageBind, which binds six modalities (image, text, audio, depth, thermal and IMU) into a single embedding space using only image-paired data, enabling zero-shot cross-modal retrieval, modality arithmetic and generation; code and the huge checkpoint are released under CC-BY-NC 4.0 for research use only.
+  sources:
+    - type: paper
+      title: "ImageBind: One Embedding Space To Bind Them All (arXiv:2305.05665)"
+      url: https://arxiv.org/abs/2305.05665
+    - type: repo
+      title: "GitHub: facebookresearch/ImageBind"
+      url: https://github.com/facebookresearch/ImageBind
+- id: 2023-05-10-google-bard-palm2-io
+  date: 2023-05-10
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Bard
+    - PaLM 2
+    - Google I/O
+  title:
+    zh: Bard 升级 PaLM 2，取消候补向 180 多国开放
+    en: Bard moves to PaLM 2 and drops its waitlist in 180+ countries
+  summary:
+    zh: 在 Google I/O 2023 上，Bard 宣布已换用更强大的 PaLM 2 模型并取消候补名单，向 180 多个国家和地区开放，新增日语和韩语支持；Google 同时预告图像输入、代码导出与第三方应用集成等后续功能。
+    en: At Google I/O 2023, Bard switched to the more capable PaLM 2 model and removed its waitlist to open in more than 180 countries and territories, adding Japanese and Korean; Google also previewed upcoming image inputs, code export and third-party app integrations.
+  sources:
+    - type: official
+      title: "What's ahead for Bard: More global, more visual, more integrated"
+      url: https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023/
+- id: 2023-05-10-google-musiclm
+  date: 2023-05-10
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - MusicLM
+    - 文本生成音乐
+    - AI Test Kitchen
+  title:
+    zh: Google 开放 MusicLM：AI Test Kitchen 文本生成音乐
+    en: Google opens MusicLM text-to-music in AI Test Kitchen
+  summary:
+    zh: Google 在 AI Test Kitchen 面向公众开放实验性文本生成音乐模型 MusicLM，用户输入文本描述即可生成两段歌曲并投票选出更优版本，以反馈帮助改进模型。
+    en: Google opened its experimental text-to-music model MusicLM in AI Test Kitchen, letting users enter a prompt to generate two songs and vote on the preferred track to help improve the model.
+  sources:
+    - type: official
+      title: Turn ideas into music with MusicLM
+      url: https://blog.google/innovation-and-ai/products/musiclm-google-ai-test-kitchen/
 - id: 2023-05-10-google-palm-2
   date: 2023-05-10
   category: model
@@ -225,12 +425,35 @@
     zh: Google 发布 PaLM 2：四档尺寸，覆盖 100 多种语言
     en: Google unveils PaLM 2 in four sizes, trained on over 100 languages
   summary:
-    zh: 在 2023 年 Google I/O 上，Google 发布 PaLM 2 大语言模型，提供 Gecko、Otter、Bison、Unicorn 四个尺寸，训练覆盖 100 多种语言并强化推理与编程能力，已驱动 Bard 以及 25 项以上 Google 产品与功能。
-    en: At Google I/O 2023, Google introduced PaLM 2 in four sizes — Gecko, Otter, Bison and Unicorn — trained on more than 100 languages with stronger reasoning and coding, powering Bard and more than 25 Google products and features.
+    zh: 在 Google I/O 2023 上，Google 发布 PaLM 2 大语言模型，提供 Gecko、Otter、Bison、Unicorn 四个尺寸，更侧重多语言（覆盖 100 多种语言）、推理与编程能力，驱动 Bard 及 25 项以上 Google 产品与功能；技术报告显示 PaLM 2-L 在 1-shot 英文问答与分类任务平均 76.9 分，高于 PaLM 540B 的 70.4 分，GSM8K 80.7%、MATH 34.3%，代码专用 PaLM 2-S* HumanEval 37.6%。
+    en: At Google I/O 2023, Google introduced PaLM 2 in four sizes — Gecko, Otter, Bison and Unicorn — with stronger multilingual (100+ languages), reasoning and coding capabilities, powering Bard and more than 25 Google products and features; the technical report shows PaLM 2-L averaging 76.9 on 1-shot English QA/classification tasks versus 70.4 for PaLM 540B, 80.7% on GSM8K, 34.3% on MATH and 37.6% on HumanEval for code-specialized PaLM 2-S*.
   sources:
     - type: official
       title: "Google AI: What to know about the PaLM 2 large language model"
-      url: https://blog.google/technology/ai/google-palm-2-ai-large-language-model/
+      url: https://blog.google/innovation-and-ai/products/google-palm-2-ai-large-language-model/
+    - type: paper
+      title: PaLM 2 Technical Report (arXiv:2305.10403)
+      url: https://arxiv.org/abs/2305.10403
+- id: 2023-05-11-anthropic-100k-context
+  date: 2023-05-11
+  category: model
+  importance: 3
+  region: us
+  org: Anthropic
+  tags:
+    - Claude
+    - 长上下文
+    - 100K
+  title:
+    zh: Anthropic 将 Claude 上下文窗口扩至 100K token
+    en: Anthropic expands Claude's context window to 100K tokens
+  summary:
+    zh: Anthropic 将 Claude 的 API 上下文窗口从 9K 提升至 100K token（约 75,000 词、数百页文档），演示中 Claude Instant 用 22 秒在 72K token 的《了不起的盖茨比》全文中找出被改写的句子；100K 约合 6 小时音频，AssemblyAI 已用 58K 词播客转录做摘要与问答演示。
+    en: Anthropic raised Claude's API context window from 9K to 100K tokens (~75,000 words or hundreds of pages); in a demo Claude Instant spotted an altered sentence in the full 72K-token text of The Great Gatsby in 22 seconds, and AssemblyAI demonstrated summarization and Q&A over a 58K-word podcast transcript with the new window.
+  sources:
+    - type: official
+      title: Introducing 100K Context Windows (Anthropic)
+      url: https://www.anthropic.com/news/100k-context-windows
 - id: 2023-05-15-c-eval-benchmark
   date: 2023-05-15
   category: research
@@ -251,6 +474,32 @@
     - type: paper
       title: "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models (arXiv:2305.08322)"
       url: https://arxiv.org/abs/2305.08322
+- id: 2023-05-22-meta-mms
+  date: 2023-05-22
+  category: opensource
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - MMS
+    - 多语言语音
+    - 语音识别
+  title:
+    zh: Meta 开源 MMS：覆盖 1100+ 语言的语音模型
+    en: Meta open-sources MMS speech models covering 1,100+ languages
+  summary:
+    zh: Meta 开源 Massively Multilingual Speech（MMS）模型与代码，将语音识别与合成从约 100 种语言扩展到 1,100 多种：提供覆盖 1,406 种语言的 wav2vec 2.0 预训练模型、1,107 种语言的 ASR 与 TTS 模型及 4,017 种语言的语言识别模型，权重以 CC-BY-NC 4.0 发布。
+    en: "Meta open-sourced its Massively Multilingual Speech (MMS) models and code, expanding speech recognition and synthesis from about 100 languages to more than 1,100: wav2vec 2.0 models cover 1,406 languages, ASR and TTS models cover 1,107 languages, and a language identification model covers 4,017 languages, with weights released under CC-BY-NC 4.0."
+  sources:
+    - type: official
+      title: Preserving the World's Language Diversity Through AI
+      url: https://about.fb.com/news/2023/05/ai-massively-multilingual-speech-technology/
+    - type: paper
+      title: Scaling Speech Technology to 1,000+ Languages (arXiv:2305.13516)
+      url: https://arxiv.org/abs/2305.13516
+    - type: repo
+      title: "Hugging Face: facebook/mms-1b-all"
+      url: https://huggingface.co/facebook/mms-1b-all
 - id: 2023-05-29-stanford-dpo
   date: 2023-05-29
   category: research
@@ -340,6 +589,27 @@
     - type: official
       title: AMD Expands Leadership Data Center Portfolio with New EPYC CPUs and Shares Details on Next-Generation AMD Instinct Accelerator
       url: https://www.amd.com/en/newsroom/press-releases/2023-6-13-amd-expands-leadership-data-center-portfolio-with-.html
+- id: 2023-06-13-openai-function-calling-16k
+  date: 2023-06-13
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - 函数调用
+    - GPT-3.5 Turbo
+    - GPT-4
+    - API
+  title:
+    zh: OpenAI 推出函数调用与 16K 上下文 GPT-3.5 Turbo
+    en: OpenAI adds function calling and a 16K-context GPT-3.5 Turbo
+  summary:
+    zh: OpenAI 发布 gpt-4-0613、gpt-4-32k-0613 与 gpt-3.5-turbo-0613，首次让模型按 JSON Schema 输出函数调用参数，并推出上下文为 4 倍的 gpt-3.5-turbo-16k（约 20 页文本），定价每千 token 输入 0.003 美元、输出 0.004 美元。同时将 gpt-3.5-turbo 输入价下调 25% 至每千 token 0.0015 美元（输出 0.002 美元），text-embedding-ada-002 降价 75% 至每千 token 0.0001 美元。
+    en: OpenAI released gpt-4-0613, gpt-4-32k-0613 and gpt-3.5-turbo-0613, letting models emit JSON function-call arguments from developer-defined schemas, and launched gpt-3.5-turbo-16k with 4x the context (~20 pages) at $0.003 per 1K input and $0.004 per 1K output tokens. It also cut gpt-3.5-turbo input pricing 25% to $0.0015 per 1K tokens ($0.002 output) and reduced text-embedding-ada-002 by 75% to $0.0001 per 1K tokens.
+  sources:
+    - type: official
+      title: Function calling and other API updates (OpenAI)
+      url: https://openai.com/index/function-calling-and-other-api-updates/
 - id: 2023-06-26-databricks-acquires-mosaicml
   date: 2023-06-26
   category: business
@@ -442,12 +712,38 @@
     zh: Anthropic 发布 Claude 2：10 万 token 上下文
     en: Anthropic launches Claude 2 with a 100K-token context window
   summary:
-    zh: Claude 2 向 API 用户与 claude.ai 测试版开放，单次提示支持最多 100K token 输入并可生成更长文档；模拟律师考试选择题得分 76.5%（Claude 1.3 为 73.0%），Codex HumanEval 从 56.0% 提升至 71.2%，GSM8K 达 88.0%。
-    en: Claude 2 opened to API users and the claude.ai beta with up to 100K tokens of input per prompt and longer outputs; it scored 76.5% on the Bar exam multiple-choice section (up from 73.0%), raised Codex HumanEval from 56.0% to 71.2%, and reached 88.0% on GSM8K.
+    zh: Anthropic 发布 Claude 2 并在 API 与 claude.ai 公测（美国、英国）上线，支持单次 100K token 输入（约 75,000 词）与数千 token 的长输出；Bar 考试选择题 76.5%（Claude 1.3 为 73.0%）、Codex HumanEval 71.2%（56.0%）、GSM8K 88.0%（85.2%）、MMLU 78.5%（77.0%），有害提示下无害回答率为 Claude 1.3 的 2 倍；发布时 API 定价每百万输入/输出 token 11.02/32.68 美元（与 Claude 1.3 相同，11 月随 Claude 2.1 降至 8/24 美元）。
+    en: Anthropic launched Claude 2 on the API and in a public claude.ai beta (US and UK) with up to 100K tokens of input (~75,000 words) and multi-thousand-token outputs; it scored 76.5% on the Bar exam multiple choice (73.0% for Claude 1.3), 71.2% on Codex HumanEval (56.0%), 88.0% on GSM8K (85.2%) and 78.5% on MMLU (77.0%), and gave 2x more harmless responses than Claude 1.3. Launch API pricing was $11.02/$32.68 per million input/output tokens (same as Claude 1.3, cut to $8/$24 in November with Claude 2.1).
   sources:
     - type: official
       title: Claude 2 (Anthropic)
       url: https://www.anthropic.com/news/claude-2
+    - type: official
+      title: Model Card and Evaluations for Claude Models (Claude 2, Anthropic PDF)
+      url: https://www-cdn.anthropic.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226/Model-Card-Claude-2.pdf
+    - type: official
+      title: Model Pricing (July 2023, Anthropic PDF)
+      url: https://www-cdn.anthropic.com/90df03aed08b794ab03c5a7bf28b2ad9cf26cf3c/model_pricing_july2023.pdf
+- id: 2023-07-12-google-notebooklm
+  date: 2023-07-12
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - NotebookLM
+    - Google Labs
+    - 文档问答
+  title:
+    zh: Google 推出 NotebookLM：基于用户资料的 AI 笔记本
+    en: Google launches NotebookLM, an AI-first notebook grounded in your sources
+  summary:
+    zh: Google Labs 将 I/O 上发布的 Project Tailwind 正式更名为 NotebookLM，并向美国小范围用户开放；该实验性产品以语言模型为核心，让回答基于用户上传的笔记与文档并自动生成摘要、引导问题。
+    en: Google Labs renamed Project Tailwind, first shown at I/O, as NotebookLM and began rolling it out to a small group of U.S. users; the experimental notebook grounds language-model answers in users' uploaded notes and documents while generating summaries and suggested questions.
+  sources:
+    - type: official
+      title: Introducing NotebookLM
+      url: https://blog.google/innovation-and-ai/technology/ai/notebooklm-google-ai/
 - id: 2023-07-13-china-genai-interim-measures
   date: 2023-07-13
   category: policy
@@ -490,6 +786,26 @@
     - type: news
       title: FTC investigating ChatGPT-maker OpenAI for possible consumer harm (CNBC)
       url: https://www.cnbc.com/2023/07/13/chatgpt-owner-openai-is-being-investigated-by-ftc.html
+- id: 2023-07-13-google-bard-europe
+  date: 2023-07-13
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Bard
+    - 多语言
+    - 欧洲
+  title:
+    zh: Bard 扩展至欧洲与巴西，支持 40 多种语言
+    en: Bard expands to Europe and Brazil with over 40 languages
+  summary:
+    zh: Bard 扩大至欧洲和巴西等地区，并新增包括中文在内的 40 多种语言支持；同时上线语音朗读回复、调整回答语气风格、固定与重命名对话、导出至 Google Docs 与 Gmail 四项新功能。
+    en: "Bard expanded across Europe and Brazil and added support for more than 40 languages including Chinese, alongside four new features: listening to responses, adjusting tone and style, pinning and renaming conversations, and exporting to Google Docs and Gmail."
+  sources:
+    - type: official
+      title: "July Bard update: New features, languages, countries"
+      url: https://blog.google/products-and-platforms/products/gemini/google-bard-new-features-update-july-2023/
 - id: 2023-07-18-meta-llama-2
   date: 2023-07-18
   category: opensource
@@ -504,8 +820,8 @@
     zh: Meta 发布开源 Llama 2：7B–70B，免费商用
     en: Meta releases Llama 2 in 7B, 13B and 70B sizes, free for commercial use
   summary:
-    zh: Meta 发布 Llama 2，提供 7B、13B、70B 三种规模及对话版 Llama 2-Chat，基于 2 万亿 token 训练、上下文长度 4,096，免费供研究与商业使用；微软成为首选合作伙伴，模型同步上线 Azure AI 模型目录、AWS 与 Hugging Face。
-    en: Meta released Llama 2 in 7B, 13B and 70B sizes plus the Llama 2-Chat dialogue models, trained on 2 trillion tokens with a 4,096-token context and free for research and commercial use; Microsoft became preferred partner, with availability on Azure AI, AWS and Hugging Face.
+    zh: Meta 发布 Llama 2，提供 7B、13B、70B 三种规模及对话版 Llama 2-Chat，预训练 2 万亿 token、上下文 4,096（较 LLaMA 的 2,048 翻倍），其中 70B 采用分组查询注意力（GQA）；预训练累计 330 万 A100-80GB GPU 小时，Llama 2 70B 在 MMLU 得 68.9、GSM8K 56.8、HumanEval 29.9。模型免费供研究与商业使用并配套 Llama 2 社区许可，微软成为首选合作伙伴，同步上线 Azure AI 模型目录、AWS 与 Hugging Face。
+    en: Meta released Llama 2 in 7B, 13B and 70B sizes plus Llama 2-Chat dialogue models, trained on 2 trillion tokens with a 4,096-token context (double the 2,048 of LLaMA) and grouped-query attention in the 70B model; pretraining took 3.3M A100-80GB GPU hours, and Llama 2 70B scores 68.9 on MMLU, 56.8 on GSM8K and 29.9 on HumanEval. The models are free for research and commercial use under the Llama 2 Community License, with Microsoft as preferred partner and availability on Azure AI, AWS and Hugging Face.
   sources:
     - type: official
       title: Meta and Microsoft Introduce the Next Generation of Llama
@@ -533,6 +849,32 @@
     - type: official
       title: Announcing SDXL 1.0 (Stability AI)
       url: https://stability.ai/news/stable-diffusion-sdxl-1-announcement
+- id: 2023-08-02-meta-audiocraft
+  date: 2023-08-02
+  category: opensource
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - AudioCraft
+    - MusicGen
+    - 音频生成
+  title:
+    zh: Meta 开源 AudioCraft：MusicGen 与 AudioGen
+    en: Meta open-sources AudioCraft with MusicGen and AudioGen
+  summary:
+    zh: Meta 开源 AudioCraft，包含文本生成音乐的 MusicGen（300M、1.5B、3.3B 三档，基于 2 万小时授权音乐训练、32kHz EnCodec 表示）、文本生成环境音效的 AudioGen 及改进的 EnCodec 解码器；仓库代码以 MIT 许可发布，模型权重以 CC-BY-NC 4.0 许可发布。
+    en: Meta open-sourced AudioCraft, comprising MusicGen for text-to-music (300M, 1.5B and 3.3B variants trained on 20K hours of licensed music with 32kHz EnCodec tokens), AudioGen for text-to-sound effects and an improved EnCodec decoder; the code is MIT-licensed and model weights are released under CC-BY-NC 4.0.
+  sources:
+    - type: official
+      title: "Introducing AudioCraft: A Generative AI Tool For Audio and Music"
+      url: https://about.fb.com/news/2023/08/audiocraft-generative-ai-for-music-and-audio/
+    - type: paper
+      title: Simple and Controllable Music Generation (arXiv:2306.05284)
+      url: https://arxiv.org/abs/2306.05284
+    - type: repo
+      title: "GitHub: facebookresearch/audiocraft"
+      url: https://github.com/facebookresearch/audiocraft
 - id: 2023-08-03-alibaba-qwen-7b
   date: 2023-08-03
   category: opensource
@@ -553,6 +895,29 @@
     - type: repo
       title: "QwenLM/Qwen: The official repo of Qwen (通义千问) chat & pretrained large language model (GitHub)"
       url: https://github.com/QwenLM/Qwen
+- id: 2023-08-09-anthropic-claude-instant-1-2
+  date: 2023-08-09
+  category: model
+  importance: 3
+  region: us
+  org: Anthropic
+  tags:
+    - Claude Instant
+    - 模型更新
+    - Anthropic
+  title:
+    zh: Anthropic 发布 Claude Instant 1.2
+    en: Anthropic releases Claude Instant 1.2
+  summary:
+    zh: Claude Instant 1.2 通过 API 开放，融入 Claude 2 的改进，在数学、编程、推理与安全性上升级：Codex 评测由 52.8% 升至 58.7%，GSM8K 由 80.9% 升至 86.7%，并能生成更长、更结构化的回复；支持 100K 上下文，定价每百万输入/输出 token 1.63/5.51 美元。
+    en: Claude Instant 1.2 launched via the API with improvements drawn from Claude 2 in math, coding, reasoning and safety; Codex rose from 52.8% to 58.7%, GSM8K from 80.9% to 86.7%, and responses became longer and better structured. It supports a 100K-token context window at $1.63/$5.51 per million input/output tokens.
+  sources:
+    - type: official
+      title: Releasing Claude Instant 1.2 (Anthropic)
+      url: https://www.anthropic.com/news/releasing-claude-instant-1-2
+    - type: official
+      title: Model Pricing (July 2023, Anthropic PDF)
+      url: https://www-cdn.anthropic.com/90df03aed08b794ab03c5a7bf28b2ad9cf26cf3c/model_pricing_july2023.pdf
 - id: 2023-08-17-bytedance-doubao-beta
   date: 2023-08-17
   category: model
@@ -577,6 +942,98 @@
     - type: news
       title: 5家大模型官宣上线！百度商汤智谱百川MiniMax领跑，传11家已获批（智东西）
       url: https://zhidx.com/p/393307.html
+- id: 2023-08-22-meta-seamlessm4t
+  date: 2023-08-22
+  category: opensource
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - SeamlessM4T
+    - 语音翻译
+    - 多语言
+  title:
+    zh: Meta 发布 SeamlessM4T：单模型支持近百种语言翻译
+    en: Meta introduces SeamlessM4T, a single model for speech and text translation in nearly 100 languages
+  summary:
+    zh: Meta 推出多模态多语言翻译模型 SeamlessM4T，以单一模型支持近 100 种语言的语音识别、语音转文本、文本转文本，以及近 100 种输入语言到 36 种语言的语音转语音翻译（含英语）；模型基于 100 万小时开放语音音频预训练，Large 版 2.3B、Medium 版 1.2B 参数，以研究许可发布并公开 27 万小时 SeamlessAlign 对齐元数据。
+    en: Meta introduced SeamlessM4T, a single multimodal model supporting speech recognition, speech-to-text, text-to-text and speech-to-speech translation across nearly 100 languages (speech output in 36 languages including English); pretrained on 1 million hours of open speech audio, it comes in 2.3B Large and 1.2B Medium versions under a research license, alongside metadata for 270,000 hours of SeamlessAlign speech-text alignments.
+  sources:
+    - type: official
+      title: Introducing SeamlessM4T, a Multimodal AI Model for Speech and Text Translations
+      url: https://about.fb.com/news/2023/08/seamlessm4t-ai-translation-model/
+    - type: paper
+      title: "SeamlessM4T: Massively Multilingual & Multimodal Machine Translation (arXiv:2308.11596)"
+      url: https://arxiv.org/abs/2308.11596
+    - type: repo
+      title: "Hugging Face: facebook/seamless-m4t-large"
+      url: https://huggingface.co/facebook/seamless-m4t-large
+- id: 2023-08-22-openai-gpt-3-5-turbo-fine-tuning
+  date: 2023-08-22
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-3.5 Turbo
+    - 微调
+    - API
+  title:
+    zh: OpenAI 开放 GPT-3.5 Turbo 微调并更新 GPT-3 模型
+    en: OpenAI opens GPT-3.5 Turbo fine-tuning and updates GPT-3 models
+  summary:
+    zh: OpenAI 向开发者开放 GPT-3.5 Turbo 的监督微调，微调模型支持 4K 上下文，训练价每千 token 0.008 美元，使用价输入 0.012 美元、输出 0.016 美元；官方称早期测试中微调版在部分窄任务上可达到或超过基础 GPT-4 水平。同时以可微调的 babbage-002 与 davinci-002 替代即将下线的 ada、babbage、curie、davinci，并将微调端点迁移至 /v1/fine_tuning/jobs。
+    en: OpenAI opened supervised fine-tuning for GPT-3.5 Turbo with a 4K context, priced at $0.008 per 1K training tokens and $0.012/$0.016 per 1K input/output usage tokens; it said early tests showed a fine-tuned version could match or beat base GPT-4 on some narrow tasks. It also introduced fine-tunable babbage-002 and davinci-002 to replace the retiring ada, babbage, curie and davinci models, moving fine-tuning to the /v1/fine_tuning/jobs endpoint.
+  sources:
+    - type: official
+      title: GPT-3.5 Turbo fine-tuning and API updates (OpenAI)
+      url: https://openai.com/index/gpt-3-5-turbo-fine-tuning-and-api-updates/
+- id: 2023-08-23-anthropic-claude-2-amazon-bedrock
+  date: 2023-08-23
+  category: model
+  importance: 3
+  region: us
+  org: Anthropic
+  tags:
+    - Claude 2
+    - Amazon Bedrock
+    - 云服务
+  title:
+    zh: Claude 2 上线 Amazon Bedrock
+    en: Claude 2 becomes available on Amazon Bedrock
+  summary:
+    zh: Anthropic 宣布 Claude 2 在 Amazon Bedrock 上线，提供 100K token 上下文窗口（约 200 页文本），支持文档摘要、问答、代码生成与工作流自动化；LexisNexis、Lonely Planet、Ricoh USA 等成为首批用户，Claude 1.3 与 Claude Instant 此前已作为 Bedrock 首批基础模型接入。
+    en: Anthropic said Claude 2 is now available on Amazon Bedrock with a 100K-token context window (~200 pages), enabling summarization, Q&A, code generation and workflow automation; early users include LexisNexis, Lonely Planet and Ricoh USA, after Claude 1.3 and Claude Instant debuted as initial Bedrock models.
+  sources:
+    - type: official
+      title: Claude 2 on Amazon Bedrock (Anthropic)
+      url: https://www.anthropic.com/news/claude-2-amazon-bedrock
+- id: 2023-08-24-meta-code-llama
+  date: 2023-08-24
+  category: opensource
+  importance: 4
+  region: us
+  org: Meta
+  tags:
+    - Code Llama
+    - 代码模型
+    - 开源模型
+  title:
+    zh: Meta 发布 Code Llama：7B–34B 代码专用模型
+    en: Meta releases Code Llama in 7B, 13B and 34B sizes
+  summary:
+    zh: Meta 发布基于 Llama 2 的代码专用模型 Code Llama，提供 7B、13B、34B 三档以及 Python 专用版与 Instruct 指令微调版；各模型在 500B 代码相关 token 上继续训练（Python 版另加 100B Python token），训练序列长 16K、论文验证最长 100K token 输入，7B 与 13B 支持 FIM 代码填充，以 Llama 2 社区许可开放研究与商用。
+    en: Meta released Code Llama, a code-specialized family built on Llama 2 in 7B, 13B and 34B sizes plus Python-specialized and instruction-tuned Instruct variants; models were further trained on 500B code-related tokens (Python variants on an extra 100B Python tokens), trained on 16K-token sequences with demonstrated inputs up to 100K tokens, and 7B/13B support fill-in-the-middle, all under the Llama 2 community license for research and commercial use.
+  sources:
+    - type: official
+      title: Introducing Code Llama, an AI Tool for Coding
+      url: https://about.fb.com/news/2023/08/code-llama-ai-for-coding/
+    - type: paper
+      title: "Code Llama: Open Foundation Models for Code (arXiv:2308.12950)"
+      url: https://arxiv.org/abs/2308.12950
+    - type: repo
+      title: "GitHub: meta-llama/codellama"
+      url: https://github.com/meta-llama/codellama
 - id: 2023-08-29-huawei-mate-60-pro
   date: 2023-08-29
   category: compute
@@ -647,6 +1104,26 @@
     - type: paper
       title: "Baichuan 2: Open Large-scale Language Models (arXiv:2309.10305)"
       url: https://arxiv.org/abs/2309.10305
+- id: 2023-09-07-anthropic-claude-pro
+  date: 2023-09-07
+  category: model
+  importance: 3
+  region: us
+  org: Anthropic
+  tags:
+    - Claude Pro
+    - 订阅
+    - Claude 2
+  title:
+    zh: Anthropic 推出 Claude Pro 订阅
+    en: Anthropic launches Claude Pro subscription
+  summary:
+    zh: Anthropic 在美国与英国推出 claude.ai 付费订阅 Claude Pro，月费 20 美元（英国 18 英镑），提供 Claude 2 使用额度为免费版 5 倍、高峰期优先访问及新功能抢先体验。
+    en: Anthropic launched Claude Pro, a paid claude.ai subscription in the US and UK for $20/month (£18), offering 5x the usage of Claude 2 versus the free tier plus priority access during peak periods and early access to new features.
+  sources:
+    - type: official
+      title: Introducing Claude Pro (Anthropic)
+      url: https://www.anthropic.com/news/claude-pro
 - id: 2023-09-07-tencent-hunyuan
   date: 2023-09-07
   category: model
@@ -687,6 +1164,26 @@
     - type: official
       title: A catalogue of genetic mutations to help pinpoint the cause of diseases (Google DeepMind)
       url: https://deepmind.google/blog/a-catalogue-of-genetic-mutations-to-help-pinpoint-the-cause-of-diseases/
+- id: 2023-09-19-google-bard-extensions
+  date: 2023-09-19
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Bard
+    - Bard Extensions
+    - Google 应用集成
+  title:
+    zh: Bard 推出 Extensions，接入 Gmail、Docs 等应用
+    en: Bard adds Extensions across Gmail, Docs, Drive, Maps and YouTube
+  summary:
+    zh: Google 为 Bard 推出 Extensions，可在一次对话中调用 Gmail、Docs、Drive、Google Maps、YouTube、Google Flights 等信息，并升级“Google it”答案核查功能；Google 表示 Bard 当时同步上线了其最强模型。
+    en: Google launched Bard Extensions in English, letting Bard pull information from Gmail, Docs, Drive, Maps, YouTube and Google Flights within one conversation, and upgraded the 'Google it' double-check feature as it rolled out its most capable model yet.
+  sources:
+    - type: official
+      title: "Google Bard September update: App extensions and new features"
+      url: https://blog.google/products-and-platforms/products/gemini/google-bard-new-features-update-sept-2023/
 - id: 2023-09-20-huawei-atlas-900-supercluster
   date: 2023-09-20
   category: compute
@@ -722,8 +1219,8 @@
     zh: OpenAI 发布 DALL·E 3：原生集成 ChatGPT
     en: OpenAI announces DALL·E 3, built natively into ChatGPT
   summary:
-    zh: DALL·E 3 在提示遵循与细节呈现上较 DALL·E 2 显著改进，并原生构建于 ChatGPT 之上，由 ChatGPT 自动扩写和细化提示词；内置拒绝在世艺术家风格与公众人物姓名、允许创作者退出训练等控制，10 月起向 ChatGPT Plus/Enterprise 与 API 开放。
-    en: DALL·E 3 improves prompt following and detail over DALL·E 2 and is built natively into ChatGPT, which expands short prompts into detailed ones; it declines living-artist styles and named public figures and lets creators opt out of training, rolling out to ChatGPT Plus/Enterprise and the API from October.
+    zh: DALL·E 3 通过更强的图像描述器训练，在提示遵循与细节（文字、手部、人脸）上较 DALL·E 2 显著改进，能理解长而细致的提示并支持横竖构图；它原生构建于 ChatGPT，由 ChatGPT 自动扩写和细化提示词，并拒绝在世艺术家风格与具名公众人物、允许创作者退出训练。2023 年 10 月 19 日先向 ChatGPT Plus 与 Enterprise 用户开放，11 月 6 日通过 API 提供（dall-e-3，每张 0.04 美元起）；溯源分类器对未修改图像的识别准确率超过 99%，常见修改后仍超过 95%。
+    en: Trained with a better image captioner, DALL·E 3 improves prompt following and detail (text, hands, faces) over DALL·E 2 and handles long, detailed prompts in landscape or portrait formats; it is built natively into ChatGPT, which expands short prompts, and it declines living-artist styles and named public figures while letting creators opt out of training. It rolled out to ChatGPT Plus and Enterprise on October 19, 2023 and to the API (dall-e-3, from $0.04 per image) on November 6, 2023; a provenance classifier identified unmodified DALL·E 3 images with over 99% accuracy and remained above 95% after common modifications.
   sources:
     - type: official
       title: DALL·E 3 (OpenAI)
@@ -731,6 +1228,12 @@
     - type: paper
       title: Improving Image Generation with Better Captions (OpenAI)
       url: https://cdn.openai.com/papers/dall-e-3.pdf
+    - type: official
+      title: DALL·E 3 is now available in ChatGPT Plus and Enterprise (OpenAI)
+      url: https://openai.com/index/dall-e-3-is-now-available-in-chatgpt-plus-and-enterprise/
+    - type: official
+      title: New models and developer products announced at DevDay (OpenAI)
+      url: https://openai.com/index/new-models-and-developer-products-announced-at-devday/
 - id: 2023-09-21-microsoft-365-copilot
   date: 2023-09-21
   category: model
@@ -792,8 +1295,8 @@
     zh: ChatGPT 上线语音与图像能力，图像理解由 GPT-4V 驱动
     en: ChatGPT adds voice and image input powered by GPT-4V
   summary:
-    zh: OpenAI 开始向 Plus 与 Enterprise 用户分批推出 ChatGPT 的语音对话与图像输入功能，支持拍照提问、识别与推理图像内容（即 GPT-4V(ision)），并同步发布 GPT-4V(ision) 系统卡。
-    en: OpenAI began rolling out voice conversations and image input to ChatGPT Plus and Enterprise users, enabling photo-based questions and image reasoning via GPT-4V(ision), alongside the GPT-4V(ision) system card.
+    zh: OpenAI 开始向 ChatGPT Plus 与 Enterprise 用户分批推出语音对话与图像输入，图像理解由 GPT-4V(ision) 驱动，支持拍照提问与图像推理，并同步发布 GPT-4V(ision) 系统卡。语音功能采用专业配音演员录制的 5 种音色，由新 TTS 模型合成语音、Whisper 将用户语音转写为文本，图像功能覆盖所有平台。
+    en: OpenAI began rolling out voice conversations and image input to ChatGPT Plus and Enterprise users, with image understanding powered by GPT-4V(ision) for photo-based questions and image reasoning, alongside the GPT-4V(ision) system card. Voice uses five voices created with professional actors, a new text-to-speech model and Whisper for transcription, while image input is available on all platforms.
   sources:
     - type: official
       title: ChatGPT can now see, hear, and speak (OpenAI)
@@ -801,6 +1304,69 @@
     - type: official
       title: GPT-4V(ision) system card (OpenAI)
       url: https://openai.com/index/gpt-4v-system-card/
+- id: 2023-09-27-meta-emu
+  date: 2023-09-27
+  category: research
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - Emu
+    - 文生图
+    - 扩散模型
+  title:
+    zh: Meta 发布图像生成模型 Emu：11 亿图文对预训练
+    en: Meta presents Emu, an image generation model pretrained on 1.1B image-text pairs
+  summary:
+    zh: Meta AI 发表文本到图像模型 Emu，在 11 亿图文对上预训练潜扩散模型，并用数千张精选高质量图像做质量微调；Emu 相对预训练基座胜率 82.9%，在 PartiPrompts 与开放用户输入基准上分别以 68.4% 和 71.3% 的胜率优于 SDXL v1.0，相关技术已用于 Meta AI 贴纸与 Imagine 生图功能。
+    en: Meta AI presented Emu, a latent diffusion text-to-image model pretrained on 1.1 billion image-text pairs and quality-tuned on a few thousand carefully selected images; it achieves an 82.9% win rate over its pretrained counterpart and is preferred over SDXL v1.0 in 68.4% and 71.3% of cases on PartiPrompts and an open user-input benchmark, with the technology powering Meta AI stickers and Imagine.
+  sources:
+    - type: paper
+      title: "Emu: Enhancing Image Generation Models Using Photogenic Needles in a Haystack (arXiv:2309.15807)"
+      url: https://arxiv.org/abs/2309.15807
+    - type: official
+      title: Introducing New AI Experiences Across Our Family of Apps and Devices
+      url: https://about.fb.com/news/2023/09/introducing-ai-powered-assistants-characters-and-creative-tools/
+- id: 2023-09-27-meta-llama-2-long
+  date: 2023-09-27
+  category: research
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - Llama 2 Long
+    - 长上下文
+    - 技术报告
+  title:
+    zh: Meta 发布 Llama 2 Long：32K 上下文长文本模型
+    en: Meta posts Llama 2 Long with 32K-token context
+  summary:
+    zh: Meta AI 发表长上下文模型系列 Llama 2 Long，从 Llama 2 检查点继续预训练额外 4,000 亿 token，支持最长 32,768 token 有效上下文（7B/13B 用 32K 序列训练，34B/70B 用 16K 序列并扩展至 32K）；70B 指令版在多项长上下文任务上整体超过 gpt-3.5-turbo-16k，常规任务也较 Llama 2 稳定提升。
+    en: Meta AI posted Llama 2 Long, a long-context series continually pretrained from Llama 2 on an additional 400 billion tokens with effective context windows up to 32,768 tokens (7B/13B trained on 32K sequences, 34B/70B on 16K sequences extrapolated to 32K); the 70B variant surpasses gpt-3.5-turbo-16k overall on a suite of long-context tasks while improving regular benchmarks over Llama 2.
+  sources:
+    - type: paper
+      title: Effective Long-Context Scaling of Foundation Models (arXiv:2309.16039)
+      url: https://arxiv.org/abs/2309.16039
+- id: 2023-09-27-meta-meta-ai-assistant
+  date: 2023-09-27
+  category: model
+  importance: 4
+  region: us
+  org: Meta
+  tags:
+    - Meta AI
+    - 聊天助手
+    - Llama 2
+  title:
+    zh: Meta 发布 AI 助手 Meta AI 与 28 个 AI 角色
+    en: Meta launches Meta AI assistant and 28 AI characters
+  summary:
+    zh: Meta 在 Connect 大会推出 AI 助手 Meta AI，由结合 Llama 2 与最新 LLM 研究的定制模型驱动，接入 Bing 实时搜索与图像生成，率先以测试版登陆美国 WhatsApp、Messenger 和 Instagram，并计划上线 Ray-Ban Meta 智能眼镜与 Quest 3；同步推出 28 个可在聊天中互动的 AI 角色。
+    en: At Connect, Meta launched its Meta AI assistant, powered by a custom model combining Llama 2 with its latest LLM research, with real-time Bing search and image generation; it debuted in beta on WhatsApp, Messenger and Instagram in the US, with Ray-Ban Meta smart glasses and Quest 3 to follow, alongside 28 interactive AI characters.
+  sources:
+    - type: official
+      title: Introducing New AI Experiences Across Our Family of Apps and Devices
+      url: https://about.fb.com/news/2023/09/introducing-ai-powered-assistants-characters-and-creative-tools/
 - id: 2023-09-27-mistral-7b
   date: 2023-09-27
   category: opensource
@@ -1063,6 +1629,29 @@
     - type: news
       title: 量化巨头发布第一代大模型：免费商用，完全开源（澎湃新闻）
       url: https://www.thepaper.cn/newsDetail_forward_25168992
+- id: 2023-11-03-xai-grok-1-announcement
+  date: 2023-11-03
+  category: model
+  importance: 4
+  region: us
+  org: xAI
+  tags:
+    - Grok
+    - Grok-1
+    - xAI
+  title:
+    zh: xAI 发布首个大模型 Grok-1，接入 X 实时信息
+    en: xAI unveils Grok-1, its first frontier LLM with real-time X access
+  summary:
+    zh: xAI 发布 Grok 原型，其引擎 Grok-1 为自回归 Transformer，上下文 8,192 token，训练数据截至 2023 年 Q3，并接入 X 平台实时信息，先向有限美国用户开放早期测试；Grok-1 在 HumanEval 63.2%、MMLU 73.0%、GSM8K 62.9%、MATH 23.9%，优于同算力级的 GPT-3.5（MMLU 70.0%、HumanEval 48.1%），此前原型 Grok-0 为 330 亿参数。
+    en: xAI launched the Grok prototype, powered by Grok-1, an autoregressive Transformer with an 8,192-token context trained on data through Q3 2023 and connected to real-time X information, first opening early access to a limited number of US users; Grok-1 scored 63.2% on HumanEval, 73.0% on MMLU, 62.9% on GSM8K and 23.9% on MATH, ahead of GPT-3.5 (70.0% MMLU, 48.1% HumanEval) in its compute class, after the 33B-parameter Grok-0 prototype.
+  sources:
+    - type: official
+      title: Announcing Grok
+      url: https://x.ai/news/grok
+    - type: official
+      title: Grok-1 Model Card
+      url: https://x.ai/news/grok/model-card
 - id: 2023-11-06-lingyiwanwu-yi
   date: 2023-11-06
   category: opensource
@@ -1102,12 +1691,18 @@
     zh: OpenAI DevDay 发布 GPT-4 Turbo：128K 上下文
     en: OpenAI DevDay launches GPT-4 Turbo with a 128K context window
   summary:
-    zh: OpenAI 在首届开发者大会 DevDay 发布 GPT-4 Turbo，上下文扩展至 128K（约 300 页文本），知识截止更新至 2023 年 4 月，输入/输出价格降至每千 token 0.01/0.03 美元；同时推出 Assistants API、GPT-4 Turbo with Vision、DALL·E 3 API、TTS 与 GPT Store 计划。
-    en: At its first DevDay, OpenAI launched GPT-4 Turbo with a 128K context (over 300 pages), knowledge through April 2023, and lower pricing of $0.01 per 1K input and $0.03 per 1K output tokens, alongside the Assistants API, GPT-4 Turbo with Vision, the DALL·E 3 API, TTS and plans for a GPT Store.
+    zh: OpenAI 在首届 DevDay 发布 GPT-4 Turbo 预览版 gpt-4-1106-preview，上下文 128K（约 300 页文本）、知识截止更新至 2023 年 4 月，输入/输出定价降至每百万 token 10/30 美元（每千 token 0.01/0.03 美元，较 GPT-4 分别便宜 3 倍和 2 倍）。同场推出支持图像输入的 gpt-4-vision-preview（1080×1080 图像约 0.00765 美元）、Assistants API、DALL·E 3 API（每张 0.04 美元起）、TTS 模型 tts-1/tts-1-hd（每千字符 0.015 美元）、开源 Whisper large-v3，并将 GPT-3.5 Turbo 升级为默认 16K 上下文的 gpt-3.5-turbo-1106（每千 token 0.001/0.002 美元，格式遵循评测提升 38%）。
+    en: At its first DevDay, OpenAI launched the GPT-4 Turbo preview gpt-4-1106-preview with a 128K context (over 300 pages), knowledge through April 2023, and pricing cut to $10/$30 per million input/output tokens ($0.01/$0.03 per 1K, 3x and 2x cheaper than GPT-4). It also introduced image-capable gpt-4-vision-preview (about $0.00765 for a 1080×1080 image), the Assistants API, DALL·E 3 API (from $0.04 per image), TTS models tts-1/tts-1-hd ($0.015 per 1K characters), open-source Whisper large-v3, and an updated 16K-context gpt-3.5-turbo-1106 at $0.001/$0.002 per 1K tokens with a 38% gain on format-following evals.
   sources:
     - type: official
       title: New models and developer products announced at DevDay (OpenAI)
       url: https://openai.com/index/new-models-and-developer-products-announced-at-devday/
+    - type: official
+      title: OpenAI API changelog
+      url: https://developers.openai.com/api/docs/changelog
+    - type: official
+      title: GPT-4 Turbo model page (OpenAI API docs)
+      url: https://developers.openai.com/api/docs/models/gpt-4-turbo
 - id: 2023-11-15-microsoft-maia-100-cobalt-100
   date: 2023-11-15
   category: compute
@@ -1129,6 +1724,32 @@
     - type: official
       title: Microsoft Azure delivers purpose-built cloud infrastructure in the era of AI
       url: https://azure.microsoft.com/en-us/blog/microsoft-azure-delivers-purpose-built-cloud-infrastructure-in-the-era-of-ai/
+- id: 2023-11-16-meta-emu-video-edit
+  date: 2023-11-16
+  category: research
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - Emu Video
+    - Emu Edit
+    - 视频生成
+  title:
+    zh: Meta 发布 Emu Video 与 Emu Edit：文生视频与指令修图
+    en: Meta unveils Emu Video for text-to-video and Emu Edit for instruction-based image editing
+  summary:
+    zh: Meta 公布两项生成式 AI 研究：Emu Video 采用先文生图再图生视频的分解式扩散方法，以两个扩散模型生成 512x512、4 秒、16fps 视频，人类评估中质量分别以 96%、81%、90% 的偏好率优于 Make-A-Video、Imagen Video 和 PYOCO；Emu Edit 基于 1,000 万合成样本训练，可按文本指令精确编辑图像并保持无关像素不变。
+    en: "Meta unveiled two generative AI research advances: Emu Video factorizes generation into text-to-image then image-to-video with two diffusion models to produce 512x512, four-second videos at 16 fps, preferred in quality over Make-A-Video (96%), Imagen Video (81%) and PYOCO (90%) in human evaluations; Emu Edit, trained on 10 million synthesized samples, follows text instructions to edit only the relevant pixels while leaving the rest untouched."
+  sources:
+    - type: official
+      title: "Emu Video and Emu Edit: Our latest generative AI research milestones"
+      url: https://ai.meta.com/blog/emu-text-to-video-generation-image-editing-research/
+    - type: paper
+      title: "Emu Video: Factorizing Text-to-Video Generation by Explicit Image Conditioning (arXiv:2311.10709)"
+      url: https://arxiv.org/abs/2311.10709
+    - type: paper
+      title: "Emu Edit: Precise Image Editing via Recognition and Generation Tasks (arXiv:2311.10089)"
+      url: https://arxiv.org/abs/2311.10089
 - id: 2023-11-17-openai-board-fires-altman
   date: 2023-11-17
   category: business
@@ -1156,6 +1777,52 @@
     - type: official
       title: Sam Altman returns as CEO, OpenAI has a new initial board
       url: https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/
+- id: 2023-11-21-anthropic-claude-2-1
+  date: 2023-11-21
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude 2.1
+    - 200K上下文
+    - 工具调用
+  title:
+    zh: Anthropic 发布 Claude 2.1：200K 上下文窗口
+    en: Anthropic launches Claude 2.1 with a 200K context window
+  summary:
+    zh: Claude 2.1 在 API 与 claude.ai 上线，提供当时行业领先的 200K token 上下文（约 15 万词、500 多页，claude.ai 上仅限 Pro 用户使用），相对 Claude 2.0 将虚假陈述减少 2 倍、错误回答减少 30%，并新增 beta 工具调用、系统提示与 Workbench；同步将 Claude 2.0/2.1 API 价格下调至每百万输入/输出 token 8/24 美元（Claude Instant 仍为 1.63/5.51 美元）。
+    en: Claude 2.1 launched in the API and claude.ai with an industry-leading 200K-token context window (~150,000 words or 500+ pages, reserved for Pro users on claude.ai), half as many false statements as Claude 2.0, 30% fewer incorrect answers, plus beta tool use, system prompts and Workbench; Anthropic also cut Claude 2.0/2.1 API pricing to $8/$24 per million input/output tokens (Claude Instant remained $1.63/$5.51).
+  sources:
+    - type: official
+      title: Introducing Claude 2.1 (Anthropic)
+      url: https://www.anthropic.com/news/claude-2-1
+    - type: official
+      title: Model Pricing (November 2023, Anthropic PDF)
+      url: https://www-cdn.anthropic.com/1b1ea2c43d8dd058f6a331a8097e05ea40d626c6/model_pricing_nov2023.pdf
+- id: 2023-11-21-openai-chatgpt-voice-free
+  date: 2023-11-21
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - ChatGPT
+    - 语音对话
+    - 免费用户
+  title:
+    zh: ChatGPT 语音对话向所有免费用户开放
+    en: ChatGPT voice conversations open to all free users
+  summary:
+    zh: OpenAI 宣布 ChatGPT 的语音对话功能向所有免费用户开放，手机应用用户点击耳机图标即可用语音提问并收听语音回复。该功能于 2023 年 9 月 25 日率先面向 Plus 与 Enterprise 用户推出，由 Whisper 转写语音、新 TTS 模型生成五种音色的合成语音。
+    en: OpenAI made ChatGPT voice conversations available to all free users, letting mobile app users tap the headphones icon to ask questions by voice and hear spoken replies. The feature had launched for Plus and Enterprise users on September 25, 2023, using Whisper for transcription and a new text-to-speech model with five voices.
+  sources:
+    - type: official
+      title: ChatGPT release notes (OpenAI Help Center)
+      url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+    - type: official
+      title: ChatGPT can now see, hear, and speak (OpenAI)
+      url: https://openai.com/index/chatgpt-can-now-see-hear-and-speak/
 - id: 2023-11-29-deepseek-llm-67b
   date: 2023-11-29
   category: opensource
@@ -1183,6 +1850,35 @@
     - type: repo
       title: deepseek-ai/deepseek-llm-67b-chat（Hugging Face 模型卡）
       url: https://huggingface.co/deepseek-ai/deepseek-llm-67b-chat
+- id: 2023-11-30-meta-audiobox-seamless
+  date: 2023-11-30
+  category: opensource
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - SeamlessExpressive
+    - SeamlessStreaming
+    - Audiobox
+  title:
+    zh: Meta 发布 Seamless 翻译套件与音频模型 Audiobox
+    en: Meta introduces the Seamless translation suite and Audiobox audio model
+  summary:
+    zh: Meta 推出 Seamless Communication 翻译模型套件：SeamlessM4T v2 基座、保留说话人情感与节奏的 SeamlessExpressive（支持英、西、德、法、意、中六种语言）以及边说边译的 SeamlessStreaming，权重以 CC-BY-NC 4.0 发布；同时发布 Voicebox 的后继 Audiobox，支持以文本或语音提示生成语音与音效。
+    en: "Meta introduced the Seamless Communication suite: the SeamlessM4T v2 foundation model, SeamlessExpressive for preserving speaker emotion and speech rate/rhythm across English, Spanish, German, French, Italian and Chinese, and SeamlessStreaming for real-time translation while a speaker is still talking, released under CC-BY-NC 4.0; it also unveiled Audiobox, the successor to Voicebox, for generating speech and sound effects from text or voice prompts."
+  sources:
+    - type: official
+      title: A Decade of Advancing the State-of-the-Art in AI Through Open Research
+      url: https://about.fb.com/news/2023/11/decade-of-advancing-ai-through-open-research/
+    - type: paper
+      title: "Seamless: Multilingual Expressive and Streaming Speech Translation (arXiv:2312.05187)"
+      url: https://arxiv.org/abs/2312.05187
+    - type: repo
+      title: "Hugging Face: facebook/seamless-m4t-v2-large"
+      url: https://huggingface.co/facebook/seamless-m4t-v2-large
+    - type: repo
+      title: "GitHub: facebookresearch/seamless_communication"
+      url: https://github.com/facebookresearch/seamless_communication
 - id: 2023-11-30-openai-tender-offer-86b
   date: 2023-11-30
   category: business
@@ -1262,12 +1958,61 @@
     zh: Google 发布 Gemini 1.0：Ultra 版 MMLU 90.0%
     en: Google launches Gemini 1.0; Gemini Ultra scores 90.0% on MMLU
   summary:
-    zh: Google DeepMind 发布首代多模态模型 Gemini 1.0，分为 Ultra、Pro、Nano 三档；Gemini Ultra 在 MMLU 上得分 90.0%，成为首个在该基准上超越人类专家的模型，Gemini Pro 即日起在 Bard 与 Vertex AI 提供，Nano 落地 Pixel 8 Pro。
-    en: Google DeepMind launched Gemini 1.0 in Ultra, Pro and Nano sizes; Gemini Ultra scored 90.0% on MMLU, the first model to outperform human experts on the benchmark, while Gemini Pro became available in Bard and Vertex AI and Nano came to Pixel 8 Pro.
+    zh: Google DeepMind 发布首代原生多模态模型 Gemini 1.0，分为 Ultra、Pro、Nano 三档；Gemini Ultra 在 MMLU 上以 90.04%（CoT@32）成为首个超过人类专家（89.8%）的模型，MMMU 62.4%（Maj1@32）、GSM8K 94.4%、HumanEval 74.4%，在 32 项学术基准中的 30 项刷新 SOTA；Gemini Pro 当日起在 Bard 向 170 多个国家和地区提供（MMLU 79.13%），Nano 以 1.8B/3.25B 的 4-bit 量化版本率先登陆 Pixel 8 Pro。
+    en: Google DeepMind launched Gemini 1.0, its first natively multimodal family, in Ultra, Pro and Nano sizes; Gemini Ultra scored 90.04% on MMLU (CoT@32), the first model to beat the 89.8% human-expert baseline, plus 62.4% on MMMU (Maj1@32), 94.4% on GSM8K and 74.4% on HumanEval, setting state of the art on 30 of 32 academic benchmarks; Gemini Pro (79.13% MMLU) came to Bard in 170+ countries that day, while 4-bit quantized Nano models of 1.8B/3.25B parameters debuted on Pixel 8 Pro.
   sources:
     - type: official
       title: "Introducing Gemini: Google's most capable AI model yet"
-      url: https://blog.google/technology/ai/google-gemini-ai/
+      url: https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/
+    - type: paper
+      title: "Gemini: A Family of Highly Capable Multimodal Models (arXiv:2312.11805)"
+      url: https://arxiv.org/abs/2312.11805
+- id: 2023-12-06-meta-imagine-with-meta-ai
+  date: 2023-12-06
+  category: model
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - Imagine
+    - 文生图
+    - Emu
+  title:
+    zh: Meta 上线独立文生图站点 Imagine with Meta AI
+    en: Meta launches standalone Imagine with Meta AI image generator
+  summary:
+    zh: Meta 将 Meta AI 的 imagine 文生图功能扩展到聊天之外，在美国上线独立网页 imagine.meta.com，基于 Emu 图像基础模型可免费生成图像；官方同时预告数周内加入由深度学习模型嵌入的不可见水印（可抵抗裁剪、调色与截图）以提升 AI 生成图像的透明度与可追溯性。
+    en: Meta expanded its imagine text-to-image feature beyond chats with a standalone US web experience at imagine.meta.com, letting people generate images for free using the Emu image foundation model; it also announced that invisible watermarking, applied with a deep learning model and resilient to cropping, color changes and screenshots, would be added within weeks for transparency and traceability.
+  sources:
+    - type: official
+      title: What's New Across Our AI Experiences
+      url: https://about.fb.com/news/2023/12/meta-ai-updates/
+- id: 2023-12-07-meta-purple-llama-llama-guard
+  date: 2023-12-07
+  category: policy
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - Llama Guard
+    - Purple Llama
+    - AI 安全
+  title:
+    zh: Meta 发布 Purple Llama 与安全分类模型 Llama Guard
+    en: Meta launches Purple Llama and the Llama Guard safety classifier
+  summary:
+    zh: Meta 启动 Purple Llama 开放安全项目，首发基于 Llama 2 7B 微调的输入/输出内容安全分类模型 Llama Guard（约 1.3 万条训练样本，可判断提示与回复是否违规并列出风险类别），以及行业首个 LLM 网络安全评测套件 CyberSecEval；组件以宽松许可开放研究与商用，当时 Llama 系列下载量已超 1 亿次。
+    en: Meta launched Purple Llama, an umbrella project for open generative AI safety tools, debuting Llama Guard, a 7B Llama 2-based input/output safeguard trained on about 13K examples that classifies prompts and responses as safe or unsafe and lists violated categories, plus CyberSecEval, an industry-wide cybersecurity evaluation suite for LLMs; components are permissively licensed for research and commercial use, with Llama downloads already exceeding 100 million.
+  sources:
+    - type: official
+      title: Introducing Purple Llama for Safe and Responsible AI Development
+      url: https://about.fb.com/news/2023/12/purple-llama-safe-responsible-ai-development/
+    - type: paper
+      title: "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations (arXiv:2312.06674)"
+      url: https://arxiv.org/abs/2312.06674
+    - type: repo
+      title: "GitHub: meta-llama/PurpleLlama (Llama-Guard Model Card)"
+      url: https://github.com/meta-llama/PurpleLlama/blob/main/Llama-Guard/MODEL_CARD.md
 - id: 2023-12-09-eu-ai-act-political-agreement
   date: 2023-12-09
   category: policy
@@ -1312,6 +2057,33 @@
     - type: paper
       title: Mixtral of Experts (arXiv:2401.04088)
       url: https://arxiv.org/abs/2401.04088
+- id: 2023-12-13-google-gemini-pro-api
+  date: 2023-12-13
+  category: model
+  importance: 4
+  region: us
+  org: Google, Google DeepMind
+  tags:
+    - Gemini Pro
+    - AI Studio
+    - Imagen 2
+    - MedLM
+  title:
+    zh: Gemini Pro API 开放，Imagen 2、MedLM 上线
+    en: Gemini Pro opens via Gemini API; Imagen 2 and MedLM debut on Vertex AI
+  summary:
+    zh: Google 通过 Gemini API 在 Google AI Studio 和 Vertex AI 向开发者开放 Gemini Pro 与 Gemini Pro Vision，AI Studio 免费且限每分钟 60 次请求；同日 Imagen 2 在 Vertex AI 面向允许名单客户正式可用，医疗模型 MedLM 面向美国 Google Cloud 医疗客户开放。
+    en: Google made Gemini Pro and Gemini Pro Vision available to developers through the Gemini API in Google AI Studio and Vertex AI, with free AI Studio access capped at 60 requests per minute; the same day Imagen 2 reached general availability on Vertex AI for allowlisted customers and MedLM opened to eligible U.S. healthcare customers on Google Cloud.
+  sources:
+    - type: official
+      title: Gemini API and more new AI tools for developers and enterprises
+      url: https://blog.google/innovation-and-ai/products/google-gemini-pro-imagen-duet-ai-update/
+    - type: official
+      title: It's time for developers and enterprises to build with Gemini Pro
+      url: https://developers.googleblog.com/en/its-time-for-developers-and-enterprises-to-build-with-gemini-pro/
+    - type: official
+      title: Imagen 2 on Vertex AI is now generally available
+      url: https://cloud.google.com/blog/products/ai-machine-learning/imagen-2-on-vertex-ai-is-now-generally-available
 - id: 2023-12-27-nyt-sues-openai-microsoft
   date: 2023-12-27
   category: policy

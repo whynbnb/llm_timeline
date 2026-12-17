@@ -204,6 +204,15 @@ function searchBlob(e: (typeof events)[number]) {
             </div>
           </div>
 
+          <div class="filter-row">
+            <span class="filter-label">{t.quickLabel}</span>
+            <div class="chips" data-quick-topics>
+              {t.quickTopics.map((topic) => (
+                <button class="chip chip-quick" type="button" data-quick={topic}>{topic}</button>
+              ))}
+            </div>
+          </div>
+
           <div class="toolbar-foot">
             <span id="result-count" class="result-count">
               {t.showing} <b>{stats.total}</b> {t.of} {stats.total} {t.eventsUnit}
@@ -418,6 +427,9 @@ function searchBlob(e: (typeof events)[number]) {
         }
         countEl.innerHTML = i18n.showing + ' <b>' + visible + '</b> ' + i18n.of + ' ' + total + ' ' + i18n.eventsUnit;
         emptyEl.hidden = visible !== 0;
+        $$('.chip-quick').forEach((chip) => {
+          chip.classList.toggle('is-active', norm(chip.dataset.quick) === state.q);
+        });
       }
 
       function setChipGroup(name, value) {
@@ -467,6 +479,19 @@ function searchBlob(e: (typeof events)[number]) {
           apply();
         }, 100);
       });
+
+      // quick topic chips (fill the search box)
+      const quickTopics = document.querySelector('[data-quick-topics]');
+      if (quickTopics) {
+        quickTopics.addEventListener('click', (ev) => {
+          const chip = ev.target.closest('.chip-quick');
+          if (!chip) return;
+          const q = chip.dataset.quick || '';
+          input.value = state.q === norm(q) ? '' : q;
+          state.q = norm(input.value);
+          apply();
+        });
+      }
 
       // click a tag to filter by it
       timeline.addEventListener('click', (ev) => {

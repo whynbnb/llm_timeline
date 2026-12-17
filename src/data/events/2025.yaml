@@ -148,6 +148,50 @@
     - type: gov
       title: "Garante Privacy: Provvedimento del 30 gennaio 2025 [10098477]"
       url: https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477
+- id: 2025-01-31-openai-o3-mini
+  date: 2025-01-31
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - o3-mini
+    - 推理模型
+    - STEM
+  title:
+    zh: OpenAI 发布 o3-mini，推理模型首次向免费用户开放
+    en: OpenAI releases o3-mini, bringing reasoning models to free ChatGPT users
+  summary:
+    zh: OpenAI 发布成本效益推理模型 o3-mini 并在 ChatGPT 与 API 上线，支持 low/medium/high 三档推理强度以及函数调用、结构化输出与流式传输；o3-mini（high）在 AIME 2024 得 87.3%、GPQA Diamond 77.2%、SWE-bench Verified 49.3%，API 定价为每百万输入/输出 token 1.10/4.40 美元，免费用户首次可通过 Reason 使用推理模型。
+    en: OpenAI released o3-mini, a cost-efficient reasoning model, in ChatGPT and the API with low/medium/high reasoning effort plus function calling, Structured Outputs and streaming; o3-mini at high effort scored 87.3% on AIME 2024, 77.2% on GPQA Diamond and 49.3% on SWE-bench Verified, priced at $1.10/$4.40 per million input/output tokens, and free users could try a reasoning model for the first time via Reason.
+  sources:
+    - type: official
+      title: "OpenAI: OpenAI o3-mini"
+      url: https://openai.com/index/openai-o3-mini/
+- id: 2025-02-05-google-gemini-2-0-family
+  date: 2025-02-05
+  category: model
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - Gemini 2.0
+    - Flash
+    - Pro
+    - Flash-Lite
+  title:
+    zh: 谷歌 Gemini 2.0 Flash 正式商用，2.0 Pro 实验版亮相
+    en: Google makes Gemini 2.0 Flash generally available, unveils 2.0 Pro Experimental
+  summary:
+    zh: 谷歌宣布 Gemini 2.0 Flash 通过 Gemini API（AI Studio、Vertex AI）正式可用，支持原生工具调用、100 万 token 上下文与多模态输入；同时推出实验版 Gemini 2.0 Pro（200 万 token 上下文，主打编码与复杂提示）以及最快最省的新模型 Gemini 2.0 Flash-Lite 公测（100 万上下文，价格与速度对齐 1.5 Flash，2 月 25 日转正式版）。
+    en: Google made Gemini 2.0 Flash generally available through the Gemini API in AI Studio and Vertex AI with native tool use, a 1M-token context window and multimodal input, and introduced Gemini 2.0 Pro Experimental (2M-token context, aimed at coding and complex prompts) plus the cost-efficient Gemini 2.0 Flash-Lite in public preview (1M context, priced and paced like 1.5 Flash, GA on February 25).
+  sources:
+    - type: official
+      title: "Google: Gemini 2.0 model updates: 2.0 Flash, Flash-Lite, Pro Experimental"
+      url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-updates-february-2025/
+    - type: official
+      title: "Google Developers Blog: Gemini 2.0: Flash, Flash-Lite and Pro"
+      url: https://developers.googleblog.com/en/gemini-2-family-expands/
 - id: 2025-02-11-paris-ai-action-summit
   date: 2025-02-11
   category: policy
@@ -182,8 +226,8 @@
     zh: xAI 发布 Grok 3 Beta 推理模型
     en: xAI Releases Grok 3 Beta Reasoning Models
   summary:
-    zh: xAI 发布 Grok 3 Beta 及轻量版 Grok 3 mini，在 Colossus 超算上训练，算力约为上一代前沿模型的 10 倍；Grok 3 (Think) 在 AIME 2025 得 93.3%（cons@64）、GPQA 84.6%、LiveCodeBench 79.4%，聊天版本在 LMArena 的 Elo 达 1402。
-    en: xAI released Grok 3 Beta and the smaller Grok 3 mini, trained on its Colossus supercluster with about 10x the compute of previous state-of-the-art models; Grok 3 (Think) scored 93.3% on AIME 2025 (cons@64), 84.6% on GPQA and 79.4% on LiveCodeBench, while its chat version reached an Elo of 1402 on LMArena.
+    zh: xAI 发布 Grok 3 Beta 及轻量版 Grok 3 mini Beta，在 Colossus 超算上以约上一代前沿模型 10 倍的算力训练，上下文 100 万 token；Grok 3 (Think) 在 AIME 2025 得 93.3%（cons@64）、GPQA 84.6%、LiveCodeBench 79.4%，聊天版 LMArena Elo 达 1402，Grok 3 mini (Think) 在 AIME 2024 达 95.8%，同步推出首个 Agent DeepSearch，面向 X Premium+ 与 grok.com 用户开放。
+    en: xAI released Grok 3 Beta and the smaller Grok 3 mini Beta, trained on its Colossus supercluster with about 10x the compute of previous frontier models and a 1-million-token context window; Grok 3 (Think) scored 93.3% on AIME 2025 (cons@64), 84.6% on GPQA and 79.4% on LiveCodeBench, its chat version reached an Elo of 1402 on LMArena, Grok 3 mini (Think) hit 95.8% on AIME 2024, and xAI introduced its first agent DeepSearch for X Premium+ and grok.com users.
   sources:
     - type: official
       title: xAI：Grok 3 Beta — The Age of Reasoning Agents
@@ -228,12 +272,15 @@
     zh: Anthropic 推出 Claude 3.7 与 Claude Code
     en: Anthropic Launches Claude 3.7 Sonnet and Claude Code
   summary:
-    zh: Claude 3.7 Sonnet 成为市场上首个混合推理模型，可在即时回答与用户可见的扩展思考间切换；SWE-bench Verified 得 70.3%（官方脚手架；无脚手架 63.7%），定价维持每百万输入/输出 token 3/15 美元；同日以有限研究预览形式推出命令行编程工具 Claude Code。
-    en: Claude 3.7 Sonnet became the first hybrid reasoning model on the market, letting users switch between near-instant answers and visible extended thinking; it scored 70.3% on SWE-bench Verified with Anthropic's scaffold (63.7% without) at $3/$15 per million input/output tokens, and Anthropic also launched Claude Code as a limited research preview.
+    zh: Claude 3.7 Sonnet 成为市场上首个混合推理模型，可在即时回答与可见扩展思考间切换，API 思考预算最高 128K token；支持 200K 上下文与文本/图像输入，SWE-bench Verified 得 70.3%（官方脚手架；无脚手架 63.7%），定价维持每百万输入/输出 token 3/15 美元，上线全部 Claude 套餐（免费版不含扩展思考）、Claude API、Amazon Bedrock 与 Google Vertex AI；同日以有限研究预览形式推出命令行编程工具 Claude Code。
+    en: Claude 3.7 Sonnet became the first hybrid reasoning model on the market, letting users switch between near-instant answers and visible extended thinking with an API thinking budget of up to 128K tokens; it supports a 200K context window and text/image input, scored 70.3% on SWE-bench Verified with Anthropic's scaffold (63.7% without) at $3/$15 per million input/output tokens, and launched across all Claude plans (no extended thinking on Free), the Claude API, Amazon Bedrock and Google Vertex AI, alongside Claude Code as a limited research preview.
   sources:
     - type: official
-      title: Anthropic：Claude 3.7 Sonnet and Claude Code
+      title: "Anthropic: Claude 3.7 Sonnet and Claude Code"
       url: https://www.anthropic.com/news/claude-3-7-sonnet
+    - type: paper
+      title: "Anthropic: Claude 3.7 Sonnet System Card"
+      url: https://www.anthropic.com/claude-3-7-sonnet-system-card
 - id: 2025-02-24-deepseek-open-source-week
   date: 2025-02-24
   category: opensource
@@ -302,8 +349,8 @@
     zh: OpenAI 发布 GPT-4.5 研究预览
     en: OpenAI Releases GPT-4.5 Research Preview
   summary:
-    zh: OpenAI 推出迄今最大、最强的聊天模型 GPT-4.5 研究预览，通过扩展无监督预训练与后训练提升模式识别与情商表现；SimpleQA 准确率 62.5%、幻觉率 37.1%，SWE-Lancer Diamond 得分 32.6%，首批面向 ChatGPT Pro 用户与 API 开发者开放。
-    en: OpenAI released a research preview of GPT-4.5, its largest and strongest chat model yet, scaling unsupervised pre-training and post-training; it reached 62.5% accuracy and a 37.1% hallucination rate on SimpleQA and 32.6% on SWE-Lancer Diamond, initially available to ChatGPT Pro users and API developers.
+    zh: OpenAI 推出迄今最大、最强的聊天模型 GPT-4.5 研究预览，通过扩展无监督预训练与后训练提升模式识别与情商表现；SimpleQA 准确率 62.5%、幻觉率 37.1%，SWE-Lancer Diamond 得分 32.6%，支持 128K 上下文与 2023 年 10 月知识截止，API 定价每百万输入/输出 token 75/150 美元，首批面向 ChatGPT Pro 用户与 API 开发者开放，7 月 14 日从 API 下线。
+    en: OpenAI released a research preview of GPT-4.5, its largest and strongest chat model yet, scaling unsupervised pre-training and post-training; it reached 62.5% accuracy and a 37.1% hallucination rate on SimpleQA and 32.6% on SWE-Lancer Diamond, with a 128K context and an October 2023 knowledge cutoff, priced at $75/$150 per million input/output tokens and initially available to ChatGPT Pro users and API developers before being retired from the API on July 14, 2025.
   sources:
     - type: official
       title: OpenAI：Introducing GPT-4.5
@@ -392,6 +439,29 @@
     - type: gov
       title: European Commission：Third Draft of the General-Purpose AI Code of Practice published
       url: https://digital-strategy.ec.europa.eu/en/library/third-draft-general-purpose-ai-code-practice-published-written-independent-experts
+- id: 2025-03-12-google-gemma-3
+  date: 2025-03-12
+  category: opensource
+  importance: 4
+  region: us
+  org: Google DeepMind
+  tags:
+    - Gemma 3
+    - 开源模型
+    - 多模态
+  title:
+    zh: Google 发布 Gemma 3 开源模型家族，27B 可单卡运行
+    en: Google releases Gemma 3 open models, with 27B running on a single GPU
+  summary:
+    zh: Google DeepMind 发布 Gemma 3 开放模型家族，含 1B、4B、12B、27B 四种规格，支持 140 多种语言、128K token 上下文（1B 为 32K）、视觉理解与函数调用；官方称 27B 可单张 GPU/TPU 运行，以 14 万亿 token 训练，LMArena 得分 1338，并同步推出图像安全分类器 ShieldGemma 2。
+    en: Google DeepMind released Gemma 3 in 1B, 4B, 12B and 27B sizes, with 140+ languages, a 128K-token context window (32K for 1B), vision understanding and function calling; it said the 27B model runs on a single GPU or TPU, was trained on 14 trillion tokens and scores 1338 on LMArena, alongside the ShieldGemma 2 image safety classifier.
+  sources:
+    - type: official
+      title: "Google: Introducing Gemma 3: The most capable model you can run on a single GPU or TPU"
+      url: https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/
+    - type: official
+      title: "Google Developers Blog: Introducing Gemma 3: The Developer Guide"
+      url: https://developers.googleblog.com/en/introducing-gemma3/
 - id: 2025-03-16-ernie-4-5-and-x1
   date: 2025-03-16
   category: model
@@ -415,6 +485,46 @@
     - type: official
       title: 两连发！文心大模型4.5及X1，免费！(百度)
       url: https://home.baidu.com/home/index/news_detail/id/18020
+- id: 2025-03-19-openai-o1-pro
+  date: 2025-03-19
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - o1-pro
+    - 推理模型
+    - API
+  title:
+    zh: OpenAI 在 API 推出 o1-pro 推理模型
+    en: OpenAI launches the o1-pro reasoning model in the API
+  summary:
+    zh: OpenAI 在 Responses API 上线 o1-pro（快照 o1-pro-2025-03-19），以更多推理算力提供更可靠的回答，支持 20 万 token 上下文、10 万 token 最大输出与图像输入，知识截止 2023 年 10 月；输入/输出定价为每百万 token 150/600 美元，仅通过 Responses 接口向 API 开发者提供。
+    en: OpenAI launched o1-pro (snapshot o1-pro-2025-03-19) in the Responses API, using more inference compute for more reliable answers, with a 200K-token context, 100K max output, image input and an October 2023 knowledge cutoff; it was priced at $150/$600 per million input/output tokens and offered to API developers through the Responses API only.
+  sources:
+    - type: official
+      title: "OpenAI API: o1-pro Model"
+      url: https://developers.openai.com/api/docs/models/o1-pro
+- id: 2025-03-20-openai-audio-models
+  date: 2025-03-20
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-4o Transcribe
+    - TTS
+    - 语音模型
+  title:
+    zh: OpenAI 发布 GPT-4o 系语音转写与 TTS 新模型
+    en: OpenAI releases GPT-4o-based transcription and TTS models in the API
+  summary:
+    zh: OpenAI 在 API 推出 gpt-4o-transcribe、gpt-4o-mini-transcribe 与 gpt-4o-mini-tts 三款音频模型：前两者基于 GPT-4o/4o-mini 架构并以强化学习与音频数据预训练，在 FLEURS 等多语言基准上词错误率低于 Whisper v2/v3；gpt-4o-mini-tts 首次允许开发者用自然语言指令控制语气、语速与表达风格，三者即日面向全部 API 开发者开放。
+    en: "OpenAI launched three audio models in the API: gpt-4o-transcribe and gpt-4o-mini-transcribe, built on GPT-4o and GPT-4o-mini architectures with reinforcement learning and audio-focused pretraining, achieve lower word error rates than Whisper v2/v3 on multilingual benchmarks including FLEURS, while gpt-4o-mini-tts lets developers steer tone, pace and delivery with natural-language instructions; all three were available to API developers the same day."
+  sources:
+    - type: official
+      title: "OpenAI: Introducing next-generation audio models in the API"
+      url: https://openai.com/index/introducing-our-next-generation-audio-models/
 - id: 2025-03-25-deepseek-v3-0324
   date: 2025-03-25
   category: opensource
@@ -455,12 +565,18 @@
     zh: 谷歌发布 Gemini 2.5 Pro 实验版思考模型
     en: Google Releases Experimental Gemini 2.5 Pro Thinking Model
   summary:
-    zh: 谷歌推出首个 Gemini 2.5 模型——实验版 Gemini 2.5 Pro，为默认先思考再作答的推理模型；发布即居 LMArena 榜首，支持 100 万 token 上下文（200 万即将推出），在 Humanity's Last Exam 无工具得分 18.8%，并在 GPQA 与 AIME 2025 领先。
-    en: "Google introduced Gemini 2.5 Pro experimental, the first Gemini 2.5 model and a thinking model that reasons before responding; it debuted at #1 on LMArena, ships with a 1-million-token context window (2 million coming), scored a state-of-the-art 18.8% on Humanity's Last Exam without tools, and leads GPQA and AIME 2025."
+    zh: 谷歌推出首个 Gemini 2.5 模型——实验版 Gemini 2.5 Pro，为默认先思考再作答的推理模型，发布即居 LMArena 榜首，支持 100 万 token 上下文；实验版在 Humanity's Last Exam 无工具得 18.8%、GPQA Diamond 84.0%、AIME 2025 86.7%，5 月 6 日更新预览版后于 6 月 17 日转正式版（GA），GA 时 HLE 21.6%、GPQA 86.4%、AIME 2025 88.0%、SWE-bench Verified 59.6%，API 定价每百万输入/输出 1.25/10 美元（超 20 万 token 为 2.50/15 美元）。
+    en: "Google introduced Gemini 2.5 Pro experimental, the first Gemini 2.5 model and a thinking model that reasons before responding, debuting at #1 on LMArena with a 1M-token context window; it scored 18.8% on Humanity's Last Exam without tools, 84.0% on GPQA Diamond and 86.7% on AIME 2025, and after a May 6 preview update became generally available on June 17 with 21.6% on HLE, 86.4% on GPQA, 88.0% on AIME 2025 and 59.6% on SWE-bench Verified, priced at $1.25/$10 per million input/output tokens ($2.50/$15 above 200K tokens)."
   sources:
     - type: official
-      title: "Google：Gemini 2.5: Our newest Gemini model with thinking"
+      title: "Google: Gemini 2.5: Our newest Gemini model with thinking"
       url: https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/
+    - type: official
+      title: "Google: We're expanding our Gemini 2.5 family of models"
+      url: https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands/
+    - type: official
+      title: "Google DeepMind: Gemini 2.5 Pro Model Card (PDF)"
+      url: https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf
 - id: 2025-03-25-gpt-4o-image-generation
   date: 2025-03-25
   category: model
@@ -475,8 +591,8 @@
     zh: OpenAI 在 GPT-4o 中推出原生图像生成
     en: OpenAI Launches Native Image Generation in GPT-4o
   summary:
-    zh: OpenAI 将原生图像生成能力直接内置于 GPT-4o，显著改进文字渲染、多轮生成、指令遵循与上下文一致性；当日起作为 ChatGPT 默认图像生成器向 Plus、Pro、Team 及免费用户推出，DALL·E 仍可通过专用 GPT 访问。
-    en: OpenAI built native image generation directly into GPT-4o, improving text rendering, multi-turn generation, instruction following and contextual consistency; it rolled out as ChatGPT's default image generator for Plus, Pro, Team and Free users, with DALL·E still accessible through a dedicated GPT.
+    zh: OpenAI 将原生图像生成能力直接内置于 GPT-4o，显著改进文字渲染、多轮生成、指令遵循与上下文一致性；当日起作为 ChatGPT 默认图像生成器向 Plus、Pro、Team 及免费用户推出，首周逾 1.3 亿用户生成超 7 亿张图像，所有生成图像附带 C2PA 元数据；4 月 23 日同一模型以 gpt-image-1 登陆 API，DALL·E 仍可通过专用 GPT 访问。
+    en: OpenAI built native image generation directly into GPT-4o, improving text rendering, multi-turn generation, instruction following and contextual consistency; it rolled out as ChatGPT's default image generator for Plus, Pro, Team and Free users, with over 130 million users creating more than 700 million images in the first week and all generated images carrying C2PA metadata. The same model launched in the API as gpt-image-1 on April 23, 2025, while DALL·E remained accessible through a dedicated GPT.
   sources:
     - type: official
       title: OpenAI：Introducing 4o Image Generation
@@ -544,6 +660,30 @@
     - type: official
       title: OpenAI：New funding to build towards AGI
       url: https://openai.com/index/march-funding-updates/
+- id: 2025-04-03-xai-grok-3-api
+  date: 2025-04-03
+  category: model
+  importance: 3
+  region: us
+  org: xAI
+  tags:
+    - Grok 3
+    - API
+    - 定价
+    - xAI
+  title:
+    zh: xAI 将 Grok 3 系列上线 API
+    en: xAI Launches Grok 3 Models on Its API
+  summary:
+    zh: xAI 将 Grok 3 系列上线 API，提供 grok-3-beta、grok-3-fast-beta、grok-3-mini-beta 与 grok-3-mini-fast-beta 四个模型，上下文均为 131,072 token，支持函数调用与结构化输出；四者每百万 token 输入/输出定价分别为 $3/$15、$5/$25、$0.30/$0.50 与 $0.60/$4.00。
+    en: xAI launched the Grok 3 family on its API with grok-3-beta, grok-3-fast-beta, grok-3-mini-beta and grok-3-mini-fast-beta; all four offer a 131,072-token context window plus function calling and structured outputs, priced per million input/output tokens at $3/$15, $5/$25, $0.30/$0.50 and $0.60/$4.00 respectively.
+  sources:
+    - type: official
+      title: xAI Docs Release Notes（2025-04-13 存档）：Grok 3 models launch on API
+      url: https://web.archive.org/web/20250413155902/https://docs.x.ai/docs/release-notes
+    - type: official
+      title: xAI Docs（2025-04-15 存档）：Models and Pricing
+      url: https://web.archive.org/web/20250415074433/https://docs.x.ai/docs/models
 - id: 2025-04-05-meta-llama-4
   date: 2025-04-05
   category: opensource
@@ -559,12 +699,15 @@
     zh: Meta 发布开源 Llama 4 Scout 与 Maverick
     en: Meta Releases Open-Weight Llama 4 Scout and Maverick
   summary:
-    zh: Meta 推出首批 Llama 4 开源权重模型，均为原生多模态 MoE 架构：Scout 激活 17B、总参数 109B、16 个专家、上下文 1000 万 token；Maverick 激活 17B、总参数 400B、128 个专家、上下文 100 万 token；同时预览 288B 激活参数的教师模型 Behemoth。
-    en: "Meta released the first Llama 4 open-weight models, both natively multimodal mixture-of-experts: Scout has 17B active and 109B total parameters with 16 experts and a 10M-token context, Maverick has 17B active and 400B total parameters with 128 experts and a 1M context, and Meta previewed the 288B-active teacher model Behemoth."
+    zh: Meta 推出首批 Llama 4 开源权重模型，均为原生多模态 MoE 架构并采用 Llama 4 Community License（支持 12 种语言，知识截止 2024 年 8 月）：Scout 激活 17B、总参数 109B、16 个专家、上下文 1000 万 token，预训练约 40 万亿 token；Maverick 激活 17B、总参数 400B、128 个专家、上下文 100 万 token，预训练约 22 万亿 token，实验版在 LMArena 得 Elo 1417。同时预览 288B 激活、16 专家、总参数近 2 万亿的教师模型 Behemoth，但截至 2026 年底始终未公开发布权重。
+    en: "Meta released the first Llama 4 open-weight models under the Llama 4 Community License, both natively multimodal mixture-of-experts with 12 supported languages and an August 2024 knowledge cutoff: Scout has 17B active and 109B total parameters with 16 experts, a 10M-token context and about 40 trillion pre-training tokens, while Maverick has 17B active and 400B total parameters with 128 experts, a 1M context, about 22 trillion pre-training tokens and an experimental chat version with an Elo of 1417 on LMArena. Meta also previewed the teacher model Llama 4 Behemoth with 288B active parameters, 16 experts and nearly 2 trillion total parameters, which as of the end of 2026 had never been publicly released."
   sources:
     - type: repo
       title: GitHub meta-llama/llama-models：Llama 4 MODEL_CARD.md（发布日期 2025-04-05）
       url: https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md
+    - type: official
+      title: "The Llama 4 herd: The beginning of a new era of natively multimodal AI innovation（AI at Meta）"
+      url: https://ai.meta.com/blog/llama-4-multimodal-intelligence/
     - type: official
       title: Hugging Face Blog：Welcome Llama 4 Maverick & Scout on Hugging Face
       url: https://huggingface.co/blog/llama4-release
@@ -592,6 +735,27 @@
     - type: official
       title: "Groundbreaking SuperPoD Interconnect: Leading a New Paradigm for AI Infrastructure (Huawei, Sept 18, 2025)"
       url: https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech
+- id: 2025-04-14-openai-gpt-4-1
+  date: 2025-04-14
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-4.1
+    - 长上下文
+    - API
+    - 编程
+  title:
+    zh: OpenAI 发布 GPT-4.1 系列，支持百万 token 上下文
+    en: OpenAI releases the GPT-4.1 family with 1M-token context
+  summary:
+    zh: OpenAI 在 API 发布 GPT-4.1、GPT-4.1 mini 与 GPT-4.1 nano，三款模型均支持 100 万 token 上下文、32,768 token 最大输出与 2024 年 6 月知识截止；GPT-4.1 在 SWE-bench Verified 得 54.6%、MultiChallenge 38.3%、Video-MME 72.0%、MMMU 74.8%，API 定价每百万输入/输出 token 分别为 2/8、0.40/1.60 与 0.10/0.40 美元，5 月 14 日进入 ChatGPT 付费档。
+    en: OpenAI released GPT-4.1, GPT-4.1 mini and GPT-4.1 nano in the API, all with a 1M-token context, 32,768 max output tokens and a June 2024 knowledge cutoff; GPT-4.1 scored 54.6% on SWE-bench Verified, 38.3% on MultiChallenge, 72.0% on Video-MME and 74.8% on MMMU, priced at $2/$8, $0.40/$1.60 and $0.10/$0.40 per million input/output tokens respectively, and arrived in ChatGPT's paid tiers on May 14.
+  sources:
+    - type: official
+      title: "OpenAI: Introducing GPT-4.1 in the API"
+      url: https://openai.com/index/gpt-4-1/
 - id: 2025-04-15-deepseek-app-mau-194m
   date: 2025-04-15
   category: business
@@ -681,12 +845,60 @@
     zh: OpenAI 发布 o3 与 o4-mini，首次实现全工具自主调用
     en: OpenAI Releases o3 and o4-mini with Full Agentic Tool Access
   summary:
-    zh: OpenAI 推出 o3 与 o4-mini，为首批可在 ChatGPT 中自主组合网络搜索、Python、图像推理与图像生成等全部工具的推理模型；SWE-bench Verified 分别得 69.1% 与 68.1%，Codeforces Elo 为 2706 与 2719，o4-mini 借助 Python 解释器在 AIME 2025 达 99.5% pass@1。
-    en: OpenAI released o3 and o4-mini, its first reasoning models that can agentically combine every ChatGPT tool, including web search, Python, visual reasoning and image generation; they scored 69.1% and 68.1% on SWE-bench Verified with Codeforces Elo ratings of 2706 and 2719, and o4-mini hit 99.5% pass@1 on AIME 2025 with a Python interpreter.
+    zh: OpenAI 推出 o3 与 o4-mini，为首批可在 ChatGPT 中自主组合网络搜索、Python、图像推理与图像生成等全部工具的推理模型；SWE-bench Verified 分别得 69.1% 与 68.1%，Codeforces Elo 为 2706 与 2719，o4-mini 借助 Python 解释器在 AIME 2025 达 99.5% pass@1；API 定价每百万输入/输出 token 分别为 10/40 与 1.10/4.40 美元，6 月 10 日 o3 降价 80% 至 2/8 美元并推出 o3-pro，两者在 Preparedness 三类风险上均低于 High。
+    en: OpenAI released o3 and o4-mini, its first reasoning models that can agentically combine every ChatGPT tool, including web search, Python, visual reasoning and image generation; they scored 69.1% and 68.1% on SWE-bench Verified with Codeforces Elo ratings of 2706 and 2719, and o4-mini hit 99.5% pass@1 on AIME 2025 with a Python interpreter. API pricing was $10/$40 and $1.10/$4.40 per million input/output tokens; on June 10 o3's price was cut 80% to $2/$8 and o3-pro launched, with both models remaining below High in all three Preparedness categories.
   sources:
     - type: official
       title: OpenAI：Introducing OpenAI o3 and o4-mini
       url: https://openai.com/index/introducing-o3-and-o4-mini/
+- id: 2025-04-29-llama-guard-4-prompt-guard-2
+  date: 2025-04-29
+  category: opensource
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - Llama Guard 4
+    - Prompt Guard 2
+    - 安全护栏
+    - 开源
+  title:
+    zh: Meta 开源 Llama Guard 4 与 Prompt Guard 2
+    en: Meta open-sources Llama Guard 4 and Prompt Guard 2
+  summary:
+    zh: Meta 发布 12B 稠密多模态安全模型 Llama Guard 4，由 Llama 4 Scout 剪枝而来、可在单张 24GB 显存 GPU 运行，支持文本与多图输入输出审核，覆盖 14 类 MLCommons 风险及代码解释器滥用。同时开源 86M 与 22M 的 Prompt Guard 2 分类器（22M 版延迟与算力成本最高降低 75%）以及 LlamaFirewall 护栏框架。
+    en: Meta released Llama Guard 4, a 12B dense multimodal safeguard pruned from Llama 4 Scout that runs on a single 24GB GPU and moderates text and multi-image inputs and outputs across 14 MLCommons hazard categories plus code interpreter abuse. It also open-sourced the 86M and 22M Prompt Guard 2 classifiers, with the 22M model cutting latency and compute cost by up to 75%, plus the LlamaFirewall guardrail framework.
+  sources:
+    - type: official
+      title: Sharing new open source protection tools and advancements in AI privacy and security（AI at Meta）
+      url: https://ai.meta.com/blog/ai-defenders-program-llama-protection-tools/
+    - type: repo
+      title: Welcoming Llama Guard 4 on Hugging Face Hub（Hugging Face Blog）
+      url: https://huggingface.co/blog/llama-guard-4
+- id: 2025-04-29-meta-ai-app-llama-api
+  date: 2025-04-29
+  category: model
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - Meta AI
+    - Llama API
+    - Llama 4
+    - 全双工语音
+  title:
+    zh: Meta 推出独立 Meta AI 应用与 Llama API 预览
+    en: Meta launches standalone Meta AI app and previews Llama API
+  summary:
+    zh: Meta 在首届 LlamaCon 发布基于 Llama 4 的独立 Meta AI 应用，提供语音对话（含全双工语音演示，首批面向美国、加拿大、澳大利亚和新西兰）、图像生成编辑与 Discover 信息流，并合并 Meta View 伴随应用。同时开放 Llama API 限量免费预览，支持一键创建 API Key、兼容 OpenAI SDK、调用 Llama 4 Scout 与 Maverick 并微调 Llama 3.3 8B，还与 Cerebras、Groq 合作提供高速推理。
+    en: At its first LlamaCon, Meta launched the standalone Meta AI app built on Llama 4, with voice conversations including a full-duplex speech demo initially in the US, Canada, Australia and New Zealand, image generation and editing, a Discover feed and the merged Meta View companion app. It also opened a limited free preview of the Llama API with one-click keys, OpenAI SDK compatibility, Llama 4 Scout and Maverick access, Llama 3.3 8B fine-tuning, and fast inference via Cerebras and Groq.
+  sources:
+    - type: official
+      title: "Introducing the Meta AI App: A New Way to Access Your AI Assistant（Meta Newsroom）"
+      url: https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/
+    - type: official
+      title: Everything we announced at our first-ever LlamaCon（AI at Meta）
+      url: https://ai.meta.com/blog/llamacon-llama-news/
 - id: 2025-04-29-qwen3-open-source
   date: 2025-04-29
   category: opensource
@@ -804,6 +1016,57 @@
     - type: official
       title: OpenAI：Introducing Codex
       url: https://openai.com/index/introducing-codex/
+- id: 2025-05-20-google-gemini-2-5-io-updates
+  date: 2025-05-20
+  category: model
+  importance: 3
+  region: us
+  org: Google, Google DeepMind
+  tags:
+    - Gemini 2.5
+    - Deep Think
+    - Gemini Diffusion
+    - 原生音频
+  title:
+    zh: I/O 更新 Gemini 2.5：Flash 升级并首秀 Deep Think
+    en: Google I/O updates Gemini 2.5 with a better Flash preview and Deep Think
+  summary:
+    zh: Google I/O 2025 更新 Gemini 2.5 系列：新版 Gemini 2.5 Flash 预览（05-20）在推理、多模态、代码与长上下文上提升并使用少 20–30% token，已面向 Gemini 应用全量开放并在 AI Studio 与 Vertex AI 预览；首次公布 Deep Think 增强推理模式（先向可信测试者开放 API），同时推出 Live API 原生音频输出预览、2.5 Flash/Pro TTS 预览，并展示实验性文本扩散模型 Gemini Diffusion。
+    en: "At I/O 2025 Google updated Gemini 2.5: the new Gemini 2.5 Flash preview (05-20) improved reasoning, multimodality, coding and long context while using 20–30% fewer tokens, rolling out in the Gemini app and in preview via AI Studio and Vertex AI; it also unveiled the experimental Deep Think reasoning mode for trusted API testers, native audio output previews for the Live API, Gemini 2.5 Flash and Pro TTS previews, and the experimental text-diffusion model Gemini Diffusion."
+  sources:
+    - type: official
+      title: "Google: Gemini 2.5: Our most intelligent models are getting even better"
+      url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-updates-io-2025/
+    - type: official
+      title: "Google: Building with AI: highlights for developers at Google I/O"
+      url: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-developer-updates-io-2025/
+    - type: official
+      title: "Google: Gemini Diffusion"
+      url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-diffusion/
+- id: 2025-05-20-google-io-veo-3-imagen-4
+  date: 2025-05-20
+  category: model
+  importance: 4
+  region: us
+  org: Google, Google DeepMind
+  tags:
+    - Veo 3
+    - Imagen 4
+    - Lyria 2
+    - Google I/O
+  title:
+    zh: Google I/O 发布原生音频视频模型 Veo 3 与 Imagen 4
+    en: Google I/O launches Veo 3 with native audio, Imagen 4 and Lyria 2
+  summary:
+    zh: Google I/O 2025 推出 Veo 3，首次在视频生成中支持原生音频（对白、音效、环境声），即日面向美国 Google AI Ultra 订阅者上线 Gemini 应用与 Flow，并在 Vertex AI 提供企业预览；同时发布 Imagen 4（最高 2K 分辨率、文本排版大幅提升，上线 Gemini 应用、Whisk 与 Vertex AI）、音乐生成模型 Lyria 2 以及 AI 电影制作工具 Flow；Veo 3 在 Gemini API 定价 0.75 美元/秒（含音频）。
+    en: At I/O 2025 Google launched Veo 3, its first video model with native audio such as dialogue, sound effects and ambient noise, available the same day to US Google AI Ultra subscribers in the Gemini app and Flow and in preview on Vertex AI; it also introduced Imagen 4 (up to 2K resolution with much better typography, in the Gemini app, Whisk and Vertex AI), the Lyria 2 music model and the AI filmmaking tool Flow, with Veo 3 priced at $0.75 per second with audio in the Gemini API.
+  sources:
+    - type: official
+      title: "Google: Fuel your creativity with new generative media models and tools"
+      url: https://blog.google/innovation-and-ai/products/generative-media-models-io-2025/
+    - type: official
+      title: "Google Cloud Blog: Announcing Veo 3, Imagen 4 and Lyria 2 on Vertex AI"
+      url: https://cloud.google.com/blog/products/ai-machine-learning/announcing-veo-3-imagen-4-and-lyria-2-on-vertex-ai
 - id: 2025-05-20-google-jules-public-beta
   date: 2025-05-20
   category: opensource
@@ -863,12 +1126,15 @@
     zh: Anthropic 推出 Claude Opus 4 与 Sonnet 4
     en: Anthropic Releases Claude Opus 4 and Claude Sonnet 4
   summary:
-    zh: Anthropic 推出 Claude Opus 4 与 Claude Sonnet 4，均支持即时与扩展思考两种模式及工具间思考；Opus 4 在 SWE-bench Verified 得 72.5%、Terminal-bench 得 43.2%，可连续自主工作数小时；Claude Code 转为正式版，新增 GitHub Actions 后台任务、VS Code 与 JetBrains 集成及 SDK，并首次启用 ASL-3 级部署防护。
-    en: Anthropic introduced Claude Opus 4 and Claude Sonnet 4, both hybrid models with extended thinking and thinking between tool calls; Opus 4 leads SWE-bench Verified at 72.5% and Terminal-bench at 43.2% and can work autonomously for hours, while Claude Code became generally available with GitHub Actions, VS Code and JetBrains integrations and an SDK, under Anthropic's first ASL-3 deployment safeguards.
+    zh: Anthropic 推出 Claude Opus 4 与 Claude Sonnet 4，均支持即时与扩展思考两种模式、工具间思考及文本/图像输入，上下文 200K（输出上限 Opus 4 为 32K、Sonnet 4 为 64K）；Opus 4 在 SWE-bench Verified 得 72.5%、Terminal-bench 得 43.2%，Sonnet 4 得 72.7%，可连续自主工作数小时；定价维持 Opus 4 每百万 token 15/75 美元、Sonnet 4 3/15 美元，上线 Pro/Max/Team/Enterprise（Sonnet 4 亦向免费用户开放）、API、Bedrock 与 Vertex AI；Claude Code 转为正式版，新增 GitHub Actions 后台任务、VS Code 与 JetBrains 集成及 SDK，并首次启用 ASL-3 级部署防护。
+    en: Anthropic introduced Claude Opus 4 and Claude Sonnet 4, both hybrid models with extended thinking, thinking between tool calls and text/image input, a 200K-token context window and output limits of 32K tokens for Opus 4 and 64K for Sonnet 4; Opus 4 scores 72.5% on SWE-bench Verified and 43.2% on Terminal-bench while Sonnet 4 scores 72.7%, and Opus 4 can work autonomously for hours. Priced at $15/$75 (Opus 4) and $3/$15 (Sonnet 4) per million tokens, they launched on Pro/Max/Team/Enterprise (Sonnet 4 also on Free), the API, Bedrock and Vertex AI, while Claude Code became generally available with GitHub Actions background tasks, VS Code and JetBrains integrations and an SDK under Anthropic's first ASL-3 deployment safeguards.
   sources:
     - type: official
-      title: Anthropic：Introducing Claude 4
+      title: "Anthropic: Introducing Claude 4"
       url: https://www.anthropic.com/news/claude-4
+    - type: paper
+      title: "Anthropic: Claude 4 System Card"
+      url: https://www.anthropic.com/claude-4-system-card
 - id: 2025-05-28-deepseek-r1-0528
   date: 2025-05-28
   category: model
@@ -895,6 +1161,29 @@
     - type: official
       title: "Change Log: 2025-05-28 deepseek-reasoner (DeepSeek API Docs)"
       url: https://api-docs.deepseek.com/updates
+- id: 2025-06-10-openai-o3-pro
+  date: 2025-06-10
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - o3-pro
+    - o3
+    - 推理模型
+  title:
+    zh: OpenAI 发布 o3-pro，并下调 o3 API 价格 80%
+    en: OpenAI launches o3-pro and cuts o3 API prices by 80%
+  summary:
+    zh: OpenAI 推出 o3 的高算力版本 o3-pro，面向 ChatGPT Pro/Team（替换 o1-pro）与 API，支持搜索、文件分析、Python、记忆与视觉推理；AIME 2024 得 93%、GPQA Diamond 84%、Codeforces Elo 2748，API 定价每百万输入/输出 token 20/80 美元、较 o1-pro 低 87%，同日 o3 价格下调 80% 至 2/8 美元。
+    en: OpenAI launched o3-pro, a higher-compute version of o3, for ChatGPT Pro and Team users (replacing o1-pro) and the API, with web search, file analysis, Python, memory and visual reasoning; it scored 93% on AIME 2024, 84% on GPQA Diamond and 2748 Elo on Codeforces, priced at $20/$80 per million input/output tokens (87% below o1-pro), while o3's API price was cut 80% to $2/$8 the same day.
+  sources:
+    - type: official
+      title: "OpenAI Model Release Notes: Launching OpenAI o3-pro"
+      url: https://help.openai.com/en/articles/9624314-model-release-notes
+    - type: official
+      title: "OpenAI API: o3-pro Model"
+      url: https://developers.openai.com/api/docs/models/o3-pro
 - id: 2025-06-11-doubao-1-6-seed
   date: 2025-06-11
   category: model
@@ -922,6 +1211,50 @@
     - type: news
       title: 火山引擎发布豆包1.6大模型 豆包大模型日均tokens使用量已达16.4万亿 (每日经济新闻)
       url: https://www.nbd.com.cn/articles/2025-06-11/3904060.html
+- id: 2025-06-11-meta-ai-video-editing
+  date: 2025-06-11
+  category: model
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - AI 视频编辑
+    - Meta AI
+    - Movie Gen
+  title:
+    zh: Meta AI 上线生成式 AI 视频编辑功能
+    en: Meta AI launches generative AI video editing
+  summary:
+    zh: Meta 在 Meta AI 应用、meta.ai 网站与 Edits 应用中上线生成式 AI 视频编辑，用户可用预设提示词变换服装、地点、灯光与风格，首批覆盖美国及十余个国家。该功能受 Movie Gen 模型启发，是 Meta 将 AI 视频生成与编辑推向旗下产品的第一步。
+    en: Meta rolled out generative AI video editing in the Meta AI app, meta.ai and the Edits app, letting users transform outfits, locations, lighting and styles with preset prompts in the US and more than a dozen countries. Meta said the feature was inspired by its Movie Gen models and was its first step toward bringing AI video generation and editing across its products.
+  sources:
+    - type: official
+      title: You Can Now Edit Videos With Meta AI（Meta Newsroom）
+      url: https://about.fb.com/news/2025/06/edit-videos-with-meta-ai/
+- id: 2025-06-11-meta-v-jepa-2
+  date: 2025-06-11
+  category: research
+  importance: 4
+  region: us
+  org: Meta
+  tags:
+    - V-JEPA 2
+    - 世界模型
+    - FAIR
+    - 视频理解
+  title:
+    zh: Meta FAIR 发布 1.2B 参数世界模型 V-JEPA 2
+    en: Meta FAIR releases V-JEPA 2, a 1.2B-parameter world model
+  summary:
+    zh: Meta FAIR 开源 V-JEPA 2 世界模型，基于超 100 万小时视频与 100 万张图像自监督预训练，在 Something-Something v2 达 77.3% top-1、Epic-Kitchens-100 动作预判达 39.7 recall@5，与语言模型对齐后 8B 规模在 PerceptionTest 得 84.0、TempCompass 得 76.9。其动作条件版本 V-JEPA 2-AC 仅用不到 62 小时 DROID 机器人视频后训练，即实现零样本抓取放置规划，代码与权重以 MIT 许可开放。
+    en: Meta FAIR released V-JEPA 2, a 1.2B-parameter video world model pre-trained on over 1 million hours of video and 1 million images, scoring 77.3% top-1 on Something-Something v2, 39.7 recall@5 on Epic-Kitchens-100 action anticipation and, at 8B scale after LLM alignment, 84.0 on PerceptionTest and 76.9 on TempCompass. Its action-conditioned V-JEPA 2-AC, post-trained on under 62 hours of DROID robot video, enabled zero-shot pick-and-place planning, with code and checkpoints released under MIT.
+  sources:
+    - type: official
+      title: Introducing the V-JEPA 2 world model and new benchmarks for physical reasoning（AI at Meta）
+      url: https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks
+    - type: paper
+      title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning（arXiv:2506.09985）"
+      url: https://arxiv.org/abs/2506.09985
 - id: 2025-06-12-meta-scale-ai-investment
   date: 2025-06-12
   category: business
@@ -973,6 +1306,32 @@
     - type: paper
       title: "MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention (arXiv)"
       url: https://arxiv.org/abs/2506.13585
+- id: 2025-06-17-google-gemini-2-5-ga
+  date: 2025-06-17
+  category: model
+  importance: 4
+  region: us
+  org: Google, Google DeepMind
+  tags:
+    - Gemini 2.5 Pro
+    - Gemini 2.5 Flash
+    - Flash-Lite
+  title:
+    zh: Gemini 2.5 Pro/Flash 转正，Flash-Lite 预览
+    en: Gemini 2.5 Pro and Flash reach GA as Flash-Lite enters preview
+  summary:
+    zh: 谷歌将 Gemini 2.5 Pro 与 Gemini 2.5 Flash 转为稳定正式版，并推出最便宜的 Gemini 2.5 Flash-Lite 预览：Pro 的 Humanity's Last Exam 无工具 21.6%、GPQA Diamond 86.4%、AIME 2025 88.0%、SWE-bench Verified 59.6%，定价每百万输入/输出 1.25/10 美元（超 20 万 token 为 2.50/15 美元）；Flash 定价降至 0.30/2.50 美元，GPQA 82.8%、AIME 2025 72.0%；Flash-Lite 定价 0.10/0.40 美元。
+    en: "Google made Gemini 2.5 Pro and Gemini 2.5 Flash stable and generally available and previewed Gemini 2.5 Flash-Lite: 2.5 Pro scored 21.6% on Humanity's Last Exam without tools, 86.4% on GPQA Diamond, 88.0% on AIME 2025 and 59.6% on SWE-bench Verified, priced at $1.25/$10 per million input/output tokens ($2.50/$15 above 200K tokens); 2.5 Flash was repriced to $0.30/$2.50 with 82.8% on GPQA and 72.0% on AIME 2025, and Flash-Lite launched in preview at $0.10/$0.40."
+  sources:
+    - type: official
+      title: "Google: We're expanding our Gemini 2.5 family of models"
+      url: https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands/
+    - type: official
+      title: "Google Developers Blog: Gemini 2.5: Updates to our family of thinking models"
+      url: https://developers.googleblog.com/en/gemini-2-5-thinking-model-updates/
+    - type: paper
+      title: "Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities (arXiv:2507.06261)"
+      url: https://arxiv.org/abs/2507.06261
 - id: 2025-06-22-texas-traiga
   date: 2025-06-22
   category: policy
@@ -1055,6 +1414,29 @@
     - type: official
       title: "Google：Gemini CLI: your open-source AI agent"
       url: https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/
+- id: 2025-06-26-google-gemma-3n
+  date: 2025-06-26
+  category: opensource
+  importance: 3
+  region: us
+  org: Google DeepMind
+  tags:
+    - Gemma 3n
+    - 端侧模型
+    - 多模态
+  title:
+    zh: Google 全面发布 Gemma 3n，2GB 内存可运行多模态模型
+    en: Google fully releases Gemma 3n, a multimodal model that runs in 2GB of memory
+  summary:
+    zh: 谷歌全面发布 Gemma 3n，含 E2B（原始 5B/有效 2B）与 E4B（原始 8B/有效 4B）两档，原生支持文本、图像、音频、视频输入；凭借 MatFormer 架构与逐层嵌入（PLE），两档仅需约 2GB/3GB 内存即可在手机端运行，E4B 成为首个 LMArena 突破 1300 分的 10B 以下模型，文本支持 140 种语言、多模态理解支持 35 种语言。
+    en: Google fully released Gemma 3n in two sizes, E2B (5B raw, 2B effective parameters) and E4B (8B raw, 4B effective), natively supporting text, image, audio and video inputs; using the MatFormer architecture and Per-Layer Embeddings, they run on phones with about 2GB and 3GB of memory, and E4B is the first sub-10B model to score above 1300 on LMArena, with 140 languages for text and 35 for multimodal understanding.
+  sources:
+    - type: official
+      title: "Google Developers Blog: Introducing Gemma 3n: The developer guide"
+      url: https://developers.googleblog.com/en/introducing-gemma-3n-developer-guide/
+    - type: official
+      title: "Hugging Face Blog: Gemma 3n fully available in the open-source ecosystem"
+      url: https://huggingface.co/blog/gemma3n
 - id: 2025-06-27-hunyuan-a13b
   date: 2025-06-27
   category: opensource
@@ -1079,6 +1461,29 @@
     - type: news
       title: 腾讯，重磅开源！(证券时报)
       url: https://www.stcn.com/article/detail/2304479.html
+- id: 2025-06-30-meta-superintelligence-labs
+  date: 2025-06-30
+  category: business
+  importance: 4
+  region: us
+  org: Meta
+  tags:
+    - Meta Superintelligence Labs
+    - 组织重组
+    - Alexandr Wang
+  title:
+    zh: Meta 成立超级智能实验室 MSL 并任命首席 AI 官
+    en: Meta creates Meta Superintelligence Labs under Alexandr Wang
+  summary:
+    zh: Zuckerberg 在内部备忘录中宣布把基础模型、产品与 FAIR 团队整合为 Meta Superintelligence Labs（MSL），由 Scale AI 前 CEO Alexandr Wang 出任首席 AI 官领导，前 GitHub CEO Nat Friedman 共同领导产品与应用研究，并引入 Trapit Bansal、Shengjia Zhao、Jack Rae 等十余名研究人员。备忘录称 Meta AI 月活超过 10 亿，并称 Llama 4.1 与 4.2 正在推进中。
+    en: Zuckerberg announced in an internal memo that Meta's foundation-model, product and FAIR teams would be consolidated into Meta Superintelligence Labs (MSL), led by former Scale AI CEO Alexandr Wang as chief AI officer, with former GitHub CEO Nat Friedman heading products and applied research and a dozen researchers joining including Trapit Bansal, Shengjia Zhao and Jack Rae. The memo said Meta AI had more than 1 billion monthly actives and that Llama 4.1 and 4.2 were in progress.
+  sources:
+    - type: news
+      title: Mark Zuckerberg announces creation of Meta Superintelligence Labs. Read the memo（CNBC，含完整内部备忘录）
+      url: https://www.cnbc.com/2025/06/30/mark-zuckerberg-creating-meta-superintelligence-labs-read-the-memo.html
+    - type: official
+      title: Personal Superintelligence for Everyone（Meta Newsroom）
+      url: https://about.fb.com/news/2025/07/personal-superintelligence-for-everyone/
 - id: 2025-07-09-nvidia-4-trillion-market-cap
   date: 2025-07-09
   category: compute
@@ -1116,8 +1521,8 @@
     zh: xAI 发布 Grok 4 与 SuperGrok Heavy 订阅
     en: xAI releases Grok 4 and the SuperGrok Heavy tier
   summary:
-    zh: xAI 推出旗舰推理模型 Grok 4，在 20 万块 GPU 的 Colossus 集群上以强化学习训练，原生支持工具调用与实时搜索；Humanity's Last Exam 无工具得分 25.4%，带 Python 与联网工具时 Grok 4 达 38.6%、并行测试时计算版 Grok 4 Heavy 达 44.4%，GPQA 为 87.5%、ARC-AGI-2 为 15.9%。
-    en: xAI launched Grok 4, a flagship reasoning model RL-trained on its 200,000-GPU Colossus cluster with native tool use and real-time search; it scored 25.4% on Humanity's Last Exam without tools and 38.6% with Python and internet tools, while Grok 4 Heavy, using parallel test-time compute, reached 44.4%, alongside 87.5% on GPQA and 15.9% on ARC-AGI-2.
+    zh: xAI 推出旗舰推理模型 Grok 4 与并行测试时计算版 Grok 4 Heavy，在 20 万块 GPU 的 Colossus 集群上以强化学习训练，原生支持工具调用、实时搜索与 X 搜索；Humanity's Last Exam 无工具得 25.4%，带 Python 与联网工具时 Grok 4 达 38.6%、Grok 4 Heavy 达 44.4%（文本子集 50.7%），GPQA 87.5%（Heavy 88.4%）、AIME'25 91.7%（Heavy 100%）、ARC-AGI-2 15.9%、USAMO 2025 Heavy 61.9%；API 提供 25.6 万 token 上下文并支持视觉输入，语音模式同步升级摄像头视觉。
+    en: xAI launched Grok 4 and Grok 4 Heavy, a parallel test-time-compute version, RL-trained on its 200,000-GPU Colossus cluster with native tool use, real-time web search and X search; Grok 4 scored 25.4% on Humanity's Last Exam without tools, 38.6% with Python and internet tools (Heavy 44.4%, 50.7% on the text-only subset), 87.5% on GPQA (Heavy 88.4%), 91.7% on AIME 2025 (Heavy 100%), 15.9% on ARC-AGI-2 and Heavy reached 61.9% on USAMO 2025, while the API adds a 256,000-token context window with vision input and voice mode gains camera vision.
   sources:
     - type: official
       title: Grok 4 (xAI)
@@ -1189,6 +1594,25 @@
     - type: official
       title: "Google DeepMind: Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad"
       url: https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/
+- id: 2025-07-22-google-gemini-2-5-flash-lite-ga
+  date: 2025-07-22
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Gemini 2.5 Flash-Lite
+    - 低价模型
+  title:
+    zh: Gemini 2.5 Flash-Lite 转正式版，每百万输入 0.10 美元
+    en: Gemini 2.5 Flash-Lite reaches GA at $0.10 per million input tokens
+  summary:
+    zh: 谷歌将 Gemini 2.5 Flash-Lite 转为正式可用，定位最快、最便宜的 2.5 模型，每百万 token 输入 0.10 美元、输出 0.40 美元，支持 100 万 token 上下文、64K 输出、可控思考预算以及 Google 搜索、代码执行、URL 上下文等工具；官方称其延迟低于 2.0 Flash-Lite 与 2.0 Flash，思考模式下 GPQA Diamond 66.7%、HLE 无工具 6.9%。
+    en: Google made Gemini 2.5 Flash-Lite generally available as the fastest and cheapest 2.5 model at $0.10 per million input and $0.40 per million output tokens, with a 1M-token context, 64K output, togglable thinking budgets and tools including Google Search, code execution and URL context; Google said its latency is lower than 2.0 Flash-Lite and 2.0 Flash, with 66.7% on GPQA Diamond and 6.9% on HLE (thinking).
+  sources:
+    - type: official
+      title: "Google Developers Blog: Gemini 2.5 Flash-Lite is now stable and generally available"
+      url: https://developers.googleblog.com/en/gemini-25-flash-lite-is-now-stable-and-generally-available/
 - id: 2025-07-23-us-ai-action-plan
   date: 2025-07-23
   category: policy
@@ -1313,6 +1737,97 @@
     - type: paper
       title: "Step-3 is Large yet Affordable: Model-system Co-design for Cost-effective Decoding (arXiv)"
       url: https://arxiv.org/abs/2507.19427
+- id: 2025-08-01-google-gemini-2-5-deep-think
+  date: 2025-08-01
+  category: model
+  importance: 4
+  region: us
+  org: Google, Google DeepMind
+  tags:
+    - Gemini 2.5 Deep Think
+    - 推理模型
+    - IMO
+  title:
+    zh: Gemini 2.5 Deep Think 向 AI Ultra 开放
+    en: Gemini 2.5 Deep Think rolls out to Google AI Ultra subscribers
+  summary:
+    zh: 谷歌向 Gemini 应用的 Google AI Ultra（月费 249.99 美元）订阅者开放 Gemini 2.5 Deep Think，采用并行思考并以新型强化学习延长推理路径；在无工具条件下 Humanity's Last Exam 得 34.8%、LiveCodeBench V6 得 87.6%，内部评估达 IMO 2025 铜牌水平，同时向少数数学家开放 IMO 金牌版本（可推理数小时）。
+    en: Google rolled out Gemini 2.5 Deep Think to Google AI Ultra subscribers ($249.99/month) in the Gemini app, using parallel thinking and new reinforcement learning to extend reasoning; it scored 34.8% on Humanity's Last Exam without tools and 87.6% on LiveCodeBench V6, reached bronze-level performance on an internal IMO 2025 benchmark, and the gold-medal IMO variant was given to select mathematicians.
+  sources:
+    - type: official
+      title: "Google: Gemini 2.5: Deep Think is now rolling out"
+      url: https://blog.google/products-and-platforms/products/gemini/gemini-2-5-deep-think/
+    - type: official
+      title: Gemini 2.5 Deep Think Model Card (PDF)
+      url: https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf
+- id: 2025-08-04-xai-grok-imagine
+  date: 2025-08-04
+  category: model
+  importance: 4
+  region: us
+  org: xAI
+  tags:
+    - Grok Imagine
+    - 视频生成
+    - 图像生成
+    - xAI
+  title:
+    zh: xAI 推出图像与视频生成工具 Grok Imagine
+    en: xAI Launches Grok Imagine Image and Video Generator
+  summary:
+    zh: xAI 在 Grok iOS 应用面向 SuperGrok 与 X Premium+ 订阅者上线 Grok Imagine，支持由文本生成图像并一键转为最长 15 秒、带原生音频的视频；产品内置允许部分裸露内容的“Spicy”模式，标志 xAI 正式进入图像与视频生成模型赛道。
+    en: xAI launched Grok Imagine in its Grok iOS app for SuperGrok and X Premium+ subscribers, generating images from text and turning them into clips of up to 15 seconds with native audio; the tool includes a 'Spicy' mode that permits partial nudity and marks xAI's entry into image and video generation models.
+  sources:
+    - type: official
+      title: "Elon Musk on X: Imagine with @Grok"
+      url: https://x.com/elonmusk/status/1952176488167649342
+    - type: news
+      title: "TechCrunch: Grok Imagine, xAI's new AI image and video generator, lets you make NSFW content"
+      url: https://techcrunch.com/2025/08/04/grok-imagine-xais-new-ai-image-and-video-generator-lets-you-make-nsfw-content/
+- id: 2025-08-05-claude-opus-4-1
+  date: 2025-08-05
+  category: model
+  importance: 3
+  region: us
+  org: Anthropic
+  tags:
+    - Claude Opus 4.1
+    - 编程
+    - Agent
+    - ASL-3
+  title:
+    zh: Anthropic 发布 Claude Opus 4.1
+    en: Anthropic releases Claude Opus 4.1
+  summary:
+    zh: Anthropic 发布 Opus 4 的增量升级 Claude Opus 4.1，SWE-bench Verified 提升至 74.5%（Opus 4 为 72.5%），支持文本/图像输入，保持 200K 上下文、32K 输出与每百万输入/输出 token 15/75 美元定价。该模型在 ASL-3 下面向付费 Claude 用户、Claude Code、Claude API、Amazon Bedrock 与 Google Cloud Vertex AI 提供，模型 ID 为 claude-opus-4-1-20250805。
+    en: Anthropic released Claude Opus 4.1, an incremental upgrade to Opus 4 that lifts SWE-bench Verified to 74.5% from 72.5% while keeping text/image input, a 200K-token context window, 32K-token outputs and $15/$75 per million input/output tokens. It shipped under ASL-3 to paid Claude users, Claude Code, the Claude API, Amazon Bedrock and Google Cloud Vertex AI as claude-opus-4-1-20250805.
+  sources:
+    - type: official
+      title: "Anthropic: Claude Opus 4.1"
+      url: https://www.anthropic.com/news/claude-opus-4-1
+    - type: paper
+      title: "Anthropic: Claude Opus 4.1 System Card"
+      url: https://www.anthropic.com/claude-opus-4-1-system-card
+- id: 2025-08-05-deepmind-genie-3
+  date: 2025-08-05
+  category: research
+  importance: 3
+  region: uk
+  org: Google DeepMind
+  tags:
+    - Genie 3
+    - 世界模型
+    - 交互式模拟
+  title:
+    zh: DeepMind 发布 Genie 3，实时生成可交互 720p 世界
+    en: DeepMind unveils Genie 3, a real-time interactive 720p world model
+  summary:
+    zh: Google DeepMind 发布通用世界模型 Genie 3，可根据文本提示实时生成可导航的交互式动态环境，分辨率 720p、帧率 24 帧/秒，并能保持数分钟的一致性；相比 Genie 2 在真实感、物理表现与可交互时长上提升，以有限研究预览形式向一小批学者与创作者开放早期访问，用于具身智能体训练与创意模拟。
+    en: Google DeepMind announced Genie 3, a general-purpose world model that generates interactive dynamic environments from text prompts in real time at 720p and 24 frames per second while retaining consistency for a few minutes; it improves realism and interactivity over Genie 2 and launched as a limited research preview for a small cohort of academics and creators.
+  sources:
+    - type: official
+      title: "Google DeepMind: Genie 3: A new frontier for world models"
+      url: https://deepmind.google/discover/blog/genie-3-a-new-frontier-for-world-models/
 - id: 2025-08-05-openai-gpt-oss
   date: 2025-08-05
   category: opensource
@@ -1327,8 +1842,8 @@
     zh: OpenAI 开源 gpt-oss-120b 与 gpt-oss-20b
     en: OpenAI releases open-weight gpt-oss-120b and gpt-oss-20b
   summary:
-    zh: OpenAI 以 Apache 2.0 许可证发布两款 MoE 开源权重推理模型：gpt-oss-120b（1170 亿总参数、每 token 激活 51 亿）核心推理接近 o4-mini，原生 MXFP4 量化后可在单张 80GB GPU 运行；gpt-oss-20b（210 亿总参数、激活 36 亿）对标 o3-mini，仅需 16GB 内存即可在端侧运行。
-    en: "OpenAI released two Apache 2.0 open-weight MoE reasoning models: gpt-oss-120b (117B total, 5.1B active parameters), near o4-mini on core reasoning and runnable on one 80GB GPU with native MXFP4 quantization, and gpt-oss-20b (21B total, 3.6B active), comparable to o3-mini and fitting in 16GB of memory."
+    zh: OpenAI 以 Apache 2.0 许可证发布两款 MoE 开源权重推理模型：gpt-oss-120b（1170 亿总参数、每 token 激活 51 亿、128 个专家中激活 4 个）核心推理接近 o4-mini，原生 MXFP4 量化后可在单张 80GB GPU 运行；gpt-oss-20b（210 亿总参数、激活 36 亿）对标 o3-mini，仅需 16GB 内存即可在端侧运行；两者均支持 128K 上下文、harmony 提示格式、函数调用、结构化输出与可调推理强度。
+    en: "OpenAI released two Apache 2.0 open-weight MoE reasoning models: gpt-oss-120b (117B total, 5.1B active parameters, 4 of 128 experts active per token), near o4-mini on core reasoning and runnable on one 80GB GPU with native MXFP4 quantization, and gpt-oss-20b (21B total, 3.6B active), comparable to o3-mini and fitting in 16GB of memory. Both offer a 128K context, the harmony prompt format, function calling, structured outputs and adjustable reasoning effort."
   sources:
     - type: official
       title: "OpenAI: Introducing gpt-oss"
@@ -1350,12 +1865,78 @@
     zh: OpenAI 发布 GPT-5，统一系统向全体 ChatGPT 用户开放
     en: OpenAI launches GPT-5 as a unified system for all ChatGPT users
   summary:
-    zh: GPT-5 以“快速模型 + GPT-5 thinking + 实时路由器”的统一系统发布，并推出扩展推理版 GPT-5 pro，向 Free、Plus、Pro、Team 等用户开放并取代 GPT-4o 成为默认模型；AIME 2025 无工具 94.6%、SWE-bench Verified 74.9%、Aider Polyglot 88%、MMMU 84.2%、HealthBench Hard 46.2%，思考模式下事实错误较 o3 减少约 80%。
-    en: GPT-5 launched as a unified system with a fast model, GPT-5 thinking and a real-time router, plus a GPT-5 pro variant, rolling out to all ChatGPT users as the new default; it scored 94.6% on AIME 2025 (no tools), 74.9% on SWE-bench Verified, 88% on Aider Polyglot, 84.2% on MMMU and 46.2% on HealthBench Hard, with about 80% fewer factual errors than o3 when thinking.
+    zh: GPT-5 以“快速模型 + GPT-5 thinking + 实时路由器”的统一系统发布，并推出扩展推理版 GPT-5 pro，向 Free、Plus、Pro、Team 等用户开放并取代 GPT-4o 成为默认模型；AIME 2025 无工具 94.6%、SWE-bench Verified 74.9%、Aider Polyglot 88%、MMMU 84.2%、HealthBench Hard 46.2%，思考模式下事实错误较 o3 减少约 80%；API 同步上线 gpt-5、gpt-5-mini 与 gpt-5-nano，定价每百万输入/输出 token 1.25/10、0.25/2、0.05/0.40 美元，上下文 40 万 token，GPT-5 pro 于 10 月 6 日以 15/120 美元接入 API。
+    en: GPT-5 launched as a unified system with a fast model, GPT-5 thinking and a real-time router, plus a GPT-5 pro variant, rolling out to Free, Plus, Pro, Team and other users as the new default; it scored 94.6% on AIME 2025 (no tools), 74.9% on SWE-bench Verified, 88% on Aider Polyglot, 84.2% on MMMU and 46.2% on HealthBench Hard, with about 80% fewer factual errors than o3 when thinking. The API launched gpt-5, gpt-5-mini and gpt-5-nano at $1.25/$10, $0.25/$2 and $0.05/$0.40 per million input/output tokens with a 400K context, and GPT-5 pro reached the API on October 6 at $15/$120.
   sources:
     - type: official
       title: "OpenAI: Introducing GPT-5"
       url: https://openai.com/index/introducing-gpt-5/
+- id: 2025-08-14-dinov3
+  date: 2025-08-14
+  category: opensource
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - DINOv3
+    - 视觉基础模型
+    - FAIR
+    - 开源
+  title:
+    zh: Meta 开源 DINOv3 视觉基础模型，参数达 70 亿
+    en: Meta releases DINOv3 vision backbones up to 7B parameters
+  summary:
+    zh: Meta 发布自监督视觉基础模型 DINOv3，将训练数据扩展至 17 亿张图像、模型规模扩至 7B 参数，单个冻结骨干在目标检测、语义分割等密集预测任务上超越专用方案。Meta 以商业友好的 DINOv3 许可在 GitHub 与 Hugging Face 开放视觉 Transformer、ConvNeXt 及卫星图像骨干权重。
+    en: Meta released DINOv3, a self-supervised vision family scaled to 1.7 billion training images and 7B parameters, whose frozen backbones outperform specialized solutions on dense prediction tasks such as detection and segmentation. Meta published ViT, ConvNeXt and satellite-imagery backbones on GitHub and Hugging Face under its commercial DINOv3 license.
+  sources:
+    - type: official
+      title: "DINOv3: Self-supervised learning for vision at unprecedented scale（AI at Meta）"
+      url: https://ai.meta.com/blog/dinov3-self-supervised-vision-model/
+    - type: repo
+      title: GitHub facebookresearch/dinov3
+      url: https://github.com/facebookresearch/dinov3
+- id: 2025-08-14-google-gemma-3-270m
+  date: 2025-08-14
+  category: opensource
+  importance: 3
+  region: us
+  org: Google DeepMind
+  tags:
+    - Gemma 3 270M
+    - 端侧模型
+    - 开源
+  title:
+    zh: 谷歌发布 Gemma 3 270M，专为端侧任务微调设计
+    en: Google releases Gemma 3 270M for task-specific on-device fine-tuning
+  summary:
+    zh: Google 发布 Gemma 3 270M，总参数 2.7 亿（1.7 亿嵌入参数、1 亿 Transformer 参数），词表 25.6 万 token，专为任务微调设计；在 Pixel 9 Pro SoC 上 INT4 量化版 25 轮对话仅耗 0.75% 电量，同步提供预训练与指令微调权重及 QAT 量化检查点，官方称其 IFEval 指令遵循在同规模模型中领先。
+    en: Google released Gemma 3 270M, a 270-million-parameter model (170M embedding and 100M transformer parameters) with a 256K-token vocabulary built for task-specific fine-tuning; the INT4-quantized version used 0.75% of a Pixel 9 Pro battery for 25 conversations, and Google shipped pre-trained, instruction-tuned and quantization-aware checkpoints, claiming leading IFEval instruction-following at its size.
+  sources:
+    - type: official
+      title: "Google Developers Blog: Introducing Gemma 3 270M: The compact model for hyper-efficient AI"
+      url: https://developers.googleblog.com/en/introducing-gemma-3-270m/
+- id: 2025-08-15-google-imagen-4-ga
+  date: 2025-08-15
+  category: model
+  importance: 3
+  region: us
+  org: Google DeepMind
+  tags:
+    - Imagen 4
+    - 图像生成
+  title:
+    zh: Imagen 4 系列（含 Ultra 与 Fast）正式商用
+    en: Google makes the Imagen 4 family generally available, adding Imagen 4 Fast
+  summary:
+    zh: 谷歌宣布 Imagen 4 系列在 Gemini API 与 AI Studio 正式可用（Vertex AI 于 8 月 14 日 GA），包括 Imagen 4、Imagen 4 Ultra 与新增 Imagen 4 Fast，单张定价 0.04/0.06/0.02 美元，支持最高 2K 分辨率，并显著提升文本渲染与提示遵循；所有输出均带 SynthID 水印。
+    en: Google made the Imagen 4 family generally available in the Gemini API and AI Studio (and on Vertex AI on August 14), comprising Imagen 4, Imagen 4 Ultra and the new Imagen 4 Fast at $0.04, $0.06 and $0.02 per image, with up to 2K resolution, much improved text rendering and prompt adherence, and SynthID watermarks on every output.
+  sources:
+    - type: official
+      title: "Google Developers Blog: Announcing Imagen 4 Fast and the general availability of the Imagen 4 family in the Gemini API"
+      url: https://developers.googleblog.com/en/announcing-imagen-4-fast-and-imagen-4-family-generally-available-in-the-gemini-api/
+    - type: official
+      title: "Google Cloud: Imagen 4 model documentation (Gemini API / Vertex AI)"
+      url: https://cloud.google.com/vertex-ai/generative-ai/docs/models/imagen/4-0-generate
 - id: 2025-08-21-deepseek-v3-1
   date: 2025-08-21
   category: model
@@ -1397,12 +1978,15 @@
     zh: 谷歌发布 Gemini 2.5 Flash Image（Nano Banana）
     en: Google releases Gemini 2.5 Flash Image, aka nano-banana
   summary:
-    zh: 谷歌推出图像生成与编辑模型 Gemini 2.5 Flash Image（别名 nano-banana），支持多图融合、角色一致性与自然语言局部编辑，定价每百万输出 token 30 美元、单张图片约 0.039 美元（1290 个输出 token），上线 Gemini API、AI Studio 与 Vertex AI。
-    en: Google launched Gemini 2.5 Flash Image (aka nano-banana) for image generation and editing, with multi-image blending, character consistency and targeted natural-language edits, priced at $30 per million output tokens—about $0.039 per image (1,290 tokens)—via the Gemini API, AI Studio and Vertex AI.
+    zh: 谷歌推出图像生成与编辑模型 Gemini 2.5 Flash Image（别名 nano-banana），支持多图融合、角色一致性、自然语言局部编辑与 Gemini 世界知识，定价每百万输出 token 30 美元（每张图 1290 token，约 0.039 美元）；8 月 26 日以预览上线 Gemini API、AI Studio 与 Vertex AI，10 月 2 日转为正式可用（GA）并逐步接入 Gemini 应用与搜索等产品，所有图像带 SynthID 水印。
+    en: Google launched Gemini 2.5 Flash Image (aka nano-banana) for image generation and editing with multi-image blending, character consistency, targeted natural-language edits and Gemini's world knowledge, priced at $30 per million output tokens—about $0.039 per image (1,290 tokens); it arrived in preview on August 26 via the Gemini API, AI Studio and Vertex AI, reached general availability on October 2 and rolled into the Gemini app, Search and other products with SynthID watermarks.
   sources:
     - type: official
       title: "Google Developers Blog: Introducing Gemini 2.5 Flash Image, our state-of-the-art image model"
       url: https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/
+    - type: official
+      title: Gemini API Release notes (October 2, 2025)
+      url: https://ai.google.dev/gemini-api/docs/changelog
 - id: 2025-08-26-state-council-ai-plus
   date: 2025-08-26
   category: policy
@@ -1426,6 +2010,51 @@
     - type: gov
       title: 国务院印发《关于深入实施“人工智能+”行动的意见》 (中国政府网)
       url: https://www.gov.cn/yaowen/liebiao/202508/content_7037868.htm
+- id: 2025-08-28-openai-gpt-realtime-audio
+  date: 2025-08-28
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - gpt-realtime
+    - gpt-audio
+    - Realtime API
+    - 语音
+  title:
+    zh: OpenAI 发布 gpt-realtime 与 gpt-audio
+    en: OpenAI releases gpt-realtime and gpt-audio as the Realtime API goes GA
+  summary:
+    zh: OpenAI 将 Realtime API 正式商用并发布语音到语音模型 gpt-realtime，同时推出首个正式版音频模型 gpt-audio（Chat Completions 接口），新增远程 MCP、图像输入、SIP 电话与 Cedar/Marin 两个新音色；gpt-realtime 在 Big Bench Audio 得 82.8%、MultiChallenge Audio 30.5%、ComplexFuncBench Audio 66.5%，音频输入/输出定价每百万 token 32/64 美元、较上代降 20%。
+    en: OpenAI made the Realtime API generally available and launched gpt-realtime, its new speech-to-speech model, alongside gpt-audio, its first generally available audio model for Chat Completions, adding remote MCP servers, image input, SIP phone calling and two new voices, Cedar and Marin; gpt-realtime scored 82.8% on Big Bench Audio, 30.5% on MultiChallenge Audio and 66.5% on ComplexFuncBench Audio, priced at $32/$64 per million audio input/output tokens, 20% below its predecessor.
+  sources:
+    - type: official
+      title: "OpenAI: Introducing gpt-realtime and Realtime API updates for production voice agents"
+      url: https://openai.com/index/introducing-gpt-realtime/
+    - type: official
+      title: "OpenAI API: GPT-Realtime Model"
+      url: https://developers.openai.com/api/docs/models/gpt-realtime
+- id: 2025-08-28-xai-grok-code-fast-1
+  date: 2025-08-28
+  category: model
+  importance: 3
+  region: us
+  org: xAI
+  tags:
+    - Grok Code Fast 1
+    - 代码模型
+    - Agent
+    - xAI
+  title:
+    zh: xAI 发布智能体编码模型 Grok Code Fast 1
+    en: xAI Releases Agentic Coding Model Grok Code Fast 1
+  summary:
+    zh: xAI 发布从零构建的智能体编码模型 grok-code-fast-1（内部代号 sonic），在内部评测中 SWE-Bench-Verified 得分 70.8%，提示缓存命中率常超 90%；API 定价每百万 token 输入 $0.20、输出 $1.50、缓存输入 $0.02，并在 GitHub Copilot、Cursor、Cline、Windsurf 等合作平台限时免费。
+    en: xAI released grok-code-fast-1 (codename sonic), an agentic coding model built from scratch that scored 70.8% on SWE-Bench-Verified in its internal harness with cache hit rates regularly above 90%; API pricing is $0.20 per million input tokens, $1.50 output and $0.02 cached input, with limited-time free access on GitHub Copilot, Cursor, Cline, Windsurf and other launch partners.
+  sources:
+    - type: official
+      title: "xAI: Grok Code Fast 1"
+      url: https://spacexsi.com/news/grok-code-fast-1
 - id: 2025-09-01-ai-content-labeling-measures
   date: 2025-09-01
   category: policy
@@ -1469,6 +2098,29 @@
     - type: official
       title: "Anthropic: Anthropic raises $13B Series F at $183B post-money valuation"
       url: https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation
+- id: 2025-09-04-google-embeddinggemma
+  date: 2025-09-04
+  category: opensource
+  importance: 3
+  region: us
+  org: Google DeepMind
+  tags:
+    - EmbeddingGemma
+    - 嵌入模型
+    - 端侧
+  title:
+    zh: Google 开源 EmbeddingGemma，308M 参数端侧嵌入模型
+    en: Google open-sources EmbeddingGemma, a 308M-parameter on-device embedding model
+  summary:
+    zh: Google DeepMind 发布 EmbeddingGemma，308M 参数开源文本嵌入模型，基于 Gemma 3 架构、训练覆盖 100 多种语言，官方称其在 MTEB 上为 5 亿参数以下最强开源多语言嵌入模型；支持 2K token 上下文、768 维向量及 512/256/128 维 Matryoshka 截断，量化后占用不足 200MB 内存，可在手机与笔记本离线运行。
+    en: Google DeepMind released EmbeddingGemma, a 308M-parameter open text embedding model built on the Gemma 3 architecture and trained on 100+ languages, which Google called the top open multilingual embedding model under 500M parameters on MTEB; it supports a 2K-token context, 768-dimensional vectors truncatable to 512/256/128 via Matryoshka representation, and runs offline on phones and laptops in under 200MB of quantized memory.
+  sources:
+    - type: official
+      title: "Google Developers Blog: Introducing EmbeddingGemma: The Best-in-Class Open Model for On-Device Embeddings"
+      url: https://developers.googleblog.com/en/introducing-embeddinggemma/
+    - type: repo
+      title: google/embeddinggemma-300m (Hugging Face)
+      url: https://huggingface.co/google/embeddinggemma-300m
 - id: 2025-09-09-mistral-asml-series-c
   date: 2025-09-09
   category: business
@@ -1492,6 +2144,29 @@
     - type: news
       title: "Business Insider: French AI startup Mistral raises $1.5 billion from chip giant ASML"
       url: https://www.businessinsider.com/mistral-funding-asml-chips-ai-europe-2025-9
+- id: 2025-09-15-openai-gpt-5-codex
+  date: 2025-09-15
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-5-Codex
+    - AI编程
+    - Codex
+  title:
+    zh: OpenAI 发布 GPT-5-Codex，专攻智能体编程
+    en: OpenAI releases GPT-5-Codex for agentic coding
+  summary:
+    zh: OpenAI 推出针对 Codex 智能体编程优化的 GPT-5 变体 GPT-5-Codex，可动态分配思考时间、接受截图等图像输入，实测能独立连续工作超过 7 小时；SWE-bench Verified 得 74.5%、代码重构任务 51.3%（GPT-5 为 33.9%），9 月 23 日通过 Responses API 以与 GPT-5 相同的价格向开发者开放。
+    en: OpenAI released GPT-5-Codex, a GPT-5 variant optimized for agentic coding in Codex, with dynamic thinking time and image or screenshot input, observed working independently for more than seven hours; it scored 74.5% on SWE-bench Verified and 51.3% on code-refactoring tasks versus 33.9% for GPT-5, and became available to developers through the Responses API on September 23 at the same price as GPT-5.
+  sources:
+    - type: official
+      title: "OpenAI: Introducing upgrades to Codex"
+      url: https://openai.com/index/introducing-upgrades-to-codex/
+    - type: paper
+      title: "Addendum to GPT-5 system card: GPT-5-Codex"
+      url: https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex/
 - id: 2025-09-15-samr-nvidia-antitrust
   date: 2025-09-15
   category: policy
@@ -1542,6 +2217,27 @@
     - type: news
       title: DeepSeek's R1 sets benchmark as first peer-reviewed major AI LLM (Xinhua)
       url: https://english.news.cn/20250918/9375e7d23dca4163be9cd05da9da6e0b/c.html
+- id: 2025-09-19-xai-grok-4-fast
+  date: 2025-09-19
+  category: model
+  importance: 3
+  region: us
+  org: xAI
+  tags:
+    - Grok 4 Fast
+    - 推理模型
+    - 高性价比
+    - xAI
+  title:
+    zh: xAI 发布高性价比模型 Grok 4 Fast
+    en: xAI Releases Cost-Efficient Grok 4 Fast
+  summary:
+    zh: xAI 发布 Grok 4 Fast，以 200 万 token 上下文和统一权重同时支持推理与非推理模式，平均思考 token 比 Grok 4 少 40%；GPQA Diamond 85.7%、AIME 2025 92.0%、HMMT 2025 93.3%、HLE 20.0%、LiveCodeBench 80.0%，API 每百万 token 输入 $0.20、输出 $0.50（≥128k 上下文翻倍），并向免费用户开放。
+    en: xAI released Grok 4 Fast, a 2-million-token-context model whose single set of weights handles both reasoning and non-reasoning modes while using 40% fewer thinking tokens than Grok 4 on average; it scored 85.7% on GPQA Diamond, 92.0% on AIME 2025, 93.3% on HMMT 2025, 20.0% on HLE and 80.0% on LiveCodeBench, priced at $0.20 input and $0.50 output per million tokens (doubled at 128k+ context) and made available to free users.
+  sources:
+    - type: official
+      title: "xAI: Grok 4 Fast"
+      url: https://spacexsi.com/news/grok-4-fast
 - id: 2025-09-22-deepseek-v3-1-terminus
   date: 2025-09-22
   category: model
@@ -1591,6 +2287,30 @@
     - type: official
       title: "SoftBank Group: OpenAI, Oracle, and SoftBank Group expand Stargate with five new AI data center sites"
       url: https://group.softbank/en/news/press/20250924
+- id: 2025-09-24-code-world-model
+  date: 2025-09-24
+  category: research
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - CWM
+    - 代码生成
+    - 世界模型
+    - FAIR
+  title:
+    zh: Meta 开源 32B 代码世界模型 CWM
+    en: Meta releases Code World Model (CWM), a 32B open-weights LLM
+  summary:
+    zh: Meta FAIR 发布 32B 参数稠密解码器代码模型 Code World Model（CWM），在 Python 解释器与容器化智能体环境的观测-动作轨迹上中期训练，并针对可验证编程、数学与多轮软件工程环境做多任务强化学习。Meta 以 FAIR 非商业研究许可开放预训练、SFT 与指令微调权重，支持最高 131k token 上下文。
+    en: Meta FAIR released Code World Model (CWM), a 32B dense decoder-only LLM mid-trained on observation-action trajectories from the Python interpreter and agentic Docker environments and post-trained with multi-task reasoning RL for coding, math and multi-turn software engineering. Meta published pre-trained, SFT and instruction-tuned weights under a non-commercial FAIR research license with context up to 131k tokens.
+  sources:
+    - type: paper
+      title: "CWM: An Open-Weights LLM for Research on Code Generation with World Models（AI at Meta Research）"
+      url: https://ai.meta.com/research/publications/cwm-an-open-weights-llm-for-research-on-code-generation-with-world-models/
+    - type: repo
+      title: GitHub facebookresearch/cwm
+      url: https://github.com/facebookresearch/cwm
 - id: 2025-09-25-anthropic-copyright-settlement-preliminary
   date: 2025-09-25
   category: policy
@@ -1614,6 +2334,49 @@
     - type: news
       title: "Authors Alliance: Bartz v Anthropic Settlement Gets Preliminary Approval – Key Takeaways"
       url: https://www.authorsalliance.org/2025/09/28/bartz-v-anthropic-settlement-gets-preliminary-approval-key-takeaways/
+- id: 2025-09-25-deepmind-gemini-robotics-1-5
+  date: 2025-09-25
+  category: model
+  importance: 3
+  region: uk
+  org: Google DeepMind
+  tags:
+    - Gemini Robotics 1.5
+    - 具身智能
+    - VLA
+  title:
+    zh: DeepMind 发布 Gemini Robotics 1.5 与 ER 1.5
+    en: DeepMind launches Gemini Robotics 1.5 and Robotics-ER 1.5
+  summary:
+    zh: Google DeepMind 推出两款机器人模型：视觉-语言-动作模型 Gemini Robotics 1.5 可先思考再行动、展示推理过程并跨机器人本体迁移技能（面向部分合作伙伴）；具身推理模型 Gemini Robotics-ER 1.5 负责多步规划与调用 Google 搜索等数字工具，空间理解达 SOTA，即日起通过 Gemini API 与 AI Studio 向开发者开放预览。
+    en: "Google DeepMind introduced two robotics models: Gemini Robotics 1.5, a vision-language-action model that thinks before acting, shows its reasoning and transfers skills across embodiments (available to select partners), and Gemini Robotics-ER 1.5, an embodied-reasoning model for multi-step planning and native tool calling such as Google Search that reached state-of-the-art spatial understanding and launched in preview via the Gemini API and AI Studio."
+  sources:
+    - type: official
+      title: "Google DeepMind: Gemini Robotics 1.5 brings AI agents into the physical world"
+      url: https://deepmind.google/discover/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world/
+    - type: official
+      title: "Google Developers Blog: Building the next generation of physical agents with Gemini Robotics-ER 1.5"
+      url: https://developers.googleblog.com/en/building-the-next-generation-of-physical-agents-with-gemini-robotics-er-15/
+- id: 2025-09-25-meta-vibes
+  date: 2025-09-25
+  category: model
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - Vibes
+    - AI 视频
+    - Meta AI
+  title:
+    zh: Meta 推出 AI 视频流 Vibes
+    en: Meta launches Vibes, an AI video feed in the Meta AI app
+  summary:
+    zh: Meta 在 Meta AI 应用与 meta.ai 上线 AI 短视频信息流 Vibes 的早期预览，用户可从头生成或重混视频、添加音乐与调整风格，并一键发布至 Vibes 或转发到 Instagram 与 Facebook Stories/Reels。Meta 表示早期版本与 Midjourney、Black Forest Labs 合作，同时继续开发自研媒体模型。
+    en: Meta rolled out an early preview of Vibes, a feed of short-form AI-generated videos in the Meta AI app and on meta.ai where users can generate or remix clips, add music and adjust styles, then post to Vibes or cross-post to Instagram and Facebook Stories and Reels. Meta said the early version worked with Midjourney and Black Forest Labs while it continued developing its own media models.
+  sources:
+    - type: official
+      title: "Introducing Vibes: A New Way to Discover and Create AI Videos（Meta Newsroom）"
+      url: https://about.fb.com/news/2025/09/introducing-vibes-ai-videos/
 - id: 2025-09-29-california-sb-53
   date: 2025-09-29
   category: policy
@@ -1651,8 +2414,8 @@
     zh: Anthropic 发布 Sonnet 4.5 与 Agent SDK
     en: Anthropic releases Claude Sonnet 4.5, Claude Code 2.0 and the Claude Agent SDK
   summary:
-    zh: Anthropic 发布号称全球最强编程模型的 Claude Sonnet 4.5，SWE-bench Verified 77.2%（并行测试时计算可达 82.0%）、OSWorld 61.4%，定价维持每百万 token 3/15 美元并在 ASL-3 防护下发布；同步推出 Claude Code 2.0（检查点、原生 VS Code 扩展）和 Claude Agent SDK，以及 API 的上下文编辑与记忆工具。
-    en: Anthropic released Claude Sonnet 4.5, claiming the best coding model with 77.2% on SWE-bench Verified (82.0% with parallel test-time compute) and 61.4% on OSWorld at $3/$15 per million tokens under ASL-3 protections, alongside Claude Code 2.0 (checkpoints, native VS Code extension), the Claude Agent SDK and new context-editing and memory tools.
+    zh: Anthropic 发布号称全球最强编程模型的 Claude Sonnet 4.5，SWE-bench Verified 77.2%（并行测试时计算可达 82.0%）、OSWorld-Verified 61.4%，支持 200K 上下文、64K 输出与文本/图像输入，定价维持每百万输入/输出 token 3/15 美元并在 ASL-3 防护下发布，上线全部 Claude 套餐、Claude Code、Claude API、Amazon Bedrock 与 Google Vertex AI；同步推出 Claude Code 2.0（检查点、原生 VS Code 扩展）和 Claude Agent SDK，以及 API 的上下文编辑与记忆工具。
+    en: Anthropic released Claude Sonnet 4.5, claiming the best coding model with 77.2% on SWE-bench Verified (82.0% with parallel test-time compute) and 61.4% on OSWorld-Verified, plus a 200K context window, 64K outputs and text/image input at $3/$15 per million tokens under ASL-3 protections across all Claude plans, Claude Code, the Claude API, Amazon Bedrock and Google Vertex AI. It launched alongside Claude Code 2.0 (checkpoints, native VS Code extension), the Claude Agent SDK and new context-editing and memory tools for the API.
   sources:
     - type: official
       title: "Anthropic: Introducing Claude Sonnet 4.5"
@@ -1660,6 +2423,9 @@
     - type: official
       title: "Anthropic: Enabling Claude Code to work more autonomously"
       url: https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously
+    - type: paper
+      title: "Anthropic: Claude Sonnet 4.5 System Card"
+      url: https://www.anthropic.com/claude-sonnet-4-5-system-card
 - id: 2025-09-29-deepseek-v3-2-exp
   date: 2025-09-29
   category: model
@@ -1728,8 +2494,8 @@
     zh: OpenAI 发布 Sora 2 视频音频模型与 Sora 社交 App
     en: OpenAI launches Sora 2 video-audio model and the Sora iOS app
   summary:
-    zh: OpenAI 发布旗舰视频与音频生成模型 Sora 2，可同步生成对白、环境声与音效并更准确模拟物理规律，同时上线邀请制的 Sora iOS 社交 App（先开放美国与加拿大），支持“cameo”把真人形象与声音注入生成视频；初期免费并提供更高画质的 Sora 2 Pro 给 ChatGPT Pro 用户。
-    en: OpenAI released Sora 2, a flagship video-and-audio model with synchronized dialogue, sound effects and better physical realism, alongside an invite-only Sora iOS social app starting in the US and Canada with a cameo feature that inserts real people's likeness and voice; it launched free with limits, with a higher-quality Sora 2 Pro for ChatGPT Pro users.
+    zh: OpenAI 发布旗舰视频与音频生成模型 Sora 2，可同步生成对白、环境声与音效、更准确模拟物理规律并支持多镜头世界状态一致，同时上线邀请制的 Sora iOS 社交 App（先开放美国与加拿大），支持“cameo/characters”把真人形象与声音注入生成视频；初期免费并向 ChatGPT Pro 用户提供更高画质的 Sora 2 Pro，10 月 6 日 Sora 2 与 Sora 2 Pro 接入 API。截至 2026 年 4 月 26 日，Sora 产品已停止提供。
+    en: OpenAI released Sora 2, a flagship video-and-audio model with synchronized dialogue, sound effects and better physical realism, alongside an invite-only Sora iOS social app starting in the US and Canada with a cameo/characters feature that inserts real people's likeness and voice; it launched free with limits, with a higher-quality Sora 2 Pro for ChatGPT Pro users, and Sora 2 and Sora 2 Pro reached the API on October 6. As of April 26, 2026, the Sora product is no longer available.
   sources:
     - type: official
       title: "OpenAI: Sora 2 is here"
@@ -1777,6 +2543,30 @@
     - type: filing
       title: AMD Form 8-K, October 6, 2025 (SEC)
       url: https://ir.amd.com/financial-information/sec-filings/content/0001193125-25-230895/d28189d8k.htm
+- id: 2025-10-06-openai-devday-api-models
+  date: 2025-10-06
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - DevDay
+    - GPT-5 Pro
+    - Sora 2
+    - API
+  title:
+    zh: OpenAI DevDay：GPT-5 Pro 与 Sora 2 接入 API
+    en: OpenAI DevDay brings GPT-5 Pro, Sora 2 and mini models to the API
+  summary:
+    zh: 在 2025 年 DevDay 上，OpenAI 将 GPT-5 Pro 接入 API（每百万输入/输出 token 15/120 美元），同时开放 Sora 2 与 Sora 2 Pro 视频接口、gpt-image-1-mini（比 gpt-image-1 便宜约 80%）、gpt-realtime-mini（比 gpt-realtime 便宜约 70%）与 gpt-audio-mini，并发布 AgentKit、Apps SDK 及 Codex 正式版。
+    en: At DevDay 2025 OpenAI brought GPT-5 Pro to the API at $15/$120 per million input/output tokens and released Sora 2 and Sora 2 Pro video models, gpt-image-1-mini (about 80% cheaper than gpt-image-1), gpt-realtime-mini (about 70% cheaper than gpt-realtime) and gpt-audio-mini, alongside AgentKit, the Apps SDK and Codex general availability.
+  sources:
+    - type: official
+      title: "OpenAI API Changelog: Oct 6, 2025"
+      url: https://developers.openai.com/api/docs/changelog
+    - type: official
+      title: "OpenAI API: GPT-5 Pro Model"
+      url: https://developers.openai.com/api/docs/models/gpt-5-pro
 - id: 2025-10-06-openai-devday-codex-agentkit
   date: 2025-10-06
   category: opensource
@@ -1803,6 +2593,46 @@
     - type: official
       title: "OpenAI: Introducing apps in ChatGPT and the new Apps SDK"
       url: https://openai.com/index/introducing-apps-in-chatgpt
+- id: 2025-10-07-google-gemini-2-5-computer-use
+  date: 2025-10-07
+  category: model
+  importance: 3
+  region: us
+  org: Google DeepMind
+  tags:
+    - Computer Use
+    - Gemini 2.5
+    - AI Agent
+  title:
+    zh: 谷歌发布 Gemini 2.5 Computer Use 界面操作模型
+    en: Google releases Gemini 2.5 Computer Use for UI-controlling agents
+  summary:
+    zh: 谷歌发布 Gemini 2.5 Computer Use 预览模型，基于 Gemini 2.5 Pro 的视觉理解与推理，通过 Gemini API 的 computer_use 工具循环输出点击、输入、滚动等 UI 动作；官方称其在多项网页与移动端控制基准上优于同类且延迟更低，已在 Google AI Studio 与 Vertex AI 开放预览。
+    en: Google launched the Gemini 2.5 Computer Use preview model, built on Gemini 2.5 Pro's visual understanding and reasoning, which emits UI actions such as clicks, typing and scrolling through the computer_use tool loop in the Gemini API; Google said it outperforms leading alternatives on web and mobile control benchmarks with lower latency, available in preview in AI Studio and on Vertex AI.
+  sources:
+    - type: official
+      title: "Google: Introducing the Gemini 2.5 Computer Use model"
+      url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-computer-use-model/
+- id: 2025-10-07-xai-imagine-v0-9
+  date: 2025-10-07
+  category: model
+  importance: 3
+  region: us
+  org: xAI
+  tags:
+    - Grok Imagine
+    - 视频模型
+    - xAI
+  title:
+    zh: xAI 发布视频模型 Imagine v0.9
+    en: xAI Releases Imagine v0.9 Video Model
+  summary:
+    zh: xAI 发布视频生成模型 Imagine v0.9，相较 v0.1 在画质、运动流畅度与音频生成上大幅升级，并免费向全部产品用户开放。
+    en: xAI released Imagine v0.9, its new video generation model with major upgrades over v0.1 in visual quality, motion and audio generation, made available for free across all of its products.
+  sources:
+    - type: official
+      title: "xAI on X: Introducing Imagine v0.9"
+      url: https://x.com/xai/status/1975607901571199086
 - id: 2025-10-13-openai-broadcom-10gw
   date: 2025-10-13
   category: compute
@@ -1823,6 +2653,56 @@
     - type: official
       title: "OpenAI: OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators"
       url: https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration/
+- id: 2025-10-15-claude-haiku-4-5
+  date: 2025-10-15
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude Haiku 4.5
+    - 小模型
+    - 编程
+    - 性价比
+  title:
+    zh: Anthropic 发布 Claude Haiku 4.5
+    en: Anthropic releases Claude Haiku 4.5
+  summary:
+    zh: Anthropic 推出小模型 Claude Haiku 4.5，SWE-bench Verified 达 73.3%（128K 思考预算、50 次平均），Terminal-Bench 41.75%（32K 思考），官方称其以约三分之一成本和两倍以上速度提供接近 Claude Sonnet 4 的编程能力。模型支持文本/图像输入、200K 上下文与 64K 输出，定价为每百万输入/输出 token 1/5 美元，在 ASL-2 下上线 Claude 应用、Claude Code、API、Amazon Bedrock 与 Google Vertex AI。
+    en: Anthropic launched Claude Haiku 4.5, a small model that scores 73.3% on SWE-bench Verified (128K thinking budget, averaged over 50 trials) and 41.75% on Terminal-Bench (32K thinking), offering near-Claude Sonnet 4 coding at roughly one-third the cost and more than twice the speed. It takes text and images, supports a 200K context window and 64K outputs, costs $1/$5 per million input/output tokens and shipped under ASL-2 across Claude apps, Claude Code, the API, Amazon Bedrock and Google Vertex AI.
+  sources:
+    - type: official
+      title: "Anthropic: Introducing Claude Haiku 4.5"
+      url: https://www.anthropic.com/news/claude-haiku-4-5
+    - type: paper
+      title: "Anthropic: Claude Haiku 4.5 System Card"
+      url: https://www.anthropic.com/claude-haiku-4-5-system-card
+    - type: official
+      title: "Claude Platform Docs: Claude Haiku 4.5"
+      url: https://platform.claude.com/docs/en/models/haiku-4-5/overview
+- id: 2025-10-15-google-veo-3-1
+  date: 2025-10-15
+  category: model
+  importance: 3
+  region: us
+  org: Google DeepMind
+  tags:
+    - Veo 3.1
+    - 视频生成
+    - Flow
+  title:
+    zh: 谷歌发布 Veo 3.1 与 Veo 3.1 Fast
+    en: Google releases Veo 3.1 and Veo 3.1 Fast
+  summary:
+    zh: 谷歌发布 Veo 3.1 与 Veo 3.1 Fast，在 Gemini API 付费预览并上线 Flow、Gemini 应用与 Vertex AI；新版带来更丰富的原生音频、更强的叙事控制与图像转视频一致性，并为 Ingredients to Video、Frames to Video 与 Extend 等能力加入音频，支持物体插入/移除；11 月 17 日 Veo 3.1 在 Vertex AI 转为正式可用，定价与 Veo 3 相同（0.40 美元/秒）。
+    en: Google released Veo 3.1 and Veo 3.1 Fast in paid preview in the Gemini API and rolled them out to Flow, the Gemini app and Vertex AI, adding richer native audio, stronger narrative control and image-to-video consistency, audio for Ingredients to Video, Frames to Video and Extend, and object insertion/removal; Veo 3.1 became generally available on Vertex AI on November 17 at the same price as Veo 3 ($0.40 per second).
+  sources:
+    - type: official
+      title: "Google DeepMind: Introducing Veo 3.1 and advanced capabilities in Flow"
+      url: https://deepmind.google/blog/introducing-veo-31-and-advanced-creative-capabilities/
+    - type: official
+      title: "Google Developers Blog: Introducing Veo 3.1 and new creative capabilities in the Gemini API"
+      url: https://developers.googleblog.com/en/introducing-veo-3-1-and-new-creative-capabilities-in-the-gemini-api/
 - id: 2025-10-17-cambricon-q3-results
   date: 2025-10-17
   category: compute
@@ -1872,6 +2752,26 @@
     - type: repo
       title: deepseek-ai/DeepSeek-OCR (Hugging Face)
       url: https://huggingface.co/deepseek-ai/DeepSeek-OCR
+- id: 2025-10-22-meta-msl-layoffs
+  date: 2025-10-22
+  category: business
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - Meta Superintelligence Labs
+    - 裁员
+    - 组织调整
+  title:
+    zh: Meta 超级智能实验室裁员约 600 人
+    en: Meta cuts about 600 roles in Meta Superintelligence Labs
+  summary:
+    zh: Meta 确认在超级智能实验室（MSL）中裁减约 600 个职位，涉及 FAIR 基础研究、AI 基础设施与其他 AI 产品相关岗位，裁员由首席 AI 官 Alexandr Wang 的内部备忘录宣布，旨在减少层级、提高决策速度。由高薪引进人才组成的 TBD Lab 未受影响，继续专注前沿模型研发。
+    en: Meta confirmed it was cutting about 600 roles inside Meta Superintelligence Labs, hitting FAIR research, AI infrastructure and other product-related AI positions, in a memo from chief AI officer Alexandr Wang aimed at reducing layers and moving faster. The TBD Lab staffed with Meta's costly new hires was spared and continued frontier model work.
+  sources:
+    - type: news
+      title: Meta lays off 600 from 'bloated' AI unit as Wang cements leadership（CNBC）
+      url: https://www.cnbc.com/2025/10/22/meta-layoffs-ai.html
 - id: 2025-10-27-minimax-m2
   date: 2025-10-27
   category: opensource
@@ -1945,6 +2845,50 @@
     - type: news
       title: "NBC News: Nvidia becomes the first company worth $5 trillion, powered by the AI frenzy"
       url: https://www.nbcnews.com/business/markets/nvidia-record-five-trillion-ai-bubble-rcna240447
+- id: 2025-11-07-openai-gpt-5-codex-mini
+  date: 2025-11-07
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-5-Codex-Mini
+    - Codex
+    - 轻量模型
+  title:
+    zh: OpenAI 推出轻量版 GPT-5-Codex-Mini
+    en: OpenAI introduces GPT-5-Codex-Mini
+  summary:
+    zh: OpenAI 在 Codex CLI 与 IDE 插件中新增 GPT-5-Codex-Mini，为 GPT-5-Codex 更小、更省成本的版本，在 ChatGPT 订阅内可提供最多 4 倍用量；当用户达到 5 小时用量上限的 90% 时，Codex 会自动提示切换至该模型以延长连续工作。
+    en: OpenAI added GPT-5-Codex-Mini to the Codex CLI and IDE extension as a smaller, more cost-effective version of GPT-5-Codex offering up to 4x more usage within a ChatGPT subscription; Codex automatically offers to switch to it when a user reaches 90% of the five-hour usage limit.
+  sources:
+    - type: official
+      title: "OpenAI Model Release Notes: Introducing GPT-5-Codex-Mini"
+      url: https://help.openai.com/en/articles/9624314-model-release-notes
+- id: 2025-11-10-omnilingual-asr
+  date: 2025-11-10
+  category: opensource
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - Omnilingual ASR
+    - 语音识别
+    - FAIR
+    - 多语言
+  title:
+    zh: Meta 开源覆盖 1600+ 语言的 Omnilingual ASR
+    en: Meta open-sources Omnilingual ASR covering 1,600+ languages
+  summary:
+    zh: Meta FAIR 开源 Omnilingual ASR 语音识别模型套件，覆盖 1600 多种语言（含 500 种此前从未被 AI 转写的低资源语言），提供 300M 至 7B 参数的 wav2vec 2.0 与 LLM-ASR 变体，其中 7B-LLM-ASR 在 1600+ 语言上对 78% 的语种字符错误率低于 10，并可用少量音频-文本示例上下文学习新语言。全部资产以 Apache 2.0 许可发布，同时释出覆盖 350 种服务不足语言的 Omnilingual ASR Corpus。
+    en: Meta FAIR released Omnilingual ASR, a speech recognition suite covering more than 1,600 languages including 500 low-resource languages never before transcribed by AI, with 300M to 7B parameter wav2vec 2.0 and LLM-ASR variants. The 7B-LLM-ASR system achieved character error rates below 10 for 78% of those languages and can learn new languages from a few audio-text examples, with assets under Apache 2.0 and a corpus covering 350 underserved languages.
+  sources:
+    - type: official
+      title: "Omnilingual ASR: Advancing Automatic Speech Recognition for 1,600+ Languages（AI at Meta）"
+      url: https://ai.meta.com/blog/omnilingual-asr-advancing-automatic-speech-recognition/
+    - type: repo
+      title: GitHub facebookresearch/omnilingual-asr
+      url: https://github.com/facebookresearch/omnilingual-asr
 - id: 2025-11-12-openai-gpt-5-1
   date: 2025-11-12
   category: model
@@ -1959,8 +2903,8 @@
     zh: OpenAI 发布 GPT-5.1 Instant 与 Thinking
     en: OpenAI releases GPT-5.1 Instant and GPT-5.1 Thinking
   summary:
-    zh: OpenAI 升级 GPT-5 系列，推出更温暖、更具对话感且首次能在困难问题上自适应决定是否思考的 GPT-5.1 Instant，以及在简单问题上更快、复杂问题上更持久的 GPT-5.1 Thinking，并新增语气与个性化设置；11 月 12 日起先向付费用户推送再覆盖免费用户，API 版本（gpt-5.1-chat-latest 与 gpt-5.1）于当周晚些时候上线。
-    en: OpenAI upgraded the GPT-5 family with GPT-5.1 Instant, now warmer and able to decide adaptively when to think on harder questions, and GPT-5.1 Thinking, faster on simple tasks and more persistent on complex ones, plus new tone personalization; it began rolling out November 12 to paid users before free users, with API models gpt-5.1-chat-latest and gpt-5.1 following later that week.
+    zh: OpenAI 升级 GPT-5 系列，推出更温暖、更具对话感且首次能在困难问题上自适应决定是否思考的 GPT-5.1 Instant，以及在简单问题上更快、复杂问题上更持久的 GPT-5.1 Thinking，并新增语气与个性化设置；11 月 12 日起先向付费用户推送再覆盖免费用户，API 版本（gpt-5.1-chat-latest 与 gpt-5.1）于 11 月 13 日上线，定价每百万输入/输出 token 1.25/10 美元、SWE-bench Verified 达 76.3%，并新增无推理模式、apply_patch 与 shell 工具；GPT-5.1 Pro 于 11 月 19 日推出。
+    en: OpenAI upgraded the GPT-5 family with GPT-5.1 Instant, now warmer and able to decide adaptively when to think on harder questions, and GPT-5.1 Thinking, faster on simple tasks and more persistent on complex ones, plus new tone personalization; it began rolling out November 12 to paid users before free users. The API models gpt-5.1-chat-latest and gpt-5.1 followed on November 13 at $1.25/$10 per million input/output tokens, scoring 76.3% on SWE-bench Verified and adding a no-reasoning mode, apply_patch and a shell tool; GPT-5.1 Pro arrived on November 19.
   sources:
     - type: official
       title: "OpenAI: GPT-5.1: A smarter, more conversational ChatGPT"
@@ -1991,6 +2935,51 @@
     - type: news
       title: 2025百度世界大会举行 内化AI能力助推新质生产力发展 (新华网)
       url: http://www.news.cn/info/20251113/6994fc620c184adf9d07aa05fced5e3e/c.html
+- id: 2025-11-13-openai-gpt-5-1-codex
+  date: 2025-11-13
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-5.1-Codex
+    - GPT-5.1
+    - API
+    - 编程
+  title:
+    zh: OpenAI 将 GPT-5.1 带入 API，并发布 Codex 专用模型
+    en: OpenAI brings GPT-5.1 to the API and launches Codex-specific models
+  summary:
+    zh: OpenAI 在 API 上线 gpt-5.1 与 gpt-5.1-chat-latest（定价与 GPT-5 相同，新增无推理模式、apply_patch 与 shell 工具及最长 24 小时提示缓存），并发布面向长时间智能体编程的 gpt-5.1-codex 与 gpt-5.1-codex-mini；后者每百万输入/输出 token 0.25/2 美元，支持 40 万 token 上下文与 12.8 万 token 输出。
+    en: OpenAI released gpt-5.1 and gpt-5.1-chat-latest in the API at GPT-5 pricing, adding a no-reasoning mode, apply_patch and shell tools and prompt caching of up to 24 hours, plus gpt-5.1-codex and gpt-5.1-codex-mini for long-running agentic coding; the mini model costs $0.25/$2 per million input/output tokens with a 400K-token context and 128K max output.
+  sources:
+    - type: official
+      title: "OpenAI: Introducing GPT-5.1 for developers"
+      url: https://openai.com/index/gpt-5-1-for-developers/
+    - type: official
+      title: "OpenAI API: GPT-5.1-Codex-Mini Model"
+      url: https://developers.openai.com/api/docs/models/gpt-5.1-codex-mini
+- id: 2025-11-17-xai-grok-4-1
+  date: 2025-11-17
+  category: model
+  importance: 4
+  region: us
+  org: xAI
+  tags:
+    - Grok 4.1
+    - 旗舰模型
+    - 情商
+    - xAI
+  title:
+    zh: xAI 发布 Grok 4.1 并全量上线
+    en: xAI Releases Grok 4.1 Across Its Apps
+  summary:
+    zh: xAI 发布 Grok 4.1，在 LMArena 文本榜以 1483 Elo（Thinking）排名第一、非推理模式 1465 Elo 排名第二，较前代生产模型的盲测胜率 64.78%；EQ-Bench3 情感智能得 1586 Elo、Creative Writing v3 得 1721.9，已在 grok.com、X、iOS 与 Android 全量推送。
+    en: "xAI released Grok 4.1, which ranks #1 on LMArena Text with 1483 Elo in thinking mode and #2 at 1465 Elo in non-reasoning mode, winning 64.78% of blind pairwise comparisons against the prior production model; it scored 1586 Elo on EQ-Bench3 and 1721.9 on Creative Writing v3, rolling out on grok.com, X, iOS and Android."
+  sources:
+    - type: official
+      title: "xAI: Grok 4.1"
+      url: https://spacexsi.com/news/grok-4-1
 - id: 2025-11-18-google-gemini-3
   date: 2025-11-18
   category: model
@@ -2005,15 +2994,18 @@
     zh: 谷歌发布 Gemini 3 Pro，并预告 Deep Think 模式
     en: Google launches Gemini 3 Pro with a Deep Think mode
   summary:
-    zh: 谷歌发布 Gemini 3 Pro，LMArena 以 1501 Elo 登顶，Humanity's Last Exam 无工具 37.5%、GPQA Diamond 91.9%、SWE-bench Verified 76.2%、Terminal-Bench 2.0 54.2%，发布首日接入 Gemini App、搜索 AI Mode、AI Studio、Vertex AI 及新平台 Google Antigravity；面向 Ultra 订阅者的 Gemini 3 Deep Think 模式在完成额外安全评估后推出，HLE 41.0%、GPQA 93.8%、ARC-AGI-2 45.1%（带代码执行）。
-    en: Google launched Gemini 3 Pro, topping LMArena at 1501 Elo with 37.5% on Humanity's Last Exam (no tools), 91.9% on GPQA Diamond, 76.2% on SWE-bench Verified and 54.2% on Terminal-Bench 2.0, shipping day one in the Gemini app, Search AI Mode, AI Studio, Vertex AI and the new Google Antigravity platform; Gemini 3 Deep Think for Ultra subscribers, released after extra safety evaluation, scored 41.0% on HLE, 93.8% on GPQA and 45.1% on ARC-AGI-2 with code execution.
+    zh: 谷歌发布 Gemini 3 Pro，支持 100 万 token 上下文与 64K 输出，预览版定价每百万输入/输出 2/12 美元（超 20 万 token 为 4/18 美元）；LMArena 以 1501 Elo 登顶，Humanity's Last Exam 无工具 37.5%、GPQA Diamond 91.9%、SWE-bench Verified 76.2%、Terminal-Bench 2.0 54.2%，发布首日接入 Gemini 应用、搜索 AI Mode、AI Studio、Vertex AI 及 Google Antigravity；Gemini 3 Deep Think 于 12 月 4 日向 Google AI Ultra 订阅者上线，HLE 41.0%、GPQA 93.8%、ARC-AGI-2 45.1%（带代码执行）。
+    en: Google launched Gemini 3 Pro with a 1M-token context and 64K output, priced in preview at $2/$12 per million input/output tokens ($4/$18 above 200K tokens); it topped LMArena at 1,501 Elo with 37.5% on Humanity's Last Exam (no tools), 91.9% on GPQA Diamond, 76.2% on SWE-bench Verified and 54.2% on Terminal-Bench 2.0, shipping day one in the Gemini app, Search AI Mode, AI Studio, Vertex AI and Google Antigravity; Gemini 3 Deep Think rolled out to Google AI Ultra subscribers on December 4 with 41.0% on HLE, 93.8% on GPQA and 45.1% on ARC-AGI-2 with code execution.
   sources:
     - type: official
       title: "Google: A new era of intelligence with Gemini 3"
       url: https://blog.google/products/gemini/gemini-3/
     - type: official
-      title: "Google Developers Blog: Gemini 3 for developers: New reasoning, agentic capabilities"
-      url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers
+      title: "Google: Start building with Gemini 3"
+      url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers/
+    - type: official
+      title: "Google: Gemini 3 Deep Think is now available"
+      url: https://blog.google/products-and-platforms/products/gemini/gemini-3-deep-think/
 - id: 2025-11-18-microsoft-nvidia-anthropic
   date: 2025-11-18
   category: business
@@ -2060,6 +3052,101 @@
     - type: official
       title: "European Commission: Simpler EU digital rules and new digital wallets to save billions for businesses and boost innovation (IP/25/2718)"
       url: https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2718
+- id: 2025-11-19-openai-gpt-5-1-codex-max
+  date: 2025-11-19
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-5.1-Codex-Max
+    - Codex
+    - 长程编程
+    - 压缩
+  title:
+    zh: OpenAI 发布 GPT-5.1-Codex-Max 编程模型
+    en: OpenAI releases GPT-5.1-Codex-Max with native context compaction
+  summary:
+    zh: OpenAI 推出面向长时间编程的 GPT-5.1-Codex-Max，为首个通过压缩（compaction）原生跨多个上下文窗口工作的模型，单任务可连续运行超过 24 小时；SWE-bench Verified 得 77.9%、SWE-Lancer IC SWE 79.9%、Terminal-Bench 2.0 58.1%，中等推理档较 GPT-5.1-Codex 少用约 30% 思考 token，即日取代 GPT-5.1-Codex 成为 Codex 默认模型且费率不变，但尚未达到网络安全 High 等级。
+    en: OpenAI released GPT-5.1-Codex-Max, its frontier agentic coding model and first natively trained to operate across multiple context windows through compaction, coherently working over millions of tokens and observed running for more than 24 hours; it scored 77.9% on SWE-bench Verified, 79.9% on SWE-Lancer IC SWE and 58.1% on Terminal-Bench 2.0, used about 30% fewer thinking tokens than GPT-5.1-Codex at medium effort, replaced GPT-5.1-Codex as the Codex default at the same rates, and remained below High cybersecurity capability.
+  sources:
+    - type: official
+      title: "OpenAI: Building more with GPT-5.1-Codex-Max"
+      url: https://openai.com/index/gpt-5-1-codex-max/
+    - type: paper
+      title: GPT-5.1-Codex-Max System Card
+      url: https://openai.com/index/gpt-5-1-codex-max-system-card/
+- id: 2025-11-19-sam-3-sam-3d
+  date: 2025-11-19
+  category: research
+  importance: 4
+  region: us
+  org: Meta
+  tags:
+    - SAM 3
+    - SAM 3D
+    - 分割模型
+    - 开源
+  title:
+    zh: Meta 发布 SAM 3 与 SAM 3D
+    en: Meta releases SAM 3 and SAM 3D
+  summary:
+    zh: Meta 推出 848M 参数统一分割模型 SAM 3，支持文本短语与图像示例提示的概念分割、检测与视频跟踪，在含 27 万概念的 SA-Co 基准上 cgF1 较现有系统约翻倍，单张 H200 处理百目标图像约 30 毫秒；同步发布由单图重建物体与人体 3D 的 SAM 3D Objects 与 SAM 3D Body（采用 MHR 人体模型），并开放权重、代码、SA-Co 数据集与 Segment Anything Playground。
+    en: Meta released SAM 3, an 848M-parameter unified model for promptable concept segmentation, detection and tracking from text or exemplar prompts, which roughly doubled cgF1 over existing systems on the 270K-concept SA-Co benchmark and runs in about 30 ms for an image with 100+ objects on an H200. Meta also launched SAM 3D Objects and SAM 3D Body for single-image 3D reconstruction using the MHR human model, releasing checkpoints, code, the SA-Co dataset and the Segment Anything Playground.
+  sources:
+    - type: official
+      title: New Segment Anything Models Make it Easier to Detect Objects and Create 3D Reconstructions（Meta Newsroom）
+      url: https://about.fb.com/news/2025/11/new-sam-models-detect-objects-create-3d-reconstructions/
+    - type: official
+      title: Introducing Meta Segment Anything Model 3 and Segment Anything Playground（AI at Meta）
+      url: https://ai.meta.com/blog/segment-anything-model-3/
+    - type: repo
+      title: GitHub facebookresearch/sam3（SAM 3 代码与模型卡）
+      url: https://github.com/facebookresearch/sam3
+- id: 2025-11-19-xai-grok-4-1-fast-agent-tools
+  date: 2025-11-19
+  category: model
+  importance: 3
+  region: us
+  org: xAI
+  tags:
+    - Grok 4.1 Fast
+    - Agent
+    - API
+    - 工具调用
+  title:
+    zh: xAI 发布 Grok 4.1 Fast 与 Agent Tools API
+    en: xAI Launches Grok 4.1 Fast and Agent Tools API
+  summary:
+    zh: xAI 推出 200 万 token 上下文的 Grok 4.1 Fast（含 reasoning 与 non-reasoning 两个版本）及 Agent Tools API，后者在服务端提供 X 搜索、网页搜索、代码执行、集合检索与 MCP 工具；API 定价每百万 token 输入 $0.20、输出 $0.50、缓存输入 $0.05，工具调用每千次成功调用 $5 起，多轮长上下文准确率 67%（Grok 4 Fast 为 52.5%）。
+    en: xAI launched Grok 4.1 Fast with a 2-million-token context window in reasoning and non-reasoning variants, alongside the Agent Tools API providing server-side X search, web search, code execution, collections search and MCP tools; pricing is $0.20 per million input tokens, $0.50 output and $0.05 cached input with tool calls from $5 per 1,000 successful invocations, and it scored 67% on multi-turn long-context tasks versus 52.5% for Grok 4 Fast.
+  sources:
+    - type: official
+      title: "xAI: Grok 4.1 Fast and Agent Tools API"
+      url: https://spacexsi.com/news/grok-4-1-fast
+- id: 2025-11-20-google-nano-banana-pro
+  date: 2025-11-20
+  category: model
+  importance: 4
+  region: us
+  org: Google DeepMind
+  tags:
+    - Nano Banana Pro
+    - Gemini 3 Pro Image
+    - 图像生成
+  title:
+    zh: 谷歌发布 Nano Banana Pro（Gemini 3 Pro Image）
+    en: Google launches Nano Banana Pro (Gemini 3 Pro Image)
+  summary:
+    zh: 谷歌发布 Nano Banana Pro（Gemini 3 Pro Image），基于 Gemini 3 Pro 构建，支持 2K/4K 输出、可融合最多 14 张参考图并保持最多 5 位人物一致，文本渲染与多语言翻译、Google 搜索接地能力大幅提升；以付费预览上线 Gemini API、AI Studio、Vertex AI，并接入 Gemini 应用、Workspace 与 Google Ads，所有图像带 SynthID 水印。
+    en: Google launched Nano Banana Pro (Gemini 3 Pro Image), built on Gemini 3 Pro, with 2K/4K output, up to 14 reference images and consistency for up to five people, a leap in text rendering, in-image translation and Google Search grounding; it rolled out in paid preview in the Gemini API, AI Studio and Vertex AI and across the Gemini app, Workspace and Google Ads, with SynthID watermarks on every image.
+  sources:
+    - type: official
+      title: "Google: Introducing Nano Banana Pro"
+      url: https://blog.google/innovation-and-ai/products/nano-banana-pro/
+    - type: official
+      title: "Google DeepMind: Build with Nano Banana Pro, our Gemini 3 Pro Image model"
+      url: https://deepmind.google/blog/build-with-nano-banana-pro-our-gemini-3-pro-image-model/
 - id: 2025-11-24-claude-opus-4-5
   date: 2025-11-24
   category: model
@@ -2074,8 +3161,8 @@
     zh: Anthropic 发布 Claude Opus 4.5，编程基准破 80%
     en: Anthropic releases Claude Opus 4.5, topping 80% on SWE-bench Verified
   summary:
-    zh: Anthropic 发布 Claude Opus 4.5，SWE-bench Verified 达 80.9%、Terminal-Bench 2.0 59.3%、ARC-AGI-2 37.6%、OSWorld 66.3%，API 价格降至每百万 token 5/25 美元；新增 effort 参数让中等档位以少 76% 输出 token 达到 Sonnet 4.5 的 SWE-bench 成绩，Claude Code 升级 Plan Mode 并登陆桌面端支持并行会话，模型在 ASL-3 下发布。
-    en: Anthropic released Claude Opus 4.5, scoring 80.9% on SWE-bench Verified, 59.3% on Terminal-Bench 2.0, 37.6% on ARC-AGI-2 and 66.3% on OSWorld, with API pricing cut to $5/$25 per million tokens; a new effort parameter lets medium effort match Sonnet 4.5's SWE-bench score with 76% fewer output tokens, and Claude Code upgraded Plan Mode and arrived in the desktop app with parallel sessions, released under ASL-3 safeguards.
+    zh: Anthropic 发布 Claude Opus 4.5，支持 200K 上下文、64K 输出与文本/图像输入，SWE-bench Verified 达 80.9%、Terminal-Bench 2.0 59.3%、ARC-AGI-2 37.6%、OSWorld-Verified 66.3%，API 价格降至每百万输入/输出 token 5/25 美元；新增 effort 参数让中等档位以少 76% 输出 token 达到 Sonnet 4.5 的 SWE-bench 成绩，Claude Code 升级 Plan Mode 并登陆桌面端支持并行会话，模型在 ASL-3 下发布并上线 Claude 应用、API 与三大云平台。
+    en: Anthropic released Claude Opus 4.5 with a 200K context window, 64K outputs and text/image input, scoring 80.9% on SWE-bench Verified, 59.3% on Terminal-Bench 2.0, 37.6% on ARC-AGI-2 and 66.3% on OSWorld-Verified, with API pricing cut to $5/$25 per million input/output tokens. A new effort parameter lets medium effort match Sonnet 4.5's SWE-bench score with 76% fewer output tokens, Claude Code upgraded Plan Mode and arrived in the desktop app with parallel sessions, and the model shipped under ASL-3 safeguards on Claude apps, the API and all three major cloud platforms.
   sources:
     - type: official
       title: "Anthropic: Introducing Claude Opus 4.5"
@@ -2137,6 +3224,26 @@
     - type: repo
       title: deepseek-ai/DeepSeek-V3.2-Speciale (Hugging Face)
       url: https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Speciale
+- id: 2025-12-04-google-gemini-3-deep-think
+  date: 2025-12-04
+  category: model
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - Gemini 3 Deep Think
+    - 推理模型
+    - ARC-AGI-2
+  title:
+    zh: Gemini 3 Deep Think 向 Google AI Ultra 开放
+    en: Gemini 3 Deep Think opens to Google AI Ultra subscribers
+  summary:
+    zh: 谷歌将 Gemini 3 Deep Think 模式向 Gemini 应用的 Google AI Ultra 订阅者开放，采用并行推理同时探索多个假设；官方称其在 Humanity's Last Exam 无工具得 41.0%、ARC-AGI-2 带代码执行得 45.1%、GPQA Diamond 得 93.8%，用于挑战性数学、科学与逻辑问题。
+    en: Google rolled out Gemini 3 Deep Think mode to Google AI Ultra subscribers in the Gemini app, using parallel reasoning to explore multiple hypotheses at once; it scored 41.0% on Humanity's Last Exam without tools, 45.1% on ARC-AGI-2 with code execution and 93.8% on GPQA Diamond for difficult math, science and logic problems.
+  sources:
+    - type: official
+      title: "Google: Gemini 3 Deep Think is now available"
+      url: https://blog.google/products-and-platforms/products/gemini/gemini-3-deep-think/
 - id: 2025-12-09-agentic-ai-foundation-mcp
   date: 2025-12-09
   category: opensource
@@ -2160,6 +3267,25 @@
     - type: official
       title: "Anthropic: Donating the Model Context Protocol and establishing the Agentic AI Foundation"
       url: https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation
+- id: 2025-12-10-google-gemini-2-5-tts
+  date: 2025-12-10
+  category: model
+  importance: 3
+  region: us
+  org: Google DeepMind
+  tags:
+    - Gemini 2.5 TTS
+    - 语音合成
+  title:
+    zh: 谷歌升级 Gemini 2.5 Flash/Pro TTS 预览
+    en: Google upgrades Gemini 2.5 Flash and Pro text-to-speech previews
+  summary:
+    zh: 谷歌升级 Gemini 2.5 Flash TTS 与 Gemini 2.5 Pro TTS 预览模型，提升表现力与风格提示遵循、按语境自动调整语速，并支持多说话人对话中保持角色音色一致；新模型取代 2025 年 5 月发布的 TTS 版本，已在 Google AI Studio 与 Playground 开放测试。
+    en: Google upgraded its Gemini 2.5 Flash TTS (low latency) and Gemini 2.5 Pro TTS (quality) preview models with richer expressivity, stricter style-prompt adherence, context-aware pacing and consistent character voices in multi-speaker dialogue; the new models replace the May 2025 TTS releases and are available to test in Google AI Studio and the Playground.
+  sources:
+    - type: official
+      title: "Google: Gemini 2.5 Flash and Pro Text-to-Speech updates"
+      url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-2-5-text-to-speech/
 - id: 2025-12-11-disney-openai-sora
   date: 2025-12-11
   category: business
@@ -2183,6 +3309,97 @@
     - type: official
       title: "The Walt Disney Company: The Walt Disney Company and OpenAI Reach Landmark Agreement to Bring Beloved Characters from Across Disney's Brands to Sora"
       url: https://thewaltdisneycompany.com/news/disney-openai-sora-agreement/
+- id: 2025-12-11-openai-gpt-5-2
+  date: 2025-12-11
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-5.2
+    - 旗舰模型
+    - 推理
+    - OpenAI
+  title:
+    zh: OpenAI 发布 GPT-5.2 系列模型
+    en: OpenAI releases GPT-5.2 Instant, Thinking and Pro
+  summary:
+    zh: OpenAI 发布 GPT-5.2 系列（ChatGPT 中的 Instant/Thinking/Pro，API 中的 gpt-5.2-chat-latest、gpt-5.2 与 gpt-5.2-pro），上下文 40 万 token、最大输出 12.8 万 token，知识截止 2025 年 8 月；Thinking 版 SWE-bench Verified 80.0%、SWE-Bench Pro 55.6%、GPQA Diamond 92.4%、AIME 2025 100%、ARC-AGI-2 52.9%（Pro 54.2%），API 定价每百万输入/缓存/输出 token 1.75/0.175/14 美元（Pro 21/168 美元），并新增 xhigh 推理档。
+    en: "OpenAI released the GPT-5.2 family: Instant, Thinking and Pro in ChatGPT, and gpt-5.2-chat-latest, gpt-5.2 and gpt-5.2-pro in the API, with a 400K-token context, 128K max output and an August 2025 knowledge cutoff. Thinking scored 80.0% on SWE-bench Verified, 55.6% on SWE-Bench Pro, 92.4% on GPQA Diamond, 100% on AIME 2025 and 52.9% on ARC-AGI-2 (54.2% for Pro), priced at $1.75/$0.175/$14 per million input/cached/output tokens ($21/$168 for Pro) and adding an xhigh reasoning level."
+  sources:
+    - type: official
+      title: "OpenAI: Introducing GPT-5.2"
+      url: https://openai.com/index/introducing-gpt-5-2/
+    - type: official
+      title: "OpenAI API: GPT-5.2 Model"
+      url: https://developers.openai.com/api/docs/models/gpt-5.2
+- id: 2025-12-12-google-gemini-2-5-flash-native-audio
+  date: 2025-12-12
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Gemini 2.5 Flash
+    - 原生音频
+    - Live API
+  title:
+    zh: 谷歌发布新版 Gemini 2.5 Flash 原生音频预览
+    en: Google releases a new Gemini 2.5 Flash native audio preview
+  summary:
+    zh: 谷歌发布 gemini-2.5-flash-native-audio-preview-12-2025，这是面向 Live API 的新版原生音频模型，提升处理复杂工作流的能力；该系列 9 月 23 日预览版已改进函数调用与语音打断处理，用于实时语音对话与语音智能体。
+    en: Google released gemini-2.5-flash-native-audio-preview-12-2025, a new native audio model for the Live API that improves handling of complex workflows; the September 23 preview in the same line had already improved function calling and speech cut-off handling for real-time voice dialogue and voice agents.
+  sources:
+    - type: official
+      title: Gemini API Release notes (December 12, 2025)
+      url: https://ai.google.dev/gemini-api/docs/changelog
+- id: 2025-12-16-openai-gpt-image-1-5
+  date: 2025-12-16
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - GPT Image 1.5
+    - 图像生成
+    - ChatGPT Images
+  title:
+    zh: OpenAI 发布 GPT Image 1.5 图像模型
+    en: OpenAI releases GPT Image 1.5 and a new ChatGPT Images experience
+  summary:
+    zh: OpenAI 推出旗舰图像模型 GPT Image 1.5，指令遵循与多轮编辑更精准，可保持人脸、光影与构图一致，生成速度最高提升 4 倍并支持更密更小的文字渲染；模型当日在 ChatGPT 全量上线并在 API 以 gpt-image-1.5 提供，图像输入与输出价格较 GPT Image 1 降低 20%，ChatGPT 侧同时上线独立 Images 入口。
+    en: OpenAI released its new flagship image model GPT Image 1.5, with stronger instruction following and multi-turn editing that preserves facial likeness, lighting and composition, up to 4x faster generation and improved dense small-text rendering; it rolled out to all ChatGPT users and in the API as gpt-image-1.5 the same day, with image inputs and outputs 20% cheaper than GPT Image 1 and a dedicated Images space in ChatGPT.
+  sources:
+    - type: official
+      title: "OpenAI: The new ChatGPT Images is here"
+      url: https://openai.com/index/new-chatgpt-images-is-here/
+- id: 2025-12-16-sam-audio
+  date: 2025-12-16
+  category: research
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - SAM Audio
+    - 音频分离
+    - 多模态
+    - 开源
+  title:
+    zh: Meta 发布统一音频分离模型 SAM Audio
+    en: Meta releases SAM Audio, a unified audio separation model
+  summary:
+    zh: Meta 推出 SAM Audio，首个支持文本（如“dog barking”）、视觉点击与时间片段三种可组合提示的统一音频分离模型，可从复杂混合音频中提取目标声音，并随权重发布 Perception-Encoder Audio-Visual（PE-AV）感知编码器。模型提供 small 与 large 检查点、以 SAM 许可开放下载，并上线 Segment Anything Playground。
+    en: Meta introduced SAM Audio, the first unified model that isolates sounds from complex mixtures using combinable text, visual-click and time-span prompts, released together with the Perception-Encoder Audio-Visual (PE-AV) encoder. Meta published small and large checkpoints under the SAM License and made the model available in the Segment Anything Playground.
+  sources:
+    - type: official
+      title: "Introducing SAM Audio: The First Unified Multimodal Model for Audio Separation（AI at Meta）"
+      url: https://ai.meta.com/blog/sam-audio/
+    - type: official
+      title: Our New SAM Audio Model Transforms Audio Editing（Meta Newsroom）
+      url: https://about.fb.com/news/2025/12/our-new-sam-audio-model-transforms-audio-editing/
+    - type: repo
+      title: GitHub facebookresearch/sam-audio
+      url: https://github.com/facebookresearch/sam-audio
 - id: 2025-12-17-chinese-gpu-ipos
   date: 2025-12-17
   category: compute
@@ -2210,6 +3427,51 @@
     - type: news
       title: 国产GPU公司沐曦股份上市首日高开568% 市值超过3000亿元 (财新)
       url: https://www.caixin.com/2025-12-17/102394109.html
+- id: 2025-12-18-google-functiongemma
+  date: 2025-12-18
+  category: opensource
+  importance: 3
+  region: us
+  org: Google DeepMind
+  tags:
+    - FunctionGemma
+    - Gemma
+    - 函数调用
+    - 端侧智能体
+  title:
+    zh: 谷歌发布 FunctionGemma，端侧函数调用专用模型
+    en: Google releases FunctionGemma, a function-calling model for on-device agents
+  summary:
+    zh: 谷歌发布 FunctionGemma，基于 Gemma 3 270M 微调的函数调用专用模型，可把自然语言转为可执行 API 动作，在端侧离线处理提醒、系统设置等任务，或把复杂请求路由给 Gemma 3 27B 等更大模型；同步开放训练配方，便于开发者定制本地智能体。
+    en: Google released FunctionGemma, a version of Gemma 3 270M fine-tuned for function calling that turns natural language into executable API actions for private offline tasks such as reminders and system settings, or routes harder requests to larger models like Gemma 3 27B; Google also published a training recipe for customizing local agents.
+  sources:
+    - type: official
+      title: "Google: FunctionGemma: Bringing function calling to the edge"
+      url: https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma/
+- id: 2025-12-18-openai-gpt-5-2-codex
+  date: 2025-12-18
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-5.2-Codex
+    - 编程
+    - 网络安全
+    - Codex
+  title:
+    zh: OpenAI 发布 GPT-5.2-Codex，强化长程编程与网络安全
+    en: OpenAI releases GPT-5.2-Codex for long-horizon coding and cybersecurity
+  summary:
+    zh: OpenAI 推出 GPT-5.2-Codex，基于 GPT-5.2 优化长程智能体编程，支持原生上下文压缩、大型重构与迁移、Windows 环境及更强视觉理解，并成为当时网络安全能力最强的模型；SWE-Bench Pro 得 56.4%、Terminal-Bench 2.0 64.0%、专业 CTF 88.1%、CVE-Bench 87%，当日在 Codex 向付费 ChatGPT 用户开放，API 随后提供；系统卡将其按生物 High 能力处理、网络安全未达 High。
+    en: OpenAI released GPT-5.2-Codex, a version of GPT-5.2 further optimized for long-horizon agentic coding with native context compaction, large refactors and migrations, better Windows performance and stronger vision, and its most cyber-capable model at the time; it scored 56.4% on SWE-Bench Pro, 64.0% on Terminal-Bench 2.0, 88.1% on professional CTF challenges and 87% on CVE-Bench, launched in Codex for paid ChatGPT users with API access to follow, and was treated as High capability in biology but below High in cybersecurity.
+  sources:
+    - type: official
+      title: "OpenAI: Introducing GPT-5.2-Codex"
+      url: https://openai.com/index/introducing-gpt-5-2-codex/
+    - type: paper
+      title: "Addendum to GPT-5.2 System Card: GPT-5.2-Codex"
+      url: https://openai.com/index/gpt-5-2-codex-system-card/
 - id: 2025-12-22-zhipu-minimax-hk-ipo-filing
   date: 2025-12-22
   category: business
