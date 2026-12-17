@@ -2,7 +2,7 @@
 
 [English](README.md) | 中文
 
-2023 年至今全球与中国 AI 关键事件的双语档案：**结构化 YAML 数据源 + Astro 静态站点**，构建为精美、可完全离线阅读的静态 HTML 站点。
+2023 年至今全球与中国 AI 关键事件的双语档案：**结构化 YAML 数据源 + Astro 静态站点**，构建为可离线阅读的静态 HTML 页面。
 
 **在线站点：** https://whynbnb.github.io/llm_timeline/
 

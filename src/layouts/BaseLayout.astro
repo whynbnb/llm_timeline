@@ -13,35 +13,26 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
 ---
 
 <!doctype html>
-<html lang={htmlLang} data-theme="dark">
+<html lang={htmlLang} data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
-    <meta name="color-scheme" content="dark light" />
-    <meta name="theme-color" content="#0a0e1a" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f7f5f0" />
     <title>{title}</title>
     <script is:inline>
       (function () {
         try {
-          var saved = localStorage.getItem('ai-timeline-theme');
-          var prefersLight =
-            window.matchMedia &&
-            window.matchMedia('(prefers-color-scheme: light)').matches;
-          var theme = saved || (prefersLight ? 'light' : 'dark');
+          var saved = localStorage.getItem('llm-timeline-theme');
+          var theme = saved === 'dark' ? 'dark' : 'light';
           document.documentElement.setAttribute('data-theme', theme);
         } catch (e) {}
       })();
     </script>
   </head>
   <body>
-    <div class="bg-decor" aria-hidden="true">
-      <div class="glow glow-a"></div>
-      <div class="glow glow-b"></div>
-      <div class="glow glow-c"></div>
-      <div class="grid-overlay"></div>
-    </div>
     <slot />
   </body>
 </html>

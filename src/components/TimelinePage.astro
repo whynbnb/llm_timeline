@@ -18,12 +18,12 @@ const yearsDesc = [...stats.years].reverse();
 const buildDate = new Date().toISOString().slice(0, 10);
 
 const catColor: Record<string, string> = {
-  model: '#818cf8',
-  opensource: '#34d399',
-  research: '#22d3ee',
-  compute: '#fbbf24',
-  policy: '#fb7185',
-  business: '#f472b6',
+  model: '#5478ad',
+  opensource: '#478b73',
+  research: '#796dab',
+  compute: '#ac7e36',
+  policy: '#ad5656',
+  business: '#9c6280',
 };
 
 const catCount = (k: string) => stats.byCategory[k] ?? 0;
@@ -865,7 +865,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         const cur = document.documentElement.getAttribute('data-theme');
         const next = cur === 'light' ? 'dark' : 'light';
         document.documentElement.setAttribute('data-theme', next);
-        try { localStorage.setItem('ai-timeline-theme', next); } catch (e) {}
+        try { localStorage.setItem('llm-timeline-theme', next); } catch (e) {}
       });
 
       // "/" focuses search, Escape closes modal / blurs search

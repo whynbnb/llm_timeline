@@ -2,7 +2,7 @@
 
 English | [中文](README.zh-CN.md)
 
-A bilingual (English / Chinese) archive of key AI events from 2023 to today: a **structured YAML dataset + Astro static site** rendered as a polished, fully offline-capable static HTML site.
+A bilingual (English / Chinese) archive of key AI events from 2023 to today: a **structured YAML dataset + Astro static site**, built into plain static HTML that also works offline.
 
 **Live site:** https://whynbnb.github.io/llm_timeline/
 
