@@ -88,6 +88,7 @@ function sourceTypeSummary(e: TimelineEvent) {
       <nav class="topnav" aria-label="Primary">
         <a id="nav-timeline" href="#timeline">{locale === 'zh' ? '时间线' : 'Timeline'}</a>
         <a id="nav-cards" href="#cards">{locale === 'zh' ? '卡片' : 'Cards'}</a>
+        <a href={locale === 'zh' ? 'axis/index.html' : '../axis/index.html'}>{locale === 'zh' ? '时间轴' : 'Time Axis'}</a>
         <a href="#about">{locale === 'zh' ? '关于' : 'About'}</a>
         <a class="lang-switch" href={t.langSwitchHref}>{t.langSwitch}</a>
         <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle}>
@@ -547,10 +548,12 @@ function sourceTypeSummary(e: TimelineEvent) {
       const ecards = $$('.ecard');
       const total = events.length;
 
-      // restore view preference
+      // restore view preference (URL ?view=cards takes priority)
       try {
         const savedView = localStorage.getItem('ai-timeline-view');
         if (savedView === 'cards' || savedView === 'timeline') state.view = savedView;
+        const qv = new URLSearchParams(location.search).get('view');
+        if (qv === 'cards' || qv === 'timeline') state.view = qv;
       } catch (e) {}
 
       function matches(el) {
@@ -613,6 +616,14 @@ function sourceTypeSummary(e: TimelineEvent) {
         });
         if (persist !== false) {
           try { localStorage.setItem('ai-timeline-view', state.view); } catch (e) {}
+          try {
+            if (location.protocol === 'http:' || location.protocol === 'https:') {
+              const url = new URL(location.href);
+              if (state.view === 'cards') url.searchParams.set('view', 'cards');
+              else url.searchParams.delete('view');
+              history.replaceState(null, '', url.toString());
+            }
+          } catch (e) {}
         }
       }
       $$('.view-btn').forEach((btn) => {

@@ -1,0 +1,1137 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { events, computeStats } from '../lib/events';
+import { getUI } from '../lib/i18n';
+import { CATEGORIES, CATEGORY_KEYS, REGION_KEYS, SOURCE_TYPES } from '../lib/schema';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getUI(locale);
+const stats = computeStats(events);
+const catColor: Record<string, string> = {
+  model: '#818cf8',
+  opensource: '#34d399',
+  research: '#22d3ee',
+  compute: '#fbbf24',
+  policy: '#fb7185',
+  business: '#f472b6',
+};
+
+const axisData = events.map((e) => ({
+  id: e.id,
+  date: e.date,
+  category: e.category,
+  importance: e.importance,
+  region: e.region,
+  org: e.org,
+  tags: e.tags,
+  title: e.title[locale],
+  summary: e.summary[locale],
+  sources: e.sources,
+}));
+const dataJson = JSON.stringify(axisData).replace(/</g, '\\u003c');
+const safeJson = (obj: unknown) => JSON.stringify(obj).replace(/</g, '\\u003c');
+
+const isZh = locale === 'zh';
+const homeHref = isZh ? '../index.html' : '../../index.html';
+const cardsHref = `${homeHref}?view=cards`;
+const langHref = isZh ? '../../en/axis/index.html' : '../../axis/index.html';
+
+const catCount = (k: string) => stats.byCategory[k] ?? 0;
+
+const clientI18n = {
+  locale,
+  cats: CATEGORY_KEYS,
+  catLabels: CATEGORY_KEYS.map((k) => t.categories[k]),
+  catColors: catColor,
+  catIcons: Object.fromEntries(CATEGORY_KEYS.map((k) => [k, CATEGORIES[k].icon])),
+  regionLabels: Object.fromEntries(REGION_KEYS.map((k) => [k, t.regions[k]])),
+  sourceLabels: SOURCE_TYPES,
+  sourceTypeLabels: t.sourceTypes,
+  levels: { 5: t.levelMilestone, 4: t.levelMajor, 3: t.levelNotable },
+  text: {
+    hint: t.axisDetailHint,
+    zoom: t.axisZoomLabel,
+    range: t.axisRangeLabel,
+    importanceUnit: t.importanceUnit,
+    sourcesLabel: t.sourcesLabel,
+    closeLabel: t.closeLabel,
+    zh: isZh,
+  },
+};
+---
+
+<BaseLayout locale={locale} title={`${t.axisTitle} · ${t.siteName}`} description={t.axisSubtitle}>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href={homeHref}>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v5l3 2"></path>
+          </svg>
+        </span>
+        <span class="brand-name">{t.siteName}</span>
+      </a>
+      <nav class="topnav" aria-label="Primary">
+        <a href={homeHref}>{t.axisNavTimeline}</a>
+        <a href={cardsHref}>{t.axisNavCards}</a>
+        <a class="is-current" href="./">{t.axisNavAxis}</a>
+        <a href="#about">{t.axisNavAbout}</a>
+        <a class="lang-switch" href={langHref}>{t.langSwitch}</a>
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle}>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="axis-hero">
+      <div class="container">
+        <p class="eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          {t.axisEyebrow} · {stats.total} {t.axisPoints}
+        </p>
+        <h1 class="hero-title axis-hero-title">{t.axisTitle}</h1>
+        <p class="hero-sub">{t.axisSubtitle}</p>
+      </div>
+    </section>
+
+    <section class="axis-toolbar-wrap" aria-label="Axis controls">
+      <div class="container">
+        <div class="toolbar axis-toolbar">
+          <div class="axis-legend" role="group" aria-label={t.categoryLabel}>
+            {CATEGORY_KEYS.map((k) => (
+              <button
+                class="chip chip-cat axis-cat is-active"
+                type="button"
+                data-cat={k}
+                style={`--chip-color:${catColor[k]}`}
+                aria-pressed="true"
+              >
+                <i class="chip-dot"></i>
+                {t.categories[k]}
+                <span class="chip-count">{catCount(k)}</span>
+              </button>
+            ))}
+          </div>
+          <div class="axis-controls">
+            <button class="chip axis-minimp" id="axis-minimp" type="button" aria-pressed="false">
+              ◆ {t.axisMajorOnly}
+            </button>
+            <div class="axis-zoom-btns">
+              <button class="icon-btn axis-zoom-btn" id="axis-zoom-out" type="button" title={t.axisZoomOut} aria-label={t.axisZoomOut}>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
+              </button>
+              <button class="icon-btn axis-zoom-btn" id="axis-zoom-in" type="button" title={t.axisZoomIn} aria-label={t.axisZoomIn}>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+              </button>
+            </div>
+            <button class="chip axis-fit" id="axis-fit" type="button">{t.axisFit}</button>
+          </div>
+          <div class="axis-subbar">
+            <div class="axis-range" id="axis-range"></div>
+            <div class="axis-jumps">
+              <span class="axis-jumps-label">{t.axisJumpLabel}</span>
+              {[...stats.years].reverse().map((y) => (
+                <button class="chip axis-jump" type="button" data-year={y}>{y}</button>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="axis-stage-wrap container">
+      <div class="axis-stage" id="axis-stage">
+        <canvas id="axis-canvas" role="img" aria-label={t.axisTitle}></canvas>
+        <div class="axis-tooltip" id="axis-tooltip" hidden></div>
+      </div>
+      <div class="axis-minimap-wrap">
+        <canvas id="axis-minimap" aria-label={t.axisFit}></canvas>
+      </div>
+      <div class="axis-hint" id="axis-hint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+        <span>{t.axisHint}</span>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title">{t.axisAboutTitle}</h2>
+          <ul class="method-list">
+            {t.axisAbout.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </div>
+        <div class="about-card axis-stats-card">
+          <h3>{isZh ? '当前数据' : 'Current data'}</h3>
+          <div class="axis-stats-grid">
+            <div><b>{stats.total}</b><span>{t.statEvents}</span></div>
+            <div><b>{stats.sources}</b><span>{t.statSources}</span></div>
+            <div><b>{stats.primaryShare}%</b><span>{t.statPrimary}</span></div>
+            <div><b>{stats.firstDate} → {stats.lastDate}</b><span>{t.axisRangeLabel}</span></div>
+          </div>
+          <p class="about-note">{t.footerNote}</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="axis-panel" id="axis-panel" aria-hidden="true">
+    <div class="axis-panel-inner">
+      <button class="detail-close" id="axis-panel-close" type="button" aria-label={t.closeLabel}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"></path>
+        </svg>
+      </button>
+      <div id="axis-panel-body"></div>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>{t.siteName} · {t.axisNavAxis}</span>
+      <span>{stats.firstDate} — {stats.lastDate} · {stats.total} {t.eventsUnit}</span>
+    </div>
+  </footer>
+
+  <script type="application/json" id="axis-data" set:html={dataJson}></script>
+  <script is:inline define:vars={{ I18N: clientI18n }}>
+    (function () {
+      const raw = JSON.parse(document.getElementById('axis-data').textContent);
+      const CATS = I18N.cats;
+      const catIdx = {};
+      CATS.forEach((c, i) => (catIdx[c] = i));
+      const MONTHS = I18N.locale === 'zh'
+        ? ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12']
+        : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+      function hash01(str) {
+        let h = 2166136261;
+        for (let i = 0; i < str.length; i++) {
+          h ^= str.charCodeAt(i);
+          h = Math.imul(h, 16777619);
+        }
+        return ((h >>> 0) % 100000) / 100000;
+      }
+
+      const events = raw
+        .map((e) => {
+          const t = Date.UTC(+e.date.slice(0, 4), +e.date.slice(5, 7) - 1, +e.date.slice(8, 10));
+          return Object.assign({}, e, {
+            t,
+            lane: catIdx[e.category],
+            scatter: 0.2 + 0.6 * hash01(e.id),
+          });
+        })
+        .sort((a, b) => a.t - b.t);
+
+      const domainStart = Date.UTC(2023, 0, 1);
+      const domainEnd = Date.UTC(2027, 0, 1);
+      const DOMAIN = domainEnd - domainStart;
+      const DAY = 86400000;
+      const HOUR = 3600000;
+      const MIN_SPAN = 12 * HOUR;
+
+      let vs = domainStart;
+      let ve = domainEnd;
+      let animId = 0;
+      let hoverId = null;
+      let selectedId = null;
+      let minImp = 3;
+      const hiddenCats = new Set();
+
+      const stage = document.getElementById('axis-stage');
+      const canvas = document.getElementById('axis-canvas');
+      const ctx = canvas.getContext('2d');
+      const tooltip = document.getElementById('axis-tooltip');
+      const rangeEl = document.getElementById('axis-range');
+      const minimap = document.getElementById('axis-minimap');
+      const mctx = minimap.getContext('2d');
+
+      let W = 0, H = 0, DPR = 1;
+      let plotL = 96, plotR = 1000, plotT = 14, plotB = 440, laneH = 70;
+      let screenPoints = [];
+
+      function palette() {
+        const cs = getComputedStyle(document.documentElement);
+        const dark = document.documentElement.getAttribute('data-theme') !== 'light';
+        const v = (n, fb) => (cs.getPropertyValue(n) || '').trim() || fb;
+        return {
+          dark,
+          text: v('--text', '#e8ecf6'),
+          dim: v('--text-dim', '#a4afc6'),
+          faint: v('--text-faint', '#6f7b95'),
+          border: v('--border', 'rgba(148,163,184,0.14)'),
+          accent: v('--accent', '#818cf8'),
+          accent2: v('--accent-2', '#22d3ee'),
+          cardSolid: v('--card-solid', '#111729'),
+          grid: dark ? 'rgba(148,163,184,0.11)' : 'rgba(15,23,42,0.09)',
+          laneA: dark ? 'rgba(148,163,184,0.04)' : 'rgba(15,23,42,0.03)',
+          axisLine: dark ? 'rgba(148,163,184,0.42)' : 'rgba(15,23,42,0.28)',
+          ring: dark ? 'rgba(255,255,255,0.55)' : 'rgba(255,255,255,0.85)',
+          cat: dark
+            ? { model: '#818cf8', opensource: '#34d399', research: '#22d3ee', compute: '#fbbf24', policy: '#fb7185', business: '#f472b6' }
+            : { model: '#4f5fe8', opensource: '#059669', research: '#0891b2', compute: '#d97706', policy: '#e11d48', business: '#db2777' },
+        };
+      }
+
+      function layout() {
+        const mobile = W < 640;
+        plotL = mobile ? 64 : 104;
+        plotR = W - 14;
+        plotT = 14;
+        const axisH = 46;
+        plotB = H - axisH;
+        laneH = (plotB - plotT) / CATS.length;
+      }
+
+      function resize() {
+        const r = stage.getBoundingClientRect();
+        DPR = Math.min(window.devicePixelRatio || 1, 2);
+        W = Math.max(1, Math.round(r.width));
+        H = Math.max(1, Math.round(r.height));
+        canvas.width = Math.round(W * DPR);
+        canvas.height = Math.round(H * DPR);
+        canvas.style.width = W + 'px';
+        canvas.style.height = H + 'px';
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        layout();
+        resizeMini();
+        draw();
+        drawMini();
+        updateRange();
+      }
+
+      function xOf(t) {
+        return plotL + ((t - vs) / (ve - vs)) * (plotR - plotL);
+      }
+
+      function clampView(start, end) {
+        let span = Math.min(Math.max(end - start, MIN_SPAN), DOMAIN);
+        let s = start;
+        if (s < domainStart) s = domainStart;
+        if (s + span > domainEnd) s = domainEnd - span;
+        return [s, s + span];
+      }
+
+      function setView(start, end) {
+        const c = clampView(start, end);
+        vs = c[0];
+        ve = c[1];
+        hoverId = null;
+        hideTooltip();
+        draw();
+        drawMini();
+        updateRange();
+      }
+
+      function zoomAt(factor, anchorPx) {
+        cancelAnimationFrame(animId);
+        const span = ve - vs;
+        const ratio = Math.min(Math.max((anchorPx - plotL) / (plotR - plotL), 0), 1);
+        const anchorT = vs + ratio * span;
+        const newSpan = Math.min(Math.max(span / factor, MIN_SPAN), DOMAIN);
+        const nvs = anchorT - ratio * newSpan;
+        setView(nvs, nvs + newSpan);
+      }
+
+      function animateTo(s, e) {
+        cancelAnimationFrame(animId);
+        const s0 = vs, e0 = ve;
+        const t0 = performance.now();
+        const dur = 320;
+        const step = (now) => {
+          const k = Math.min(1, (now - t0) / dur);
+          const ease = 1 - Math.pow(1 - k, 3);
+          const c = clampView(s0 + (s - s0) * ease, e0 + (e - e0) * ease);
+          vs = c[0];
+          ve = c[1];
+          hoverId = null;
+          hideTooltip();
+          draw();
+          drawMini();
+          updateRange();
+          if (k < 1) animId = requestAnimationFrame(step);
+        };
+        animId = requestAnimationFrame(step);
+      }
+
+      function fmtDate(t) {
+        const d = new Date(t);
+        const y = d.getUTCFullYear();
+        const m = d.getUTCMonth() + 1;
+        const day = d.getUTCDate();
+        return I18N.locale === 'zh'
+          ? y + '-' + String(m).padStart(2, '0') + '-' + String(day).padStart(2, '0')
+          : y + '-' + String(m).padStart(2, '0') + '-' + String(day).padStart(2, '0');
+      }
+
+      function updateRange() {
+        if (!rangeEl) return;
+        const zoom = DOMAIN / (ve - vs);
+        const zTxt = zoom >= 10 ? zoom.toFixed(0) : zoom.toFixed(1);
+        rangeEl.innerHTML =
+          '<span class="axis-range-label">' + I18N.text.range + '</span>' +
+          '<b>' + fmtDate(vs) + '</b> → <b>' + fmtDate(ve) + '</b>' +
+          '<span class="axis-zoom-tag">' + I18N.text.zoom + ' ' + zTxt + '×</span>';
+      }
+
+      // ---------- ticks ----------
+      const CANDS = [
+        { unit: 'hour', step: 1 },
+        { unit: 'hour', step: 3 },
+        { unit: 'hour', step: 6 },
+        { unit: 'hour', step: 12 },
+        { unit: 'day', step: 1 },
+        { unit: 'day', step: 7 },
+        { unit: 'month', step: 1 },
+        { unit: 'month', step: 3 },
+        { unit: 'month', step: 6 },
+        { unit: 'year', step: 1 },
+      ];
+      function approxMs(c) {
+        if (c.unit === 'hour') return c.step * HOUR;
+        if (c.unit === 'day') return c.step * DAY;
+        if (c.unit === 'month') return c.step * 30.44 * DAY;
+        return c.step * 365.25 * DAY;
+      }
+      function alignFloor(t, c) {
+        const d = new Date(t);
+        if (c.unit === 'hour') {
+          const h = Math.floor(d.getUTCHours() / c.step) * c.step;
+          return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), h);
+        }
+        if (c.unit === 'day') {
+          if (c.step === 7) {
+            const diff = (d.getUTCDay() + 6) % 7;
+            return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - diff);
+          }
+          return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
+        }
+        if (c.unit === 'month') {
+          const m = Math.floor(d.getUTCMonth() / c.step) * c.step;
+          return Date.UTC(d.getUTCFullYear(), m, 1);
+        }
+        return Date.UTC(Math.floor(d.getUTCFullYear() / c.step) * c.step, 0, 1);
+      }
+      function nextTick(t, c) {
+        const d = new Date(t);
+        if (c.unit === 'hour') return t + c.step * HOUR;
+        if (c.unit === 'day') return t + c.step * DAY;
+        if (c.unit === 'month') return Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + c.step, 1);
+        return Date.UTC(d.getUTCFullYear() + c.step, 0, 1);
+      }
+      function chooseTicks(spanDays, pxPerDay) {
+        if (spanDays >= 1050) return { unit: 'year', step: 1 };
+        for (const c of CANDS) {
+          if ((approxMs(c) / DAY) * pxPerDay >= 76) return c;
+        }
+        return { unit: 'year', step: 1 };
+      }
+      function tickLabel(t, c) {
+        const d = new Date(t);
+        const y = d.getUTCFullYear();
+        const m = d.getUTCMonth();
+        const day = d.getUTCDate();
+        if (c.unit === 'year') return String(y);
+        if (c.unit === 'month') {
+          return I18N.locale === 'zh' ? y + '年' + (m + 1) + '月' : MONTHS[m] + ' ' + y;
+        }
+        if (c.unit === 'day') {
+          return I18N.locale === 'zh' ? (m + 1) + '月' + day + '日' : MONTHS[m] + ' ' + day;
+        }
+        const hh = String(d.getUTCHours()).padStart(2, '0') + ':00';
+        return I18N.locale === 'zh' ? (m + 1) + '月' + day + '日 ' + hh : MONTHS[m] + ' ' + day + ' ' + hh;
+      }
+
+      // ---------- main draw ----------
+      function draw() {
+        if (!W || !H) return;
+        const p = palette();
+        const plotW = plotR - plotL;
+        const plotH = plotB - plotT;
+        const span = ve - vs;
+        const spanDays = span / DAY;
+        const pxPerDay = plotW / spanDays;
+        const zoom = DOMAIN / span;
+        const boost = Math.min(Math.max(0.95 + Math.log10(zoom) * 0.24, 1), 2.15);
+
+        ctx.clearRect(0, 0, W, H);
+
+        // lane bands + labels
+        ctx.textBaseline = 'middle';
+        for (let i = 0; i < CATS.length; i++) {
+          const y0 = plotT + i * laneH;
+          const key = CATS[i];
+          const hidden = hiddenCats.has(key);
+          if (i % 2 === 0) {
+            ctx.fillStyle = p.laneA;
+            ctx.fillRect(plotL, y0, plotW, laneH);
+          }
+          if (i > 0) {
+            ctx.strokeStyle = p.border;
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(plotL, y0 + 0.5);
+            ctx.lineTo(plotR, y0 + 0.5);
+            ctx.stroke();
+          }
+          // gutter label
+          ctx.globalAlpha = hidden ? 0.35 : 1;
+          const cy = y0 + laneH / 2;
+          ctx.fillStyle = p.cat[key];
+          ctx.beginPath();
+          ctx.arc(14, cy, 4, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = p.dim;
+          const fs = W < 640 ? 10.5 : 11.5;
+          ctx.font = '600 ' + fs + 'px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif';
+          ctx.textAlign = 'left';
+          let label = I18N.catLabels[i];
+          // wrap long labels in two lines on narrow screens
+          const maxLabelW = plotL - 28;
+          if (ctx.measureText(label).width > maxLabelW) {
+            const words = label.split(' ');
+            if (words.length > 1 && I18N.locale !== 'zh') {
+              const mid = Math.ceil(words.length / 2);
+              const l1 = words.slice(0, mid).join(' ');
+              const l2 = words.slice(mid).join(' ');
+              ctx.fillText(l1, 24, cy - fs * 0.55);
+              ctx.fillText(l2, 24, cy + fs * 0.55);
+            } else {
+              let cut = label;
+              while (cut.length > 2 && ctx.measureText(cut + '…').width > maxLabelW) cut = cut.slice(0, -1);
+              ctx.fillText(cut + '…', 24, cy);
+            }
+          } else {
+            ctx.fillText(label, 24, cy);
+          }
+          ctx.globalAlpha = 1;
+        }
+
+        // axis baseline
+        ctx.strokeStyle = p.axisLine;
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(plotL, plotB + 0.5);
+        ctx.lineTo(plotR, plotB + 0.5);
+        ctx.stroke();
+        ctx.strokeStyle = p.border;
+        ctx.beginPath();
+        ctx.moveTo(plotL + 0.5, plotT);
+        ctx.lineTo(plotL + 0.5, plotB);
+        ctx.stroke();
+
+        // ticks + gridlines
+        const cfg = chooseTicks(spanDays, pxPerDay);
+        ctx.font = '600 11px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'top';
+        let t = alignFloor(vs, cfg);
+        let guard = 0;
+        while (t <= ve && guard++ < 600) {
+          if (t >= vs) {
+            const x = Math.round(xOf(t)) + 0.5;
+            ctx.strokeStyle = p.grid;
+            ctx.beginPath();
+            ctx.moveTo(x, plotT);
+            ctx.lineTo(x, plotB);
+            ctx.stroke();
+            ctx.strokeStyle = p.axisLine;
+            ctx.beginPath();
+            ctx.moveTo(x, plotB);
+            ctx.lineTo(x, plotB + 5);
+            ctx.stroke();
+            ctx.fillStyle = p.faint;
+            ctx.fillText(tickLabel(t, cfg), Math.min(Math.max(x, plotL + 24), plotR - 24), plotB + 11);
+          }
+          t = nextTick(t, cfg);
+        }
+
+        // points
+        screenPoints = [];
+        const baseR = { 3: 3.1, 4: 4.3, 5: 5.9 };
+        const labelRects = [];
+        for (const e of events) {
+          if (hiddenCats.has(e.category)) continue;
+          if (e.importance < minImp) continue;
+          if (e.t < vs || e.t > ve) continue;
+          const x = xOf(e.t);
+          if (x < plotL - 12 || x > plotR + 12) continue;
+          const y0 = plotT + e.lane * laneH;
+          const y = y0 + e.scatter * laneH;
+          const r = (baseR[e.importance] || 3) * boost;
+          const color = p.cat[e.category];
+          screenPoints.push({ e, x, y, r });
+          ctx.beginPath();
+          ctx.globalAlpha = 0.94;
+          ctx.fillStyle = color;
+          if (e.importance >= 4) {
+            ctx.shadowColor = color;
+            ctx.shadowBlur = (e.importance === 5 ? 13 : 6) * boost;
+          }
+          ctx.arc(x, y, r, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.shadowBlur = 0;
+          ctx.globalAlpha = 1;
+          if (e.importance === 5 && zoom > 1.6) {
+            ctx.strokeStyle = p.ring;
+            ctx.lineWidth = 1.2;
+            ctx.beginPath();
+            ctx.arc(x, y, r + 2.2, 0, Math.PI * 2);
+            ctx.stroke();
+          }
+          // title labels for milestones when zoomed in enough
+          if (e.importance === 5 && pxPerDay >= 14) {
+            const label = e.title.length > 30 ? e.title.slice(0, 29) + '…' : e.title;
+            ctx.font = '600 10.5px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif';
+            const tw = ctx.measureText(label).width;
+            const lx = Math.min(Math.max(x - tw / 2, plotL + 4), plotR - tw - 4);
+            const ly = y - r - 17;
+            const rect = { x: lx - 3, y: ly - 2, w: tw + 6, h: 15 };
+            let clash = rect.x < plotL || rect.x + rect.w > plotR;
+            for (const rct of labelRects) {
+              if (!(rect.x + rect.w < rct.x || rect.x > rct.x + rct.w || rect.y + rect.h < rct.y || rect.y > rct.y + rct.h)) {
+                clash = true;
+                break;
+              }
+            }
+            if (!clash) {
+              labelRects.push(rect);
+              ctx.fillStyle = p.dim;
+              ctx.textAlign = 'left';
+              ctx.textBaseline = 'alphabetic';
+              ctx.fillText(label, lx, ly + 11);
+              ctx.textBaseline = 'middle';
+            }
+          }
+        }
+
+        // hover / selected rings + guide
+        const active = screenPoints.find((sp) => sp.e.id === (hoverId || selectedId));
+        if (active) {
+          const isSel = active.e.id === selectedId;
+          const col = isSel ? p.accent2 : p.text;
+          ctx.strokeStyle = col;
+          ctx.globalAlpha = isSel ? 0.95 : 0.85;
+          ctx.lineWidth = isSel ? 2.2 : 1.6;
+          ctx.beginPath();
+          ctx.arc(active.x, active.y, active.r + 5.5, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.globalAlpha = 1;
+          // guide line to axis
+          ctx.strokeStyle = col;
+          ctx.globalAlpha = 0.35;
+          ctx.setLineDash([3, 4]);
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(active.x, plotT);
+          ctx.lineTo(active.x, plotB + 6);
+          ctx.stroke();
+          ctx.setLineDash([]);
+          ctx.globalAlpha = 1;
+          // date bubble on axis
+          const dtxt = active.e.date;
+          ctx.font = '700 11px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
+          const tw = ctx.measureText(dtxt).width + 14;
+          const bx = Math.min(Math.max(active.x - tw / 2, plotL + 2), plotR - tw - 2);
+          const by = plotB + 26;
+          ctx.fillStyle = p.cardSolid;
+          ctx.strokeStyle = col;
+          ctx.lineWidth = 1;
+          rr(ctx, bx, by, tw, 18, 6);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = p.text;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(dtxt, bx + tw / 2, by + 9.5);
+        }
+      }
+
+      function rr(c, x, y, w, h, r) {
+        c.beginPath();
+        c.moveTo(x + r, y);
+        c.arcTo(x + w, y, x + w, y + h, r);
+        c.arcTo(x + w, y + h, x, y + h, r);
+        c.arcTo(x, y + h, x, y, r);
+        c.arcTo(x, y, x + w, y, r);
+        c.closePath();
+      }
+
+      // ---------- minimap ----------
+      const BINS = 240;
+      const binCounts = new Array(BINS).fill(0);
+      for (const e of events) {
+        const b = Math.min(BINS - 1, Math.floor(((e.t - domainStart) / DOMAIN) * BINS));
+        binCounts[b]++;
+      }
+      let MW = 1, MH = 1;
+      function resizeMini() {
+        const r = minimap.getBoundingClientRect();
+        MW = Math.max(1, Math.round(r.width));
+        MH = Math.max(1, Math.round(r.height));
+        minimap.width = Math.round(MW * DPR);
+        minimap.height = Math.round(MH * DPR);
+        mctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      }
+      function drawMini() {
+        if (!MW || !MH) return;
+        const p = palette();
+        mctx.clearRect(0, 0, MW, MH);
+        const baseY = MH - 3;
+        const maxH = MH - 8;
+        const maxCount = Math.max(1, ...binCounts);
+        const bw = MW / BINS;
+        for (let i = 0; i < BINS; i++) {
+          if (!binCounts[i]) continue;
+          const h = Math.max(2, Math.sqrt(binCounts[i] / maxCount) * maxH);
+          mctx.fillStyle = p.accent;
+          mctx.globalAlpha = 0.42;
+          mctx.fillRect(i * bw, baseY - h, Math.max(1, bw - 0.6), h);
+        }
+        mctx.globalAlpha = 1;
+        // year ticks
+        mctx.font = '600 9px -apple-system, BlinkMacSystemFont, sans-serif';
+        mctx.fillStyle = p.faint;
+        mctx.textAlign = 'left';
+        mctx.textBaseline = 'top';
+        for (let y = 2023; y <= 2026; y++) {
+          const x = ((Date.UTC(y, 0, 1) - domainStart) / DOMAIN) * MW;
+          if (x > 2 && x < MW - 30) mctx.fillText(String(y), x + 3, 3);
+        }
+        // viewport window
+        let x1 = ((vs - domainStart) / DOMAIN) * MW;
+        let x2 = ((ve - domainStart) / DOMAIN) * MW;
+        if (x2 - x1 < 8) {
+          const c = (x1 + x2) / 2;
+          x1 = c - 4;
+          x2 = c + 4;
+        }
+        mctx.fillStyle = p.accent;
+        mctx.globalAlpha = 0.16;
+        mctx.fillRect(x1, 0, x2 - x1, MH);
+        mctx.globalAlpha = 1;
+        mctx.strokeStyle = p.accent;
+        mctx.lineWidth = 1.5;
+        rr(mctx, x1 + 0.75, 0.75, Math.max(4, x2 - x1 - 1.5), MH - 1.5, 5);
+        mctx.stroke();
+      }
+
+      // ---------- tooltip ----------
+      function hideTooltip() {
+        if (tooltip) tooltip.hidden = true;
+      }
+      function showTooltip(sp, px, py) {
+        const e = sp.e;
+        tooltip.replaceChildren();
+        const meta = document.createElement('div');
+        meta.className = 'axis-tip-meta';
+        const date = document.createElement('span');
+        date.className = 'axis-tip-date';
+        date.textContent = e.date;
+        meta.appendChild(date);
+        const badge = document.createElement('span');
+        badge.className = 'axis-tip-badge';
+        badge.style.setProperty('--cat', I18N.catColors[e.category]);
+        badge.textContent = I18N.catLabels[catIdx[e.category]];
+        meta.appendChild(badge);
+        const lvl = document.createElement('span');
+        lvl.className = 'axis-tip-level';
+        lvl.textContent = I18N.levels[e.importance] || '';
+        meta.appendChild(lvl);
+        tooltip.appendChild(meta);
+        const title = document.createElement('div');
+        title.className = 'axis-tip-title';
+        title.textContent = e.title;
+        tooltip.appendChild(title);
+        const org = document.createElement('div');
+        org.className = 'axis-tip-org';
+        org.textContent = e.org;
+        tooltip.appendChild(org);
+        const hint = document.createElement('div');
+        hint.className = 'axis-tip-hint';
+        hint.textContent = I18N.text.hint + ' →';
+        tooltip.appendChild(hint);
+
+        tooltip.hidden = false;
+        const tw = tooltip.offsetWidth;
+        const th = tooltip.offsetHeight;
+        let left = px + 16;
+        if (left + tw > W - 8) left = px - tw - 16;
+        left = Math.min(Math.max(left, 8), Math.max(8, W - tw - 8));
+        let top = py - th - 14;
+        if (top < 8) top = py + 18;
+        top = Math.min(Math.max(top, 8), Math.max(8, H - th - 8));
+        tooltip.style.left = left + 'px';
+        tooltip.style.top = top + 'px';
+      }
+
+      function findPoint(px, py) {
+        let best = null;
+        let bestD = 1e9;
+        for (const sp of screenPoints) {
+          const dx = px - sp.x;
+          const dy = py - sp.y;
+          if (Math.abs(dx) > 18 || Math.abs(dy) > 18) continue;
+          const d = Math.hypot(dx, dy);
+          const limit = Math.max(sp.r + 7, 12);
+          if (d <= limit && d < bestD) {
+            bestD = d;
+            best = sp;
+          }
+        }
+        return best;
+      }
+
+      // ---------- pointer interaction ----------
+      const ptrs = new Map();
+      let dragStartX = 0, dragStartVs = 0, dragStartSpan = 0;
+      let downPos = null, moved = false, downOnPoint = null;
+      let pinchStartDist = 0, pinchStartSpan = 0, pinchAnchorT = 0, pinchRatio = 0;
+
+      canvas.addEventListener('pointerdown', (ev) => {
+        canvas.setPointerCapture(ev.pointerId);
+        ptrs.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+        cancelAnimationFrame(animId);
+        if (ptrs.size === 1) {
+          const rect = canvas.getBoundingClientRect();
+          const px = ev.clientX - rect.left, py = ev.clientY - rect.top;
+          dragStartX = ev.clientX;
+          dragStartVs = vs;
+          dragStartSpan = ve - vs;
+          downPos = { x: ev.clientX, y: ev.clientY };
+          moved = false;
+          downOnPoint = findPoint(px, py);
+          canvas.classList.add('dragging');
+        } else if (ptrs.size === 2) {
+          const arr = Array.from(ptrs.values());
+          const a = arr[0], b = arr[1];
+          pinchStartDist = Math.hypot(a.x - b.x, a.y - b.y) || 1;
+          pinchStartSpan = ve - vs;
+          const rect = canvas.getBoundingClientRect();
+          const midX = (a.x + b.x) / 2 - rect.left;
+          pinchRatio = Math.min(Math.max((midX - plotL) / (plotR - plotL), 0), 1);
+          pinchAnchorT = vs + pinchRatio * (ve - vs);
+          moved = true;
+          downPos = null;
+          hideTooltip();
+        }
+      });
+
+      canvas.addEventListener('pointermove', (ev) => {
+        const rect = canvas.getBoundingClientRect();
+        if (ptrs.has(ev.pointerId)) ptrs.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+
+        if (ptrs.size === 2) {
+          const arr = Array.from(ptrs.values());
+          const a = arr[0], b = arr[1];
+          const dist = Math.hypot(a.x - b.x, a.y - b.y) || 1;
+          const factor = dist / pinchStartDist;
+          const newSpan = Math.min(Math.max(pinchStartSpan / factor, MIN_SPAN), DOMAIN);
+          const nvs = pinchAnchorT - pinchRatio * newSpan;
+          setView(nvs, nvs + newSpan);
+          return;
+        }
+        if (ptrs.size === 1 && downPos) {
+          const dx = ev.clientX - dragStartX;
+          if (Math.abs(ev.clientX - downPos.x) > 3 || Math.abs(ev.clientY - downPos.y) > 3) {
+            moved = true;
+            hideTooltip();
+          }
+          if (moved) {
+            const shift = (-dx / (plotR - plotL)) * dragStartSpan;
+            setView(dragStartVs + shift, dragStartVs + shift + dragStartSpan);
+            return;
+          }
+        }
+        // hover
+        const px = ev.clientX - rect.left;
+        const py = ev.clientY - rect.top;
+        const hit = findPoint(px, py);
+        const newHover = hit ? hit.e.id : null;
+        if (newHover !== hoverId) {
+          hoverId = newHover;
+          draw();
+        }
+        if (hit) showTooltip(hit, px, py);
+        else hideTooltip();
+      });
+
+      function endPointer(ev) {
+        if (!ptrs.has(ev.pointerId)) return;
+        const wasSingle = ptrs.size === 1;
+        if (wasSingle && !moved && downOnPoint) {
+          openPanel(downOnPoint.e);
+        }
+        ptrs.delete(ev.pointerId);
+        if (ptrs.size === 0) {
+          downPos = null;
+          downOnPoint = null;
+          moved = false;
+          canvas.classList.remove('dragging');
+        } else if (ptrs.size === 1) {
+          const only = Array.from(ptrs.values())[0];
+          dragStartX = only.x;
+          dragStartVs = vs;
+          dragStartSpan = ve - vs;
+          downPos = null;
+          downOnPoint = null;
+        }
+      }
+      canvas.addEventListener('pointerup', endPointer);
+      canvas.addEventListener('pointercancel', endPointer);
+      canvas.addEventListener('pointerleave', () => {
+        if (ptrs.size === 0) {
+          if (hoverId !== null) {
+            hoverId = null;
+            draw();
+          }
+          hideTooltip();
+        }
+      });
+
+      canvas.addEventListener(
+        'wheel',
+        (ev) => {
+          ev.preventDefault();
+          const rect = canvas.getBoundingClientRect();
+          const px = ev.clientX - rect.left;
+          const delta = ev.deltaMode === 1 ? ev.deltaY * 16 : ev.deltaY;
+          const factor = Math.exp(-delta * (ev.ctrlKey ? 0.012 : 0.0018));
+          zoomAt(Math.min(Math.max(factor, 0.25), 4), px);
+        },
+        { passive: false }
+      );
+
+      canvas.addEventListener('dblclick', (ev) => {
+        const rect = canvas.getBoundingClientRect();
+        const px = ev.clientX - rect.left;
+        cancelAnimationFrame(animId);
+        const span = (ve - vs) / 2.2;
+        const ratio = Math.min(Math.max((px - plotL) / (plotR - plotL), 0), 1);
+        const anchorT = vs + ratio * (ve - vs);
+        const s = Math.min(Math.max(anchorT - ratio * span, domainStart), domainEnd - span);
+        animateTo(s, s + Math.min(span, DOMAIN));
+      });
+
+      // minimap scrub
+      let miniDrag = false;
+      function miniCenter(ev) {
+        const rect = minimap.getBoundingClientRect();
+        const x = Math.min(Math.max(ev.clientX - rect.left, 0), rect.width);
+        const t = domainStart + (x / rect.width) * DOMAIN;
+        const span = ve - vs;
+        const c = clampView(t - span / 2, t + span / 2);
+        cancelAnimationFrame(animId);
+        vs = c[0];
+        ve = c[1];
+        hoverId = null;
+        hideTooltip();
+        draw();
+        drawMini();
+        updateRange();
+      }
+      minimap.addEventListener('pointerdown', (ev) => {
+        minimap.setPointerCapture(ev.pointerId);
+        miniDrag = true;
+        miniCenter(ev);
+      });
+      minimap.addEventListener('pointermove', (ev) => {
+        if (miniDrag) miniCenter(ev);
+      });
+      const endMini = () => (miniDrag = false);
+      minimap.addEventListener('pointerup', endMini);
+      minimap.addEventListener('pointercancel', endMini);
+
+      // ---------- detail panel ----------
+      const panel = document.getElementById('axis-panel');
+      const panelBody = document.getElementById('axis-panel-body');
+      const panelClose = document.getElementById('axis-panel-close');
+
+      function el(tag, cls, text) {
+        const n = document.createElement(tag);
+        if (cls) n.className = cls;
+        if (text != null) n.textContent = text;
+        return n;
+      }
+
+      function openPanel(e) {
+        selectedId = e.id;
+        panelBody.replaceChildren();
+        const color = I18N.catColors[e.category];
+        const meta = el('div', 'detail-meta');
+        const time = el('time', 'event-date', e.date);
+        meta.appendChild(time);
+        const cat = el('span', 'badge badge-cat');
+        cat.style.setProperty('--cat', color);
+        cat.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + I18N.catIcons[e.category] + '"></path></svg>';
+        cat.appendChild(document.createTextNode(I18N.catLabels[catIdx[e.category]]));
+        meta.appendChild(cat);
+        meta.appendChild(el('span', 'badge badge-region', I18N.regionLabels[e.region] || e.region));
+        const imp = el('span', 'imp detail-imp');
+        for (let i = 1; i <= 5; i++) {
+          const d = el('i', i <= e.importance ? 'on' : '', '◆');
+          imp.appendChild(d);
+        }
+        meta.appendChild(imp);
+        meta.appendChild(el('span', 'ecard-level lv-' + e.importance, I18N.levels[e.importance] || ''));
+        panelBody.appendChild(meta);
+
+        const h2 = el('h2', 'detail-title', e.title);
+        h2.id = 'axis-panel-title';
+        panelBody.appendChild(h2);
+        panelBody.appendChild(el('p', 'detail-org', e.org));
+        panelBody.appendChild(el('p', 'detail-summary', e.summary));
+        if (e.tags && e.tags.length) {
+          const tagWrap = el('div', 'detail-tags');
+          for (const tag of e.tags) tagWrap.appendChild(el('span', 'tag axis-tag', '#' + tag));
+          panelBody.appendChild(tagWrap);
+        }
+        panelBody.appendChild(el('div', 'detail-sources-title', I18N.text.sourcesLabel + ' · ' + e.sources.length));
+        const list = el('div', 'detail-sources-list');
+        for (const s of e.sources) {
+          const a = el('a', 'source detail-source type-' + s.type);
+          a.href = s.url;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.appendChild(el('span', 'source-type', I18N.sourceTypeLabels[s.type] || s.type));
+          a.appendChild(el('span', 'source-title', s.title));
+          let domain = '';
+          try { domain = new URL(s.url).hostname.replace(/^www\./, ''); } catch (err) {}
+          if (domain) a.appendChild(el('span', 'source-domain', domain));
+          const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          svg.setAttribute('viewBox', '0 0 24 24');
+          svg.setAttribute('fill', 'none');
+          svg.setAttribute('stroke', 'currentColor');
+          svg.setAttribute('stroke-width', '2');
+          svg.setAttribute('stroke-linecap', 'round');
+          svg.setAttribute('stroke-linejoin', 'round');
+          svg.setAttribute('aria-hidden', 'true');
+          const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          path.setAttribute('d', 'M7 17L17 7M9 7h8v8');
+          svg.appendChild(path);
+          a.appendChild(svg);
+          list.appendChild(a);
+        }
+        panelBody.appendChild(list);
+
+        panel.classList.add('is-open');
+        panel.setAttribute('aria-hidden', 'false');
+        draw();
+      }
+
+      function closePanel() {
+        if (!panel.classList.contains('is-open')) return;
+        panel.classList.remove('is-open');
+        panel.setAttribute('aria-hidden', 'true');
+        selectedId = null;
+        draw();
+      }
+      panelClose.addEventListener('click', closePanel);
+
+      // ---------- toolbar controls ----------
+      document.querySelectorAll('.axis-cat').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.cat;
+          if (hiddenCats.has(key)) hiddenCats.delete(key);
+          else hiddenCats.add(key);
+          const on = !hiddenCats.has(key);
+          btn.classList.toggle('is-active', on);
+          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+          draw();
+        });
+      });
+
+      const minImpBtn = document.getElementById('axis-minimp');
+      minImpBtn.addEventListener('click', () => {
+        minImp = minImp === 3 ? 4 : 3;
+        const on = minImp === 4;
+        minImpBtn.classList.toggle('is-active', on);
+        minImpBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        draw();
+      });
+
+      document.getElementById('axis-zoom-in').addEventListener('click', () => {
+        const center = (plotL + plotR) / 2;
+        const span = (ve - vs) / 1.7;
+        const s = Math.min(Math.max(vs + ((ve - vs) - span) / 2, domainStart), domainEnd - span);
+        animateTo(s, s + Math.min(span, DOMAIN));
+      });
+      document.getElementById('axis-zoom-out').addEventListener('click', () => {
+        const span = Math.min((ve - vs) * 1.7, DOMAIN);
+        const s = Math.min(Math.max(vs + ((ve - vs) - span) / 2, domainStart), domainEnd - span);
+        animateTo(s, s + span);
+      });
+      document.getElementById('axis-fit').addEventListener('click', () => {
+        animateTo(domainStart, domainEnd);
+      });
+
+      document.querySelectorAll('.axis-jump').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const y = Number(btn.dataset.year);
+          const s = Date.UTC(y, 0, 1);
+          const e = Math.min(domainEnd, Date.UTC(y + 1, 0, 1));
+          animateTo(s, e);
+        });
+      });
+
+      // theme toggle
+      const themeBtn = document.getElementById('theme-toggle');
+      themeBtn.addEventListener('click', () => {
+        const cur = document.documentElement.getAttribute('data-theme');
+        const next = cur === 'light' ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem('ai-timeline-theme', next); } catch (err) {}
+        draw();
+        drawMini();
+      });
+
+      // keyboard
+      document.addEventListener('keydown', (ev) => {
+        if (ev.target && /input|textarea/i.test(ev.target.tagName || '')) return;
+        if (ev.key === 'Escape') { closePanel(); return; }
+        if (ev.key === '+' || ev.key === '=') {
+          ev.preventDefault();
+          document.getElementById('axis-zoom-in').click();
+        } else if (ev.key === '-' || ev.key === '_') {
+          ev.preventDefault();
+          document.getElementById('axis-zoom-out').click();
+        } else if (ev.key === '0') {
+          document.getElementById('axis-fit').click();
+        } else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') {
+          ev.preventDefault();
+          const span = ve - vs;
+          const delta = (ev.key === 'ArrowLeft' ? -0.12 : 0.12) * span;
+          const c = clampView(vs + delta, ve + delta);
+          setView(c[0], c[1]);
+        }
+      });
+
+      // resize observer + init
+      if (typeof ResizeObserver !== 'undefined') {
+        new ResizeObserver(() => resize()).observe(stage);
+      }
+      window.addEventListener('resize', () => resize());
+      resize();
+    })();
+  </script>
+</BaseLayout>
