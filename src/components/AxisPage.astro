@@ -34,7 +34,6 @@ const axisData = events.map((e) => ({
   sources: e.sources,
 }));
 const dataJson = JSON.stringify(axisData).replace(/</g, '\\u003c');
-const safeJson = (obj: unknown) => JSON.stringify(obj).replace(/</g, '\\u003c');
 
 const isZh = locale === 'zh';
 const homeHref = isZh ? '../index.html' : '../../index.html';
@@ -42,6 +41,11 @@ const cardsHref = `${homeHref}?view=cards`;
 const langHref = isZh ? '../../en/axis/index.html' : '../../axis/index.html';
 
 const catCount = (k: string) => stats.byCategory[k] ?? 0;
+const regionCount = (k: string) => stats.byRegion[k] ?? 0;
+const yearCount = (y: string) => events.filter((e) => e.date.startsWith(y)).length;
+const visibleRegions = REGION_KEYS.filter((k) => regionCount(k) > 0);
+const yearsAsc = stats.years;
+const yearsDesc = [...stats.years].reverse();
 
 const clientI18n = {
   locale,
@@ -60,6 +64,10 @@ const clientI18n = {
     importanceUnit: t.importanceUnit,
     sourcesLabel: t.sourcesLabel,
     closeLabel: t.closeLabel,
+    showing: t.showing,
+    of: t.of,
+    pointsUnit: isZh ? '个事件点' : 'event dots',
+    noMatch: t.axisNoMatch,
     zh: isZh,
   },
 };
@@ -111,42 +119,121 @@ const clientI18n = {
     <section class="axis-toolbar-wrap" aria-label="Axis controls">
       <div class="container">
         <div class="toolbar axis-toolbar">
-          <div class="axis-legend" role="group" aria-label={t.categoryLabel}>
-            {CATEGORY_KEYS.map((k) => (
-              <button
-                class="chip chip-cat axis-cat is-active"
-                type="button"
-                data-cat={k}
-                style={`--chip-color:${catColor[k]}`}
-                aria-pressed="true"
-              >
-                <i class="chip-dot"></i>
-                {t.categories[k]}
-                <span class="chip-count">{catCount(k)}</span>
+          <div class="search-row">
+            <label class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M20 20l-3.5-3.5"></path>
+              </svg>
+              <input id="axis-search" type="search" placeholder={t.searchPlaceholder} autocomplete="off" spellcheck="false" />
+            </label>
+            <div class="view-switch" role="group" aria-label={t.axisModeLabel}>
+              <button class="view-btn axis-mode-btn is-active" type="button" data-axis-mode="lanes" aria-pressed="true" title={t.axisModeLanes}>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 6h18M3 12h18M3 18h18"></path>
+                  <circle cx="8" cy="6" r="1.4" fill="currentColor"></circle>
+                  <circle cx="15" cy="12" r="1.4" fill="currentColor"></circle>
+                  <circle cx="11" cy="18" r="1.4" fill="currentColor"></circle>
+                </svg>
+                <span>{t.axisModeLanes}</span>
               </button>
-            ))}
-          </div>
-          <div class="axis-controls">
-            <button class="chip axis-minimp" id="axis-minimp" type="button" aria-pressed="false">
-              ◆ {t.axisMajorOnly}
-            </button>
-            <div class="axis-zoom-btns">
-              <button class="icon-btn axis-zoom-btn" id="axis-zoom-out" type="button" title={t.axisZoomOut} aria-label={t.axisZoomOut}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
-              </button>
-              <button class="icon-btn axis-zoom-btn" id="axis-zoom-in" type="button" title={t.axisZoomIn} aria-label={t.axisZoomIn}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+              <button class="view-btn axis-mode-btn" type="button" data-axis-mode="mixed" aria-pressed="false" title={t.axisModeMixed}>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="7" cy="7" r="1.8"></circle>
+                  <circle cx="16" cy="5.5" r="1.6"></circle>
+                  <circle cx="11" cy="12.5" r="2"></circle>
+                  <circle cx="18.5" cy="14" r="1.7"></circle>
+                  <circle cx="6" cy="18.5" r="1.7"></circle>
+                  <circle cx="14.5" cy="19.5" r="1.5"></circle>
+                </svg>
+                <span>{t.axisModeMixed}</span>
               </button>
             </div>
-            <button class="chip axis-fit" id="axis-fit" type="button">{t.axisFit}</button>
           </div>
+
+          <div class="filter-row">
+            <span class="filter-label">{t.categoryLabel}</span>
+            <div class="chips" data-axis-group="category">
+              <button class="chip is-active" type="button" data-cat="all">{t.all}</button>
+              {CATEGORY_KEYS.map((k) => (
+                <button class="chip chip-cat is-active" type="button" data-cat={k} style={`--chip-color:${catColor[k]}`}>
+                  <i class="chip-dot"></i>
+                  {t.categories[k]}
+                  <span class="chip-count">{catCount(k)}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">{t.regionLabel}</span>
+            <div class="chips" data-axis-group="region">
+              <button class="chip is-active" type="button" data-region="all">{t.all}</button>
+              {visibleRegions.map((k) => (
+                <button class="chip" type="button" data-region={k}>
+                  {t.regions[k]}
+                  <span class="chip-count">{regionCount(k)}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">{t.yearLabel}</span>
+            <div class="chips" data-axis-group="year">
+              <button class="chip is-active" type="button" data-yfilter="all">{t.all}</button>
+              {yearsDesc.map((y) => (
+                <button class="chip" type="button" data-yfilter={y}>
+                  {y}
+                  <span class="chip-count">{yearCount(y)}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">{t.importanceLabel}</span>
+            <div class="chips" data-axis-group="importance">
+              <button class="chip is-active" type="button" data-imp="all">{t.importanceAll}</button>
+              <button class="chip" type="button" data-imp="major">{t.importanceMajor}</button>
+              <button class="chip" type="button" data-imp="milestone">{t.importanceMilestone}</button>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">{t.quickLabel}</span>
+            <div class="chips" data-quick-topics>
+              {t.quickTopics.map((topic) => (
+                <button class="chip chip-quick" type="button" data-quick={topic}>{topic}</button>
+              ))}
+            </div>
+          </div>
+
+          <div class="toolbar-foot">
+            <span class="result-count" id="axis-count">
+              {t.showing} <b>{stats.total}</b> {t.of} {stats.total} {isZh ? '个事件点' : 'event dots'}
+            </span>
+            <button id="axis-reset" class="reset-btn" type="button">{t.clearFilters}</button>
+          </div>
+
           <div class="axis-subbar">
             <div class="axis-range" id="axis-range"></div>
-            <div class="axis-jumps">
-              <span class="axis-jumps-label">{t.axisJumpLabel}</span>
-              {[...stats.years].reverse().map((y) => (
-                <button class="chip axis-jump" type="button" data-year={y}>{y}</button>
-              ))}
+            <div class="axis-subbar-right">
+              <div class="axis-zoom-btns">
+                <button class="icon-btn axis-zoom-btn" id="axis-zoom-out" type="button" title={t.axisZoomOut} aria-label={t.axisZoomOut}>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
+                </button>
+                <button class="icon-btn axis-zoom-btn" id="axis-zoom-in" type="button" title={t.axisZoomIn} aria-label={t.axisZoomIn}>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+                </button>
+                <button class="chip axis-fit" id="axis-fit" type="button">{t.axisFit}</button>
+              </div>
+              <div class="axis-jumps">
+                <span class="axis-jumps-label">{t.axisJumpLabel}</span>
+                {yearsAsc.map((y) => (
+                  <button class="chip axis-jump" type="button" data-year={y}>{y}</button>
+                ))}
+              </div>
             </div>
           </div>
         </div>
@@ -231,17 +318,25 @@ const clientI18n = {
         }
         return ((h >>> 0) % 100000) / 100000;
       }
+      const norm = (s) => (s || '').toLowerCase().trim();
 
       const events = raw
         .map((e) => {
           const t = Date.UTC(+e.date.slice(0, 4), +e.date.slice(5, 7) - 1, +e.date.slice(8, 10));
+          const search = [
+            e.id, e.date, e.org, e.tags.join(' '), e.title, e.summary,
+            I18N.catLabels[catIdx[e.category]] || '', I18N.regionLabels[e.region] || '',
+          ].join(' ').toLowerCase();
           return Object.assign({}, e, {
             t,
             lane: catIdx[e.category],
             scatter: 0.2 + 0.6 * hash01(e.id),
+            scatterY: 0.05 + 0.9 * hash01(e.id + '#y'),
+            search,
           });
         })
         .sort((a, b) => a.t - b.t);
+      const TOTAL = events.length;
 
       const domainStart = Date.UTC(2023, 0, 1);
       const domainEnd = Date.UTC(2027, 0, 1);
@@ -255,20 +350,48 @@ const clientI18n = {
       let animId = 0;
       let hoverId = null;
       let selectedId = null;
-      let minImp = 3;
-      const hiddenCats = new Set();
+      let visibleCount = TOTAL;
+
+      const state = {
+        mode: 'lanes',
+        hiddenCats: new Set(),
+        regions: new Set(),
+        years: new Set(),
+        imp: 'all',
+        query: '',
+      };
+      try {
+        const savedMode = localStorage.getItem('ai-timeline-axis-mode');
+        if (savedMode === 'lanes' || savedMode === 'mixed') state.mode = savedMode;
+      } catch (e) {}
 
       const stage = document.getElementById('axis-stage');
       const canvas = document.getElementById('axis-canvas');
       const ctx = canvas.getContext('2d');
       const tooltip = document.getElementById('axis-tooltip');
       const rangeEl = document.getElementById('axis-range');
+      const countEl = document.getElementById('axis-count');
+      const searchInput = document.getElementById('axis-search');
       const minimap = document.getElementById('axis-minimap');
       const mctx = minimap.getContext('2d');
 
       let W = 0, H = 0, DPR = 1;
       let plotL = 96, plotR = 1000, plotT = 14, plotB = 440, laneH = 70;
       let screenPoints = [];
+
+      function isVisible(e) {
+        if (state.hiddenCats.has(e.category)) return false;
+        if (state.regions.size && !state.regions.has(e.region)) return false;
+        if (state.years.size && !state.years.has(e.date.slice(0, 4))) return false;
+        if (state.imp === 'major' && e.importance < 4) return false;
+        if (state.imp === 'milestone' && e.importance < 5) return false;
+        if (state.query) {
+          for (const token of state.query.split(/\s+/)) {
+            if (token && !e.search.includes(token)) return false;
+          }
+        }
+        return true;
+      }
 
       function palette() {
         const cs = getComputedStyle(document.documentElement);
@@ -295,7 +418,11 @@ const clientI18n = {
 
       function layout() {
         const mobile = W < 640;
-        plotL = mobile ? 64 : 104;
+        if (state.mode === 'mixed') {
+          plotL = mobile ? 18 : 26;
+        } else {
+          plotL = mobile ? 64 : 104;
+        }
         plotR = W - 14;
         plotT = 14;
         const axisH = 46;
@@ -376,12 +503,7 @@ const clientI18n = {
 
       function fmtDate(t) {
         const d = new Date(t);
-        const y = d.getUTCFullYear();
-        const m = d.getUTCMonth() + 1;
-        const day = d.getUTCDate();
-        return I18N.locale === 'zh'
-          ? y + '-' + String(m).padStart(2, '0') + '-' + String(day).padStart(2, '0')
-          : y + '-' + String(m).padStart(2, '0') + '-' + String(day).padStart(2, '0');
+        return d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0');
       }
 
       function updateRange() {
@@ -392,6 +514,12 @@ const clientI18n = {
           '<span class="axis-range-label">' + I18N.text.range + '</span>' +
           '<b>' + fmtDate(vs) + '</b> → <b>' + fmtDate(ve) + '</b>' +
           '<span class="axis-zoom-tag">' + I18N.text.zoom + ' ' + zTxt + '×</span>';
+      }
+
+      function updateCount() {
+        visibleCount = 0;
+        for (const e of events) if (isVisible(e)) visibleCount++;
+        countEl.innerHTML = I18N.text.showing + ' <b>' + visibleCount + '</b> ' + I18N.text.of + ' ' + TOTAL + ' ' + I18N.text.pointsUnit;
       }
 
       // ---------- ticks ----------
@@ -466,6 +594,7 @@ const clientI18n = {
       function draw() {
         if (!W || !H) return;
         const p = palette();
+        const mixed = state.mode === 'mixed';
         const plotW = plotR - plotL;
         const plotH = plotB - plotT;
         const span = ve - vs;
@@ -476,55 +605,53 @@ const clientI18n = {
 
         ctx.clearRect(0, 0, W, H);
 
-        // lane bands + labels
+        // lane bands + labels (lanes mode only)
         ctx.textBaseline = 'middle';
-        for (let i = 0; i < CATS.length; i++) {
-          const y0 = plotT + i * laneH;
-          const key = CATS[i];
-          const hidden = hiddenCats.has(key);
-          if (i % 2 === 0) {
-            ctx.fillStyle = p.laneA;
-            ctx.fillRect(plotL, y0, plotW, laneH);
-          }
-          if (i > 0) {
-            ctx.strokeStyle = p.border;
-            ctx.lineWidth = 1;
-            ctx.beginPath();
-            ctx.moveTo(plotL, y0 + 0.5);
-            ctx.lineTo(plotR, y0 + 0.5);
-            ctx.stroke();
-          }
-          // gutter label
-          ctx.globalAlpha = hidden ? 0.35 : 1;
-          const cy = y0 + laneH / 2;
-          ctx.fillStyle = p.cat[key];
-          ctx.beginPath();
-          ctx.arc(14, cy, 4, 0, Math.PI * 2);
-          ctx.fill();
-          ctx.fillStyle = p.dim;
-          const fs = W < 640 ? 10.5 : 11.5;
-          ctx.font = '600 ' + fs + 'px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif';
-          ctx.textAlign = 'left';
-          let label = I18N.catLabels[i];
-          // wrap long labels in two lines on narrow screens
-          const maxLabelW = plotL - 28;
-          if (ctx.measureText(label).width > maxLabelW) {
-            const words = label.split(' ');
-            if (words.length > 1 && I18N.locale !== 'zh') {
-              const mid = Math.ceil(words.length / 2);
-              const l1 = words.slice(0, mid).join(' ');
-              const l2 = words.slice(mid).join(' ');
-              ctx.fillText(l1, 24, cy - fs * 0.55);
-              ctx.fillText(l2, 24, cy + fs * 0.55);
-            } else {
-              let cut = label;
-              while (cut.length > 2 && ctx.measureText(cut + '…').width > maxLabelW) cut = cut.slice(0, -1);
-              ctx.fillText(cut + '…', 24, cy);
+        if (!mixed) {
+          for (let i = 0; i < CATS.length; i++) {
+            const y0 = plotT + i * laneH;
+            const key = CATS[i];
+            const hidden = state.hiddenCats.has(key);
+            if (i % 2 === 0) {
+              ctx.fillStyle = p.laneA;
+              ctx.fillRect(plotL, y0, plotW, laneH);
             }
-          } else {
-            ctx.fillText(label, 24, cy);
+            if (i > 0) {
+              ctx.strokeStyle = p.border;
+              ctx.lineWidth = 1;
+              ctx.beginPath();
+              ctx.moveTo(plotL, y0 + 0.5);
+              ctx.lineTo(plotR, y0 + 0.5);
+              ctx.stroke();
+            }
+            ctx.globalAlpha = hidden ? 0.35 : 1;
+            const cy = y0 + laneH / 2;
+            ctx.fillStyle = p.cat[key];
+            ctx.beginPath();
+            ctx.arc(14, cy, 4, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = p.dim;
+            const fs = W < 640 ? 10.5 : 11.5;
+            ctx.font = '600 ' + fs + 'px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif';
+            ctx.textAlign = 'left';
+            let label = I18N.catLabels[i];
+            const maxLabelW = plotL - 28;
+            if (ctx.measureText(label).width > maxLabelW) {
+              const words = label.split(' ');
+              if (words.length > 1 && I18N.locale !== 'zh') {
+                const mid = Math.ceil(words.length / 2);
+                ctx.fillText(words.slice(0, mid).join(' '), 24, cy - fs * 0.55);
+                ctx.fillText(words.slice(mid).join(' '), 24, cy + fs * 0.55);
+              } else {
+                let cut = label;
+                while (cut.length > 2 && ctx.measureText(cut + '…').width > maxLabelW) cut = cut.slice(0, -1);
+                ctx.fillText(cut + '…', 24, cy);
+              }
+            } else {
+              ctx.fillText(label, 24, cy);
+            }
+            ctx.globalAlpha = 1;
           }
-          ctx.globalAlpha = 1;
         }
 
         // axis baseline
@@ -568,16 +695,21 @@ const clientI18n = {
 
         // points
         screenPoints = [];
+        visibleCount = 0;
         const baseR = { 3: 3.1, 4: 4.3, 5: 5.9 };
         const labelRects = [];
         for (const e of events) {
-          if (hiddenCats.has(e.category)) continue;
-          if (e.importance < minImp) continue;
+          if (!isVisible(e)) continue;
+          visibleCount++;
           if (e.t < vs || e.t > ve) continue;
           const x = xOf(e.t);
           if (x < plotL - 12 || x > plotR + 12) continue;
-          const y0 = plotT + e.lane * laneH;
-          const y = y0 + e.scatter * laneH;
+          let y;
+          if (mixed) {
+            y = plotT + 0.06 * plotH + e.scatterY * plotH * 0.88;
+          } else {
+            y = plotT + e.lane * laneH + e.scatter * laneH;
+          }
           const r = (baseR[e.importance] || 3) * boost;
           const color = p.cat[e.category];
           screenPoints.push({ e, x, y, r });
@@ -599,7 +731,6 @@ const clientI18n = {
             ctx.arc(x, y, r + 2.2, 0, Math.PI * 2);
             ctx.stroke();
           }
-          // title labels for milestones when zoomed in enough
           if (e.importance === 5 && pxPerDay >= 14) {
             const label = e.title.length > 30 ? e.title.slice(0, 29) + '…' : e.title;
             ctx.font = '600 10.5px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif';
@@ -607,7 +738,7 @@ const clientI18n = {
             const lx = Math.min(Math.max(x - tw / 2, plotL + 4), plotR - tw - 4);
             const ly = y - r - 17;
             const rect = { x: lx - 3, y: ly - 2, w: tw + 6, h: 15 };
-            let clash = rect.x < plotL || rect.x + rect.w > plotR;
+            let clash = rect.x < plotL || rect.x + rect.w > plotR || rect.y < plotT;
             for (const rct of labelRects) {
               if (!(rect.x + rect.w < rct.x || rect.x > rct.x + rct.w || rect.y + rect.h < rct.y || rect.y > rct.y + rct.h)) {
                 clash = true;
@@ -625,6 +756,14 @@ const clientI18n = {
           }
         }
 
+        if (visibleCount === 0) {
+          ctx.fillStyle = p.faint;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.font = '600 13px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif';
+          ctx.fillText(I18N.text.noMatch, plotL + plotW / 2, plotT + plotH / 2);
+        }
+
         // hover / selected rings + guide
         const active = screenPoints.find((sp) => sp.e.id === (hoverId || selectedId));
         if (active) {
@@ -637,7 +776,6 @@ const clientI18n = {
           ctx.arc(active.x, active.y, active.r + 5.5, 0, Math.PI * 2);
           ctx.stroke();
           ctx.globalAlpha = 1;
-          // guide line to axis
           ctx.strokeStyle = col;
           ctx.globalAlpha = 0.35;
           ctx.setLineDash([3, 4]);
@@ -648,7 +786,6 @@ const clientI18n = {
           ctx.stroke();
           ctx.setLineDash([]);
           ctx.globalAlpha = 1;
-          // date bubble on axis
           const dtxt = active.e.date;
           ctx.font = '700 11px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
           const tw = ctx.measureText(dtxt).width + 14;
@@ -709,7 +846,6 @@ const clientI18n = {
           mctx.fillRect(i * bw, baseY - h, Math.max(1, bw - 0.6), h);
         }
         mctx.globalAlpha = 1;
-        // year ticks
         mctx.font = '600 9px -apple-system, BlinkMacSystemFont, sans-serif';
         mctx.fillStyle = p.faint;
         mctx.textAlign = 'left';
@@ -718,7 +854,6 @@ const clientI18n = {
           const x = ((Date.UTC(y, 0, 1) - domainStart) / DOMAIN) * MW;
           if (x > 2 && x < MW - 30) mctx.fillText(String(y), x + 3, 3);
         }
-        // viewport window
         let x1 = ((vs - domainStart) / DOMAIN) * MW;
         let x2 = ((ve - domainStart) / DOMAIN) * MW;
         if (x2 - x1 < 8) {
@@ -863,7 +998,6 @@ const clientI18n = {
             return;
           }
         }
-        // hover
         const px = ev.clientX - rect.left;
         const py = ev.clientY - rect.top;
         const hit = findPoint(px, py);
@@ -926,11 +1060,11 @@ const clientI18n = {
         const rect = canvas.getBoundingClientRect();
         const px = ev.clientX - rect.left;
         cancelAnimationFrame(animId);
-        const span = (ve - vs) / 2.2;
+        const span = Math.min((ve - vs) / 2.2, DOMAIN);
         const ratio = Math.min(Math.max((px - plotL) / (plotR - plotL), 0), 1);
         const anchorT = vs + ratio * (ve - vs);
         const s = Math.min(Math.max(anchorT - ratio * span, domainStart), domainEnd - span);
-        animateTo(s, s + Math.min(span, DOMAIN));
+        animateTo(s, s + span);
       });
 
       // minimap scrub
@@ -979,8 +1113,7 @@ const clientI18n = {
         panelBody.replaceChildren();
         const color = I18N.catColors[e.category];
         const meta = el('div', 'detail-meta');
-        const time = el('time', 'event-date', e.date);
-        meta.appendChild(time);
+        meta.appendChild(el('time', 'event-date', e.date));
         const cat = el('span', 'badge badge-cat');
         cat.style.setProperty('--cat', color);
         cat.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + I18N.catIcons[e.category] + '"></path></svg>';
@@ -988,10 +1121,7 @@ const clientI18n = {
         meta.appendChild(cat);
         meta.appendChild(el('span', 'badge badge-region', I18N.regionLabels[e.region] || e.region));
         const imp = el('span', 'imp detail-imp');
-        for (let i = 1; i <= 5; i++) {
-          const d = el('i', i <= e.importance ? 'on' : '', '◆');
-          imp.appendChild(d);
-        }
+        for (let i = 1; i <= 5; i++) imp.appendChild(el('i', i <= e.importance ? 'on' : '', '◆'));
         meta.appendChild(imp);
         meta.appendChild(el('span', 'ecard-level lv-' + e.importance, I18N.levels[e.importance] || ''));
         panelBody.appendChild(meta);
@@ -1048,33 +1178,148 @@ const clientI18n = {
       }
       panelClose.addEventListener('click', closePanel);
 
-      // ---------- toolbar controls ----------
-      document.querySelectorAll('.axis-cat').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const key = btn.dataset.cat;
-          if (hiddenCats.has(key)) hiddenCats.delete(key);
-          else hiddenCats.add(key);
-          const on = !hiddenCats.has(key);
+      // ---------- filters ----------
+      const catGroup = document.querySelector('[data-axis-group="category"]');
+      const regionGroup = document.querySelector('[data-axis-group="region"]');
+      const yearGroup = document.querySelector('[data-axis-group="year"]');
+      const impGroup = document.querySelector('[data-axis-group="importance"]');
+
+      function refresh() {
+        updateCount();
+        draw();
+      }
+
+      function syncCatChips() {
+        Array.from(catGroup.querySelectorAll('.chip')).forEach((chip) => {
+          const v = chip.dataset.cat;
+          const on = v === 'all' ? state.hiddenCats.size === 0 : !state.hiddenCats.has(v);
+          chip.classList.toggle('is-active', on);
+          chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      }
+      catGroup.addEventListener('click', (ev) => {
+        const chip = ev.target.closest('.chip');
+        if (!chip) return;
+        const v = chip.dataset.cat;
+        if (v === 'all') state.hiddenCats.clear();
+        else if (state.hiddenCats.has(v)) state.hiddenCats.delete(v);
+        else state.hiddenCats.add(v);
+        syncCatChips();
+        refresh();
+      });
+
+      function syncSetChips(group, set, attr) {
+        Array.from(group.querySelectorAll('.chip')).forEach((chip) => {
+          const v = chip.dataset[attr];
+          const on = v === 'all' ? set.size === 0 : set.has(v);
+          chip.classList.toggle('is-active', on);
+          chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      }
+      regionGroup.addEventListener('click', (ev) => {
+        const chip = ev.target.closest('.chip');
+        if (!chip) return;
+        const v = chip.dataset.region;
+        if (v === 'all') state.regions.clear();
+        else if (state.regions.has(v)) state.regions.delete(v);
+        else state.regions.add(v);
+        syncSetChips(regionGroup, state.regions, 'region');
+        refresh();
+      });
+      yearGroup.addEventListener('click', (ev) => {
+        const chip = ev.target.closest('.chip');
+        if (!chip) return;
+        const v = chip.dataset.yfilter;
+        if (v === 'all') state.years.clear();
+        else if (state.years.has(v)) state.years.delete(v);
+        else state.years.add(v);
+        syncSetChips(yearGroup, state.years, 'yfilter');
+        refresh();
+      });
+      impGroup.addEventListener('click', (ev) => {
+        const chip = ev.target.closest('.chip');
+        if (!chip) return;
+        state.imp = chip.dataset.imp;
+        Array.from(impGroup.querySelectorAll('.chip')).forEach((c) => {
+          const on = c.dataset.imp === state.imp;
+          c.classList.toggle('is-active', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        refresh();
+      });
+
+      const quickTopics = document.querySelector('[data-quick-topics]');
+      function syncQuickChips() {
+        Array.from(quickTopics.querySelectorAll('.chip-quick')).forEach((chip) => {
+          const on = norm(chip.dataset.quick) === state.query;
+          chip.classList.toggle('is-active', on);
+          chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      }
+      quickTopics.addEventListener('click', (ev) => {
+        const chip = ev.target.closest('.chip-quick');
+        if (!chip) return;
+        const q = chip.dataset.quick || '';
+        searchInput.value = state.query === norm(q) ? '' : q;
+        state.query = norm(searchInput.value);
+        syncQuickChips();
+        refresh();
+      });
+
+      let searchTimer;
+      searchInput.addEventListener('input', () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => {
+          state.query = norm(searchInput.value);
+          syncQuickChips();
+          refresh();
+        }, 100);
+      });
+
+      document.getElementById('axis-reset').addEventListener('click', () => {
+        state.query = '';
+        searchInput.value = '';
+        state.regions.clear();
+        state.years.clear();
+        state.hiddenCats.clear();
+        state.imp = 'all';
+        syncQuickChips();
+        syncCatChips();
+        syncSetChips(regionGroup, state.regions, 'region');
+        syncSetChips(yearGroup, state.years, 'yfilter');
+        Array.from(impGroup.querySelectorAll('.chip')).forEach((c) => {
+          const on = c.dataset.imp === 'all';
+          c.classList.toggle('is-active', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        refresh();
+      });
+
+      // ---------- mode switch ----------
+      function setMode(mode, persist) {
+        state.mode = mode === 'mixed' ? 'mixed' : 'lanes';
+        document.querySelectorAll('.axis-mode-btn').forEach((btn) => {
+          const on = btn.dataset.axisMode === state.mode;
           btn.classList.toggle('is-active', on);
           btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-          draw();
         });
-      });
-
-      const minImpBtn = document.getElementById('axis-minimp');
-      minImpBtn.addEventListener('click', () => {
-        minImp = minImp === 3 ? 4 : 3;
-        const on = minImp === 4;
-        minImpBtn.classList.toggle('is-active', on);
-        minImpBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        layout();
+        hoverId = null;
+        hideTooltip();
         draw();
+        if (persist) {
+          try { localStorage.setItem('ai-timeline-axis-mode', state.mode); } catch (e) {}
+        }
+      }
+      document.querySelectorAll('.axis-mode-btn').forEach((btn) => {
+        btn.addEventListener('click', () => setMode(btn.dataset.axisMode, true));
       });
 
+      // ---------- zoom controls ----------
       document.getElementById('axis-zoom-in').addEventListener('click', () => {
-        const center = (plotL + plotR) / 2;
-        const span = (ve - vs) / 1.7;
+        const span = Math.min((ve - vs) / 1.7, DOMAIN);
         const s = Math.min(Math.max(vs + ((ve - vs) - span) / 2, domainStart), domainEnd - span);
-        animateTo(s, s + Math.min(span, DOMAIN));
+        animateTo(s, s + span);
       });
       document.getElementById('axis-zoom-out').addEventListener('click', () => {
         const span = Math.min((ve - vs) * 1.7, DOMAIN);
@@ -1107,9 +1352,15 @@ const clientI18n = {
 
       // keyboard
       document.addEventListener('keydown', (ev) => {
-        if (ev.target && /input|textarea/i.test(ev.target.tagName || '')) return;
+        if (ev.target && /input|textarea/i.test(ev.target.tagName || '')) {
+          if (ev.key === 'Escape' && ev.target === searchInput) searchInput.blur();
+          return;
+        }
         if (ev.key === 'Escape') { closePanel(); return; }
-        if (ev.key === '+' || ev.key === '=') {
+        if (ev.key === '/') {
+          ev.preventDefault();
+          searchInput.focus();
+        } else if (ev.key === '+' || ev.key === '=') {
           ev.preventDefault();
           document.getElementById('axis-zoom-in').click();
         } else if (ev.key === '-' || ev.key === '_') {
@@ -1131,6 +1382,12 @@ const clientI18n = {
         new ResizeObserver(() => resize()).observe(stage);
       }
       window.addEventListener('resize', () => resize());
+      syncCatChips();
+      syncSetChips(regionGroup, state.regions, 'region');
+      syncSetChips(yearGroup, state.years, 'yfilter');
+      syncQuickChips();
+      setMode(state.mode, false);
+      updateCount();
       resize();
     })();
   </script>
