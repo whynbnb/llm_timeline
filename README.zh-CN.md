@@ -1,0 +1,83 @@
+# LLM 时间线
+
+[English](README.md) | 中文
+
+2023 年至今全球与中国 AI 关键事件的双语档案：**结构化 YAML 数据源 + Astro 静态站点**，构建为精美、可完全离线阅读的静态 HTML 站点。
+
+**在线站点：** https://whynbnb.github.io/llm_timeline/
+
+| | 时间线 / 卡片 | 可缩放时间轴 |
+| --- | --- | --- |
+| 中文 | [/](https://whynbnb.github.io/llm_timeline/) | [/axis/](https://whynbnb.github.io/llm_timeline/axis/) |
+| English | [/en/](https://whynbnb.github.io/llm_timeline/en/) | [/en/axis/](https://whynbnb.github.io/llm_timeline/en/axis/) |
+
+## 数据概览
+
+**600 条事件 · 1208 条来源链接 · 87% 为一手资料**（截至 2026-12-17）
+
+- **年份：** 2023（93）· 2024（138）· 2025（154）· 2026（215）
+- **分类：** 模型与产品 289 · 开源与工具 96 · 融资与商业 62 · 政策与安全 61 · 研究与论文 57 · 算力与硬件 35
+- **地区：** 美国 396 · 中国 161 · 英国 23 · 欧盟 16 · 全球 3 · 韩国 1
+- **来源：** 官方博客/公告 691 · 代码仓库 146 · 论文 121 · 政府与监管文件 71 · 交易所文件 25 · 媒体报道 154
+- **重点覆盖：** Google / DeepMind、OpenAI、Anthropic、Meta、DeepSeek、xAI（Grok）—— 2023–2026 全部模型版本与关键事件
+
+数据原则：
+
+1. **只收重要的**：不收录传闻与未证实爆料。
+2. **精确、具体**：日期精确到日；摘要包含硬信息（版本、参数量、金额、估值、上下文长度、基准分数）。
+3. **一手资料优先**：官方博客、论文、政府公告、监管/交易所文件、代码仓库；媒体仅作补充。
+4. **国内外均衡**：中国、美国、欧洲及其他地区按同一标准收录。
+
+完整字段规范见 [`docs/SCHEMA.md`](docs/SCHEMA.md)。
+
+## 站点功能
+
+- **时间线与卡片视图**（`/`、`/en/`）：年/月分组、里程碑卡片横跨两列、详情弹层展示全部来源、全文搜索、多选筛选（分类、地区、年份、重要度）、热门公司快捷筛选、可点击 `#标签`、深/浅色主题。
+- **可缩放时间轴**（`/axis/`、`/en/axis/`）：Canvas 绘制 600 个事件点，支持平滑缩放/平移、自适应刻度（年 → 小时）、缩略图、悬停提示、详情面板、**分类泳道 / 混合**点位模式、简化筛选栏，以及 2023 → 2026 正序「快速定位」。
+- **离线可用**：构建后直接双击 `dist/index.html` 即可打开 —— CSS 全部内联，站内链接均为相对路径。
+
+## 技术栈
+
+- [Astro](https://astro.build/) 静态构建，无 UI 框架，仅少量原生 JS 实现交互
+- 手写 CSS（深/浅色主题、响应式、打印样式），零外部字体与请求
+- `yaml` 包 + 自写脚本完成 Schema 校验与链接检查
+
+## 快速开始
+
+```bash
+npm install
+npm run dev            # 本地预览 http://localhost:4321
+npm run build          # 生成静态站点到 dist/
+npm run validate       # Schema 校验
+npm run check-links    # 来源链接可达性检查（可选 --limit 20、--proxy <url>）
+```
+
+## 参与贡献
+
+1. 按日期升序将事件插入 `src/data/events/<年份>.yaml`，遵循 [`docs/SCHEMA.md`](docs/SCHEMA.md)。
+2. 实际打开确认**一手来源**；确实没有时才使用 `type: news`。
+3. 写精确事实：主体 + 动作 + 版本号 / 参数量 / 金额 / 估值 / 基准分数。
+4. 运行 `npm run validate && npm run build`，然后提交 PR。
+
+## 部署
+
+推送到 `main` 会触发 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)，自动校验数据、构建站点并将 `dist/` 发布到 GitHub Pages（仓库 Settings → Pages 的 Source 选择 **GitHub Actions**）。站点地址配置在 `astro.config.mjs`。
+
+## 目录结构
+
+```
+├── astro.config.mjs
+├── docs/SCHEMA.md                 # 数据规范
+├── scripts/
+│   ├── validate.mjs               # Schema 校验
+│   └── check-links.mjs            # 来源链接检查
+├── src/
+│   ├── components/TimelinePage.astro   # 时间线 + 卡片视图
+│   ├── components/AxisPage.astro       # 可缩放时间轴界面
+│   ├── data/events/2023–2026.yaml      # 数据源
+│   ├── layouts/BaseLayout.astro
+│   ├── lib/                            # schema / i18n / 数据加载
+│   ├── pages/                          # /, /en/, /axis/, /en/axis/
+│   └── styles/global.css
+└── dist/                          # 构建产物（生成后）
+```

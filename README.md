@@ -1,152 +1,83 @@
-# AI 时间线 · AI Timeline
+# LLM Timeline
 
-2023 年至今全球与中国 AI 关键事件的双语档案：**结构化 YAML 数据源 + Astro 静态站点**，构建为精美的静态 HTML 文档，离线可读、易于维护。
+English | [中文](README.zh-CN.md)
 
-- 中文文档：`/`（构建后为 `dist/index.html`）· 时间轴界面 `/axis/`（`dist/axis/index.html`）
-- 英文文档：`/en/`（构建后为 `dist/en/index.html`）· 时间轴界面 `/en/axis/`（`dist/en/axis/index.html`）
+A bilingual (English / Chinese) archive of key AI events from 2023 to today: a **structured YAML dataset + Astro static site** rendered as a polished, fully offline-capable static HTML site.
 
-## 收录范围
+**Live site:** https://whynbnb.github.io/llm_timeline/
 
-只收录有明确官方发布或权威一手资料的重要事件，覆盖六个分类，国内外均衡：
-
-| 分类 | 说明 | 示例 |
+| | Timeline & Cards | Zoomable Time Axis |
 | --- | --- | --- |
-| `model` 模型与产品 | 闭源/商用模型发布、旗舰产品更新 | GPT-4、Claude、Gemini、DeepSeek-R1、豆包 |
-| `opensource` 开源与工具 | 开源权重模型、框架、AI 编程/Agent 工具 | Llama 3、Qwen、DeepSeek-V3、MCP、Claude Code |
-| `research` 研究与论文 | 重要论文、技术报告、基准与科学突破 | AlphaFold 3、o1 技术报告、IMO 金牌 |
-| `compute` 算力与硬件 | GPU/ASIC、数据中心、算力投资与芯片管制 | NVIDIA 市值、Stargate、华为昇腾、大基金三期 |
-| `policy` 政策与安全 | 法律法规、行政令、诉讼、安全与治理 | 欧盟 AI 法案、生成式 AI 管理暂行办法 |
-| `business` 融资与商业 | 融资、估值、并购、IPO、重大合作 | OpenAI 融资、Anthropic、月之暗面 |
+| 中文 | [/](https://whynbnb.github.io/llm_timeline/) | [/axis/](https://whynbnb.github.io/llm_timeline/axis/) |
+| English | [/en/](https://whynbnb.github.io/llm_timeline/en/) | [/en/axis/](https://whynbnb.github.io/llm_timeline/en/axis/) |
 
-每条事件包含：精确到日的日期、重要度（3–5）、地区、主导机构、标签、中英文标题与摘要（含版本号/金额/规模等硬信息）、以及优先一手来源的链接（官方博客、论文、政府公告、公告文件、代码仓库）。
+## Dataset
 
-完整字段规范见 [`docs/SCHEMA.md`](docs/SCHEMA.md)。
+**600 events · 1,208 source links · 87% primary sources** (as of 2026-12-17)
 
-## 当前数据概览（2026-12-17）
+- **Years:** 2023 (93) · 2024 (138) · 2025 (154) · 2026 (215)
+- **Categories:** `model` 289 · `opensource` 96 · `business` 62 · `policy` 61 · `research` 57 · `compute` 35
+- **Regions:** US 396 · China 161 · UK 23 · EU 16 · Global 3 · Korea 1
+- **Sources:** official blogs/announcements 691 · repos 146 · papers 121 · government 71 · filings 25 · media 154
+- **Deep coverage:** Google / DeepMind, OpenAI, Anthropic, Meta, DeepSeek, xAI (Grok) — every model release and key event from 2023–2026
 
-| 年份 | 事件数 |
-| --- | ---: |
-| 2023 | 93 |
-| 2024 | 138 |
-| 2025 | 154 |
-| 2026（截至 12 月 17 日） | 215 |
-| **合计** | **600** |
+Data principles:
 
-- 来源链接 **1208 条**，其中 **87%** 为一手资料（官方博客/公告 691、代码仓库 146、论文 121、政府与监管文件 71、交易所文件 25；媒体报道 154 仅作补充）。
-- 分类分布：模型与产品 289 · 开源与工具 96 · 研究与论文 57 · 算力与硬件 35 · 政策与安全 61 · 融资与商业 62。
-- 地区分布：美国 396 · 中国 161 · 英国 23 · 欧盟 16 · 全球 3 · 韩国 1。
-- **主流公司专题强化**（均覆盖 2023–2026 全部模型版本与关键事件）：
-  - **Google / Google DeepMind**：Bard、PaLM 2、Gemini 1.0/1.5/2.0/2.5/3/3.1/3.5/4 系列、Gemma 1–4、Veo、Imagen、Nano Banana、Lyria、Genie 等（相关事件 116 条）
-  - **OpenAI**：GPT-4/GPT-4o/GPT-4.1/4.5/GPT-5.x/GPT-6.x 全系、o1/o3/o4、Sora、DALL·E、gpt-image、gpt-oss、实时语音系列等（107 条）
-  - **Meta**：LLaMA/Llama 2/3/3.1/3.2/3.3/4、Code Llama、Llama Guard、Emu、Movie Gen、SAM 系列、Muse 系列等（68 条）
-  - **Anthropic**：Claude 2/2.1/3/3.5/3.7/4/4.5/4.6/Sonnet 5/Opus 5/Fable & Mythos 5 等（62 条）
-  - **DeepSeek**：V2/V3/R1/V3.1/V3.2/V4/V4.1、开源周、3FS、DSA 等（61 条）
-  - **xAI / Grok**：Grok-1/1.5/1.5V/2/3/4/4.1/4.2–4.7、Grok Imagine、Grok Voice 等（38 条）
-- 页面顶部工具栏提供「热门」快捷筛选（OpenAI · Anthropic · Google · Grok · DeepSeek · NVIDIA · Meta · Qwen），也可点击任意事件卡片上的 `#标签` 按标签筛选。
+1. **Significant only** — no rumours or unconfirmed leaks.
+2. **Precise** — exact dates; hard facts in summaries (versions, parameters, amounts, valuations, context lengths, benchmark scores).
+3. **Primary sources first** — official blogs, papers, government/regulatory or exchange filings, code repos; media only as a supplement.
+4. **Balanced** — China, the US, Europe and the rest of the world judged by the same bar.
 
-## 技术栈
+Full field reference: [`docs/SCHEMA.md`](docs/SCHEMA.md).
 
-- **数据源**：`src/data/events/<year>.yaml`（2023–2026 各一个文件），纯文本、可 diff、可 review。
-- **站点**： [Astro](https://astro.build/) 静态构建（无客户端框架，仅少量原生 JS 实现筛选/搜索/排序/主题切换）。
-- **样式**：手写 CSS（深/浅色主题、响应式、打印样式），零外部字体/请求。
-- **校验**：`yaml` 包 + 自写脚本做 Schema 校验与链接可达性检查。
+## Features
 
-## 快速开始
+- **Timeline & Card views** (`/`, `/en/`): year/month grouping, milestone cards spanning two columns, detail modal with all sources, full-text search, multi-select filters (category, region, year, importance), quick-pick company chips, clickable `#tags`, dark/light theme.
+- **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 600-point timeline with smooth zoom/pan, adaptive ticks (year → hour), minimap, hover tooltips, detail panel, **lanes / mixed** dot layouts, compact filter bar, and ascending 2023 → 2026 jump buttons.
+- **Offline ready:** double-click `dist/index.html` after building — CSS is inlined and all links are relative.
+
+## Tech Stack
+
+- [Astro](https://astro.build/) static build, no UI framework, a little vanilla JS for interactivity
+- Hand-written CSS (dark/light themes, responsive, print styles), zero external fonts or requests
+- `yaml` package + custom scripts for schema validation and link checking
+
+## Quick Start
 
 ```bash
 npm install
-npm run dev        # http://localhost:4321 本地预览
-npm run build      # 生成静态站点到 dist/
-npm run preview    # 预览构建结果
+npm run dev            # local preview at http://localhost:4321
+npm run build          # build static site into dist/
+npm run validate       # schema check
+npm run check-links    # source link reachability (optional --limit 20, --proxy <url>)
 ```
 
-构建产物 `dist/` 可直接部署到 GitHub Pages、Vercel、Netlify、Cloudflare Pages 或任意静态文件服务器。
-部署前把 `astro.config.mjs` 中的 `site` 改成实际域名即可。
+## Contributing
 
-也可以**不启动任何服务器，直接双击 `dist/index.html` 在浏览器本地打开**（`file://` 协议）：CSS 已全部内联进 HTML，站内链接均为相对路径，中英文切换、筛选、搜索、主题切换均可正常使用。
+1. Insert the event in date order into `src/data/events/<year>.yaml` following [`docs/SCHEMA.md`](docs/SCHEMA.md).
+2. Open and verify a **primary source**; use `type: news` only when none exists.
+3. Write precise facts: actor + action + version / parameters / amount / valuation / benchmark.
+4. Run `npm run validate && npm run build`, then open a PR.
 
-## 维护流程
+## Deployment
 
-### 新增 / 修改事件
+Pushes to `main` trigger [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which validates the data, builds the site and deploys `dist/` to GitHub Pages (source: **GitHub Actions** in repository Settings → Pages). The site URL is configured in `astro.config.mjs`.
 
-1. 在 `src/data/events/<年份>.yaml` 中按日期升序插入条目，遵循 [`docs/SCHEMA.md`](docs/SCHEMA.md)。
-2. 为事件找到**一手来源**并实际打开确认：官方博客/公告、arXiv/期刊论文、政府网站、SEC/交易所文件、GitHub 仓库。媒体报道只在没有一手来源时使用（`type: news`）。
-3. 标题与摘要写精确事实：主体 + 动作 + 版本号/参数量/金额/估值/基准分数。
-4. 运行校验：
-
-```bash
-npm run validate      # 字段、枚举、日期、id 唯一性、排序检查
-npm run check-links   # 检查所有来源链接可访问（可选 --limit 20 先抽查）
-npm run build         # 重新生成 HTML
-```
-
-### 链接检查与代理
-
-```bash
-npm run check-links
-# 网络受限时使用代理（任选其一）：
-node scripts/check-links.mjs --proxy http://192.168.31.101:19998
-CHECK_PROXY=http://192.168.31.101:19998 npm run check-links
-```
-
-> 部分网站对 `curl` 反爬会返回 403，但浏览器可正常访问；脚本会把非 2xx/3xx 全部列出，需人工确认。
-
-### 数据文件一览
+## Project Structure
 
 ```
-src/data/events/
-├── 2023.yaml   # 2023 年事件
-├── 2024.yaml   # 2024 年事件
-├── 2025.yaml   # 2025 年事件
-└── 2026.yaml   # 2026 年事件（持续追加）
-```
-
-## 站点功能
-
-- **两种完整视图，随时切换**（工具栏分段按钮或顶部导航，选择记忆到 `localStorage`，筛选/搜索/排序状态在两套视图间共享）：
-  - **时间线视图**：按年份 / 月份分组，竖向时间轴，分类色条与圆点；支持「最新在前 / 最早在前」切换。
-  - **卡片视图**：按年份分组 + 自适应网格卡片；每张卡片分层呈现日期块（日 / 年.月）、重要度星级与等级（里程碑 / 重大 / 进展）、分类与地区徽标、标题、摘要（限行预览）、机构、可点击标签、来源类型统计（官方 / 论文 / 监管文件 / 代码仓库 / 媒体报道 ×N）与「查看详情」入口。`importance: 5` 的里程碑卡片在宽屏下横跨两列并带有专属渐变描边与更大的标题层级。
-- **详情弹层**：点击卡片或「查看详情」打开居中详情面板（移动端为底部抽屉式），展示完整摘要、标签、全部来源（类型徽标 + 标题 + 域名，可直达原文）；支持点击遮罩、关闭按钮或 `Esc` 关闭，自动管理焦点与页面滚动；也可在图钉式的 `#标签` 上点击直接筛选。
-- **独立时间轴界面**：`/axis/`（英文 `/en/axis/`，顶部导航「时间轴」进入）——把所有事件点铺在一条**可任意缩放**的时间轴上（Canvas 绘制）：
-  - **两种点位模式**（工具栏切换，记忆到 `localStorage`）：「分类泳道」按六个分类分泳道展示；「混合」去掉泳道分隔，全部事件点在整幅画布内混合排布、仅以颜色区分类别。
-  - 每个事件一个光点，大小与光晕随重要度递增；放大到足够倍数后里程碑事件显示标题标注，坐标刻度自动细分（年 → 月 → 周 → 日 → 小时）。
-  - **简化筛选栏**：搜索（标题、摘要、机构、标签）、分类（全部 / 多选开关）、地区、年份、重要度（全部 / ≥4 重大 / =5 里程碑）、热门公司，实时更新事件点与计数（如 `显示 161 / 600 个事件点`），可一键重置筛选。
-  - 交互：滚轮 / 双指捏合缩放（以光标为锚点）、拖拽平移、双击放大、`+` / `-` / `0` / 方向键 / `/` 快捷键、全览与「快速定位」年份按钮（2023 → 2026 正序，带平滑过渡动画）。
-  - 底部缩略图（minimap）展示全量密度与当前可见窗口，可点击 / 拖动快速定位；同时显示可见范围与缩放倍率读数。
-  - 悬停显示事件提示卡（日期、分类、等级、标题、机构）；点击事件点打开右侧详情面板（移动端底部抽屉），展示完整摘要、标签与可直达的全部来源。
-- **多维筛选**：分类、地区、年份（多选）、重要度（≥4 / =5）、全文搜索（标题、摘要、机构、标签中英文均可，多关键词空格分隔），实时显示结果计数；提供「热门」公司/主题快捷筛选，点击任意事件卡片上的 `#标签` 也可直接按该标签筛选（例如 `#DeepSeek`）。
-- **来源标注**：每个来源带类型徽标（官方 / 论文 / 监管文件 / 公告文件 / 代码仓库 / 媒体报道），点击直达原文。
-- **主题**：默认深色，可切换浅色（记忆到 `localStorage`，首次跟随系统偏好）。
-- **快捷键**：`/` 聚焦搜索框，`Esc` 失焦。
-- **响应式与打印**：移动端自适应，打印时隐藏交互控件。
-
-## 目录结构
-
-```
-.
 ├── astro.config.mjs
-├── package.json
-├── docs/SCHEMA.md              # 数据规范
+├── docs/SCHEMA.md                 # data schema
 ├── scripts/
-│   ├── validate.mjs            # Schema 校验
-│   └── check-links.mjs         # 来源链接可达性检查
+│   ├── validate.mjs               # schema validation
+│   └── check-links.mjs            # source link checker
 ├── src/
-│   ├── components/TimelinePage.astro   # 时间线 + 卡片视图
-│   ├── components/AxisPage.astro       # 可缩放时间轴界面
-│   ├── data/events/*.yaml      # 数据源
+│   ├── components/TimelinePage.astro   # timeline + card views
+│   ├── components/AxisPage.astro       # zoomable time axis
+│   ├── data/events/2023–2026.yaml      # dataset
 │   ├── layouts/BaseLayout.astro
-│   ├── lib/                    # schema / i18n / 数据加载与统计
-│   ├── pages/index.astro       # 中文时间线/卡片
-│   ├── pages/axis/index.astro  # 中文时间轴
-│   ├── pages/en/index.astro    # 英文时间线/卡片
-│   ├── pages/en/axis/index.astro # 英文时间轴
+│   ├── lib/                            # schema / i18n / data loading
+│   ├── pages/                          # /, /en/, /axis/, /en/axis/
 │   └── styles/global.css
-└── dist/                       # 构建产物（生成后）
+└── dist/                          # build output (generated)
 ```
-
-## 数据原则
-
-1. **只收重要的**：每个季度约 10–20 条关键事件，不收录传闻与未证实爆料。
-2. **精确、具体**：日期精确到日；摘要有硬信息（版本、参数、金额、估值、上下文长度、基准分数）。
-3. **一手资料优先**：官方博客、论文、政府公告、监管/交易所文件、代码仓库；媒体仅作补充。
-4. **国内外均衡**：中国与美国、欧洲及其他地区按同一标准收录。
