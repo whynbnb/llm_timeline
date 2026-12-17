@@ -65,7 +65,7 @@ export const UI = {
       '数据以 YAML 维护于 src/data/events/，通过 Astro 构建为静态站点。欢迎按 docs/SCHEMA.md 规范补充与修正。',
     footerUpdated: '构建于',
     langSwitch: 'English',
-    langSwitchHref: '/en/',
+    langSwitchHref: 'en/index.html',
     themeToggle: '切换主题',
     methodologyTitle: '关于本时间线',
     methodology: [
@@ -142,7 +142,7 @@ export const UI = {
       'Data is maintained as YAML in src/data/events/ and built into a static site with Astro. Contributions follow docs/SCHEMA.md.',
     footerUpdated: 'Built on',
     langSwitch: '中文',
-    langSwitchHref: '/',
+    langSwitchHref: '../index.html',
     themeToggle: 'Toggle theme',
     methodologyTitle: 'About this timeline',
     methodology: [

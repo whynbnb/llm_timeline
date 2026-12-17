@@ -55,6 +55,8 @@ npm run preview    # 预览构建结果
 构建产物 `dist/` 可直接部署到 GitHub Pages、Vercel、Netlify、Cloudflare Pages 或任意静态文件服务器。
 部署前把 `astro.config.mjs` 中的 `site` 改成实际域名即可。
 
+也可以**不启动任何服务器，直接双击 `dist/index.html` 在浏览器本地打开**（`file://` 协议）：CSS 已全部内联进 HTML，站内链接均为相对路径，中英文切换、筛选、搜索、主题切换均可正常使用。
+
 ## 维护流程
 
 ### 新增 / 修改事件
