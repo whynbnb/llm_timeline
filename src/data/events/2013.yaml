@@ -55,11 +55,11 @@
     - 变分推断
   title:
     zh: Kingma 与 Welling 发表 VAE 论文，提出变分自编码器
-    en: "Kingma and Welling post the VAE paper, introducing variational autoencoders"
+    en: Kingma and Welling post the VAE paper, introducing variational autoencoders
   summary:
-    zh: Diederik Kingma 与 Max Welling 发表《Auto-Encoding Variational Bayes》，提出重参数化技巧与变分自编码器（VAE），让带连续隐变量的概率模型可以用随机梯度高效训练；VAE 与 GAN、扩散模型并列成为生成模型的重要路线，也是 Stable Diffusion 中图像压缩器的前身技术。
-    en: "Diederik Kingma and Max Welling posted \"Auto-Encoding Variational Bayes\", introducing the reparameterization trick and variational autoencoders (VAEs), which made continuous latent-variable models trainable with stochastic gradients; VAEs became a major generative-model family alongside GANs and diffusion models."
+    zh: Diederik Kingma 与 Max Welling 发表《Auto-Encoding Variational Bayes》，提出重参数化技巧与变分自编码器（VAE），让带连续隐变量的概率模型可以用随机梯度高效训练；VAE 与 GAN、扩散模型并列成为生成模型的重要路线，也是 Stable Diffusion 中图像压缩器的前身技术（arXiv:1312.6114）。
+    en: Diederik Kingma and Max Welling posted "Auto-Encoding Variational Bayes", introducing the reparameterization trick and variational autoencoders (VAEs), which made continuous latent-variable models trainable with stochastic gradients; VAEs became a major generative-model family alongside GANs and diffusion models (arXiv:1312.6114).
   sources:
     - type: paper
-      title: "Auto-Encoding Variational Bayes (arXiv:1312.6114)"
+      title: Auto-Encoding Variational Bayes (arXiv:1312.6114)
       url: https://arxiv.org/abs/1312.6114

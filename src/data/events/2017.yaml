@@ -100,13 +100,13 @@
     - OpenAI
   title:
     zh: OpenAI 发表 PPO 论文，成为强化学习与 RLHF 常用算法
-    en: "OpenAI posts the PPO paper, later a staple of RLHF"
+    en: OpenAI posts the PPO paper, later a staple of RLHF
   summary:
-    zh: John Schulman 等 OpenAI 研究者发表《Proximal Policy Optimization Algorithms》，提出带裁剪代理目标的近端策略优化（PPO），在保留 TRPO 稳定性的同时实现更简单、样本效率更高，在 Atari 与模拟机器人任务上优于其他在线策略梯度方法；PPO 后来成为 InstructGPT、ChatGPT 等模型进行 RLHF 训练的默认算法。
-    en: "John Schulman and OpenAI colleagues posted \"Proximal Policy Optimization Algorithms\", introducing PPO with a clipped surrogate objective that keeps the stability of TRPO while being simpler and more sample-efficient, outperforming other online policy-gradient methods on Atari and simulated robot tasks; PPO later became the default RL algorithm for RLHF in InstructGPT and ChatGPT."
+    zh: John Schulman 等 OpenAI 研究者发表《Proximal Policy Optimization Algorithms》，提出带裁剪代理目标的近端策略优化（PPO），在保留 TRPO 稳定性的同时实现更简单、样本效率更高，在 Atari 与模拟机器人任务上优于其他在线策略梯度方法；PPO 后来成为 InstructGPT、ChatGPT 等模型进行 RLHF 训练的默认算法（arXiv:1707.06347）。
+    en: John Schulman and OpenAI colleagues posted "Proximal Policy Optimization Algorithms", introducing PPO with a clipped surrogate objective that keeps the stability of TRPO while being simpler and more sample-efficient, outperforming other online policy-gradient methods on Atari and simulated robot tasks; PPO later became the default RL algorithm for RLHF in InstructGPT and ChatGPT (arXiv:1707.06347).
   sources:
     - type: paper
-      title: "Proximal Policy Optimization Algorithms (arXiv:1707.06347)"
+      title: Proximal Policy Optimization Algorithms (arXiv:1707.06347)
       url: https://arxiv.org/abs/1707.06347
 - id: 2017-12-05-alphazero-paper
   date: 2017-12-05

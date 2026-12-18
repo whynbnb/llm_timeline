@@ -13,13 +13,13 @@
     - 深度学习
   title:
     zh: Hinton 团队发表 Dropout 论文，提出随机失活正则化
-    en: "Hinton's group posts the Dropout paper on preventing co-adaptation"
+    en: Hinton's group posts the Dropout paper on preventing co-adaptation
   summary:
-    zh: Geoffrey Hinton、Nitish Srivastava、Alex Krizhevsky、Ilya Sutskever 与 Ruslan Salakhutdinov 发表《Improving neural networks by preventing co-adaptation of feature detectors》，提出训练时随机让一半特征检测器失活的 Dropout 方法，显著抑制过拟合，在语音识别与目标识别任务上刷新纪录；Dropout 随后被 AlexNet 采用并成为深度学习标准组件。
-    en: "Geoffrey Hinton, Nitish Srivastava, Alex Krizhevsky, Ilya Sutskever and Ruslan Salakhutdinov posted \"Improving neural networks by preventing co-adaptation of feature detectors\", introducing dropout — randomly omitting half of the feature detectors during training — which reduced overfitting and set new speech and object recognition records; AlexNet adopted it and it became a standard deep learning component."
+    zh: Geoffrey Hinton、Nitish Srivastava、Alex Krizhevsky、Ilya Sutskever 与 Ruslan Salakhutdinov 发表《Improving neural networks by preventing co-adaptation of feature detectors》，提出训练时随机让一半特征检测器失活的 Dropout 方法，显著抑制过拟合，在语音识别与目标识别任务上刷新纪录；Dropout 随后被 AlexNet 采用并成为深度学习标准组件（arXiv:1207.0580）。
+    en: Geoffrey Hinton, Nitish Srivastava, Alex Krizhevsky, Ilya Sutskever and Ruslan Salakhutdinov posted "Improving neural networks by preventing co-adaptation of feature detectors", introducing dropout — randomly omitting half of the feature detectors during training — which reduced overfitting and set new speech and object recognition records; AlexNet adopted it and it became a standard deep learning component (arXiv:1207.0580).
   sources:
     - type: paper
-      title: "Improving neural networks by preventing co-adaptation of feature detectors (arXiv:1207.0580)"
+      title: Improving neural networks by preventing co-adaptation of feature detectors (arXiv:1207.0580)
       url: https://arxiv.org/abs/1207.0580
 - id: 2012-12-03-alexnet-nips-paper
   date: 2012-12-03

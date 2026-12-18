@@ -206,21 +206,21 @@
   category: research
   importance: 4
   region: us
-  org: "Google, DeepMind, Stanford University"
+  org: Google, DeepMind, Stanford University
   tags:
     - 论文
     - 涌现能力
     - 大语言模型
     - 缩放
   title:
-    zh: "Google 与 DeepMind 发表“涌现能力”论文"
+    zh: Google 与 DeepMind 发表“涌现能力”论文
     en: Google and DeepMind post paper on emergent abilities of large language models
   summary:
-    zh: Jason Wei、Yi Tay、Rishi Bommasani 等来自 Google、DeepMind 与斯坦福的作者发表《Emergent Abilities of Large Language Models》，把“小模型中不存在、超过某一规模后才出现”的能力定义为涌现能力；论文系统整理了多步算术、思维链、指令遵循、程序执行等任务上的涌现现象，指出这些能力无法通过小模型性能曲线外推预测，引发学界对“规模是否带来质变”的广泛讨论。
-    en: "Jason Wei, Yi Tay, Rishi Bommasani and colleagues from Google, DeepMind and Stanford posted \"Emergent Abilities of Large Language Models\", defining an ability as emergent if it is absent in smaller models but present in larger ones; the paper catalogued emergence across multi-step arithmetic, chain-of-thought prompting, instruction following and program execution, noting that such abilities cannot be predicted by extrapolating smaller-model performance and sparking wide debate over whether scale brings qualitative change."
+    zh: Jason Wei、Yi Tay、Rishi Bommasani 等来自 Google、DeepMind 与斯坦福的作者发表《Emergent Abilities of Large Language Models》，把“小模型中不存在、超过某一规模后才出现”的能力定义为涌现能力；论文系统整理了多步算术、思维链、指令遵循、程序执行等任务上的涌现现象，指出这些能力无法通过小模型性能曲线外推预测，引发学界对“规模是否带来质变”的广泛讨论（arXiv:2206.07682）。
+    en: Jason Wei, Yi Tay, Rishi Bommasani and colleagues from Google, DeepMind and Stanford posted "Emergent Abilities of Large Language Models", defining an ability as emergent if it is absent in smaller models but present in larger ones; the paper catalogued emergence across multi-step arithmetic, chain-of-thought prompting, instruction following and program execution, noting that such abilities cannot be predicted by extrapolating smaller-model performance and sparking wide debate over whether scale brings qualitative change (arXiv:2206.07682).
   sources:
     - type: paper
-      title: "Emergent Abilities of Large Language Models (arXiv:2206.07682)"
+      title: Emergent Abilities of Large Language Models (arXiv:2206.07682)
       url: https://arxiv.org/abs/2206.07682
 - id: 2022-08-22-stable-diffusion-public-release
   date: 2022-08-22
@@ -378,11 +378,11 @@
     - RLAIF
     - 对齐
   title:
-    zh: "Anthropic 发表 Constitutional AI：AI 反馈训练"
+    zh: Anthropic 发表 Constitutional AI：AI 反馈训练
     en: Anthropic posts Constitutional AI paper on training harmless assistants with AI feedback
   summary:
-    zh: "Anthropic 发表《Constitutional AI: Harmlessness from AI Feedback》，提出不依赖人类标注有害内容、仅依据一组书面原则（“宪法”）训练无害 AI 助手的两阶段方法：监督阶段让模型自我批评并改写回答，强化学习阶段用模型评估两个回答的优劣并训练偏好模型（RLAIF）；该工作成为 Anthropic Claude 的核心对齐方法之一。"
-    en: "Anthropic posted \"Constitutional AI: Harmlessness from AI Feedback\", training a harmless assistant from a written set of principles (a constitution) without human labels identifying harmful outputs: in the supervised phase the model critiques and revises its own responses, and in the RL phase a model judges pairs of responses to train a preference model (RLAIF); the method became central to Anthropic's Claude alignment work."
+    zh: "Anthropic 发表《Constitutional AI: Harmlessness from AI Feedback》，提出不依赖人类标注有害内容、仅依据一组书面原则（“宪法”）训练无害 AI 助手的两阶段方法：监督阶段让模型自我批评并改写回答，强化学习阶段用模型评估两个回答的优劣并训练偏好模型（RLAIF）；该工作成为 Anthropic Claude 的核心对齐方法之一（arXiv:2212.08073）。"
+    en: "Anthropic posted \"Constitutional AI: Harmlessness from AI Feedback\", training a harmless assistant from a written set of principles (a constitution) without human labels identifying harmful outputs: in the supervised phase the model critiques and revises its own responses, and in the RL phase a model judges pairs of responses to train a preference model (RLAIF); the method became central to Anthropic's Claude alignment work (arXiv:2212.08073)."
   sources:
     - type: paper
       title: "Constitutional AI: Harmlessness from AI Feedback (arXiv:2212.08073)"

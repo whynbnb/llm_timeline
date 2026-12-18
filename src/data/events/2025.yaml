@@ -278,8 +278,8 @@
     zh: Mira Murati 宣布成立 Thinking Machines Lab
     en: Mira Murati launches Thinking Machines Lab with former OpenAI leaders
   summary:
-    zh: 前 OpenAI CTO Mira Murati 宣布成立人工智能研究与产品公司 Thinking Machines Lab，团队包括 John Schulman、Barret Zoph、Lilian Weng、Andrew Tulloch 与 Luke Metz 等前 OpenAI 成员；公司定位为公共利益公司，目标是打造更可理解、可定制且多模态的人机协作 AI 系统，并承诺通过论文与代码发布推进开放科学。
-    en: Former OpenAI CTO Mira Murati launched Thinking Machines Lab, an AI research and product company whose founding team includes former OpenAI members John Schulman, Barret Zoph, Lilian Weng, Andrew Tulloch and Luke Metz. Structured as a public benefit corporation, it aims to build more understandable, customizable and multimodal human-AI collaborative systems and pledged to advance open science through papers and code releases.
+    zh: 2025 年 2 月 18 日，前 OpenAI CTO Mira Murati 宣布成立人工智能研究与产品公司 Thinking Machines Lab，团队包括 John Schulman、Barret Zoph、Lilian Weng、Andrew Tulloch 与 Luke Metz 等前 OpenAI 成员；公司定位为公共利益公司，目标是打造更可理解、可定制且多模态的人机协作 AI 系统，并承诺通过论文与代码发布推进开放科学。
+    en: On February 18, 2025, former OpenAI CTO Mira Murati launched Thinking Machines Lab, an AI research and product company whose founding team includes former OpenAI members John Schulman, Barret Zoph, Lilian Weng, Andrew Tulloch and Luke Metz. Structured as a public benefit corporation, it aims to build more understandable, customizable and multimodal human-AI collaborative systems and pledged to advance open science through papers and code releases.
   sources:
     - type: official
       title: Thinking Machines Lab launch announcement (Thinking Machines on X)
@@ -539,8 +539,8 @@
     zh: 蝴蝶效应发布通用 AI Agent Manus，邀请码内测引爆市场
     en: Butterfly Effect launches Manus, a general AI agent, in invite-only beta
   summary:
-    zh: 中国团队 Butterfly Effect（Monica.im）发布通用 AI 智能体 Manus 早期预览版，可自主完成简历筛选、房产筛选、股票分析等任务，并直接交付表格、报告或网站；官方称其在 GAIA 基准三个难度级别均达到 SOTA、超过 OpenAI Deep Research。产品采用邀请内测，邀请码在二手平台一度被炒至数万元人民币。
-    en: Chinese team Butterfly Effect (Monica.im) launched the early preview of Manus, a general AI agent that autonomously handles tasks such as resume screening, property research and stock analysis, delivering spreadsheets, reports or websites. It claimed state-of-the-art results on all three GAIA difficulty levels, beating OpenAI's Deep Research, and invite codes for its invite-only beta were resold for tens of thousands of yuan.
+    zh: 中国团队 Butterfly Effect（Monica.im）发布通用 AI 智能体 Manus 早期预览版，可自主完成简历筛选、房产筛选、股票分析等任务，并直接交付表格、报告或网站；官方称其在 GAIA 基准3 个难度级别均达到 SOTA、超过 OpenAI Deep Research。产品采用邀请内测，邀请码在二手平台一度被炒至数万元人民币。
+    en: Chinese team Butterfly Effect (Monica.im) launched the early preview of Manus, a general AI agent that autonomously handles tasks such as resume screening, property research and stock analysis, delivering spreadsheets, reports or websites. It claimed state-of-the-art results on all 3 GAIA difficulty levels, beating OpenAI's Deep Research, and invite codes for its invite-only beta were resold for tens of thousands of yuan.
   sources:
     - type: official
       title: What we saw in the past three months. And what we see in the future. (Manus Blog, June 26, 2025)
@@ -1531,8 +1531,8 @@
     zh: Meta AI 上线生成式 AI 视频编辑功能
     en: Meta AI launches generative AI video editing
   summary:
-    zh: Meta 在 Meta AI 应用、meta.ai 网站与 Edits 应用中上线生成式 AI 视频编辑，用户可用预设提示词变换服装、地点、灯光与风格，首批覆盖美国及十余个国家。该功能受 Movie Gen 模型启发，是 Meta 将 AI 视频生成与编辑推向旗下产品的第一步。
-    en: Meta rolled out generative AI video editing in the Meta AI app, meta.ai and the Edits app, letting users transform outfits, locations, lighting and styles with preset prompts in the US and more than a dozen countries. Meta said the feature was inspired by its Movie Gen models and was its first step toward bringing AI video generation and editing across its products.
+    zh: Meta 在 Meta AI 应用、meta.ai 网站与 Edits 应用中上线生成式 AI 视频编辑，用户可用预设提示词变换服装、地点、灯光与风格，首批覆盖美国及 10 余个国家。该功能受 Movie Gen 模型启发，是 Meta 将 AI 视频生成与编辑推向旗下产品的第一步。
+    en: Meta rolled out generative AI video editing in the Meta AI app, meta.ai and the Edits app, letting users transform outfits, locations, lighting and styles with preset prompts in the US and more than 10 countries. Meta said the feature was inspired by its Movie Gen models and was its first step toward bringing AI video generation and editing across its products.
   sources:
     - type: official
       title: You Can Now Edit Videos With Meta AI（Meta Newsroom）
@@ -1903,8 +1903,8 @@
     zh: Perplexity 发布 AI 浏览器 Comet
     en: Perplexity launches Comet, an agentic AI browser
   summary:
-    zh: Perplexity 发布 AI 浏览器 Comet，将多标签页研究、跨页面提问与代理式任务执行合并在同一浏览器中，首发面向 Perplexity Max 订阅用户并逐步向 waitlist 邀请开放；官方称 Comet 可基于当前页面上下文执行预订会议、发送邮件等完整工作流，标志 AI 搜索公司正式进军浏览器市场。
-    en: Perplexity launched Comet, an AI-native browser that combines multi-tab research, page-aware questions and agentic task execution; it debuted for Perplexity Max subscribers with an invite-only waitlist rollout. Perplexity said Comet could execute complete workflows such as booking meetings or sending emails from page context, marking the AI search company's entry into the browser market.
+    zh: 2025 年 7 月 9 日，Perplexity 发布 AI 浏览器 Comet，将多标签页研究、跨页面提问与代理式任务执行合并在同一浏览器中，首发面向 Perplexity Max 订阅用户并逐步向 waitlist 邀请开放；官方称 Comet 可基于当前页面上下文执行预订会议、发送邮件等完整工作流，标志 AI 搜索公司正式进军浏览器市场。
+    en: On July 9, 2025, Perplexity launched Comet, an AI-native browser that combines multi-tab research, page-aware questions and agentic task execution; it debuted for Perplexity Max subscribers with an invite-only waitlist rollout. Perplexity said Comet could execute complete workflows such as booking meetings or sending emails from page context, marking the AI search company's entry into the browser market.
   sources:
     - type: official
       title: "Introducing Comet: Browse at the speed of thought (Perplexity Blog)"
@@ -3130,8 +3130,8 @@
     zh: Meta 推出 AI 视频流 Vibes
     en: Meta launches Vibes, an AI video feed in the Meta AI app
   summary:
-    zh: Meta 在 Meta AI 应用与 meta.ai 上线 AI 短视频信息流 Vibes 的早期预览，用户可从头生成或重混视频、添加音乐与调整风格，并一键发布至 Vibes 或转发到 Instagram 与 Facebook Stories/Reels。Meta 表示早期版本与 Midjourney、Black Forest Labs 合作，同时继续开发自研媒体模型。
-    en: Meta rolled out an early preview of Vibes, a feed of short-form AI-generated videos in the Meta AI app and on meta.ai where users can generate or remix clips, add music and adjust styles, then post to Vibes or cross-post to Instagram and Facebook Stories and Reels. Meta said the early version worked with Midjourney and Black Forest Labs while it continued developing its own media models.
+    zh: 2025 年 9 月 25 日，Meta 在 Meta AI 应用与 meta.ai 上线 AI 短视频信息流 Vibes 的早期预览，用户可从头生成或重混视频、添加音乐与调整风格，并一键发布至 Vibes 或转发到 Instagram 与 Facebook Stories/Reels。Meta 表示早期版本与 Midjourney、Black Forest Labs 合作，同时继续开发自研媒体模型。
+    en: On September 25, 2025, Meta rolled out an early preview of Vibes, a feed of short-form AI-generated videos in the Meta AI app and on meta.ai where users can generate or remix clips, add music and adjust styles, then post to Vibes or cross-post to Instagram and Facebook Stories and Reels. Meta said the early version worked with Midjourney and Black Forest Labs while it continued developing its own media models.
   sources:
     - type: official
       title: "Introducing Vibes: A New Way to Discover and Create AI Videos（Meta Newsroom）"
@@ -4507,8 +4507,8 @@
     zh: Meta 发布统一音频分离模型 SAM Audio
     en: Meta releases SAM Audio, a unified audio separation model
   summary:
-    zh: Meta 推出 SAM Audio，首个支持文本（如“dog barking”）、视觉点击与时间片段三种可组合提示的统一音频分离模型，可从复杂混合音频中提取目标声音，并随权重发布 Perception-Encoder Audio-Visual（PE-AV）感知编码器。模型提供 small 与 large 检查点、以 SAM 许可开放下载，并上线 Segment Anything Playground。
-    en: Meta introduced SAM Audio, the first unified model that isolates sounds from complex mixtures using combinable text, visual-click and time-span prompts, released together with the Perception-Encoder Audio-Visual (PE-AV) encoder. Meta published small and large checkpoints under the SAM License and made the model available in the Segment Anything Playground.
+    zh: Meta 推出 SAM Audio，首个支持文本（如“dog barking”）、视觉点击与时间片段三种可组合提示的统一音频分离模型，可从复杂混合音频中提取目标声音，并随权重发布 Perception-Encoder Audio-Visual（PE-AV）感知编码器。模型提供 small 与 large 2 个检查点、以 SAM 许可开放下载，并上线 Segment Anything Playground。
+    en: Meta introduced SAM Audio, the first unified model that isolates sounds from complex mixtures using combinable text, visual-click and time-span prompts, released together with the Perception-Encoder Audio-Visual (PE-AV) encoder. Meta published 2 checkpoints (small and large) under the SAM License and made the model available in the Segment Anything Playground.
   sources:
     - type: official
       title: "Introducing SAM Audio: The First Unified Multimodal Model for Audio Separation（AI at Meta）"

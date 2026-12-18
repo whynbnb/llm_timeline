@@ -326,8 +326,8 @@
     zh: 政府工作报告首提开展“人工智能+”行动
     en: China's Government Work Report proposes an 'AI Plus' initiative
   summary:
-    zh: 十四届全国人大二次会议《政府工作报告》首次提出开展“人工智能+”行动，要求深化大数据、人工智能研发应用，打造具有国际竞争力的数字产业集群，并适度超前建设数字基础设施、加快形成全国一体化算力体系。
-    en: China's 2024 Government Work Report, delivered on March 5, proposed for the first time an 'AI Plus' initiative to deepen AI adoption, build a globally competitive digital industry cluster, and accelerate a nationwide integrated computing network.
+    zh: 第 14 届全国人大二次会议《政府工作报告》首次提出开展“人工智能+”行动，要求深化大数据、人工智能研发应用，打造具有国际竞争力的数字产业集群，并适度超前建设数字基础设施、加快形成全国一体化算力体系。
+    en: China's 2024 Government Work Report, delivered on March 5 at the 14th National People's Congress, proposed for the first time an 'AI Plus' initiative to deepen AI adoption, build a globally competitive digital industry cluster, and accelerate a nationwide integrated computing network.
   sources:
     - type: gov
       title: 政府工作报告（2024年3月5日，中国政府网）
@@ -1009,8 +1009,8 @@
     zh: Google 发布 LearnLM：面向学习的 Gemini 微调模型家族
     en: Google introduces LearnLM, a family of Gemini models fine-tuned for learning
   summary:
-    zh: Google 发布 LearnLM 模型家族，由 Google DeepMind、Google Research 与产品团队基于 Gemini 针对学习场景微调，强调按学习者水平解释概念、引导提问与鼓励主动参与；LearnLM 已用于 Gemini、Search、YouTube 的学习体验，并在 Google Classroom 启动试点。
-    en: Google introduced LearnLM, a family of models fine-tuned for learning on top of Gemini across Google DeepMind, Google Research and product teams, designed to explain concepts at the right level, guide with questions and encourage active engagement; it powers learning experiences in Gemini, Search and YouTube and a Google Classroom pilot.
+    zh: Google 发布 LearnLM 模型家族，由 Google DeepMind、Google Research 与产品团队基于 Gemini 针对学习场景微调，强调按学习者水平解释概念、引导提问与鼓励主动参与；LearnLM 已用于 Gemini、Search、YouTube 的学习体验，并在 Google Classroom 启动试点（于 2024 年 5 月 14 日随 Gemini 1.5 系列更新发布）。
+    en: Google introduced LearnLM, a family of models fine-tuned for learning on top of Gemini across Google DeepMind, Google Research and product teams, designed to explain concepts at the right level, guide with questions and encourage active engagement; it powers learning experiences in Gemini, Search and YouTube and a Google Classroom pilot (announced on May 14, 2024 alongside Gemini 1.5 updates).
   sources:
     - type: official
       title: How generative AI expands curiosity and understanding with LearnLM
@@ -1326,8 +1326,8 @@
     zh: Luma AI 发布 Dream Machine 视频模型
     en: Luma AI launches Dream Machine, a multimodal transformer video model
   summary:
-    zh: Luma AI 发布并免费开放 Dream Machine：基于可扩展、高效的多模态 Transformer 架构并直接在视频上训练，可由文本指令或图像生成高质量、物理一致且动作丰富的视频；官方称其为真正的视频生成模型而非图像动画工具，发布当日向所有用户开放网页体验。
-    en: "Luma AI released Dream Machine and made it available to everyone for free: built on a scalable, efficient multimodal transformer architecture trained directly on video, it generates high-quality, physically consistent and action-packed clips from text prompts or images. Luma positioned it as a true video generation model rather than an image-animation tool and opened web access on launch day."
+    zh: Luma AI 发布并免费开放 Dream Machine：基于可扩展、高效的多模态 Transformer 架构并直接在视频上训练，可由文本指令或图像生成高质量、物理一致且动作丰富的视频；官方称其为真正的视频生成模型而非图像动画工具，发布当日向所有用户开放网页体验（发布时可生成 5 秒视频）。
+    en: "Luma AI released Dream Machine and made it available to everyone for free: built on a scalable, efficient multimodal transformer architecture trained directly on video, it generates high-quality, physically consistent and action-packed clips from text prompts or images. Luma positioned it as a true video generation model rather than an image-animation tool and opened web access on launch day (at launch generated 5-second clips)."
   sources:
     - type: official
       title: Luma launches Dream Machine (Luma Blog)
@@ -1901,8 +1901,8 @@
     zh: Character.AI 与 Google 达成模型授权协议
     en: Character.AI licenses its LLM technology to Google as founders join Google
   summary:
-    zh: Character.AI 宣布与 Google 达成协议，向 Google 提供其当前 LLM 技术的非独家授权，联合创始人 Noam Shazeer、Daniel De Freitas 及部分研究成员加入 Google，公司由总法律顾问 Dominic Perella 出任临时 CEO 并继续运营面向消费者的角色聊天产品；该交易延续了大型科技公司通过授权加招募团队整合 AI 初创公司的模式。
-    en: Character.AI announced an agreement granting Google a non-exclusive license to its current LLM technology, while co-founders Noam Shazeer and Daniel De Freitas and some research staff joined Google. General Counsel Dominic Perella became interim CEO and Character.AI continued operating its consumer character-chat products, extending the big-tech playbook of licensing technology while hiring away startup teams.
+    zh: 2024 年 8 月 2 日，Character.AI 宣布与 Google 达成协议，向 Google 提供其当前 LLM 技术的非独家授权，联合创始人 Noam Shazeer、Daniel De Freitas 及部分研究成员加入 Google，公司由总法律顾问 Dominic Perella 出任临时 CEO 并继续运营面向消费者的角色聊天产品；该交易延续了大型科技公司通过授权加招募团队整合 AI 初创公司的模式。
+    en: On August 2, 2024, Character.AI announced an agreement granting Google a non-exclusive license to its current LLM technology, while co-founders Noam Shazeer and Daniel De Freitas and some research staff joined Google. General Counsel Dominic Perella became interim CEO and Character.AI continued operating its consumer character-chat products, extending the big-tech playbook of licensing technology while hiring away startup teams.
   sources:
     - type: news
       title: Ex-Google engineers from Character.AI rejoin company with AI partnership (CNBC)
@@ -3096,8 +3096,8 @@
     zh: Anthropic 开源模型上下文协议 MCP
     en: Anthropic open-sources the Model Context Protocol (MCP)
   summary:
-    zh: Anthropic 开源 Model Context Protocol（MCP），为 AI 助手连接数据源与工具提供统一开放标准，以取代碎片化的定制集成；同时发布面向 Google Drive、Slack、GitHub、Git、Postgres 与 Puppeteer 的预置服务器，Block、Apollo、Zed、Replit、Codeium 与 Sourcegraph 等为早期采用者。
-    en: Anthropic open-sourced the Model Context Protocol (MCP), a universal open standard for connecting AI assistants to data sources and tools in place of fragmented custom integrations; it shipped pre-built servers for Google Drive, Slack, GitHub, Git, Postgres and Puppeteer, with early adopters including Block, Apollo, Zed, Replit, Codeium and Sourcegraph.
+    zh: Anthropic 开源 Model Context Protocol（MCP），为 AI 助手连接数据源与工具提供统一开放标准，以取代碎片化的定制集成；同时发布面向 Google Drive、Slack、GitHub、Git、Postgres 与 Puppeteer 的 6 个预置服务器，Block、Apollo、Zed、Replit、Codeium 与 Sourcegraph 等为早期采用者。
+    en: Anthropic open-sourced the Model Context Protocol (MCP), a universal open standard for connecting AI assistants to data sources and tools in place of fragmented custom integrations; it shipped 6 pre-built servers for Google Drive, Slack, GitHub, Git, Postgres and Puppeteer, with early adopters including Block, Apollo, Zed, Replit, Codeium and Sourcegraph.
   sources:
     - type: official
       title: Introducing the Model Context Protocol
@@ -3323,8 +3323,8 @@
     zh: xAI 发布自回归图像模型 Aurora，接入 Grok
     en: xAI releases Aurora, an autoregressive image model for Grok
   summary:
-    zh: xAI 发布代号 Aurora 的自回归混合专家（MoE）图像生成模型，基于互联网数十亿样本、以交错文本与图像数据做下一 token 预测训练，可生成照片级图像并原生支持多模态输入（参考或编辑用户图像）；即日起在部分国家的 X 平台上线，一周内覆盖所有用户，后续接入 API。
-    en: xAI released Aurora, an autoregressive mixture-of-experts image generation model trained to predict the next token from interleaved text and image data on billions of internet examples, delivering photorealistic, instruction-following images with native multimodal input for referencing or editing user images; it launched on X in select countries and was to reach all users within a week, with API access to follow.
+    zh: xAI 发布代号 Aurora 的自回归混合专家（MoE）图像生成模型，基于互联网数十亿样本、以交错文本与图像数据做下一 token 预测训练，可生成照片级图像并原生支持多模态输入（参考或编辑用户图像）；即日起在部分国家的 X 平台上线，7 天内覆盖所有用户，后续接入 API。
+    en: xAI released Aurora, an autoregressive mixture-of-experts image generation model trained to predict the next token from interleaved text and image data on billions of internet examples, delivering photorealistic, instruction-following images with native multimodal input for referencing or editing user images; it launched on X in select countries and was to reach all users within 7 days, with API access to follow.
   sources:
     - type: official
       title: Grok Image Generation Release

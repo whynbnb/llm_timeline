@@ -56,8 +56,8 @@
     zh: Google 发布 Bard：基于 LaMDA 的对话式 AI
     en: Google unveils Bard, a LaMDA-powered conversational AI
   summary:
-    zh: Google 宣布将实验性对话式 AI 服务 Bard 开放给可信测试者试用，基于自研 LaMDA 对话模型并连接网络信息，计划数周内向公众开放；同日 Google 还预览了 Search 的生成式 AI 功能。
-    en: Google opened its experimental conversational AI service Bard to trusted testers ahead of a wider launch in the coming weeks; powered by LaMDA and drawing on information from the web, it was announced alongside new generative AI features for Search.
+    zh: Google 宣布将实验性对话式 AI 服务 Bard 开放给可信测试者试用，基于自研 LaMDA 对话模型并连接网络信息，计划数周内向公众开放；同日 Google 还预览了 Search 的生成式 AI 功能（Bard 于 2023 年 3 月 21 日开放美国和英国候补）。
+    en: Google opened its experimental conversational AI service Bard to trusted testers ahead of a wider launch in the coming weeks; powered by LaMDA and drawing on information from the web, it was announced alongside new generative AI features for Search (Bard opened its US/UK waitlist on March 21, 2023).
   sources:
     - type: official
       title: "Google AI updates: Bard and new AI features in Search"
@@ -233,8 +233,8 @@
     zh: Google Bard 开放美国与英国用户候补申请
     en: Google opens Bard waitlist in the U.S. and U.K.
   summary:
-    zh: Google 开始向美国和英国用户开放 Bard 访问申请，Bard 由轻量优化版 LaMDA 大模型驱动；Google 表示将随测试反馈持续换用更强模型，并逐步扩展到更多国家和地区与语言。
-    en: Google began rolling out waitlist access to Bard in the United States and the United Kingdom; the assistant runs on a lightweight, optimized version of LaMDA, and Google said it would update Bard with newer models and expand to more countries and languages.
+    zh: Google 开始向美国和英国 2 国用户开放 Bard 访问申请，Bard 由轻量优化版 LaMDA 大模型驱动；Google 表示将随测试反馈持续换用更强模型，并逐步扩展到更多国家和地区与语言。
+    en: Google began rolling out waitlist access to Bard in 2 countries, the United States and the United Kingdom; the assistant runs on a lightweight, optimized version of LaMDA, and Google said it would update Bard with newer models and expand to more countries and languages.
   sources:
     - type: official
       title: Sign up to try Bard from Google
@@ -253,8 +253,8 @@
     zh: OpenAI 为 ChatGPT 推出插件系统，开放联网与代码解释器
     en: OpenAI launches ChatGPT plugins with browsing and a code interpreter
   summary:
-    zh: ChatGPT 获得初始插件支持：联网浏览（由 Bing 提供）、代码解释器（Python 沙箱）以及 Expedia、Klarna、Shopify、Wolfram、Zapier 等第三方插件，使模型能够获取实时信息、运行计算并调用外部服务。
-    en: "ChatGPT gained initial plugin support: web browsing powered by Bing, a Python code interpreter, and third-party plugins from Expedia, Klarna, Shopify, Wolfram, Zapier and others, letting the model retrieve live information, run computations and call external services."
+    zh: ChatGPT 获得 3 类初始能力：联网浏览（由 Bing 提供）、代码解释器（Python 沙箱）以及 Expedia、Klarna、Shopify、Wolfram、Zapier 等第三方插件，使模型能够获取实时信息、运行计算并调用外部服务。
+    en: "ChatGPT gained 3 initial capability types: web browsing powered by Bing, a Python code interpreter, and third-party plugins from Expedia, Klarna, Shopify, Wolfram, Zapier and others, letting the model retrieve live information, run computations and call external services."
   sources:
     - type: official
       title: ChatGPT plugins (OpenAI)
@@ -366,8 +366,8 @@
     zh: 科大讯飞发布讯飞星火认知大模型
     en: iFlytek Launches Spark Cognitive LLM
   summary:
-    zh: 科大讯飞在合肥发布讯飞星火认知大模型，展示文本生成、语言理解、知识问答、逻辑推理、数学能力、代码能力、多模态能力七大能力，并称中文文本生成、知识问答、数学三项已超越 ChatGPT；同步发布教育、办公、汽车、数字员工四大行业应用成果。
-    en: iFlytek launched its Spark Cognitive LLM in Hefei, demonstrating seven capabilities spanning text generation, language understanding, knowledge Q&A, reasoning, math, coding and multimodality. The company said it already surpassed ChatGPT in Chinese text generation, knowledge Q&A and math, and announced applications for education, office, automotive and digital-employee scenarios.
+    zh: 科大讯飞在合肥发布讯飞星火认知大模型，展示文本生成、语言理解、知识问答、逻辑推理、数学能力、代码能力、数学、代码与多模态 7 大能力，并称中文文本生成、知识问答、数学等 3 项已超越 ChatGPT；同步发布教育、办公、汽车、数字员工四大行业应用成果。
+    en: "iFlytek launched its Spark Cognitive LLM in Hefei, demonstrating 7 capabilities spanning text generation, language understanding, knowledge Q&A, reasoning, math, coding and multimodality. The company said it already surpassed ChatGPT in 3 areas: Chinese text generation, knowledge Q&A and math, and announced applications for education, office, automotive and digital-employee scenarios."
   sources:
     - type: official
       title: 科大讯飞发布星火认知大模型，深度赋能教育等四大领域（科大讯飞智慧教育）
@@ -429,8 +429,8 @@
     zh: Google 开放 MusicLM：AI Test Kitchen 文本生成音乐
     en: Google opens MusicLM text-to-music in AI Test Kitchen
   summary:
-    zh: Google 在 AI Test Kitchen 面向公众开放实验性文本生成音乐模型 MusicLM，用户输入文本描述即可生成两段歌曲并投票选出更优版本，以反馈帮助改进模型。
-    en: Google opened its experimental text-to-music model MusicLM in AI Test Kitchen, letting users enter a prompt to generate two songs and vote on the preferred track to help improve the model.
+    zh: Google 在 AI Test Kitchen 面向公众开放实验性文本生成音乐模型 MusicLM，用户输入文本描述即可生成 2 段歌曲并投票选出更优版本，以反馈帮助改进模型。
+    en: Google opened its experimental text-to-music model MusicLM in AI Test Kitchen, letting users enter a prompt to generate 2 songs and vote on the preferred track to help improve the model.
   sources:
     - type: official
       title: Turn ideas into music with MusicLM
@@ -538,8 +538,8 @@
     zh: 斯坦福提出 DPO：无需强化学习的偏好对齐算法
     en: Stanford researchers propose DPO, aligning language models without RL
   summary:
-    zh: Rafael Rafailov 等斯坦福研究者在 arXiv 发表 Direct Preference Optimization（DPO），把带 KL 约束的强化学习对齐目标转化为简单的分类损失，无需训练奖励模型或使用 PPO 等强化学习算法即可让语言模型对齐人类偏好，在情绪控制、摘要和对话任务上达到或超过 RLHF。
-    en: Rafael Rafailov and Stanford co-authors posted Direct Preference Optimization (DPO) on arXiv, turning the KL-constrained RLHF objective into a simple classification loss so language models can be aligned to preferences without a reward model or reinforcement learning, matching or exceeding RLHF on sentiment control, summarization and dialogue.
+    zh: Rafael Rafailov 等斯坦福研究者在 arXiv 发表 Direct Preference Optimization（DPO），把带 KL 约束的强化学习对齐目标转化为简单的分类损失，无需训练奖励模型或使用 PPO 等强化学习算法即可让语言模型对齐人类偏好，在情绪控制、摘要和对话任务上达到或超过 RLHF（arXiv:2305.18290）。
+    en: Rafael Rafailov and Stanford co-authors posted Direct Preference Optimization (DPO) on arXiv, turning the KL-constrained RLHF objective into a simple classification loss so language models can be aligned to preferences without a reward model or reinforcement learning, matching or exceeding RLHF on sentiment control, summarization and dialogue (arXiv:2305.18290).
   sources:
     - type: paper
       title: "Direct Preference Optimization: Your Language Model is Secretly a Reward Model (arXiv:2305.18290)"
@@ -810,8 +810,8 @@
     zh: Google 推出 NotebookLM：基于用户资料的 AI 笔记本
     en: Google launches NotebookLM, an AI-first notebook grounded in your sources
   summary:
-    zh: Google Labs 将 I/O 上发布的 Project Tailwind 正式更名为 NotebookLM，并向美国小范围用户开放；该实验性产品以语言模型为核心，让回答基于用户上传的笔记与文档并自动生成摘要、引导问题。
-    en: Google Labs renamed Project Tailwind, first shown at I/O, as NotebookLM and began rolling it out to a small group of U.S. users; the experimental notebook grounds language-model answers in users' uploaded notes and documents while generating summaries and suggested questions.
+    zh: Google Labs 将 2023 年 5 月 I/O 上发布的 Project Tailwind 正式更名为 NotebookLM，并向美国小范围用户开放；该实验性产品以语言模型为核心，让回答基于用户上传的笔记与文档并自动生成摘要、引导问题。
+    en: Google Labs renamed Project Tailwind, first shown at Google I/O in May 2023, as NotebookLM and began rolling it out to a small group of U.S. users; the experimental notebook grounds language-model answers in users' uploaded notes and documents while generating summaries and suggested questions.
   sources:
     - type: official
       title: Introducing NotebookLM
@@ -1250,8 +1250,8 @@
     zh: Bard 推出 Extensions，接入 Gmail、Docs 等应用
     en: Bard adds Extensions across Gmail, Docs, Drive, Maps and YouTube
   summary:
-    zh: Google 为 Bard 推出 Extensions，可在一次对话中调用 Gmail、Docs、Drive、Google Maps、YouTube、Google Flights 等信息，并升级“Google it”答案核查功能；Google 表示 Bard 当时同步上线了其最强模型。
-    en: Google launched Bard Extensions in English, letting Bard pull information from Gmail, Docs, Drive, Maps, YouTube and Google Flights within one conversation, and upgraded the 'Google it' double-check feature as it rolled out its most capable model yet.
+    zh: Google 为 Bard 推出 Extensions，可在一次对话中调用 Gmail、Docs、Drive、Google Maps、YouTube、Google Flights 6 项 Google 服务的信息，并升级“Google it”答案核查功能；Google 表示 Bard 当时同步上线了其最强模型。
+    en: "Google launched Bard Extensions in English, letting Bard pull information from 6 Google services: Gmail, Docs, Drive, Maps, YouTube and Google Flights within one conversation, and upgraded the 'Google it' double-check feature as it rolled out its most capable model yet."
   sources:
     - type: official
       title: "Google Bard September update: App extensions and new features"
@@ -1566,8 +1566,8 @@
     zh: 中国提出《全球人工智能治理倡议》
     en: China Proposes Global AI Governance Initiative
   summary:
-    zh: 在第三届“一带一路”国际合作高峰论坛开幕式上，中方提出《全球人工智能治理倡议》，围绕人工智能发展、安全、治理三方面提出以人为本、智能向善、建立风险等级测试评估体系、在联合国框架下讨论成立国际人工智能治理机构等主张。
-    en: At the opening of the third Belt and Road Forum for International Cooperation, China proposed the Global AI Governance Initiative, calling for human-centered and 'AI for good' development, risk-tier testing and evaluation systems, and discussion of an international AI governance institution under the UN framework.
+    zh: 在第 3 届“一带一路”国际合作高峰论坛开幕式上，中方提出《全球人工智能治理倡议》，围绕人工智能发展、安全、治理三方面提出以人为本、智能向善、建立风险等级测试评估体系、在联合国框架下讨论成立国际人工智能治理机构等主张。
+    en: At the opening of the 3rd Belt and Road Forum for International Cooperation, China proposed the Global AI Governance Initiative, calling for human-centered and 'AI for good' development, risk-tier testing and evaluation systems, and discussion of an international AI governance institution under the UN framework.
   sources:
     - type: gov
       title: 外交部发言人就《全球人工智能治理倡议》答记者问（中华人民共和国外交部）
@@ -2077,8 +2077,8 @@
     zh: Meta 上线独立文生图站点 Imagine with Meta AI
     en: Meta launches standalone Imagine with Meta AI image generator
   summary:
-    zh: Meta 将 Meta AI 的 imagine 文生图功能扩展到聊天之外，在美国上线独立网页 imagine.meta.com，基于 Emu 图像基础模型可免费生成图像；官方同时预告数周内加入由深度学习模型嵌入的不可见水印（可抵抗裁剪、调色与截图）以提升 AI 生成图像的透明度与可追溯性。
-    en: Meta expanded its imagine text-to-image feature beyond chats with a standalone US web experience at imagine.meta.com, letting people generate images for free using the Emu image foundation model; it also announced that invisible watermarking, applied with a deep learning model and resilient to cropping, color changes and screenshots, would be added within weeks for transparency and traceability.
+    zh: 2023 年 12 月 6 日，Meta 将 Meta AI 的 imagine 文生图功能扩展到聊天之外，在美国上线独立网页 imagine.meta.com，基于 Emu 图像基础模型可免费生成图像；官方同时预告数周内加入由深度学习模型嵌入的不可见水印（可抵抗裁剪、调色与截图）以提升 AI 生成图像的透明度与可追溯性。
+    en: On December 6, 2023, Meta expanded its imagine text-to-image feature beyond chats with a standalone US web experience at imagine.meta.com, letting people generate images for free using the Emu image foundation model; it also announced that invisible watermarking, applied with a deep learning model and resilient to cropping, color changes and screenshots, would be added within weeks for transparency and traceability.
   sources:
     - type: official
       title: What's New Across Our AI Experiences
@@ -2239,8 +2239,8 @@
     zh: 《纽约时报》起诉 OpenAI 与微软，指控侵权训练 AI
     en: The New York Times sues OpenAI and Microsoft over AI copyright infringement
   summary:
-    zh: 《纽约时报》向纽约南区联邦法院起诉 OpenAI 与微软，指控其未经许可使用数百万篇时报文章训练 GPT 等模型并生成竞争性内容，构成版权侵权，索赔“数十亿美元的法定与实际损失”，成为首家就核心版权问题起诉这两家公司的大型美国媒体。
-    en: The New York Times sued OpenAI and Microsoft in the Southern District of New York, alleging that millions of its articles were used without permission to train AI models that now compete with it, seeking billions of dollars in statutory and actual damages as the first major U.S. media outlet to sue the companies over copyright.
+    zh: 2023 年 12 月 27 日，《纽约时报》向纽约南区联邦法院起诉 OpenAI 与微软，指控其未经许可使用数百万篇时报文章训练 GPT 等模型并生成竞争性内容，构成版权侵权，索赔“数十亿美元的法定与实际损失”，成为首家就核心版权问题起诉这两家公司的大型美国媒体。
+    en: On December 27, 2023, The New York Times sued OpenAI and Microsoft in the Southern District of New York, alleging that millions of its articles were used without permission to train AI models that now compete with it, seeking billions of dollars in statutory and actual damages as the first major U.S. media outlet to sue the companies over copyright.
   sources:
     - type: filing
       title: The New York Times Company v. Microsoft Corporation, OpenAI, Inc. et al. — Complaint (S.D.N.Y., Dec. 27, 2023)

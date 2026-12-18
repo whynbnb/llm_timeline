@@ -15,18 +15,18 @@
     zh: Goodfellow 发表 GAN 论文：生成器与判别器对抗训练
     en: Goodfellow posts the GAN paper on adversarial training
   summary:
-    zh: Ian Goodfellow 等人在 arXiv 发表《Generative Adversarial Nets》，提出由生成器与判别器组成的对抗训练框架：生成器学习把噪声映射为样本，判别器判断样本真伪，二者在极小极大博弈中共同提升；GAN 让高保真图像生成成为研究热点，并衍生出 StyleGAN、CycleGAN 等大量模型。
-    en: "Ian Goodfellow and colleagues posted \"Generative Adversarial Nets\" on arXiv, introducing a framework that trains a generator and a discriminator in a minimax game: the generator maps noise to samples while the discriminator tries to tell real from fake; GANs made high-fidelity image generation a major research field and spawned models such as StyleGAN and CycleGAN."
+    zh: Ian Goodfellow 等人在 arXiv 发表《Generative Adversarial Nets》，提出由生成器与判别器组成的对抗训练框架：生成器学习把噪声映射为样本，判别器判断样本真伪，二者在极小极大博弈中共同提升；GAN 让高保真图像生成成为研究热点，并衍生出 StyleGAN、CycleGAN 等大量模型（arXiv:1406.2661）。
+    en: 'Ian Goodfellow and colleagues posted "Generative Adversarial Nets" on arXiv, introducing a framework that trains a generator and a discriminator in a minimax game: the generator maps noise to samples while the discriminator tries to tell real from fake; GANs made high-fidelity image generation a major research field and spawned models such as StyleGAN and CycleGAN (arXiv:1406.2661).'
   sources:
     - type: paper
-      title: "Generative Adversarial Nets (arXiv:1406.2661)"
+      title: Generative Adversarial Nets (arXiv:1406.2661)
       url: https://arxiv.org/abs/1406.2661
 - id: 2014-09-01-bahdanau-attention-paper
   date: 2014-09-01
   category: research
   importance: 4
   region: ca
-  org: "Université de Montréal, Jacobs University Bremen"
+  org: Université de Montréal, Jacobs University Bremen
   tags:
     - 论文
     - 注意力机制
@@ -36,11 +36,11 @@
     zh: Bahdanau 等发表注意力机制论文，突破固定长度编码瓶颈
     en: Bahdanau et al. introduce attention for neural machine translation
   summary:
-    zh: Dzmitry Bahdanau、Kyunghyun Cho 与 Yoshua Bengio 发表《Neural Machine Translation by Jointly Learning to Align and Translate》，在编码器—解码器中引入软注意力，让解码器每一步自动“检索”源句中最相关的部分，不再依赖固定长度向量；该工作成为后来 Transformer 自注意力机制的直接思想来源。
-    en: "Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio posted \"Neural Machine Translation by Jointly Learning to Align and Translate\", adding soft attention to encoder-decoder translation so the decoder automatically focuses on relevant parts of the source sentence instead of a fixed-length vector; it became the direct conceptual precursor to the Transformer's self-attention."
+    zh: Dzmitry Bahdanau、Kyunghyun Cho 与 Yoshua Bengio 发表《Neural Machine Translation by Jointly Learning to Align and Translate》，在编码器—解码器中引入软注意力，让解码器每一步自动“检索”源句中最相关的部分，不再依赖固定长度向量；该工作成为后来 Transformer 自注意力机制的直接思想来源（arXiv:1409.0473）。
+    en: Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio posted "Neural Machine Translation by Jointly Learning to Align and Translate", adding soft attention to encoder-decoder translation so the decoder automatically focuses on relevant parts of the source sentence instead of a fixed-length vector; it became the direct conceptual precursor to the Transformer's self-attention (arXiv:1409.0473).
   sources:
     - type: paper
-      title: "Neural Machine Translation by Jointly Learning to Align and Translate (arXiv:1409.0473)"
+      title: Neural Machine Translation by Jointly Learning to Align and Translate (arXiv:1409.0473)
       url: https://arxiv.org/abs/1409.0473
 - id: 2014-09-10-seq2seq-paper
   date: 2014-09-10
@@ -89,7 +89,7 @@
   category: research
   importance: 4
   region: global
-  org: "University of Amsterdam, University of Toronto"
+  org: University of Amsterdam, University of Toronto
   tags:
     - 论文
     - Adam
@@ -99,8 +99,8 @@
     zh: Kingma 与 Ba 发表 Adam 优化器论文
     en: Kingma and Ba post the Adam optimizer paper
   summary:
-    zh: "Diederik Kingma 与 Jimmy Ba 发表《Adam: A Method for Stochastic Optimization》，提出结合动量与自适应学习率的一阶优化算法 Adam，只需一阶梯度、内存占用小且对超参数不敏感；Adam 后来成为训练 Transformer 与大语言模型最常用的优化器之一。"
-    en: "Diederik Kingma and Jimmy Ba posted \"Adam: A Method for Stochastic Optimization\", introducing an adaptive first-order optimizer that combines momentum with per-parameter learning rates, uses little memory and needs little tuning; Adam became one of the default optimizers for training Transformers and large language models."
+    zh: "Diederik Kingma 与 Jimmy Ba 发表《Adam: A Method for Stochastic Optimization》，提出结合动量与自适应学习率的一阶优化算法 Adam，只需一阶梯度、内存占用小且对超参数不敏感；Adam 后来成为训练 Transformer 与大语言模型最常用的优化器之一（arXiv:1412.6980）。"
+    en: 'Diederik Kingma and Jimmy Ba posted "Adam: A Method for Stochastic Optimization", introducing an adaptive first-order optimizer that combines momentum with per-parameter learning rates, uses little memory and needs little tuning; Adam became one of the default optimizers for training Transformers and large language models (arXiv:1412.6980).'
   sources:
     - type: paper
       title: "Adam: A Method for Stochastic Optimization (arXiv:1412.6980)"

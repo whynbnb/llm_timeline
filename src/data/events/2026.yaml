@@ -106,8 +106,8 @@
     zh: Anthropic 推出 Claude Cowork 研究预览
     en: Anthropic launches Claude Cowork research preview
   summary:
-    zh: Anthropic 发布面向非编程知识工作者的桌面 Agent Cowork，基于 Claude Agent SDK，可授权访问本地文件夹并读写、创建文件，首批面向 macOS 上的 Claude Max 订阅用户开放研究预览。
-    en: Anthropic launched Cowork, a desktop agent built on the Claude Agent SDK that gives Claude access to a chosen folder to read, edit and create files for non-coding knowledge work; it debuted as a research preview for Claude Max subscribers on macOS.
+    zh: 2026 年 1 月 12 日，Anthropic 发布面向非编程知识工作者的桌面 Agent Cowork，基于 Claude Agent SDK，可授权访问本地文件夹并读写、创建文件，首批面向 macOS 上的 Claude Max 订阅用户开放研究预览。
+    en: On January 12, 2026, Anthropic launched Cowork, a desktop agent built on the Claude Agent SDK that gives Claude access to a chosen folder to read, edit and create files for non-coding knowledge work; it debuted as a research preview for Claude Max subscribers on macOS.
   sources:
     - type: official
       title: Claude Cowork 官方产品页
@@ -350,8 +350,8 @@
     zh: xAI 开放 Grok Imagine API 与视频生成
     en: xAI Opens Grok Imagine API for Image and Video Generation
   summary:
-    zh: xAI 开放 Grok Imagine API，提供 grok-imagine-image-quality 与 grok-imagine-video 图像及视频生成模型，并同步上线 Batch API 与新版图像生成能力。
-    en: xAI opened the Grok Imagine API with the grok-imagine-image-quality and grok-imagine-video models for image and video generation, alongside the Batch API and a revamped image generation model.
+    zh: xAI 开放 Grok Imagine API，提供 grok-imagine-image-quality 与 grok-imagine-video 图像及视频生成模型，并同步上线 Batch API 与新版图像生成能力（提供 2 款模型）。
+    en: xAI opened the Grok Imagine API with the grok-imagine-image-quality and grok-imagine-video models for image and video generation, alongside the Batch API and a revamped image generation model (with 2 models).
   sources:
     - type: official
       title: xAI Release Notes（2026-10-16 存档）：January 28 — Video Generation & Next-Gen Image Generation
@@ -1141,7 +1141,7 @@
     zh: 「十五五」规划纲要发布，全面实施「人工智能+」行动
     en: China's 15th Five-Year Plan sets out nationwide 'AI+' push
   summary:
-    zh: 新华社受权发布《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，设「深入推进数字中国建设」专篇：第十二章「强化算力算法数据高效供给」提出统筹扩建普惠、绿色、大规模算力基础设施，开展超大规模智算集群可行性研究，建立健全模型能力评估体系；第十三、十四章部署全面实施「人工智能+」行动、完善人工智能治理、标准和伦理准则。
+    zh: 新华社受权发布《中华人民共和国国民经济和社会发展第十五个五年规划纲要》（2026–2030），设「深入推进数字中国建设」专篇：第十二章「强化算力算法数据高效供给」提出统筹扩建普惠、绿色、大规模算力基础设施，开展超大规模智算集群可行性研究，建立健全模型能力评估体系；第十三、十四章部署全面实施「人工智能+」行动、完善人工智能治理、标准和伦理准则。
     en: Xinhua published the full text of China's 15th Five-Year Plan (2026-2030), which devotes a dedicated section to digital China. It calls for expanding inclusive, green and large-scale computing infrastructure, studying ultra-large intelligent computing clusters, building a model-capability evaluation system, fully implementing the 'AI+' initiative and improving AI governance, standards and ethics.
   sources:
     - type: gov
@@ -4814,8 +4814,8 @@
     zh: 白宫与六大 AI 公司签署《超级智能白宫协议》
     en: White House and six AI firms sign the White House Accord on Super Intelligence
   summary:
-    zh: 美国总统特朗普与 Google、Anthropic、Meta、OpenAI、xAI、NVIDIA 负责人共同签署《White House Accord on Super Intelligence》，提出四层自愿性控制：监控模型能力与对齐的内部管控、内部监督团队、独立外部审计或评估方、以及独立董事会委员会监督。协议不具法律约束力、未设惩罚条款，签方同意定期会面以制定安全标准与最佳实践。
-    en: "President Trump and the heads of Google, Anthropic, Meta, OpenAI, xAI and NVIDIA signed the White House Accord on Super Intelligence, setting out four voluntary layers of control: internal controls monitoring model capabilities and alignment, an internal oversight team, an independent external auditor or evaluator, and an independent board committee. The accord is not legally binding and sets no penalties, but signatories agreed to meet regularly to set safety standards and best practices."
+    zh: 美国总统特朗普与 Google、Anthropic、Meta、OpenAI、xAI、NVIDIA 等 6 家公司负责人共同签署《White House Accord on Super Intelligence》，提出 4 层自愿性控制：监控模型能力与对齐的内部管控、内部监督团队、独立外部审计或评估方、以及独立董事会委员会监督。协议不具法律约束力、未设惩罚条款，签方同意定期会面以制定安全标准与最佳实践。
+    en: "President Trump and the heads of 6 companies — Google, Anthropic, Meta, OpenAI, xAI and NVIDIA — signed the White House Accord on Super Intelligence, setting out 4 voluntary layers of control: internal controls monitoring model capabilities and alignment, an internal oversight team, an independent external auditor or evaluator, and an independent board committee. The accord is not legally binding and sets no penalties, but signatories agreed to meet regularly to set safety standards and best practices."
   sources:
     - type: gov
       title: White House Accord on Super Intelligence（美国总统项目存档的白宫文件全文）
@@ -5543,8 +5543,8 @@
     zh: Muse 应用上线实时语音与表情数字人
     en: Muse app rolls out real-time voice and expressive avatars
   summary:
-    zh: Meta 在 Muse 应用（移动端、网页与 Mac）上线由 Muse Realtime Voice 与 Muse Realtime Avatar 支持的实时语音对话与表情数字人，用户可选择仅语音、头像同屏或全屏视频，并从数百种声音中切换风格，首批面向美国。语音对话即将登陆 AI 眼镜与 Muse Charm 设备。
-    en: Meta rolled out real-time voice conversations and expressive avatars in the Muse app on mobile, web and Mac, powered by Muse Realtime Voice and Muse Realtime Avatar, with voice-only, avatar or full-screen modes and hundreds of voices, starting in the US. Voice is coming soon to Meta's AI glasses and the Muse Charm device.
+    zh: Meta 在 Muse 应用（移动端、网页与 Mac）上线由 Muse Realtime Voice 与 Muse Realtime Avatar 支持的实时语音对话与表情数字人，用户可选择仅语音、头像同屏或全屏视频 3 种模式，并从数百种声音中切换风格，首批面向美国。语音对话即将登陆 AI 眼镜与 Muse Charm 设备。
+    en: "Meta rolled out real-time voice conversations and expressive avatars in the Muse app on mobile, web and Mac, powered by Muse Realtime Voice and Muse Realtime Avatar, with 3 modes: voice-only, avatar or full-screen and hundreds of voices, starting in the US. Voice is coming soon to Meta's AI glasses and the Muse Charm device."
   sources:
     - type: official
       title: Give Your Muse a Voice（Meta Newsroom）

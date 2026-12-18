@@ -5,7 +5,7 @@
   category: research
   importance: 5
   region: us
-  org: "University of California, San Diego, University of Toronto"
+  org: University of California, San Diego, University of Toronto
   tags:
     - 论文
     - 反向传播
@@ -15,9 +15,9 @@
     zh: 反向传播论文登上《自然》：多层神经网络可学习内部表示
     en: Backpropagation paper in Nature shows how multilayer networks learn
   summary:
-    zh: Rumelhart、Hinton 与 Williams 在《自然》发表《Learning representations by back-propagating errors》，系统展示误差反向传播如何让多层神经网络自动学习隐藏层表示，解决了此前感知机无法处理非线性可分问题的局限，为现代深度学习奠定基础。
-    en: "Rumelhart, Hinton and Williams published \"Learning representations by back-propagating errors\" in Nature, showing how backpropagation lets multilayer neural networks learn useful internal representations and overcoming the limits of perceptrons, laying the groundwork for modern deep learning."
+    zh: Rumelhart、Hinton 与 Williams 在《自然》发表《Learning representations by back-propagating errors》，系统展示误差反向传播如何让多层神经网络自动学习隐藏层表示，解决了此前感知机无法处理非线性可分问题的局限，为现代深度学习奠定基础（发表于《Nature》第 323 卷 533–536 页）。
+    en: Rumelhart, Hinton and Williams published "Learning representations by back-propagating errors" in Nature, showing how backpropagation lets multilayer neural networks learn useful internal representations and overcoming the limits of perceptrons, laying the groundwork for modern deep learning (published in Nature 323:533–536).
   sources:
     - type: paper
-      title: "Learning representations by back-propagating errors (Nature 323, 533–536)"
+      title: Learning representations by back-propagating errors (Nature 323, 533–536)
       url: https://www.nature.com/articles/323533a0
