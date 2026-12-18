@@ -362,6 +362,33 @@
     - type: repo
       title: deepseek-ai/3FS (GitHub)
       url: https://github.com/deepseek-ai/3FS
+- id: 2025-02-25-alibaba-wan-2-1
+  date: 2025-02-25
+  category: opensource
+  importance: 5
+  region: cn
+  org: Alibaba, Alibaba Cloud
+  tags:
+    - 通义万相
+    - Wan 2.1
+    - 开源模型
+    - 视频生成
+  title:
+    zh: 阿里云开源万相 Wan 2.1：14B/1.3B 视频生成模型
+    en: Alibaba Cloud open-sources Wan 2.1 video models at 14B and 1.3B
+  summary:
+    zh: 阿里云开源视频生成基座模型万相 Wan 2.1，采用 Apache 2.0 协议，开放 T2V-14B、T2V-1.3B、I2V-14B-720P 与 I2V-14B-480P 四款模型的推理代码与全部权重；14B 版在 VBench 以 86.22% 总分居首，1.3B 版仅需 8.2GB 显存即可在 RTX 4090 上约 4 分钟生成 5 秒 480P 视频，并支持中英文视觉文字生成。
+    en: Alibaba Cloud open-sourced the Wan 2.1 video foundation models under Apache 2.0, releasing inference code and full weights for T2V-14B, T2V-1.3B, I2V-14B-720P and I2V-14B-480P. The 14B model topped VBench with an 86.22 total score, while the 1.3B model needs only 8.2GB of VRAM to generate a 5-second 480P clip in roughly four minutes on an RTX 4090; the family also supports Chinese and English visual text generation.
+  sources:
+    - type: official
+      title: Alibaba Cloud Open Sources its AI Models for Video Generation (Alibaba Group)
+      url: https://www.alibabagroup.com/en-US/document-1831486012178563072
+    - type: repo
+      title: Wan-Video/Wan2.1 (GitHub)
+      url: https://github.com/Wan-Video/Wan2.1
+    - type: repo
+      title: Wan-AI/Wan2.1-T2V-14B (Hugging Face)
+      url: https://huggingface.co/Wan-AI/Wan2.1-T2V-14B
 - id: 2025-02-26-nvidia-blackwell-q4
   date: 2025-02-26
   category: compute
@@ -765,6 +792,30 @@
     - type: official
       title: OpenAI：New funding to build towards AGI
       url: https://openai.com/index/march-funding-updates/
+- id: 2025-03-31-runway-gen-4
+  date: 2025-03-31
+  category: model
+  importance: 4
+  region: us
+  org: Runway
+  tags:
+    - Runway Gen-4
+    - 视频生成
+    - 世界一致性
+    - 文生视频
+  title:
+    zh: Runway 发布 Gen-4：无需微调保持角色与场景一致
+    en: Runway launches Gen-4 to keep characters and scenes consistent without fine-tuning
+  summary:
+    zh: Runway 发布 Gen-4 视频模型并向付费用户与 Enterprise 客户开放：借助视觉参考与指令，可在不同场景中保持角色、地点与物体一致，并支持从多视角重新生成场景元素，无需微调或额外训练；首发支持 5 秒与 10 秒片段，4 月 1 日起对付费套餐开放，官方称其保真度、动态运动与可控性显著超越 Gen-3 Alpha。
+    en: "Runway introduced Gen-4, rolling out to paid and Enterprise customers: using visual references plus instructions, it keeps characters, locations and objects consistent across scenes and can regenerate elements from new perspectives without fine-tuning or extra training. Launch clips were 5 or 10 seconds long, paid-plan access began April 1, and Runway claimed major gains in fidelity, dynamic motion and controllability over Gen-3 Alpha."
+  sources:
+    - type: official
+      title: "Runway Gen-4: AI Video Generation with World Consistency"
+      url: https://runway.com/research/introducing-runway-gen-4
+    - type: official
+      title: Introducing Gen-4 (Runway on X)
+      url: https://x.com/runwayml/status/1906718935778545964
 - id: 2025-04-03-xai-grok-3-api
   date: 2025-04-03
   category: model
@@ -789,6 +840,30 @@
     - type: official
       title: xAI Docs（2025-04-15 存档）：Models and Pricing
       url: https://web.archive.org/web/20250415074433/https://docs.x.ai/docs/models
+- id: 2025-04-03-midjourney-v7
+  date: 2025-04-03
+  category: model
+  importance: 4
+  region: us
+  org: Midjourney
+  tags:
+    - Midjourney V7
+    - Draft Mode
+    - Omni Reference
+    - 图像生成
+  title:
+    zh: Midjourney 发布 V7 Alpha：Draft 模式提速 10 倍
+    en: Midjourney opens V7 Alpha with a 10x-faster Draft Mode
+  summary:
+    zh: Midjourney 开启 V7 Alpha 测试：提示词与图像提示理解更准确，人体、手部与物体细节更连贯，首次默认开启个性化；新增 Draft Mode（速度约为普通模式 10 倍、成本减半，可一键增强为全质量）与 Omni Reference（--oref，可将角色或物体置入新场景）；V7 首发仅提供 Turbo 与 Relax 模式，6 月 17 日成为默认模型。
+    en: Midjourney opened V7 Alpha with smarter text and image prompting, more coherent bodies, hands and objects, and personalization on by default for the first time. It added Draft Mode, about 10x faster at half the cost with one-click enhancement to full quality, and Omni Reference (--oref) for placing characters or objects into new scenes; V7 launched in Turbo and Relax modes and became the default on June 17.
+  sources:
+    - type: official
+      title: V7 Alpha (Midjourney Updates)
+      url: https://updates.midjourney.com/v7-alpha
+    - type: official
+      title: Midjourney Version documentation
+      url: https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version
 - id: 2025-04-05-meta-llama-4
   date: 2025-04-05
   category: opensource
@@ -1438,6 +1513,30 @@
     - type: paper
       title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning（arXiv:2506.09985）"
       url: https://arxiv.org/abs/2506.09985
+- id: 2025-06-11-bytedance-seedance-1-0
+  date: 2025-06-11
+  category: model
+  importance: 4
+  region: cn
+  org: ByteDance
+  tags:
+    - Seedance 1.0
+    - 字节跳动
+    - 文生视频
+    - 视频生成
+  title:
+    zh: 字节发布 Seedance 1.0：原生多镜头 1080p 视频模型
+    en: ByteDance releases Seedance 1.0, a 1080p video model with native multi-shot storytelling
+  summary:
+    zh: 字节跳动 Seed 团队发布视频生成基础模型 Seedance 1.0 并公开技术报告：支持文本与图像输入，可生成 1080p 高品质视频，原生支持 2–3 个镜头切换的 10 秒视频，提升主体运动稳定性与画面自然度；Seedance 1.0 Pro 与 Lite 通过即梦、豆包及火山引擎 API 开放使用。
+    en: "ByteDance Seed released its Seedance 1.0 video foundation model with a public technical report: it accepts text and images, generates 1080p video with native two-to-three-shot transitions in 10-second clips, and improves motion stability and naturalness. Seedance 1.0 Pro and Lite became available through Jimeng, Doubao and the Volcano Engine API."
+  sources:
+    - type: official
+      title: Seedance 1.0 视频生成模型技术报告公开（字节跳动 Seed）
+      url: https://seed.bytedance.com/zh/blog/tech-report-of-seedance-1-0-is-now-publicly-available
+    - type: official
+      title: Seedance project page (ByteDance Seed)
+      url: https://seed.bytedance.com/seedance
 - id: 2025-06-12-meta-scale-ai-investment
   date: 2025-06-12
   category: business
@@ -1539,6 +1638,30 @@
     - type: paper
       title: "Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities (arXiv:2507.06261)"
       url: https://arxiv.org/abs/2507.06261
+- id: 2025-06-18-minimax-hailuo-02
+  date: 2025-06-18
+  category: model
+  importance: 4
+  region: cn
+  org: MiniMax
+  tags:
+    - Hailuo 02
+    - MiniMax
+    - 视频生成
+    - NCR
+  title:
+    zh: MiniMax 发布 Hailuo 02：原生 1080p 与 NCR 架构
+    en: MiniMax launches Hailuo 02 with native 1080p and its NCR architecture
+  summary:
+    zh: MiniMax 发布新一代视频模型 Hailuo 02：采用 Noise-aware Compute Redistribution（NCR）架构，训练与推理效率提升 2.5 倍，参数量为上代 3 倍、训练数据 4 倍；支持原生 1080p 以及 768p-6s、768p-10s、1080p-6s 三种规格，API 生成 6 秒 768p 视频 0.28 美元、1080p 0.49 美元，官方称海螺平台累计生成视频超 3.7 亿个。
+    en: MiniMax launched Hailuo 02 with its Noise-aware Compute Redistribution (NCR) architecture, claiming 2.5x better training and inference efficiency alongside 3x the parameters and 4x the training data of its predecessor. It offers native 1080p and three tiers (768p-6s, 768p-10s, 1080p-6s), with API pricing of $0.28 for a 6-second 768p clip and $0.49 for 1080p; MiniMax said the Hailuo platform had generated over 370 million videos.
+  sources:
+    - type: official
+      title: MiniMax Hailuo 02, World-Class Quality, Record-Breaking Cost Efficiency
+      url: https://www.minimax.io/news/minimax-hailuo-02
+    - type: official
+      title: Hailuo 02，打破全球视频模型效果成本纪录（MiniMax）
+      url: https://www.minimax.cn/news/minimax-hailuo-02
 - id: 2025-06-22-texas-traiga
   date: 2025-06-22
   category: policy
@@ -1971,6 +2094,33 @@
     - type: official
       title: Z.ai Releases GLM-4.5, Setting New Standards for AI Performance and Accessibility While Improving Affordability (PR Newswire)
       url: https://www.prnewswire.com/news-releases/zai-releases-glm-4-5--setting-new-standards-for-ai-performance-and-accessibility-while-improving-affordability-302514803.html
+- id: 2025-07-28-alibaba-wan-2-2
+  date: 2025-07-28
+  category: opensource
+  importance: 5
+  region: cn
+  org: Alibaba, Alibaba Cloud
+  tags:
+    - Wan 2.2
+    - 通义万相
+    - MoE
+    - 视频生成
+  title:
+    zh: 阿里开源 Wan 2.2：首个 MoE 视频生成模型
+    en: Alibaba open-sources Wan 2.2, the first MoE video generation models
+  summary:
+    zh: 阿里开源 Wan 2.2 系列视频模型，其中 T2V-A14B 与 I2V-A14B 为业界首个基于 MoE 架构的视频生成模型：总参数 27B、每步激活 14B，由高噪声与低噪声两个专家分别负责整体布局与细节精修，同规模下节省约 50% 计算；同步开源统一文/图生视频的 TI2V-5B，仅需 22GB 显存即可在单卡生成 5 秒 720p 24fps 视频，全系 Apache 2.0，并首创电影美学控制系统。
+    en: "Alibaba open-sourced Wan 2.2, whose T2V-A14B and I2V-A14B are the industry's first MoE-based video generation models: 27B total parameters with 14B active per step, using high-noise and low-noise experts for layout and fine detail to cut compute by about 50%. It also released the unified text/image-to-video TI2V-5B, which generates 5-second 720p 24fps video on one consumer GPU with 22GB of VRAM; all models are Apache 2.0 and add a cinematic aesthetic control system."
+  sources:
+    - type: official
+      title: Alibaba Releases Wan2.2 to Uplift Cinematic Video Production (Alibaba Cloud)
+      url: https://www.alibabacloud.com/en/press-room/alibaba-releases-wan2-2-to-uplift-cinematic
+    - type: repo
+      title: Wan-Video/Wan2.2 (GitHub)
+      url: https://github.com/Wan-Video/Wan2.2
+    - type: repo
+      title: Wan-AI/Wan2.2-T2V-A14B (Hugging Face)
+      url: https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B
 - id: 2025-07-31-cac-summons-nvidia
   date: 2025-07-31
   category: policy
@@ -2069,6 +2219,33 @@
     - type: news
       title: "TechCrunch: Grok Imagine, xAI's new AI image and video generator, lets you make NSFW content"
       url: https://techcrunch.com/2025/08/04/grok-imagine-xais-new-ai-image-and-video-generator-lets-you-make-nsfw-content/
+- id: 2025-08-04-alibaba-qwen-image
+  date: 2025-08-04
+  category: opensource
+  importance: 5
+  region: cn
+  org: Alibaba, Qwen Team
+  tags:
+    - Qwen-Image
+    - 阿里
+    - 开源模型
+    - 图像生成
+  title:
+    zh: 阿里开源 Qwen-Image：20B MMDiT 文生图模型
+    en: Alibaba open-sources Qwen-Image, a 20B MMDiT text-to-image model
+  summary:
+    zh: 通义千问团队开源首个图像生成基础模型 Qwen-Image：20B 参数 MMDiT 架构，以 Qwen2.5-VL 作条件编码器、冻结的 Wan 2.1 VAE 作图像分词器，支持多行中英文文本渲染、段落级生成与一致性图像编辑；官方称在 GenEval、DPG、OneIG-Bench、GEdit、ImgEdit、GSO 及中文文字渲染基准取得 SOTA，以 Apache 2.0 许可发布并可在 Qwen Chat 体验。
+    en: "The Qwen team open-sourced Qwen-Image, its first image generation foundation model: a 20B-parameter MMDiT with Qwen2.5-VL as condition encoder and a frozen Wan 2.1 VAE as image tokenizer, supporting multi-line Chinese and English text rendering, paragraph-level generation and consistent image editing. Qwen reported state-of-the-art results on GenEval, DPG, OneIG-Bench, GEdit, ImgEdit, GSO and Chinese text-rendering benchmarks; it is Apache 2.0 licensed and available in Qwen Chat."
+  sources:
+    - type: official
+      title: "Qwen-Image: Crafting with Native Text Rendering (Qwen Blog)"
+      url: https://qwenlm.github.io/blog/qwen-image/
+    - type: repo
+      title: QwenLM/Qwen-Image (GitHub)
+      url: https://github.com/QwenLM/Qwen-Image
+    - type: paper
+      title: Qwen-Image Technical Report (arXiv)
+      url: https://arxiv.org/abs/2508.02324
 - id: 2025-08-05-claude-opus-4-1
   date: 2025-08-05
   category: model
@@ -2483,6 +2660,30 @@
     - type: repo
       title: baidu/ERNIE-4.5-21B-A3B-Thinking (Hugging Face)
       url: https://huggingface.co/baidu/ERNIE-4.5-21B-A3B-Thinking
+- id: 2025-09-09-bytedance-seedream-4-0
+  date: 2025-09-09
+  category: model
+  importance: 4
+  region: cn
+  org: ByteDance
+  tags:
+    - Seedream 4.0
+    - 字节跳动
+    - 图像编辑
+    - 图像生成
+  title:
+    zh: 字节发布 Seedream 4.0：统一生成与编辑、支持 4K
+    en: ByteDance releases Seedream 4.0 with unified generation and editing up to 4K
+  summary:
+    zh: 字节跳动 Seed 团队发布图像创作模型 Seedream 4.0：以同一套架构统一文生图与通用编辑，支持文本与图像组合输入、多图编辑与组图生成，并融合常识推理以处理物理与时间约束；最高分辨率由 2K 提升至 4K，DiT 生图推理速度较 Seedream 3.0 提升超 10 倍，上线豆包、即梦、扣子并通过火山引擎开放 API。
+    en: ByteDance Seed launched Seedream 4.0, unifying text-to-image generation and general editing in one architecture with mixed text-image inputs, multi-image editing and consistent image sequences plus commonsense reasoning for physical and temporal constraints. Resolution rose from 2K to 4K and DiT inference is over 10x faster than Seedream 3.0; it launched on Doubao, Jimeng and Coze and opened via the Volcano Engine API.
+  sources:
+    - type: official
+      title: Seedream 4.0 图像创作模型正式发布（字节跳动 Seed）
+      url: https://seed.bytedance.com/zh/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination
+    - type: paper
+      title: "Seedream 4.0: Toward Next-generation Multimodal Image Generation (arXiv)"
+      url: https://arxiv.org/abs/2509.20427
 - id: 2025-09-11-alibaba-qwen3-next
   date: 2025-09-11
   category: opensource
@@ -2755,6 +2956,30 @@
     - type: news
       title: 阿里通义发布 Qwen3-Max 旗舰模型（新华网）
       url: https://www.news.cn/tech/20250924/5bb4f5dfaf024fc7940a4170c42adbde/c.html
+- id: 2025-09-24-alibaba-wan-2-5-preview
+  date: 2025-09-24
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba, Alibaba Cloud
+  tags:
+    - Wan 2.5
+    - 通义万相
+    - 音画同步
+    - 视频生成
+  title:
+    zh: 阿里发布 Wan 2.5 Preview：首次实现音画同步
+    en: Alibaba launches Wan 2.5 Preview with native synchronized audio-video generation
+  summary:
+    zh: 在 2025 云栖大会，阿里发布通义万相 Wan 2.5 Preview 系列，覆盖文生视频、图生视频、文生图与图像编辑：采用原生多模态架构，首次实现与画面、口型匹配的人声、音效与 BGM 同步生成，也支持音频驱动；视频时长从 5 秒提升至 10 秒，支持 24fps 1080p，用户可在阿里云百炼 API 或万相官网体验。
+    en: At the 2025 Apsara Conference, Alibaba launched Wan 2.5 Preview spanning text-to-video, image-to-video, text-to-image and image editing. Its native multimodal architecture enables synchronized voices, sound effects and background music matched to visuals and lip movement for the first time, plus audio-driven generation; clips doubled from 5 to 10 seconds at 24fps 1080p, available via Alibaba Cloud Model Studio and wan.video.
+  sources:
+    - type: official
+      title: Wan2.5 系列模型正式发布（通义万相）
+      url: https://www.alibabacloud.com/en/press-room/alibaba-unveils-wan2-5-preview
+    - type: official
+      title: Wan2.5-Preview launch announcement (Alibaba Wan on X)
+      url: https://x.com/Alibaba_Wan/status/1970697244740591917
 - id: 2025-09-25-anthropic-copyright-settlement-preliminary
   date: 2025-09-25
   category: policy
@@ -3797,6 +4022,60 @@
     - type: paper
       title: "Anthropic: Claude Opus 4.5 System Card (PDF)"
       url: https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf
+- id: 2025-11-25-black-forest-flux-2
+  date: 2025-11-25
+  category: opensource
+  importance: 5
+  region: eu
+  org: Black Forest Labs
+  tags:
+    - FLUX.2
+    - Black Forest Labs
+    - 开源模型
+    - 图像生成
+  title:
+    zh: Black Forest Labs 发布 FLUX.2：32B 开源模型
+    en: Black Forest Labs launches FLUX.2 with a 32B open model and multi-reference editing
+  summary:
+    zh: Black Forest Labs 发布新一代图像模型 FLUX.2：包含 API 版 [pro]、[flex] 与 32B 开放权重 [dev]，结合 Mistral-3 24B 视觉语言模型与整流流 Transformer，支持最多 10 张参考图、最高 400 万像素生成与编辑，并重训 VAE（单独以 Apache 2.0 发布）；官方称其在角色与风格一致性、结构化提示、复杂文字与品牌色控制上大幅提升。
+    en: Black Forest Labs introduced FLUX.2 with hosted [pro] and [flex] variants plus a 32B open-weight [dev] model, pairing a Mistral-3 24B vision-language model with a rectified-flow transformer to support up to 10 reference images and generation or editing at up to 4 megapixels, along with a retrained Apache 2.0 VAE. BFL claimed major gains in character and style consistency, structured prompting, complex text and exact brand-color control.
+  sources:
+    - type: official
+      title: "FLUX.2: Frontier Visual Intelligence (Black Forest Labs)"
+      url: https://bfl.ai/blog/flux-2
+    - type: repo
+      title: black-forest-labs/flux2 (GitHub)
+      url: https://github.com/black-forest-labs/flux2
+    - type: repo
+      title: black-forest-labs/FLUX.2-dev (Hugging Face)
+      url: https://huggingface.co/black-forest-labs/FLUX.2-dev
+- id: 2025-11-26-alibaba-z-image-turbo
+  date: 2025-11-26
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba, Tongyi MAI
+  tags:
+    - Z-Image
+    - 通义
+    - 开源模型
+    - 图像生成
+  title:
+    zh: 阿里通义开源 Z-Image：6B 单流 DiT，8 步出图
+    en: Alibaba Tongyi open-sources Z-Image, a 6B single-stream DiT with 8-step generation
+  summary:
+    zh: 阿里通义 MAI 团队发布并开源 6B 图像生成模型 Z-Image 的蒸馏版 Z-Image-Turbo：采用可扩展单流扩散 Transformer（S3-DiT）与 Decoupled-DMD，仅需 8 步推理、H800 上亚秒级延迟，可在 16GB 显存消费级显卡运行，擅长写实图像与中英文文字渲染；采用 Apache 2.0 许可，全流程训练约 31.4 万 H800 GPU 小时（约 63 万美元），发布首日下载量达 50 万。
+    en: "Alibaba's Tongyi MAI team released and open-sourced Z-Image-Turbo, the distilled version of its 6B Z-Image model: a scalable single-stream diffusion transformer (S3-DiT) with Decoupled-DMD that needs only eight inference steps, runs sub-second on H800 GPUs and fits within 16GB of VRAM on consumer cards, with strong photorealism and bilingual Chinese-English text rendering. It is Apache 2.0 licensed, took about 314K H800 GPU hours (roughly $630K) to train end to end, and drew 500,000 downloads on its first day."
+  sources:
+    - type: official
+      title: "Z-Image: Efficient Image Generation with Single-Stream Diffusion (Tongyi MAI)"
+      url: https://tongyi-mai.github.io/Z-Image-blog/
+    - type: repo
+      title: Tongyi-MAI/Z-Image (GitHub)
+      url: https://github.com/Tongyi-MAI/Z-Image
+    - type: paper
+      title: "Z-Image: An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer (arXiv)"
+      url: https://arxiv.org/abs/2511.22699
 - id: 2025-11-27-deepseek-math-v2
   date: 2025-11-27
   category: research
@@ -3851,6 +4130,57 @@
     - type: repo
       title: deepseek-ai/DeepSeek-V3.2-Speciale (Hugging Face)
       url: https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Speciale
+- id: 2025-12-01-runway-gen-4-5
+  date: 2025-12-01
+  category: model
+  importance: 4
+  region: us
+  org: Runway
+  tags:
+    - Runway Gen-4.5
+    - 视频生成
+    - Artificial Analysis
+    - 文生视频
+  title:
+    zh: Runway 发布 Gen-4.5：登顶视频生成榜
+    en: Runway launches Gen-4.5, topping the Artificial Analysis video leaderboard
+  summary:
+    zh: Runway 发布 Gen-4.5 视频模型，官方称在 Artificial Analysis 文生视频榜取得 1247 Elo 排名第一，超过 Veo 3（1226）、Kling 2.5（1225）与 Sora 2 Pro（1206）；模型在 NVIDIA Hopper 与 Blackwell GPU 上训练和推理，重点提升动作质量、提示词遵循、物理表现与复杂指令编排，但仍存在因果与物体持久性等局限，随后逐步向付费用户开放。
+    en: Runway launched Gen-4.5, claiming first place on the Artificial Analysis text-to-video leaderboard with 1,247 Elo ahead of Veo 3 (1,226), Kling 2.5 (1,225) and Sora 2 Pro (1,206). Trained and served on NVIDIA Hopper and Blackwell GPUs, it focuses on motion quality, prompt adherence, physical accuracy and complex sequenced instructions, though Runway acknowledged limitations in causality and object permanence; access rolled out to paid users.
+  sources:
+    - type: official
+      title: "Runway Gen-4.5: State-of-the-Art AI Video Generation"
+      url: https://runway.com/research/introducing-runway-gen-4.5
+    - type: official
+      title: Runway Gen-4.5 launch post (Runway on X)
+      url: https://x.com/runwayml/status/1995493447604552001
+- id: 2025-12-03-kuaishou-kling-2-6
+  date: 2025-12-03
+  category: model
+  importance: 4
+  region: cn
+  org: Kuaishou
+  tags:
+    - 可灵 2.6
+    - Kling
+    - 音画同出
+    - 视频生成
+  title:
+    zh: 快手可灵 2.6 上线：首个音画同出模型，最长 10 秒
+    en: Kuaishou's Kling 2.6 adds native audio-visual generation in clips up to 10 seconds
+  summary:
+    zh: 快手可灵 AI 上线视频生成 2.6 模型，首次支持“音画同出”：单次生成同时输出画面、自然语音、动作音效与环境氛围音，提供文生音画与图生音画两种路径，支持说话、对白、旁白、唱歌、Rap 及多种音效，语音支持中英文、视频最长 10 秒；官方称其在中文语音生成上保持领先，重构“先无声画面、后配音”的创作流程。
+    en: "Kuaishou's Kling AI launched video model 2.6 with native audio-visual generation for the first time: a single pass outputs visuals plus natural speech, action sound effects and ambient audio in text-to-audio-video and image-to-audio-video modes, covering speech, dialogue, narration, singing, rap and mixed effects in Chinese and English for clips up to 10 seconds. Kuaishou said it leads Chinese speech generation and reshapes the silent-video-then-dubbing workflow."
+  sources:
+    - type: official
+      title: 可灵 2.6 模型推出“音画同出”能力（快手科技投资者关系）
+      url: https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/keling26moxingtuichuyinhuatongchunengli
+    - type: official
+      title: Kling 2.6 release notes (Kling AI)
+      url: https://klingai.com/release-note/release-notes/c605hp1tzd
+    - type: official
+      title: KLING VIDEO 2.6 User Guide
+      url: https://kling.ai/quickstart/klingai-video-26-audio-user-guide
 - id: 2025-12-04-google-gemini-3-deep-think
   date: 2025-12-04
   category: model
@@ -4081,6 +4411,30 @@
     - type: repo
       title: XiaomiMiMo/MiMo-V2-Flash (Hugging Face)
       url: https://huggingface.co/XiaomiMiMo/MiMo-V2-Flash
+- id: 2025-12-16-alibaba-wan-2-6
+  date: 2025-12-16
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba, Alibaba Cloud
+  tags:
+    - Wan 2.6
+    - 通义万相
+    - 角色扮演
+    - 视频生成
+  title:
+    zh: 阿里发布 Wan 2.6：支持角色扮演与 15 秒多镜头
+    en: Alibaba launches Wan 2.6 with role-play video references and 15-second multi-shot clips
+  summary:
+    zh: 阿里发布通义万相 Wan 2.6 系列，涵盖文生视频、图生视频、参考生视频、文生图与图像编辑五款模型；新增 Wan2.6-R2V 参考生视频，可参考输入视频中人或物的外观与音色实现单人、多人或人与物合拍，官方称为国内首个支持角色扮演的视频模型；支持音画同步、智能分镜、音频驱动与最长 15 秒（参考生视频 10 秒）生成，同步上线阿里云百炼与万相官网。
+    en: Alibaba launched the Wan 2.6 series covering text-to-video, image-to-video, reference-to-video, text-to-image and image editing. The new Wan2.6-R2V references a person's or object's appearance and voice from an input video to star in solo, multi-person or human-object performances, which Alibaba called China's first role-playing video model; it adds synchronized audio, intelligent storyboarding, audio-driven generation and clips up to 15 seconds (10 seconds for reference-to-video) on Model Studio and wan.video.
+  sources:
+    - type: official
+      title: 阿里巴巴发布 Wan2.6 系列模型，人人皆可成为视频主角（阿里云）
+      url: https://www.alibabacloud.com/zh/press-room/alibaba-unveils-wan2-6-series-enabling-everyone
+    - type: official
+      title: Wan2.6 系列模型正式发布（通义万相）
+      url: https://tongyi.aliyun.com/news?id=pxwhvf%2Fsuodqg%2Fqkhh70wdrlgwogs2
 - id: 2025-12-17-chinese-gpu-ipos
   date: 2025-12-17
   category: compute

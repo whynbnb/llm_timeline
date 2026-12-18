@@ -215,6 +215,30 @@
     - type: official
       title: Sign up to try Bard from Google
       url: https://blog.google/innovation-and-ai/products/try-bard/
+- id: 2023-03-21-adobe-firefly
+  date: 2023-03-21
+  category: model
+  importance: 4
+  region: us
+  org: Adobe
+  tags:
+    - Adobe Firefly
+    - 文生图
+    - 文字特效
+    - 图像生成
+  title:
+    zh: Adobe 发布 Firefly：主打商用安全的生成式 AI 模型家族
+    en: Adobe launches Firefly, a generative AI model family built for commercial safety
+  summary:
+    zh: Adobe 在 Summit 2023 发布 Firefly 模型家族并开启首批 beta：首个模型聚焦图像与文字特效生成，训练数据来自 Adobe Stock 授权素材、开放许可内容与公有领域作品，定位可安全商用；计划集成进 Creative Cloud、Document Cloud、Experience Cloud 与 Adobe Express，并推出供创作者退出的 Do Not Train 标签。
+    en: "At Summit 2023 Adobe unveiled the Firefly family and opened its first beta: the initial model focuses on image and text-effect generation, trained on licensed Adobe Stock images, openly licensed content and public-domain works to make outputs safe for commercial use. Adobe planned integrations across Creative Cloud, Document Cloud, Experience Cloud and Adobe Express and introduced a Do Not Train tag for creators who opt out."
+  sources:
+    - type: official
+      title: Adobe Unveils Firefly, a Family of new Creative Generative AI
+      url: https://news.adobe.com/news/news-details/2023/adobe-unveils-firefly-a-family-of-new-creative-generative-ai
+    - type: official
+      title: Bringing Generative AI into Creative Cloud with Adobe Firefly (Adobe Blog)
+      url: https://blog.adobe.com/en/publish/2023/03/21/bringing-gen-ai-to-creative-cloud-adobe-firefly
 - id: 2023-03-23-openai-chatgpt-plugins
   date: 2023-03-23
   category: model
@@ -698,6 +722,30 @@
     - type: official
       title: AI重塑千行百业 华为云发布盘古大模型3.0和昇腾AI云服务（华为云）
       url: https://www.huaweicloud.com/news/2023/20230707171403928.html
+- id: 2023-07-07-alibaba-tongyi-wanxiang
+  date: 2023-07-07
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba, Alibaba Cloud
+  tags:
+    - 通义万相
+    - Composer
+    - 文生图
+    - 图像生成
+  title:
+    zh: 阿里云发布通义万相：Composer 驱动的 AI 绘画模型
+    en: Alibaba Cloud launches Tongyi Wanxiang, an AI painting model built on Composer
+  summary:
+    zh: 在 2023 世界人工智能大会上，阿里云发布 AI 绘画创作模型通义万相并开启定向邀测，首批支持文生图、相似图像生成与图像风格迁移，可生成水彩、油画、国画、二次元、3D 卡通等风格；模型基于阿里自研 50 亿参数组合式生成模型 Composer，可拆解并组合配色、布局、风格等设计元素，相关成果被 ICML 2023 收录。
+    en: At the 2023 World Artificial Intelligence Conference, Alibaba Cloud launched the Tongyi Wanxiang AI painting model for invite-only testing with text-to-image, similar-image generation and style transfer, covering watercolor, oil painting, traditional Chinese painting, anime and 3D cartoon styles. It builds on Alibaba's 5-billion-parameter compositional generation model Composer, which decomposes and recombines design elements such as color, layout and style; the work was published at ICML 2023.
+  sources:
+    - type: official
+      title: 阿里云发布 AI 图像生成模型通义万相（阿里云）
+      url: https://www.alibabacloud.com/press-room/alibaba-cloud-unveils-ai-image-generation-model
+    - type: paper
+      title: "Composer: Creative and Controllable Image Synthesis with Composable Conditions (arXiv)"
+      url: https://arxiv.org/abs/2302.09778
 - id: 2023-07-11-anthropic-claude-2
   date: 2023-07-11
   category: model
@@ -1823,6 +1871,30 @@
     - type: official
       title: ChatGPT can now see, hear, and speak (OpenAI)
       url: https://openai.com/index/chatgpt-can-now-see-hear-and-speak/
+- id: 2023-11-28-pika-labs-1-0
+  date: 2023-11-28
+  category: model
+  importance: 4
+  region: us
+  org: Pika Labs
+  tags:
+    - Pika
+    - 文生视频
+    - 视频生成
+    - 融资
+  title:
+    zh: Pika Labs 发布 Pika 1.0，并完成 5500 万美元融资
+    en: Pika Labs launches Pika 1.0 and announces $55M in total funding
+  summary:
+    zh: Pika Labs 发布 Pika 1.0 视频生成平台并开启网页版与 Discord 公测：新模型支持文生视频、图生视频、视频转风格，以及延长、扩展画幅与内容修改等编辑能力，覆盖 3D 动画、动漫与电影风格；公司同时宣布累计融资 5500 万美元（含 Lightspeed 领投的 3500 万美元 A 轮），Beta 阶段用户已超 50 万。
+    en: "Pika Labs launched Pika 1.0 across web and Discord: the new model supports text-to-video, image-to-video and video-to-video restyling plus extend, expand and change editing tools across 3D animation, anime and cinematic styles. The company also disclosed $55 million in total funding, including a $35 million Series A led by Lightspeed, with more than 500,000 beta users."
+  sources:
+    - type: official
+      title: AI Company Pika Raises $55M to Redesign Video Making and Editing (Business Wire)
+      url: https://www.businesswire.com/news/home/20231127388431/en/AI-Company-Pika-Raises-55M-to-Redesign-Video-Making-and-Editing
+    - type: official
+      title: Introducing Pika 1.0 (Pika on X)
+      url: https://x.com/pika_labs/status/1729510078959497562
 - id: 2023-11-29-deepseek-llm-67b
   date: 2023-11-29
   category: opensource
@@ -2084,6 +2156,30 @@
     - type: official
       title: Imagen 2 on Vertex AI is now generally available
       url: https://cloud.google.com/blog/products/ai-machine-learning/imagen-2-on-vertex-ai-is-now-generally-available
+- id: 2023-12-20-midjourney-v6
+  date: 2023-12-20
+  category: model
+  importance: 4
+  region: us
+  org: Midjourney
+  tags:
+    - Midjourney V6
+    - 文生图
+    - 图像生成
+    - 文字渲染
+  title:
+    zh: Midjourney 发布 V6 Alpha：长提示词与图像内文字
+    en: Midjourney launches V6 Alpha with long prompts and in-image text
+  summary:
+    zh: Midjourney 上线 V6 Alpha 测试：支持 350 词以上的长提示词并更准确理解标点与语法，显著提升画面真实感、连贯性与模型知识，首次支持在图像中生成文字；V6 基于新代码库从头训练、研发历时约 9 个月，2024 年 2 月 14 日成为默认模型。
+    en: Midjourney opened V6 Alpha testing with longer prompts of 350-plus words, better understanding of punctuation and grammar, noticeably improved realism, coherence and world knowledge, and in-image text generation for the first time. V6 was trained from scratch on a new codebase over about nine months and became the default model on February 14, 2024.
+  sources:
+    - type: official
+      title: V6 Alpha (Midjourney Updates)
+      url: https://updates.midjourney.com/v6-alpha
+    - type: official
+      title: Midjourney Version documentation
+      url: https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version
 - id: 2023-12-27-nyt-sues-openai-microsoft
   date: 2023-12-27
   category: policy

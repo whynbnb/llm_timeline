@@ -156,6 +156,30 @@
     - type: paper
       title: "OPT: Open Pre-trained Transformer Language Models (arXiv:2205.01068)"
       url: https://arxiv.org/abs/2205.01068
+- id: 2022-05-23-google-imagen
+  date: 2022-05-23
+  category: research
+  importance: 4
+  region: us
+  org: Google, Google Research
+  tags:
+    - Imagen
+    - 文生图
+    - 扩散模型
+    - 图像生成
+  title:
+    zh: Google 发布 Imagen：T5-XXL 驱动的文生图模型
+    en: Google unveils Imagen, a T5-XXL-powered text-to-image diffusion model
+  summary:
+    zh: Google Research 发布文生图扩散模型 Imagen：使用冻结的 T5-XXL 文本编码器，先由 64×64 基础扩散模型生成低分辨率图像，再经级联超分辨率扩散模型放大至 1024×1024，并引入 DrawBench 基准评估组合能力与文本忠实度；论文主打照片级真实感与深度语言理解，模型未公开发布。
+    en: Google Research unveiled Imagen, a text-to-image diffusion model that uses a frozen T5-XXL text encoder, a 64x64 base diffusion model and cascaded super-resolution diffusion models to reach 1024x1024, alongside the DrawBench benchmark for compositionality and text fidelity. The paper emphasized photorealism and deep language understanding; the model was not publicly released.
+  sources:
+    - type: paper
+      title: Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding (arXiv)
+      url: https://arxiv.org/abs/2205.11487
+    - type: official
+      title: "Imagen: Text-to-Image Diffusion Models (Google Research)"
+      url: https://imagen.research.google/
 - id: 2022-05-27-flashattention-paper
   date: 2022-05-27
   category: research
@@ -222,6 +246,54 @@
     - type: repo
       title: CompVis/stable-diffusion (GitHub)
       url: https://github.com/CompVis/stable-diffusion
+- id: 2022-09-29-meta-make-a-video
+  date: 2022-09-29
+  category: research
+  importance: 4
+  region: us
+  org: Meta
+  tags:
+    - Make-A-Video
+    - 文生视频
+    - 视频生成
+    - 扩散模型
+  title:
+    zh: Meta 发布 Make-A-Video：无需成对文本-视频数据
+    en: Meta unveils Make-A-Video, text-to-video without paired text-video data
+  summary:
+    zh: Meta 发布 Make-A-Video 文生视频系统：先从图文对学习外观与语言对应关系，再从无标注视频学习运动，因而不需要成对文本-视频数据；采用时空分解的 U-Net 与注意力、视频解码器、插帧及超分模块，支持文本生视频、图像生视频和视频风格化，研究论文同日上传 arXiv（2209.14792）。
+    en: Meta introduced Make-A-Video, a text-to-video system that learns visual-text correspondence from paired images and motion from unlabeled video, so it needs no paired text-video data. It combines spatially and temporally decomposed U-Net and attention modules with a video decoder, frame interpolation and super-resolution, supporting text-to-video, image-to-video and video stylization; the paper was posted to arXiv (2209.14792) the same day.
+  sources:
+    - type: official
+      title: "Introducing Make-A-Video: An AI system that generates videos from text (Meta)"
+      url: https://ai.meta.com/blog/generative-ai-text-to-video/
+    - type: paper
+      title: "Make-A-Video: Text-to-Video Generation without Text-Video Data (arXiv)"
+      url: https://arxiv.org/abs/2209.14792
+- id: 2022-10-05-google-imagen-video
+  date: 2022-10-05
+  category: research
+  importance: 4
+  region: us
+  org: Google, Google Research
+  tags:
+    - Imagen Video
+    - 文生视频
+    - 视频生成
+    - 扩散模型
+  title:
+    zh: Google 发布 Imagen Video：7 级扩散级联生成 720p 视频
+    en: Google unveils Imagen Video, a 7-model diffusion cascade for 720p video
+  summary:
+    zh: Google Research 发布 Imagen Video 文生视频系统，由 7 个子模型组成级联扩散：从 16×40×24、3fps 的基础视频生成，经交错的时空超分辨率模型放大至 1280×768、24fps、128 帧（约 5.3 秒）；训练使用 1400 万视频-文本对与 6000 万图文对，演示了文字动画与多种艺术风格，但因安全考量未公开发布模型或代码。
+    en: "Google Research unveiled Imagen Video, a text-to-video system built from a cascade of seven diffusion sub-models: a 16x40x24, 3fps base video model followed by interleaved spatial and temporal super-resolution stages to reach 1280x768 at 24fps for 128 frames (about 5.3 seconds). Trained on 14 million video-text pairs and 60 million image-text pairs, it demonstrated text animations and varied artistic styles, but Google did not release the model or code due to safety concerns."
+  sources:
+    - type: paper
+      title: "Imagen Video: High Definition Video Generation with Diffusion Models (arXiv)"
+      url: https://arxiv.org/abs/2210.02303
+    - type: official
+      title: Imagen Video (Google Research)
+      url: https://imagen.research.google/video/
 - id: 2022-10-07-us-bis-ai-chip-export-controls
   date: 2022-10-07
   category: policy

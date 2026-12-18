@@ -1221,6 +1221,54 @@
     - type: news
       title: Paris-based AI startup Mistral AI raises $640M (TechCrunch)
       url: https://techcrunch.com/2024/06/11/paris-based-ai-startup-mistral-ai-raises-640-million/
+- id: 2024-06-12-luma-dream-machine
+  date: 2024-06-12
+  category: model
+  importance: 4
+  region: us
+  org: Luma AI
+  tags:
+    - Dream Machine
+    - Luma AI
+    - 文生视频
+    - 视频生成
+  title:
+    zh: Luma AI 发布 Dream Machine 视频模型
+    en: Luma AI launches Dream Machine, a multimodal transformer video model
+  summary:
+    zh: Luma AI 发布并免费开放 Dream Machine：基于可扩展、高效的多模态 Transformer 架构并直接在视频上训练，可由文本指令或图像生成高质量、物理一致且动作丰富的视频；官方称其为真正的视频生成模型而非图像动画工具，发布当日向所有用户开放网页体验。
+    en: "Luma AI released Dream Machine and made it available to everyone for free: built on a scalable, efficient multimodal transformer architecture trained directly on video, it generates high-quality, physically consistent and action-packed clips from text prompts or images. Luma positioned it as a true video generation model rather than an image-animation tool and opened web access on launch day."
+  sources:
+    - type: official
+      title: Luma launches Dream Machine (Luma Blog)
+      url: https://lumalabs.ai/dream-machine
+    - type: official
+      title: Introducing Dream Machine (Luma on X)
+      url: https://x.com/LumaLabsAI/status/1800921380034379951
+- id: 2024-06-12-stability-sd3-medium
+  date: 2024-06-12
+  category: opensource
+  importance: 4
+  region: uk
+  org: Stability AI
+  tags:
+    - Stable Diffusion 3
+    - MMDiT
+    - 开源模型
+    - 图像生成
+  title:
+    zh: Stability AI 开源 SD 3 Medium：2B MMDiT
+    en: Stability AI open-sources Stable Diffusion 3 Medium, a 2B MMDiT model
+  summary:
+    zh: Stability AI 发布 Stable Diffusion 3 Medium 开放权重：2B 参数的多模态扩散 Transformer（MMDiT）架构，采用 Rectified Flow 训练，可在消费级 PC 与笔记本运行，支持更准确的复杂提示词、图像文字渲染与人体结构；该系列于 2024 年 2 月 22 日首次预览，本次以社区许可在 Hugging Face 发布，大型商业使用需另获授权。
+    en: Stability AI released open weights for Stable Diffusion 3 Medium, a 2-billion-parameter Multimodal Diffusion Transformer (MMDiT) trained with rectified flow that runs on consumer PCs and laptops, with better complex prompt following, in-image text rendering and anatomy. Previewed on February 22, 2024, it launched on Hugging Face under a community license with separate licensing for large-scale commercial use.
+  sources:
+    - type: official
+      title: Announcing the Open Release of Stable Diffusion 3 Medium (Stability AI)
+      url: https://stability.ai/news/stable-diffusion-3-medium
+    - type: repo
+      title: stabilityai/stable-diffusion-3-medium (Hugging Face)
+      url: https://huggingface.co/stabilityai/stable-diffusion-3-medium
 - id: 2024-06-14-deepseek-coder-v2
   date: 2024-06-14
   category: opensource
@@ -1248,6 +1296,27 @@
     - type: repo
       title: deepseek-ai/DeepSeek-Coder-V2-Instruct（Hugging Face 模型卡）
       url: https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Instruct
+- id: 2024-06-17-runway-gen-3-alpha
+  date: 2024-06-17
+  category: model
+  importance: 4
+  region: us
+  org: Runway
+  tags:
+    - Runway Gen-3
+    - 文生视频
+    - 视频生成
+    - 世界模型
+  title:
+    zh: Runway 发布 Gen-3 Alpha：新一代视频生成基础模型
+    en: Runway introduces Gen-3 Alpha, its next-generation video foundation model
+  summary:
+    zh: Runway 发布 Gen-3 Alpha，这是其在面向大规模多模态训练的新基础设施上训练的首个下一代模型，联合图像与视频训练，相比 Gen-2 显著提升保真度、一致性与运动质量；支持 5 秒与 10 秒、720p 视频，5 秒生成约 45 秒、10 秒约 90 秒，支持文本、图像与视频输入，并配套新内容审核系统与 C2PA 溯源标准。
+    en: Runway introduced Gen-3 Alpha, the first of its next-generation models trained jointly on video and images on new large-scale multimodal infrastructure, with major gains in fidelity, consistency and motion over Gen-2. It supports 5- and 10-second 720p clips from text, image or video inputs, generating a 5-second clip in about 45 seconds and a 10-second clip in about 90 seconds, with a new moderation system and C2PA provenance standards.
+  sources:
+    - type: official
+      title: "Runway Gen-3 Alpha: AI Video Generation with Temporal Control"
+      url: https://runway.com/research/introducing-gen-3-alpha
 - id: 2024-06-18-meta-fair-open-models
   date: 2024-06-18
   category: opensource
@@ -1700,6 +1769,33 @@
     - type: gov
       title: AI Act enters into force (European Commission)
       url: https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en
+- id: 2024-08-01-black-forest-flux-1
+  date: 2024-08-01
+  category: opensource
+  importance: 5
+  region: eu
+  org: Black Forest Labs
+  tags:
+    - FLUX.1
+    - Black Forest Labs
+    - 开源模型
+    - 图像生成
+  title:
+    zh: Black Forest Labs 发布 FLUX.1 图像模型
+    en: Black Forest Labs launches FLUX.1, a 12B image model with open weights
+  summary:
+    zh: 由 Stable Diffusion 核心研究者创立的 Black Forest Labs 成立并完成 3100 万美元种子轮，同时发布 12B 参数 FLUX.1 文生图系列：采用多模态与并行扩散 Transformer 混合架构及 Flow Matching，分为 API 版 [pro]、开放非商用权重 [dev] 与 Apache 2.0 的 [schnell]；官方称其在细节、提示词遵循、文字排版与风格多样性上超过 Midjourney v6、DALL·E 3 HD 与 SD3-Ultra。
+    en: "Black Forest Labs, founded by core Stable Diffusion researchers, launched with a $31 million seed round and released the 12-billion-parameter FLUX.1 text-to-image family: a hybrid multimodal and parallel diffusion transformer architecture trained with flow matching, offered as hosted [pro], open non-commercial [dev] and Apache 2.0 [schnell]. The company claimed state-of-the-art detail, prompt adherence, typography and style diversity over Midjourney v6, DALL-E 3 HD and SD3-Ultra."
+  sources:
+    - type: official
+      title: Announcing Black Forest Labs
+      url: https://bfl.ai/blog/24-08-01-bfl
+    - type: repo
+      title: black-forest-labs/FLUX.1-dev (Hugging Face)
+      url: https://huggingface.co/black-forest-labs/FLUX.1-dev
+    - type: repo
+      title: black-forest-labs/FLUX.1-schnell (Hugging Face)
+      url: https://huggingface.co/black-forest-labs/FLUX.1-schnell
 - id: 2024-08-02-deepseek-context-caching
   date: 2024-08-02
   category: model
@@ -1775,6 +1871,33 @@
     - type: official
       title: GPT-4o model page (OpenAI API docs)
       url: https://developers.openai.com/api/docs/models/gpt-4o
+- id: 2024-08-06-zhipu-cogvideox-2b
+  date: 2024-08-06
+  category: opensource
+  importance: 4
+  region: cn
+  org: Zhipu AI, Tsinghua University
+  tags:
+    - CogVideoX
+    - 智谱
+    - 开源模型
+    - 视频生成
+  title:
+    zh: 智谱开源 CogVideoX-2B：单卡 4090 可推理的视频模型
+    en: Zhipu open-sources CogVideoX-2B, runnable on a single RTX 4090
+  summary:
+    zh: 智谱 AI 开源与清影同源的视频生成模型 CogVideoX-2B：采用 3D 因果 VAE 与专家 Transformer（DiT）架构，生成 6 秒、720×480、8fps 视频，支持 226 token 提示词；FP16 推理仅需 18GB 显存（单张 4090 可运行），微调约需 40GB（A6000），以 Apache 2.0 许可发布；后续于 8 月 27 日开源 5B 版本、9 月 19 日开源图生视频版本。
+    en: "Zhipu AI open-sourced CogVideoX-2B, the open version of its Qingying video model: a 3D causal VAE plus expert Transformer (DiT) architecture generating 6-second 720x480 video at 8fps from prompts of up to 226 tokens. FP16 inference needs 18GB of VRAM on a single RTX 4090 and fine-tuning about 40GB on an A6000; released under Apache 2.0, it was followed by the 5B model on August 27 and an image-to-video model on September 19."
+  sources:
+    - type: repo
+      title: CogVideoX 2B / 5B repository (GitHub)
+      url: https://github.com/zai-org/CogVideo
+    - type: repo
+      title: zai-org/CogVideoX-2b (Hugging Face)
+      url: https://huggingface.co/zai-org/CogVideoX-2b
+    - type: paper
+      title: "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer (arXiv)"
+      url: https://arxiv.org/abs/2408.06072
 - id: 2024-08-13-xai-grok-2-beta
   date: 2024-08-13
   category: model
@@ -1865,6 +1988,27 @@
     - type: official
       title: "New in Gemini: Custom Gems and improved image generation with Imagen 3"
       url: https://blog.google/products-and-platforms/products/gemini/google-gemini-update-august-2024/
+- id: 2024-08-31-minimax-video-01
+  date: 2024-08-31
+  category: model
+  importance: 4
+  region: cn
+  org: MiniMax
+  tags:
+    - MiniMax
+    - Hailuo
+    - video-01
+    - 视频生成
+  title:
+    zh: MiniMax 发布首款视频模型 video-01：720p、最长 6 秒
+    en: MiniMax releases video-01, its first video model, at 720p up to 6 seconds
+  summary:
+    zh: MiniMax 正式发布首款 AI 原生视频生成模型 video-01（后称 Hailuo-01）：支持文生视频与图生视频，输出 720p、25fps、最长 6 秒视频，具备电影感镜头运动与多样风格；同步在海螺 AI 网页与开放平台提供体验与 API 接入，官方称下个大版本将支持最长 10 秒。
+    en: MiniMax officially launched video-01 (later Hailuo-01), its first AI-native video generation model, supporting text-to-video and image-to-video at 720p and 25fps for up to 6 seconds with cinematic camera movement and varied styles. It launched on the Hailuo AI website and the MiniMax open platform, with MiniMax saying the next major version would support clips up to 10 seconds.
+  sources:
+    - type: official
+      title: MiniMax 视频生成模型 Video-01 正式发布
+      url: https://www.minimax.cn/news/%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8Bvideo-01
 - id: 2024-09-04-ssi-one-billion-funding
   date: 2024-09-04
   category: business
@@ -2412,6 +2556,30 @@
     - type: official
       title: Claude 3 Model Card Addendum - Claude 3.5 Haiku and Upgraded Claude 3.5 Sonnet (Anthropic PDF)
       url: https://assets.anthropic.com/m/1cd9d098ac3e6467/original/Claude-3-Model-Card-October-Addendum.pdf
+- id: 2024-10-22-stability-sd3-5
+  date: 2024-10-22
+  category: opensource
+  importance: 4
+  region: uk
+  org: Stability AI
+  tags:
+    - Stable Diffusion 3.5
+    - 开源模型
+    - 图像生成
+    - 文生图
+  title:
+    zh: Stability AI 开源 SD 3.5：8.1B 旗舰
+    en: Stability AI open-sources Stable Diffusion 3.5 with an 8.1B flagship model
+  summary:
+    zh: Stability AI 发布 Stable Diffusion 3.5 开放权重系列：Large 与 Large Turbo 均为 8.1B 参数，Large Turbo 仅需 4 步；Medium 2.5B 于 10 月 29 日推出，可在消费级硬件运行；全系采用修订后的 Stability AI Community License，年营收低于 100 万美元可免费商用，推理代码与权重同步发布于 Hugging Face 与 GitHub。
+    en: "Stability AI released the Stable Diffusion 3.5 open-weight family: Large and Large Turbo at 8.1 billion parameters, with Large Turbo needing only four steps, joined on October 29 by a consumer-hardware-friendly 2.5B Medium model. All ship under the revised Stability AI Community License, free for commercial use below $1 million annual revenue, with weights on Hugging Face and inference code on GitHub."
+  sources:
+    - type: official
+      title: Introducing Stable Diffusion 3.5 (Stability AI)
+      url: https://stability.ai/news-updates/introducing-stable-diffusion-3-5
+    - type: repo
+      title: stabilityai/stable-diffusion-3.5-large (Hugging Face)
+      url: https://huggingface.co/stabilityai/stable-diffusion-3.5-large
 - id: 2024-10-24-feixing-2-compute-platform
   date: 2024-10-24
   category: compute
@@ -2813,6 +2981,30 @@
     - type: official
       title: Claude 3.5 Haiku on AWS Trainium2 and model distillation in Amazon Bedrock (Anthropic)
       url: https://www.anthropic.com/news/trainium2-and-distillation
+- id: 2024-12-03-tencent-hunyuanvideo
+  date: 2024-12-03
+  category: opensource
+  importance: 5
+  region: cn
+  org: Tencent
+  tags:
+    - HunyuanVideo
+    - 腾讯混元
+    - 开源模型
+    - 视频生成
+  title:
+    zh: 腾讯开源 HunyuanVideo：130 亿参数文生视频模型
+    en: Tencent open-sources HunyuanVideo, a 13B-parameter text-to-video model
+  summary:
+    zh: 腾讯混元上线视频生成能力并开源 HunyuanVideo，参数量 130 亿，为当时最大的开源视频生成模型：采用 DiT 架构，以多模态大语言模型作文本编码器、统一全注意力机制与自研 3D 视觉编码器，支持中英文输入、多尺寸与多清晰度，可生成 5 秒视频并具备主体一致的多视角镜头切换；权重、推理代码与算法在 GitHub 与 Hugging Face 发布，元宝 App 同步提供试用。
+    en: Tencent launched video generation in Hunyuan and open-sourced HunyuanVideo, a 13-billion-parameter model that was the largest open-source video model at launch. It uses a DiT architecture with a multimodal LLM text encoder, unified full attention and a custom 3D visual encoder, supports Chinese and English prompts, multiple sizes and resolutions, generates 5-second clips with subject-consistent multi-shot cuts, and ships weights, inference code and algorithms on GitHub and Hugging Face alongside trials in the Yuanbao app.
+  sources:
+    - type: repo
+      title: Tencent-Hunyuan/HunyuanVideo (GitHub)
+      url: https://github.com/Tencent-Hunyuan/HunyuanVideo
+    - type: repo
+      title: tencent/HunyuanVideo (Hugging Face)
+      url: https://huggingface.co/tencent/HunyuanVideo
 - id: 2024-12-04-google-deepmind-gencast
   date: 2024-12-04
   category: research

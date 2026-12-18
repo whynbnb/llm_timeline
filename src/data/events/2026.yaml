@@ -383,6 +383,30 @@
     - type: repo
       title: "GitHub: openclaw/openclaw"
       url: https://github.com/openclaw/openclaw
+- id: 2026-01-30-shengshu-vidu-q3
+  date: 2026-01-30
+  category: model
+  importance: 4
+  region: cn
+  org: ShengShu Technology
+  tags:
+    - Vidu Q3
+    - 生数科技
+    - 音视频直出
+    - 视频生成
+  title:
+    zh: 生数科技发布 Vidu Q3：16 秒音视频直出
+    en: ShengShu launches Vidu Q3 with 16-second native audio-video generation
+  summary:
+    zh: 生数科技发布 Vidu Q3 视频模型，官方称为全球首个支持 16 秒音视频直出的模型：对话、旁白、音效与音乐和画面同步生成，支持多镜头自由切换与精细切镜、中英日多语言对话及画面文字渲染，覆盖漫剧、短剧、影视剧与广告场景；提供 Pro、Turbo、Mix 等版本，官方称 Vidu Q3 Pro 在 Artificial Analysis 视频生成榜单排名第一，API 通过 Vidu 开放平台提供。
+    en: "ShengShu Technology launched Vidu Q3, which it called the world's first model to generate 16 seconds of synchronized audio and video in one pass: dialogue, narration, sound effects and music are produced with the visuals, alongside multi-shot cuts, fine camera control, Chinese/English/Japanese dialogue and in-video text rendering for comic dramas, short dramas, film and ads. It ships in Pro, Turbo and Mix tiers, with ShengShu stating Vidu Q3 Pro ranks first on the Artificial Analysis video leaderboard; API access is available through Vidu's platform."
+  sources:
+    - type: official
+      title: Vidu Q3 为剧而生（生数科技）
+      url: http://www.genspi.com/zh/vidu-q3
+    - type: official
+      title: Vidu Q3（Vidu AI）
+      url: https://www.vidu.com/zh/vidu-q3
 - id: 2026-02-02-grok-imagine-1-0
   date: 2026-02-02
   category: model
@@ -668,6 +692,57 @@
     - type: official
       title: "MiniMax API Docs: Model Release Notes"
       url: https://platform.minimax.io/docs/release-notes/models
+- id: 2026-02-12-bytedance-seedance-2-0
+  date: 2026-02-12
+  category: model
+  importance: 5
+  region: cn
+  org: ByteDance
+  tags:
+    - Seedance 2.0
+    - 字节跳动
+    - 音视频联合生成
+    - 视频生成
+  title:
+    zh: 字节发布 Seedance 2.0：统一音视频联合生成架构
+    en: ByteDance releases Seedance 2.0 with a unified audio-video joint generation architecture
+  summary:
+    zh: 字节跳动发布视频生成模型 Seedance 2.0，采用统一的多模态音视频联合生成架构，支持文本、图像、音频、视频四种输入，单次最多可参考 9 张图片、3 段视频与 3 段音频，生成带原生音轨的多镜头视频；在物理规律遵循与长序列一致性上显著提升，正式接入豆包、即梦与火山方舟，并限制真人形象参考须经本人验证或授权，技术报告于 4 月 15 日发布（arXiv:2604.14148）。
+    en: ByteDance released Seedance 2.0, built on a unified, efficient multimodal audio-video joint generation architecture that accepts text, images, audio and video, referencing up to nine images, three videos and three audio clips per generation for multi-shot video with a native soundtrack. It markedly improved physical adherence and long-sequence consistency, launched across Doubao, Jimeng and Volcano Ark, and restricts real-person references to verified or authorized subjects; its technical report followed on April 15 (arXiv:2604.14148).
+  sources:
+    - type: official
+      title: Seedance 2.0 project page (ByteDance Seed)
+      url: https://seed.bytedance.com/seedance2_0
+    - type: paper
+      title: "Seedance 2.0: Advancing Video Generation for World Complexity (arXiv)"
+      url: https://arxiv.org/abs/2604.14148
+- id: 2026-02-13-bytedance-seedream-5-0-lite
+  date: 2026-02-13
+  category: model
+  importance: 4
+  region: cn
+  org: ByteDance
+  tags:
+    - Seedream 5.0 Lite
+    - 字节跳动
+    - 联网检索
+    - 图像生成
+  title:
+    zh: 字节发布 Seedream 5.0 Lite：首次支持联网检索生图
+    en: ByteDance launches Seedream 5.0 Lite with first-ever web-retrieval image generation
+  summary:
+    zh: 字节跳动 Seed 团队发布 Seedream 5.0 Lite 图像创作模型：采用多模态统一架构，强化跨模态理解、多步推理与指令遵循，并首次为 Seedream 引入实时联网检索增强，可按最新资讯与数据生成图像；支持 2K/3K/4K 分辨率、最多 14 张参考图、组图与流式输出，Elo 评分超过 Seedream 4.5，上线即梦、火山方舟体验中心与豆包内测，API 于 2 月下旬上线。
+    en: ByteDance Seed released Seedream 5.0 Lite, a unified multimodal image model with stronger cross-modal understanding, multi-step reasoning and instruction following, and the first Seedream model to add real-time web-retrieval augmentation for up-to-date images. It supports 2K/3K/4K output, up to 14 reference images, image batches and streaming output, scored above Seedream 4.5 in Elo, launched on Jimeng and Volcano Ark with a Doubao beta, and became available via API in late February.
+  sources:
+    - type: official
+      title: “思考”更深，生成更准｜Seedream 5.0 Lite 发布（字节跳动 Seed）
+      url: https://seed.bytedance.com/zh/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite
+    - type: official
+      title: Seedream 5.0 Lite product page (ByteDance Seed)
+      url: https://seed.bytedance.com/zh/seedream5_0_lite
+    - type: official
+      title: 图片生成教程（Seedream 系列，火山引擎）
+      url: https://www.volcengine.com/docs/82379/1824692
 - id: 2026-02-14-bytedance-doubao-seed-2-0
   date: 2026-02-14
   category: model
@@ -1143,6 +1218,27 @@
     - type: official
       title: "OpenAI: Introducing GPT-5.4 mini and nano"
       url: https://openai.com/index/introducing-gpt-5-4-mini-and-nano/
+- id: 2026-03-17-midjourney-v8-alpha
+  date: 2026-03-17
+  category: model
+  importance: 4
+  region: us
+  org: Midjourney
+  tags:
+    - Midjourney V8
+    - HD 模式
+    - 图像生成
+    - 文生图
+  title:
+    zh: Midjourney 开启 V8 Alpha 测试：2K HD 与 5 倍速
+    en: Midjourney opens V8 Alpha with 2K HD mode and about 5x faster generation
+  summary:
+    zh: Midjourney 在 alpha.midjourney.com 向社区开放 V8 早期测试：对细节指令遵循更强、画面更连贯，引号内文字渲染显著改善，生成速度约为此前 5 倍；新增 --hd 模式原生输出 2K 分辨率与 --q 4 模式提升一致性，支持 --chaos、--weird、--exp、--raw 等参数，兼容 V7 个性化配置、Moodboard 与风格参考，当时仅支持 Fast 模式。
+    en: Midjourney opened an early V8 alpha on alpha.midjourney.com with better detailed prompt adherence, more coherent and detailed images, improved text rendering for quoted words, and generation about 5x faster. It added an --hd mode rendering natively at 2K and a --q 4 coherence mode, supports --chaos, --weird, --exp and --raw, and remained compatible with V7 personalization profiles, moodboards and style references; only Fast mode worked at launch.
+  sources:
+    - type: official
+      title: V8 Alpha (Midjourney Updates)
+      url: https://updates.midjourney.com/v8-alpha
 - id: 2026-03-18-xiaomi-mimo-v2-pro-omni
   date: 2026-03-18
   category: model
@@ -2939,6 +3035,30 @@
     - type: paper
       title: GPT-Live System Card
       url: https://deploymentsafety.openai.com/gpt-live
+- id: 2026-07-08-bytedance-seedream-5-0-pro
+  date: 2026-07-08
+  category: model
+  importance: 4
+  region: cn
+  org: ByteDance
+  tags:
+    - Seedream 5.0 Pro
+    - 字节跳动
+    - 图层分离
+    - 图像生成
+  title:
+    zh: 字节发布 Seedream 5.0 Pro：交互编辑与图层分离
+    en: ByteDance launches Seedream 5.0 Pro with interactive editing and layer separation
+  summary:
+    zh: 字节跳动发布多模态图像创作模型 Seedream 5.0 Pro：支持点选、圈选、草图、色彩与材质替换及多图融合等交互式精准编辑，并可将单张图片拆分为 1 张底图加最多 16 个带透明通道的独立图层，被遮挡背景自动补全；强化高密度文字与信息可视化排版，新增俄语、阿拉伯语、日语、韩语等 14 种语言原生文字生成，支持 1K/1.5K/2K 输出与最多 10 张参考图。
+    en: ByteDance launched Seedream 5.0 Pro, supporting interactive pixel-level editing through points, lassos, sketches, color and material replacement and multi-image fusion, plus layer separation into one base image and up to 16 transparent PNG layers with occluded backgrounds filled in. It strengthens dense text and infographic layout, adds native text generation in 14 languages including Russian, Arabic, Japanese and Korean, and supports 1K/1.5K/2K output with up to 10 reference images.
+  sources:
+    - type: official
+      title: 不止“生成”，更懂“设计”｜Seedream 5.0 Pro 发布（字节跳动 Seed）
+      url: https://seed.bytedance.com/zh/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro
+    - type: official
+      title: Doubao Seedream 5.0 Pro 教程（火山方舟）
+      url: https://docs.volcengine.com/docs/82379/2582774
 - id: 2026-07-09-muse-spark-1-1-model-api
   date: 2026-07-09
   category: model
@@ -3201,6 +3321,30 @@
     - type: official
       title: Meta AI Doesn’t Just Think, It Acts（Meta Newsroom）
       url: https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts/
+- id: 2026-07-24-midjourney-v8-2
+  date: 2026-07-24
+  category: model
+  importance: 4
+  region: us
+  org: Midjourney
+  tags:
+    - Midjourney V8.2
+    - Edit Model
+    - 图像生成
+    - 个性化
+  title:
+    zh: Midjourney 发布 V8.2：新 Edit Model 与美学升级
+    en: Midjourney launches V8.2 with a new Edit Model and aesthetic upgrades
+  summary:
+    zh: Midjourney 发布 V8.2 并设为默认模型：重点提升美学、图像质量与个性化，大幅减少低质量结果，个性化配置可选图像池扩充；同时推出新 Edit Model，取代 Omni Reference、Character Reference 与 Retexture 工具，支持最多 4 张参考图；V8.1 与 V8.2 还提供 2048 像素 HD 输出与 24 张草稿模式，V8.2 为当时默认版本。
+    en: Midjourney released V8.2 as its new default model, focusing on aesthetics, image quality and personalization with far fewer low-quality outputs and a much larger rating pool for personalization profiles. It introduced a new Edit Model replacing Omni Reference, Character Reference and Retexture with support for up to four reference images; V8.1 and V8.2 also offer 2048-pixel HD output and 24-image Draft mode.
+  sources:
+    - type: official
+      title: Version 8.2 (Midjourney Updates)
+      url: https://updates.midjourney.com/version-8-2
+    - type: official
+      title: Midjourney Version documentation
+      url: https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version
 - id: 2026-07-27-eu-ai-omnibus-in-force
   date: 2026-07-27
   category: policy
@@ -3443,6 +3587,33 @@
     - type: repo
       title: MiniMaxAI/MiniMax-H3 (Hugging Face)
       url: https://huggingface.co/MiniMaxAI/MiniMax-H3
+- id: 2026-07-31-bytedance-seedance-2-5
+  date: 2026-07-31
+  category: model
+  importance: 5
+  region: cn
+  org: ByteDance
+  tags:
+    - Seedance 2.5
+    - 字节跳动
+    - 长叙事
+    - 视频生成
+  title:
+    zh: 字节发布 Seedance 2.5：单次生成 30 秒并支持多轮延长
+    en: ByteDance releases Seedance 2.5 with 30-second single-pass video and multi-turn extension
+  summary:
+    zh: 字节跳动发布 Seedance 2.5 视频模型：延续统一多模态音视频联合架构，单次视频生成从 15 秒提升至 30 秒并支持多轮延长，可在 30 秒内组织多镜头叙事；单次最多输入 30 张图片、10 段视频与 10 段音频参考，支持时间戳定向编辑、绿幕与视角编辑、白模参考及 11 种语言，上线豆包、即梦、扣子、小云雀，后续接入火山方舟。
+    en: ByteDance released Seedance 2.5 on its unified multimodal audio-video architecture, doubling single-generation length from 15 to 30 seconds with multi-turn extension and coherent multi-shot narratives. It accepts up to 30 images, 10 videos and 10 audio clips as references, adds timestamp-targeted editing, green-screen and viewpoint editing, white-model references and 11 languages, launching on Doubao, Jimeng, Coze and Xiaoyunque with Volcano Ark following.
+  sources:
+    - type: official
+      title: 一镜成片，随心参考｜Seedance 2.5 正式发布（字节跳动 Seed）
+      url: https://seed.bytedance.com/zh/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5
+    - type: official
+      title: Seedance 2.5 project page (ByteDance Seed)
+      url: https://seed.bytedance.com/seedance2_5
+    - type: official
+      title: Doubao-Seedance-2.5 系列教程（火山方舟）
+      url: https://docs.volcengine.com/docs/ark/seedance-2-5?lang=zh
 - id: 2026-08-01-openai-ten-advances-mathematics
   date: 2026-08-01
   category: research
@@ -3893,6 +4064,30 @@
     - type: news
       title: 阿里巴巴拟配售800亿港元新股 募资全部投入AI能力建设（证券时报/证券日报）
       url: https://www.stcn.com/article/detail/4104820.html
+- id: 2026-08-24-alibaba-wan-3-0
+  date: 2026-08-24
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba, Alibaba Cloud
+  tags:
+    - Wan 3.0
+    - 通义万相
+    - 文档输入
+    - 视频生成
+  title:
+    zh: 阿里 Wan 3.0 上线：30 秒直出并支持文档输入
+    en: Alibaba launches Wan 3.0 with 30-second clips and document inputs
+  summary:
+    zh: 阿里正式上线视频生成模型 Wan 3.0（8 月 6 日公测）：单次原生生成最长 30 秒、最高 1080p 并支持原生音画生成，可组合最多 10 张图像、5 段视频与 5 段音频参考，首次支持 DOC、XLS、PPT、PDF、Markdown 与网页输入；标准版 API 480P/720P/1080P 定价每秒 0.3/0.6/1.2 元，上线阿里云百炼、万相官网与千问 AI 平台。
+    en: "Alibaba officially launched Wan 3.0 after an August 6 public beta: it natively generates up to 30 seconds at 1080p with native audio, combines up to 10 images, five videos and five audio clips as references, and for the first time accepts DOC, XLS, PPT, PDF, Markdown and web pages as inputs. Standard API pricing is RMB 0.3/0.6/1.2 per second at 480P/720P/1080P, available on Alibaba Cloud Model Studio, wan.video and the Qwen AI platform."
+  sources:
+    - type: official
+      title: 视频生成模型 Wan3.0 正式上线（阿里云产品动态）
+      url: https://www.aliyun.com/product/news/30378
+    - type: official
+      title: Wan 3.0 Video Generation (Alibaba Cloud Model Studio)
+      url: https://bailian.console.aliyun.com/model-releases/wan3.0-video
 - id: 2026-08-26-google-gemini-3-5-transcribe
   date: 2026-08-26
   category: model
@@ -4927,6 +5122,33 @@
     - type: official
       title: "OpenAI API Changelog: Oct 16, 2026"
       url: https://developers.openai.com/api/docs/changelog
+- id: 2026-10-15-kuaishou-kling-4-0
+  date: 2026-10-15
+  category: model
+  importance: 5
+  region: cn
+  org: Kuaishou
+  tags:
+    - 可灵 4.0
+    - Kling
+    - 30 秒视频
+    - 视频生成
+  title:
+    zh: 快手可灵 4.0 上线：30 秒原生 4K 与 10 张关键帧
+    en: Kuaishou's Kling 4.0 launches with 30-second native 4K and 10 keyframes
+  summary:
+    zh: 快手可灵 AI 上线 Kling 4.0 视频模型：聚焦高动态与强运镜，单次原生生成最长 30 秒，支持最多 10 张关键帧与 8000 token 提示词；全能参考单次最多组合 15 项素材（10 张图片、5 段视频、7 个主体及音色），支持最高 10-bit HDR、4K/1080p 与 21:9 画幅，后续续拍可延展至 2 分钟，并同步推出最长 20 秒的 4.0 Flash 版本。
+    en: "Kuaishou's Kling AI launched Kling 4.0 for highly dynamic, camera-heavy video: native single-pass generation up to 30 seconds, up to 10 keyframes and 8,000-token prompts, and Omni Reference combining up to 15 assets (10 images, 5 videos, 7 subjects and voice profiles). It supports 10-bit HDR at 4K/1080p and 21:9 framing, with future extensions to 2 minutes, alongside a Kling 4.0 Flash tier up to 20 seconds."
+  sources:
+    - type: official
+      title: 可灵 AI 新一代模型 Kling 4.0 正式上线（快手科技投资者关系）
+      url: https://ir.kuaishou.com/zh-hans/news-releases/news-release-details/kelingaixinyidaimoxingklin1g-40zhengshishangxian
+    - type: official
+      title: Kling 4.0 Video User Manual (Kling AI API Documentation)
+      url: https://klingai.com/document-api/api/usage-guide/kling-4-0
+    - type: official
+      title: Kling 4.0 feature page (Kling AI)
+      url: https://kling.ai/feature/kling-4-ai-video-generation
 - id: 2026-10-17-deepseek-v4-1-flash-1017
   date: 2026-10-17
   category: model
@@ -5473,6 +5695,30 @@
     - type: official
       title: Start building with Muse Ember, our smallest, most efficient model（Meta for Developers）
       url: https://dev.meta.ai/resources/blog/build-with-muse-ember
+- id: 2026-11-09-bytedance-seedream-5-5
+  date: 2026-11-09
+  category: model
+  importance: 4
+  region: cn
+  org: ByteDance
+  tags:
+    - Seedream 5.5
+    - 字节跳动
+    - RGBA
+    - 图像生成
+  title:
+    zh: 字节发布 Seedream 5.5：百轮编辑与原生 RGBA 输出
+    en: ByteDance launches Seedream 5.5 with 100-round editing and native RGBA output
+  summary:
+    zh: 字节跳动发布图像创作模型 Seedream 5.5：支持围绕同一作品最多 100 轮连续编辑，对非编辑区域像素级保持并减少细节衰减；原生支持生成带 Alpha 通道的 RGBA 透明或半透明素材，改进光照、材质、皮肤纹理与小字渲染，图层拆分最多输出 1 张底图加 99 个图层并提供富文本 OCR；已在豆包、即梦上线，2K 方图编辑 API 单张约 0.28 元、不到 5.0 Pro 一半。
+    en: ByteDance launched Seedream 5.5, supporting up to 100 consecutive edits on one work while preserving unedited regions at pixel level and reducing detail loss, plus native RGBA transparent or semi-transparent asset generation, more natural lighting, materials and skin, and stronger small-text rendering. Layer decomposition outputs one base image plus up to 99 layers with rich-text OCR; it launched on Doubao and Jimeng, with 2K square-image editing API pricing around RMB 0.28, less than half of Seedream 5.0 Pro.
+  sources:
+    - type: official
+      title: Seedream 5.5 (ByteDance Seed)
+      url: https://seed.bytedance.com/en/seedream5_5
+    - type: official
+      title: 图片生成教程（Seedream 系列，火山引擎）
+      url: https://www.volcengine.com/docs/82379/1824692
 - id: 2026-11-11-google-gemini-decision-1
   date: 2026-11-11
   category: model
@@ -6131,6 +6377,36 @@
     - type: repo
       title: Qwen/Qwen4-35B-A3B (Hugging Face)
       url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+- id: 2026-12-07-shengshu-vidu-s3
+  date: 2026-12-07
+  category: opensource
+  importance: 4
+  region: cn
+  org: ShengShu Technology, Tsinghua University
+  tags:
+    - Vidu S3
+    - 生数科技
+    - 实时视频
+    - 开源模型
+  title:
+    zh: 生数科技开源 Vidu S3：实时 1080p 数字人与视频编辑
+    en: ShengShu open-sources Vidu S3 for real-time 1080p avatars and video editing
+  summary:
+    zh: 生数科技与清华大学开源 Vidu S3 实时视频模型家族（Avatar 与 Editing）：支持消费级多卡实时输出 1080p 流式视频，Avatar 可语音驱动角色对话、完成连续动作并中途换装换景，Editing 可实时换装、换背景、换主体、局部编辑与添加特效；Pro 版采用 MoE 骨干，Avatar 132.8B 总参数/23.6B 激活、Editing 125B/15.8B，以 Vidu S3 社区模型许可在 Hugging Face 与 GitHub 发布。
+    en: "ShengShu Technology and Tsinghua University open-sourced the Vidu S3 real-time video family (Avatar and Editing), streaming 1080p on multiple consumer GPUs: Avatar is voice-driven for conversation, chained actions and mid-stream outfit or background changes, while Editing handles live outfit, background and subject replacement, local edits and effects. The Pro backbones are MoE models with 132.8B total/23.6B active parameters for Avatar and 125B/15.8B for Editing, released under the Vidu S3 Community Model License on Hugging Face and GitHub."
+  sources:
+    - type: official
+      title: Vidu S3：全球领先的实时交互与编辑模型，正式开源（生数科技）
+      url: http://www.genspi.com/zh/vidu-s3
+    - type: repo
+      title: GensPI/Vidu-S3 (Hugging Face)
+      url: https://huggingface.co/GensPI/Vidu-S3
+    - type: repo
+      title: shengshu-ai/Vidu-S3 (GitHub)
+      url: https://github.com/shengshu-ai/Vidu-S3
+    - type: paper
+      title: "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming (arXiv)"
+      url: https://arxiv.org/abs/2612.05429
 - id: 2026-12-08-google-magenta-realtime-3
   date: 2026-12-08
   category: opensource
@@ -6200,6 +6476,33 @@
     - type: official
       title: Build for everyday coding and agent workflows with Muse Ember 1.1（Meta for Developers）
       url: https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1
+- id: 2026-12-08-alibaba-happywan
+  date: 2026-12-08
+  category: model
+  importance: 5
+  region: cn
+  org: Alibaba
+  tags:
+    - HappyWan
+    - 阿里
+    - 45 秒视频
+    - 视频生成
+  title:
+    zh: 阿里发布 HappyWan：45 秒视频直出与 70 项参考
+    en: Alibaba launches HappyWan with 45-second single-pass video and 70 references
+  summary:
+    zh: 阿里 ATH 多模态生成实验室发布视频模型 HappyWan：单次原生生成最长 45 秒，官方称为全球首个一次直出 45 秒的模型；支持最多 70 项全模态参考（50 张图片、10 段视频、10 段音频），支持时间戳精准编辑、数十种语言与方言对话及视频延长；标准版 API 480P/720P/1080P 定价 0.3/0.6/1.2 元每秒，已上线 HappyWan 官网、千问 AI 平台与千问 App。
+    en: Alibaba's ATH multimodal generation lab launched HappyWan, which it called the first video model to generate 45 seconds in a single pass. It accepts up to 70 omni-modal references (50 images, 10 videos, 10 audio clips), supports timestamp-level editing, dozens of languages and dialects, and video extension; standard API pricing is RMB 0.3/0.6/1.2 per second at 480P/720P/1080P, live on HappyWan, the Qwen AI platform and the Qwen app.
+  sources:
+    - type: repo
+      title: AlibabaCloud-Official/HappyWan (GitHub)
+      url: https://github.com/AlibabaCloud-Official/HappyWan
+    - type: official
+      title: HappyWan 视频生成（阿里云百炼帮助文档）
+      url: https://help.aliyun.com/zh/model-studio/happywan-guide
+    - type: official
+      title: HappyWan 全新发布：45 秒直出，一次成片（阿里巴巴）
+      url: https://mp.weixin.qq.com/s/_bXI5-D2lMmn5bEh8GwM6w
 - id: 2026-12-10-deepseek-star-ipo-plan
   date: 2026-12-10
   category: business
