@@ -30,6 +30,16 @@ const catCount = (k: string) => stats.byCategory[k] ?? 0;
 const regionCount = (k: string) => stats.byRegion[k] ?? 0;
 const yearCount = (y: string) => events.filter((e) => e.date.startsWith(y)).length;
 
+// Year filter: recent years (2022+) are listed individually; earlier years merge into one chip.
+const RECENT_FROM = '2022';
+const OTHER_YEAR = 'other';
+const recentYearsDesc = yearsDesc.filter((y) => y >= RECENT_FROM);
+const olderYearCount = yearsDesc.filter((y) => y < RECENT_FROM).reduce((n, y) => n + yearCount(y), 0);
+const yearFilterChips = [
+  ...recentYearsDesc.map((y) => ({ value: y, label: y, count: yearCount(y) })),
+  ...(olderYearCount > 0 ? [{ value: OTHER_YEAR, label: t.yearOther, count: olderYearCount }] : []),
+];
+
 const visibleCategories = CATEGORY_KEYS.filter((k) => catCount(k) > 0);
 const visibleRegions = REGION_KEYS.filter((k) => regionCount(k) > 0);
 
@@ -228,10 +238,10 @@ function sourceTypeSummary(e: TimelineEvent) {
             <span class="filter-label">{t.yearLabel}</span>
             <div class="chips" data-filter="year">
               <button class="chip chip-all is-active" type="button" data-value="all">{t.all}</button>
-              {yearsDesc.map((y) => (
-                <button class="chip" type="button" data-value={y}>
-                  {y}
-                  <span class="chip-count">{yearCount(y)}</span>
+              {yearFilterChips.map((chip) => (
+                <button class="chip" type="button" data-value={chip.value}>
+                  {chip.label}
+                  <span class="chip-count">{chip.count}</span>
                 </button>
               ))}
             </div>
@@ -521,6 +531,8 @@ function sourceTypeSummary(e: TimelineEvent) {
     orderOldest: t.orderOldest,
     emptyText: t.noResults,
     closeLabel: t.closeLabel,
+    recentFrom: RECENT_FROM,
+    otherYear: OTHER_YEAR,
   } }}>
     (function () {
       const state = {
@@ -561,7 +573,11 @@ function sourceTypeSummary(e: TimelineEvent) {
       function matches(el) {
         if (state.cats.size && !state.cats.has(el.dataset.category)) return false;
         if (state.regions.size && !state.regions.has(el.dataset.region)) return false;
-        if (state.years.size && !state.years.has(el.dataset.year)) return false;
+        if (state.years.size) {
+          const y = el.dataset.year;
+          const hit = state.years.has(y) || (state.years.has(i18n.otherYear) && y < i18n.recentFrom);
+          if (!hit) return false;
+        }
         const imp = Number(el.dataset.importance || 0);
         if (state.imp === 'major' && imp < 4) return false;
         if (state.imp === 'milestone' && imp < 5) return false;

@@ -47,8 +47,20 @@ const visibleRegions = REGION_KEYS.filter((k) => regionCount(k) > 0);
 const yearsAsc = stats.years;
 const yearsDesc = [...stats.years].reverse();
 
+// Year filter: recent years (2022+) are listed individually; earlier years merge into one chip.
+const RECENT_FROM = '2022';
+const OTHER_YEAR = 'other';
+const recentYearsDesc = yearsDesc.filter((y) => y >= RECENT_FROM);
+const olderYearCount = yearsDesc.filter((y) => y < RECENT_FROM).reduce((n, y) => n + yearCount(y), 0);
+const yearFilterChips = [
+  ...recentYearsDesc.map((y) => ({ value: y, label: y, count: yearCount(y) })),
+  ...(olderYearCount > 0 ? [{ value: OTHER_YEAR, label: t.yearOther, count: olderYearCount }] : []),
+];
+
 const clientI18n = {
   locale,
+  recentFrom: RECENT_FROM,
+  otherYear: OTHER_YEAR,
   cats: CATEGORY_KEYS,
   catLabels: CATEGORY_KEYS.map((k) => t.categories[k]),
   catColors: catColor,
@@ -184,10 +196,10 @@ const clientI18n = {
             <span class="filter-label">{t.yearLabel}</span>
             <div class="chips" data-axis-group="year">
               <button class="chip is-active" type="button" data-yfilter="all">{t.all}</button>
-              {yearsDesc.map((y) => (
-                <button class="chip" type="button" data-yfilter={y}>
-                  {y}
-                  <span class="chip-count">{yearCount(y)}</span>
+              {yearFilterChips.map((chip) => (
+                <button class="chip" type="button" data-yfilter={chip.value}>
+                  {chip.label}
+                  <span class="chip-count">{chip.count}</span>
                 </button>
               ))}
             </div>
@@ -392,7 +404,11 @@ const clientI18n = {
       function isVisible(e) {
         if (state.hiddenCats.has(e.category)) return false;
         if (state.regions.size && !state.regions.has(e.region)) return false;
-        if (state.years.size && !state.years.has(e.date.slice(0, 4))) return false;
+        if (state.years.size) {
+          const y = e.date.slice(0, 4);
+          const hit = state.years.has(y) || (state.years.has(I18N.otherYear) && y < I18N.recentFrom);
+          if (!hit) return false;
+        }
         if (state.imp === 'major' && e.importance < 4) return false;
         if (state.imp === 'milestone' && e.importance < 5) return false;
         if (state.query) {
