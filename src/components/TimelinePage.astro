@@ -247,6 +247,22 @@ function sourceTypeSummary(e: TimelineEvent) {
             </div>
           </div>
 
+          <div class="filter-row asof-row">
+            <span class="filter-label">{t.asOfLabel}</span>
+            <div class="asof-control" id="asof-control">
+              <input
+                id="asof-input"
+                class="asof-input"
+                type="date"
+                min={stats.firstDate}
+                max={buildDate}
+                aria-label={t.asOfLabel}
+              />
+              <button id="asof-clear" class="asof-clear" type="button" hidden>{t.asOfClear}</button>
+              <span id="asof-note" class="asof-note" aria-live="polite">{t.asOfHint}</span>
+            </div>
+          </div>
+
           <div class="filter-row">
             <span class="filter-label">{t.importanceLabel}</span>
             <div class="chips" data-filter="importance">
@@ -296,6 +312,7 @@ function sourceTypeSummary(e: TimelineEvent) {
                         data-category={e.category}
                         data-region={e.region}
                         data-year={e.date.slice(0, 4)}
+                        data-date={e.date}
                         data-importance={e.importance}
                         data-search={searchBlob(e)}
                         style={`--cat:${catColor[e.category]}`}
@@ -383,6 +400,7 @@ function sourceTypeSummary(e: TimelineEvent) {
                   data-category={e.category}
                   data-region={e.region}
                   data-year={e.date.slice(0, 4)}
+                  data-date={e.date}
                   data-importance={e.importance}
                   data-search={searchBlob(e)}
                   data-i={idx}
@@ -533,6 +551,8 @@ function sourceTypeSummary(e: TimelineEvent) {
     closeLabel: t.closeLabel,
     recentFrom: RECENT_FROM,
     otherYear: OTHER_YEAR,
+    asOfHint: t.asOfHint,
+    asOfActive: t.asOfActiveEvents,
   } }}>
     (function () {
       const state = {
@@ -543,7 +563,11 @@ function sourceTypeSummary(e: TimelineEvent) {
         imp: 'all',
         order: 'desc',
         view: 'timeline',
+        asOf: '',
       };
+      try {
+        state.asOf = window.__getAsOf ? window.__getAsOf() : '';
+      } catch (e) {}
 
       const $ = (sel) => document.querySelector(sel);
       const $$ = (sel) => Array.from(document.querySelectorAll(sel));
@@ -571,6 +595,7 @@ function sourceTypeSummary(e: TimelineEvent) {
       } catch (e) {}
 
       function matches(el) {
+        if (state.asOf && el.dataset.date > state.asOf) return false;
         if (state.cats.size && !state.cats.has(el.dataset.category)) return false;
         if (state.regions.size && !state.regions.has(el.dataset.region)) return false;
         if (state.years.size) {
@@ -877,6 +902,91 @@ function sourceTypeSummary(e: TimelineEvent) {
         detailClose.addEventListener('click', closeDetail);
       }
 
+      // ---------- "as of" time point (hide future events) ----------
+      const asofInput = $('#asof-input');
+      const asofClear = $('#asof-clear');
+      const asofNote = $('#asof-note');
+      const asofControl = $('#asof-control');
+
+      function countFuture() {
+        if (!state.asOf) return 0;
+        let n = 0;
+        for (const el of events) {
+          if (el.dataset.date > state.asOf) n++;
+        }
+        return n;
+      }
+
+      function syncChipCounts() {
+        const cat = {};
+        const reg = {};
+        const yr = {};
+        let other = 0;
+        for (const el of events) {
+          if (state.asOf && el.dataset.date > state.asOf) continue;
+          const c = el.dataset.category;
+          const r = el.dataset.region;
+          const y = el.dataset.year;
+          cat[c] = (cat[c] || 0) + 1;
+          reg[r] = (reg[r] || 0) + 1;
+          if (y >= i18n.recentFrom) yr[y] = (yr[y] || 0) + 1;
+          else other++;
+        }
+        for (const group of $$('.chips[data-filter]')) {
+          const name = group.dataset.filter;
+          if (name !== 'category' && name !== 'region' && name !== 'year') continue;
+          for (const chip of group.querySelectorAll('.chip[data-value]')) {
+            const countEl = chip.querySelector('.chip-count');
+            if (!countEl) continue;
+            const v = chip.dataset.value;
+            let n = 0;
+            if (name === 'category') n = cat[v] || 0;
+            else if (name === 'region') n = reg[v] || 0;
+            else n = v === i18n.otherYear ? other : yr[v] || 0;
+            countEl.textContent = String(n);
+          }
+        }
+      }
+
+      function syncAsOfUI() {
+        if (asofInput && document.activeElement !== asofInput) asofInput.value = state.asOf;
+        if (asofControl) asofControl.classList.toggle('is-active', !!state.asOf);
+        if (asofClear) asofClear.hidden = !state.asOf;
+        if (asofNote) {
+          asofNote.textContent = state.asOf
+            ? i18n.asOfActive.replace('{date}', state.asOf).replace('{n}', String(countFuture()))
+            : i18n.asOfHint;
+        }
+      }
+
+      function applyAsOfState(value) {
+        state.asOf = value || '';
+        if (asofInput) asofInput.value = state.asOf;
+        syncAsOfUI();
+        syncChipCounts();
+        if (state.asOf && overlay && !overlay.hidden) closeDetail();
+        apply();
+      }
+
+      function commitAsOf(value) {
+        if (window.__setAsOf) window.__setAsOf(value || '');
+        else applyAsOfState(value);
+      }
+
+      if (asofInput) {
+        asofInput.addEventListener('change', () => commitAsOf(asofInput.value));
+        asofInput.addEventListener('input', () => {
+          if (!asofInput.value) commitAsOf('');
+        });
+      }
+      if (asofClear) {
+        asofClear.addEventListener('click', () => {
+          if (asofInput) asofInput.value = '';
+          commitAsOf('');
+        });
+      }
+      window.addEventListener('asofchange', (ev) => applyAsOfState(ev.detail || ''));
+
       // theme toggle
       const themeBtn = $('#theme-toggle');
       themeBtn.addEventListener('click', () => {
@@ -902,6 +1012,9 @@ function sourceTypeSummary(e: TimelineEvent) {
         chip.setAttribute('aria-pressed', chip.classList.contains('is-active') ? 'true' : 'false');
       });
 
+      if (asofInput) asofInput.value = state.asOf;
+      syncAsOfUI();
+      syncChipCounts();
       reorderCards();
       apply();
     })();

@@ -3533,3 +3533,98 @@ html[data-theme='light'] .ecard:hover {
     flex: none;
   }
 }
+
+/* ==========================================================================
+   "As of" time point control (hide future events and event dots)
+   ========================================================================== */
+
+.asof-row .asof-control {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  min-width: 0;
+}
+
+.asof-input {
+  height: 32px;
+  padding: 0 9px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  color-scheme: light;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+html[data-theme='dark'] .asof-input {
+  color-scheme: dark;
+}
+
+.asof-input:hover {
+  border-color: var(--border-strong);
+}
+
+.asof-input:focus {
+  outline: none;
+  border-color: var(--text-dim);
+  background: var(--card-solid);
+}
+
+.asof-control.is-active .asof-input {
+  border-color: var(--text-dim);
+  background: var(--card-solid);
+  font-weight: 600;
+}
+
+.asof-clear {
+  height: 28px;
+  padding: 0 8px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-dim);
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.asof-clear[hidden] {
+  display: none;
+}
+
+.asof-clear:hover {
+  color: var(--text);
+  border-color: var(--text-dim);
+  background: var(--chip-bg);
+}
+
+.asof-note {
+  font-size: 0.76rem;
+  color: var(--text-faint);
+  line-height: 1.4;
+}
+
+.asof-control.is-active .asof-note {
+  color: var(--text-dim);
+}
+
+@media (max-width: 760px) {
+  .asof-control {
+    width: 100%;
+  }
+
+  .asof-input {
+    height: 34px;
+  }
+
+  .asof-note {
+    flex: 1 1 100%;
+  }
+}

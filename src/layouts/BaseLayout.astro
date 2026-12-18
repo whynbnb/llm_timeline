@@ -25,10 +25,23 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
     <script is:inline>
       (function () {
         var KEY = 'llm-timeline-theme';
+        var ASOF_KEY = 'llm-timeline-asof';
         var root = document.documentElement;
 
         function normalize(value) {
           return value === 'dark' ? 'dark' : value === 'light' ? 'light' : null;
+        }
+
+        function normalizeAsOf(value) {
+          if (typeof value !== 'string') return '';
+          var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+          if (!m) return '';
+          var y = Number(m[1]);
+          var mo = Number(m[2]);
+          var d = Number(m[3]);
+          var dt = new Date(Date.UTC(y, mo - 1, d));
+          if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return '';
+          return value;
         }
 
         function readStored() {
@@ -47,8 +60,25 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
           }
         }
 
+        function readStoredAsOf() {
+          try {
+            return normalizeAsOf(localStorage.getItem(ASOF_KEY));
+          } catch (e) {
+            return '';
+          }
+        }
+
+        function readParamAsOf() {
+          try {
+            return normalizeAsOf(new URLSearchParams(location.search).get('asof'));
+          } catch (e) {
+            return '';
+          }
+        }
+
         // On file:// some browsers isolate localStorage per file, so the theme
-        // is also carried on internal links as ?theme=dark|light.
+        // and the "as of" time point are also carried on internal links as
+        // ?theme=dark|light and ?asof=YYYY-MM-DD.
         function decorateLinks(theme) {
           if (!document.body) return;
           var links = document.querySelectorAll('a[href]');
@@ -60,8 +90,19 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
               var url = new URL(href, location.href);
               if (url.protocol !== location.protocol || !/\.html$/i.test(url.pathname)) continue;
               if (url.protocol !== 'file:' && url.origin !== location.origin) continue;
-              url.searchParams.set('theme', theme);
-              a.setAttribute('href', url.href);
+              var changed = false;
+              if (window.__themeExplicit) {
+                url.searchParams.set('theme', theme);
+                changed = true;
+              }
+              if (window.__asOf) {
+                url.searchParams.set('asof', window.__asOf);
+                changed = true;
+              } else if (url.searchParams.has('asof')) {
+                url.searchParams.delete('asof');
+                changed = true;
+              }
+              if (changed) a.setAttribute('href', url.href);
             } catch (e) {}
           }
         }
@@ -69,8 +110,19 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
         function updateLocation(theme) {
           try {
             var url = new URL(location.href);
-            url.searchParams.set('theme', theme);
-            history.replaceState(null, '', url.href);
+            var changed = false;
+            if (window.__themeExplicit) {
+              url.searchParams.set('theme', theme);
+              changed = true;
+            }
+            if (window.__asOf) {
+              url.searchParams.set('asof', window.__asOf);
+              changed = true;
+            } else if (url.searchParams.has('asof')) {
+              url.searchParams.delete('asof');
+              changed = true;
+            }
+            if (changed) history.replaceState(null, '', url.href);
           } catch (e) {}
         }
 
@@ -100,7 +152,6 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
         }
 
         function decorate(theme) {
-          if (!window.__themeExplicit) return;
           decorateLinks(theme);
           updateLocation(theme);
         }
@@ -108,6 +159,12 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
         function notify(theme) {
           try {
             window.dispatchEvent(new CustomEvent('themechange', { detail: theme }));
+          } catch (e) {}
+        }
+
+        function notifyAsOf(value) {
+          try {
+            window.dispatchEvent(new CustomEvent('asofchange', { detail: value }));
           } catch (e) {}
         }
 
@@ -130,10 +187,40 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
           notify(window.__theme);
         };
 
+        window.__getAsOf = function () {
+          return window.__asOf || '';
+        };
+
+        window.__setAsOf = function (value) {
+          var next = normalizeAsOf(value);
+          window.__asOf = next;
+          try {
+            if (next) localStorage.setItem(ASOF_KEY, next);
+            else localStorage.removeItem(ASOF_KEY);
+          } catch (e) {}
+          decorate(window.__theme);
+          notifyAsOf(next);
+        };
+
+        window.__syncAsOf = function () {
+          window.__asOf = readStoredAsOf() || '';
+          decorate(window.__theme);
+          notifyAsOf(window.__asOf);
+        };
+
         var fromParam = readParam();
         var stored = readStored();
         window.__themeExplicit = !!(fromParam || stored);
         apply(fromParam || stored || 'light', !!fromParam);
+
+        var fromParamAsOf = readParamAsOf();
+        var storedAsOf = readStoredAsOf();
+        window.__asOf = fromParamAsOf || storedAsOf || '';
+        if (fromParamAsOf) {
+          try {
+            localStorage.setItem(ASOF_KEY, fromParamAsOf);
+          } catch (e) {}
+        }
 
         // Re-apply once the DOM exists (toggle label, internal links, URL).
         document.addEventListener('DOMContentLoaded', function () {
@@ -143,7 +230,10 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
 
         // Browser back/forward cache can restore an old DOM; resync.
         window.addEventListener('pageshow', function (ev) {
-          if (ev.persisted) window.__syncTheme();
+          if (ev.persisted) {
+            window.__syncTheme();
+            window.__syncAsOf();
+          }
         });
 
         // Keep other open tabs/pages in step.
@@ -154,8 +244,11 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
             apply(next, false);
             decorate(next);
             notify(next);
+          } else if (ev.key === ASOF_KEY) {
+            window.__syncAsOf();
           } else if (ev.key === null) {
             window.__syncTheme();
+            window.__syncAsOf();
           }
         });
       })();

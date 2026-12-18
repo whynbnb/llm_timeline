@@ -39,6 +39,7 @@ const isZh = locale === 'zh';
 const homeHref = '../index.html';
 const cardsHref = `${homeHref}?view=cards`;
 const langHref = isZh ? '../en/axis/index.html' : '../../axis/index.html';
+const buildDate = new Date().toISOString().slice(0, 10);
 
 const catCount = (k: string) => stats.byCategory[k] ?? 0;
 const regionCount = (k: string) => stats.byRegion[k] ?? 0;
@@ -80,6 +81,8 @@ const clientI18n = {
     of: t.of,
     pointsUnit: isZh ? '个事件点' : 'event dots',
     noMatch: t.axisNoMatch,
+    asofHint: t.asOfHint,
+    asofActive: t.asOfActivePoints,
     zh: isZh,
   },
 };
@@ -202,6 +205,22 @@ const clientI18n = {
                   <span class="chip-count">{chip.count}</span>
                 </button>
               ))}
+            </div>
+          </div>
+
+          <div class="filter-row asof-row">
+            <span class="filter-label">{t.asOfLabel}</span>
+            <div class="asof-control" id="axis-asof-control">
+              <input
+                id="axis-asof-input"
+                class="asof-input"
+                type="date"
+                min={stats.firstDate}
+                max={buildDate}
+                aria-label={t.asOfLabel}
+              />
+              <button id="axis-asof-clear" class="asof-clear" type="button" hidden>{t.asOfClear}</button>
+              <span id="axis-asof-note" class="asof-note" aria-live="polite">{t.asOfHint}</span>
             </div>
           </div>
 
@@ -381,7 +400,11 @@ const clientI18n = {
         years: new Set(),
         imp: 'all',
         query: '',
+        asOf: '',
       };
+      try {
+        state.asOf = window.__getAsOf ? window.__getAsOf() : '';
+      } catch (e) {}
       try {
         const savedMode = localStorage.getItem('ai-timeline-axis-mode');
         if (savedMode === 'lanes' || savedMode === 'mixed') state.mode = savedMode;
@@ -402,6 +425,7 @@ const clientI18n = {
       let screenPoints = [];
 
       function isVisible(e) {
+        if (state.asOf && e.date > state.asOf) return false;
         if (state.hiddenCats.has(e.category)) return false;
         if (state.regions.size && !state.regions.has(e.region)) return false;
         if (state.years.size) {
@@ -481,6 +505,30 @@ const clientI18n = {
         if (s < domainStart) s = domainStart;
         if (s + span > domainEnd) s = domainEnd - span;
         return [s, s + span];
+      }
+
+      function cutoffEndTs() {
+        if (!state.asOf) return null;
+        const y = Number(state.asOf.slice(0, 4));
+        const m = Number(state.asOf.slice(5, 7));
+        const d = Number(state.asOf.slice(8, 10));
+        return Date.UTC(y, m - 1, d) + DAY;
+      }
+
+      // If the cut-off falls outside the current window, bring a useful window
+      // ending at the cut-off into view.
+      function focusCutoffIfNeeded() {
+        const cut = cutoffEndTs();
+        if (cut == null) return false;
+        if (cut >= vs && cut <= ve) return false;
+        const span = Math.min(Math.max(ve - vs, MIN_SPAN), DOMAIN);
+        const end = Math.min(Math.max(cut, domainStart + span), domainEnd);
+        const c = clampView(end - span, end);
+        vs = c[0];
+        ve = c[1];
+        hoverId = null;
+        hideTooltip();
+        return true;
       }
 
       function setView(start, end) {
@@ -721,6 +769,18 @@ const clientI18n = {
           t = nextTick(t, cfg);
         }
 
+        // shade the region after the "as of" cut-off
+        if (state.asOf) {
+          const cut = cutoffEndTs();
+          if (cut > domainStart && cut < domainEnd) {
+            const cx = xOf(cut);
+            if (cx >= plotL && cx <= plotR) {
+              ctx.fillStyle = p.dark ? 'rgba(235,228,216,0.032)' : 'rgba(34,37,42,0.032)';
+              ctx.fillRect(cx, plotT, plotR - cx, plotH);
+            }
+          }
+        }
+
         // points
         screenPoints = [];
         visibleCount = 0;
@@ -787,6 +847,41 @@ const clientI18n = {
           ctx.fillText(I18N.text.noMatch, plotL + plotW / 2, plotT + plotH / 2);
         }
 
+        // "as of" boundary line + label
+        if (state.asOf) {
+          const cut = cutoffEndTs();
+          if (cut > domainStart && cut < domainEnd) {
+            const cx = xOf(cut);
+            if (cx >= plotL && cx <= plotR) {
+              ctx.save();
+              ctx.strokeStyle = p.accent;
+              ctx.globalAlpha = 0.6;
+              ctx.lineWidth = 1;
+              ctx.setLineDash([4, 4]);
+              ctx.beginPath();
+              ctx.moveTo(Math.round(cx) + 0.5, plotT);
+              ctx.lineTo(Math.round(cx) + 0.5, plotB);
+              ctx.stroke();
+              ctx.restore();
+              const cLabel = (I18N.locale === 'zh' ? '时间点 ' : 'As of ') + state.asOf;
+              ctx.font = '600 10px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif';
+              const cw = ctx.measureText(cLabel).width + 12;
+              const bx = Math.min(Math.max(cx - cw / 2, plotL + 2), plotR - cw - 2);
+              const by = plotT + 4;
+              ctx.fillStyle = p.cardSolid;
+              ctx.strokeStyle = p.accent;
+              ctx.lineWidth = 1;
+              rr(ctx, bx, by, cw, 17, 3);
+              ctx.fill();
+              ctx.stroke();
+              ctx.fillStyle = p.text;
+              ctx.textAlign = 'center';
+              ctx.textBaseline = 'middle';
+              ctx.fillText(cLabel, bx + cw / 2, by + 8.5);
+            }
+          }
+        }
+
         // hover / selected rings + guide
         const active = screenPoints.find((sp) => sp.e.id === (hoverId || selectedId));
         if (active) {
@@ -840,10 +935,15 @@ const clientI18n = {
       // ---------- minimap ----------
       const BINS = 240;
       const binCounts = new Array(BINS).fill(0);
-      for (const e of events) {
-        const b = Math.min(BINS - 1, Math.floor(((e.t - domainStart) / DOMAIN) * BINS));
-        binCounts[b]++;
+      function recomputeBins() {
+        binCounts.fill(0);
+        for (const e of events) {
+          if (state.asOf && e.date > state.asOf) continue;
+          const b = Math.min(BINS - 1, Math.floor(((e.t - domainStart) / DOMAIN) * BINS));
+          binCounts[b]++;
+        }
       }
+      recomputeBins();
       let MW = 1, MH = 1;
       function resizeMini() {
         const r = minimap.getBoundingClientRect();
@@ -869,6 +969,18 @@ const clientI18n = {
           mctx.fillRect(i * bw, baseY - h, Math.max(1, bw - 0.6), h);
         }
         mctx.globalAlpha = 1;
+        if (state.asOf) {
+          const cut = cutoffEndTs();
+          if (cut > domainStart && cut < domainEnd) {
+            const cx = ((cut - domainStart) / DOMAIN) * MW;
+            mctx.fillStyle = p.accent;
+            mctx.globalAlpha = 0.05;
+            mctx.fillRect(cx, 0, MW - cx, MH);
+            mctx.globalAlpha = 0.85;
+            mctx.fillRect(Math.round(cx) - 0.5, 0, 1, MH);
+            mctx.globalAlpha = 1;
+          }
+        }
         mctx.font = '600 9px -apple-system, BlinkMacSystemFont, sans-serif';
         mctx.fillStyle = p.faint;
         mctx.textAlign = 'left';
@@ -1216,6 +1328,101 @@ const clientI18n = {
       const yearGroup = document.querySelector('[data-axis-group="year"]');
       const impGroup = document.querySelector('[data-axis-group="importance"]');
 
+      // ---------- "as of" time point (hide future event dots) ----------
+      const asofInput = document.getElementById('axis-asof-input');
+      const asofClear = document.getElementById('axis-asof-clear');
+      const asofNote = document.getElementById('axis-asof-note');
+      const asofControl = document.getElementById('axis-asof-control');
+
+      function countFutureDots() {
+        if (!state.asOf) return 0;
+        let n = 0;
+        for (const e of events) {
+          if (e.date > state.asOf) n++;
+        }
+        return n;
+      }
+
+      function syncAsOfUI() {
+        if (asofInput && document.activeElement !== asofInput) asofInput.value = state.asOf;
+        if (asofControl) asofControl.classList.toggle('is-active', !!state.asOf);
+        if (asofClear) asofClear.hidden = !state.asOf;
+        if (asofNote) {
+          asofNote.textContent = state.asOf
+            ? I18N.text.asofActive.replace('{date}', state.asOf).replace('{n}', String(countFutureDots()))
+            : I18N.text.asofHint;
+        }
+      }
+
+      function syncAxisChipCounts() {
+        const cat = {};
+        const reg = {};
+        const yr = {};
+        let other = 0;
+        for (const e of events) {
+          if (state.asOf && e.date > state.asOf) continue;
+          cat[e.category] = (cat[e.category] || 0) + 1;
+          reg[e.region] = (reg[e.region] || 0) + 1;
+          const y = e.date.slice(0, 4);
+          if (y >= I18N.recentFrom) yr[y] = (yr[y] || 0) + 1;
+          else other++;
+        }
+        catGroup.querySelectorAll('.chip[data-cat]').forEach((chip) => {
+          const cnt = chip.querySelector('.chip-count');
+          if (!cnt || chip.dataset.cat === 'all') return;
+          cnt.textContent = String(cat[chip.dataset.cat] || 0);
+        });
+        regionGroup.querySelectorAll('.chip[data-region]').forEach((chip) => {
+          const cnt = chip.querySelector('.chip-count');
+          if (!cnt || chip.dataset.region === 'all') return;
+          cnt.textContent = String(reg[chip.dataset.region] || 0);
+        });
+        yearGroup.querySelectorAll('.chip[data-yfilter]').forEach((chip) => {
+          const cnt = chip.querySelector('.chip-count');
+          if (!cnt) return;
+          const v = chip.dataset.yfilter;
+          if (v === 'all') return;
+          cnt.textContent = String(v === I18N.otherYear ? other : yr[v] || 0);
+        });
+      }
+
+      function applyAsOfState(value) {
+        state.asOf = value || '';
+        if (asofInput) asofInput.value = state.asOf;
+        if (selectedId) {
+          const sel = events.find((e) => e.id === selectedId);
+          if (!sel || (state.asOf && sel.date > state.asOf)) closePanel();
+        }
+        hoverId = null;
+        hideTooltip();
+        focusCutoffIfNeeded();
+        recomputeBins();
+        syncAsOfUI();
+        syncAxisChipCounts();
+        refresh();
+        drawMini();
+        updateRange();
+      }
+
+      function commitAsOf(value) {
+        if (window.__setAsOf) window.__setAsOf(value || '');
+        else applyAsOfState(value || '');
+      }
+
+      if (asofInput) {
+        asofInput.addEventListener('change', () => commitAsOf(asofInput.value));
+        asofInput.addEventListener('input', () => {
+          if (!asofInput.value) commitAsOf('');
+        });
+      }
+      if (asofClear) {
+        asofClear.addEventListener('click', () => {
+          if (asofInput) asofInput.value = '';
+          commitAsOf('');
+        });
+      }
+      window.addEventListener('asofchange', (ev) => applyAsOfState(ev.detail || ''));
+
       function refresh() {
         updateCount();
         draw();
@@ -1418,6 +1625,10 @@ const clientI18n = {
       syncSetChips(regionGroup, state.regions, 'region');
       syncSetChips(yearGroup, state.years, 'yfilter');
       syncQuickChips();
+      if (asofInput) asofInput.value = state.asOf;
+      focusCutoffIfNeeded();
+      syncAsOfUI();
+      syncAxisChipCounts();
       setMode(state.mode, false);
       updateCount();
       resize();
