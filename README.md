@@ -35,7 +35,7 @@ Full field reference: [`docs/SCHEMA.md`](docs/SCHEMA.md).
 
 - **Timeline & Card views** (`/`, `/en/`): year/month grouping (1986–2026), milestone cards spanning two columns, detail modal with all sources, full-text search, multi-select filters (category, region, year, importance), quick-pick topic and company chips, clickable `#tags`, dark/light theme.
 - **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 792-point timeline opening on the most recent decade (2017–2026), with smooth zoom/pan, adaptive ticks (5-year → hour), minimap, hover tooltips, detail panel, **lanes / mixed** dot layouts, compact filter bar, and ascending 1986 → 2026 jump buttons; **Fit all** shows the full 1986–2026 span.
-- **As-of time point:** both the timeline and the time axis let you set a cut-off date; events and event dots after it are hidden, the axis draws a boundary line and refocuses, and counts update with the filters. The setting is remembered across pages and languages (or open a snapshot with `?asof=YYYY-MM-DD`).
+- **Global “Today”:** set what “today” is from the header and the whole site hides every event and dot after that date; the axis draws a boundary line and refocuses, and counts update with the filters. The setting is remembered across pages and languages (or open a snapshot with `?asof=YYYY-MM-DD`).
 - **Offline ready:** double-click `dist/index.html` after building — CSS is inlined and all links are relative.
 
 ## Tech Stack

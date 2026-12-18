@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import TodayControl from './TodayControl.astro';
 import { events, computeStats } from '../lib/events';
 import { getUI } from '../lib/i18n';
 import { CATEGORIES, CATEGORY_KEYS, REGION_KEYS, SOURCE_TYPES } from '../lib/schema';
@@ -39,7 +40,6 @@ const isZh = locale === 'zh';
 const homeHref = '../index.html';
 const cardsHref = `${homeHref}?view=cards`;
 const langHref = isZh ? '../en/axis/index.html' : '../../axis/index.html';
-const buildDate = new Date().toISOString().slice(0, 10);
 
 const catCount = (k: string) => stats.byCategory[k] ?? 0;
 const regionCount = (k: string) => stats.byRegion[k] ?? 0;
@@ -81,8 +81,6 @@ const clientI18n = {
     of: t.of,
     pointsUnit: isZh ? '个事件点' : 'event dots',
     noMatch: t.axisNoMatch,
-    asofHint: t.asOfHint,
-    asofActive: t.asOfActivePoints,
     zh: isZh,
   },
 };
@@ -107,6 +105,7 @@ const clientI18n = {
         <a href="#about">{t.axisNavAbout}</a>
       </nav>
       <div class="topbar-actions">
+        <TodayControl locale={locale} />
         <a class="lang-switch" href={langHref}>{t.langSwitch}</a>
         <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle} data-label-dark={t.themeToDark} data-label-light={t.themeToLight}>
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -205,22 +204,6 @@ const clientI18n = {
                   <span class="chip-count">{chip.count}</span>
                 </button>
               ))}
-            </div>
-          </div>
-
-          <div class="filter-row asof-row">
-            <span class="filter-label">{t.asOfLabel}</span>
-            <div class="asof-control" id="axis-asof-control">
-              <input
-                id="axis-asof-input"
-                class="asof-input"
-                type="date"
-                min={stats.firstDate}
-                max={buildDate}
-                aria-label={t.asOfLabel}
-              />
-              <button id="axis-asof-clear" class="asof-clear" type="button" hidden>{t.asOfClear}</button>
-              <span id="axis-asof-note" class="asof-note" aria-live="polite">{t.asOfHint}</span>
             </div>
           </div>
 
@@ -1328,32 +1311,7 @@ const clientI18n = {
       const yearGroup = document.querySelector('[data-axis-group="year"]');
       const impGroup = document.querySelector('[data-axis-group="importance"]');
 
-      // ---------- "as of" time point (hide future event dots) ----------
-      const asofInput = document.getElementById('axis-asof-input');
-      const asofClear = document.getElementById('axis-asof-clear');
-      const asofNote = document.getElementById('axis-asof-note');
-      const asofControl = document.getElementById('axis-asof-control');
-
-      function countFutureDots() {
-        if (!state.asOf) return 0;
-        let n = 0;
-        for (const e of events) {
-          if (e.date > state.asOf) n++;
-        }
-        return n;
-      }
-
-      function syncAsOfUI() {
-        if (asofInput && document.activeElement !== asofInput) asofInput.value = state.asOf;
-        if (asofControl) asofControl.classList.toggle('is-active', !!state.asOf);
-        if (asofClear) asofClear.hidden = !state.asOf;
-        if (asofNote) {
-          asofNote.textContent = state.asOf
-            ? I18N.text.asofActive.replace('{date}', state.asOf).replace('{n}', String(countFutureDots()))
-            : I18N.text.asofHint;
-        }
-      }
-
+      // ---------- global "today" cut-off (hide future event dots) ----------
       function syncAxisChipCounts() {
         const cat = {};
         const reg = {};
@@ -1388,7 +1346,6 @@ const clientI18n = {
 
       function applyAsOfState(value) {
         state.asOf = value || '';
-        if (asofInput) asofInput.value = state.asOf;
         if (selectedId) {
           const sel = events.find((e) => e.id === selectedId);
           if (!sel || (state.asOf && sel.date > state.asOf)) closePanel();
@@ -1397,30 +1354,12 @@ const clientI18n = {
         hideTooltip();
         focusCutoffIfNeeded();
         recomputeBins();
-        syncAsOfUI();
         syncAxisChipCounts();
         refresh();
         drawMini();
         updateRange();
       }
 
-      function commitAsOf(value) {
-        if (window.__setAsOf) window.__setAsOf(value || '');
-        else applyAsOfState(value || '');
-      }
-
-      if (asofInput) {
-        asofInput.addEventListener('change', () => commitAsOf(asofInput.value));
-        asofInput.addEventListener('input', () => {
-          if (!asofInput.value) commitAsOf('');
-        });
-      }
-      if (asofClear) {
-        asofClear.addEventListener('click', () => {
-          if (asofInput) asofInput.value = '';
-          commitAsOf('');
-        });
-      }
       window.addEventListener('asofchange', (ev) => applyAsOfState(ev.detail || ''));
 
       function refresh() {
@@ -1625,9 +1564,7 @@ const clientI18n = {
       syncSetChips(regionGroup, state.regions, 'region');
       syncSetChips(yearGroup, state.years, 'yfilter');
       syncQuickChips();
-      if (asofInput) asofInput.value = state.asOf;
       focusCutoffIfNeeded();
-      syncAsOfUI();
       syncAxisChipCounts();
       setMode(state.mode, false);
       updateCount();

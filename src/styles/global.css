@@ -3535,55 +3535,156 @@ html[data-theme='light'] .ecard:hover {
 }
 
 /* ==========================================================================
-   "As of" time point control (hide future events and event dots)
+   Global "today" control in the header (hide future events and event dots)
    ========================================================================== */
 
-.asof-row .asof-control {
-  display: flex;
-  flex-wrap: wrap;
+.today-wrap {
+  position: relative;
+  display: inline-flex;
   align-items: center;
-  gap: 6px 10px;
-  min-width: 0;
 }
 
-.asof-input {
+.today-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   height: 32px;
+  padding: 0 9px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-dim);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.today-btn svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  color: var(--text-dim);
+}
+
+.today-btn:hover,
+.today-btn.is-open {
+  color: var(--text);
+  border-color: var(--border-strong);
+  background: var(--chip-bg);
+}
+
+.today-btn.is-override {
+  border-color: var(--text-dim);
+  background: var(--card-solid);
+  color: var(--text);
+}
+
+.today-btn.is-override svg {
+  color: var(--accent);
+}
+
+.today-btn-label {
+  color: var(--text-faint);
+  font-weight: 500;
+}
+
+.today-btn-date {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+}
+
+.today-btn.is-override .today-btn-label {
+  color: var(--text-dim);
+}
+
+.today-btn.is-override .today-btn-date {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.today-pop {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 80;
+  width: 292px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card-solid);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+.today-pop[hidden] {
+  display: none;
+}
+
+.today-pop-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.today-pop-title {
+  margin: 0;
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.today-pop-state {
+  color: var(--text-faint);
+  font-size: 0.74rem;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+
+.today-pop-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.today-input {
+  flex: 1;
+  min-width: 0;
+  height: 34px;
   padding: 0 9px;
   border: 1px solid var(--border);
   border-radius: 5px;
   background: var(--bg);
   color: var(--text);
   font-family: inherit;
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   font-variant-numeric: tabular-nums;
   line-height: 1;
   color-scheme: light;
   transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
-html[data-theme='dark'] .asof-input {
+html[data-theme='dark'] .today-input {
   color-scheme: dark;
 }
 
-.asof-input:hover {
+.today-input:hover {
   border-color: var(--border-strong);
 }
 
-.asof-input:focus {
+.today-input:focus {
   outline: none;
   border-color: var(--text-dim);
   background: var(--card-solid);
 }
 
-.asof-control.is-active .asof-input {
-  border-color: var(--text-dim);
-  background: var(--card-solid);
-  font-weight: 600;
-}
-
-.asof-clear {
-  height: 28px;
-  padding: 0 8px;
+.today-reset {
+  height: 30px;
+  padding: 0 9px;
   border: 1px solid var(--border);
   border-radius: 4px;
   background: transparent;
@@ -3591,40 +3692,62 @@ html[data-theme='dark'] .asof-input {
   font-family: inherit;
   font-size: 0.76rem;
   font-weight: 500;
+  white-space: nowrap;
   cursor: pointer;
   transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
 }
 
-.asof-clear[hidden] {
+.today-reset[hidden] {
   display: none;
 }
 
-.asof-clear:hover {
+.today-reset:hover {
   color: var(--text);
   border-color: var(--text-dim);
   background: var(--chip-bg);
 }
 
-.asof-note {
-  font-size: 0.76rem;
+.today-pop-note {
+  margin: 10px 0 0;
   color: var(--text-faint);
-  line-height: 1.4;
-}
-
-.asof-control.is-active .asof-note {
-  color: var(--text-dim);
+  font-size: 0.74rem;
+  line-height: 1.55;
 }
 
 @media (max-width: 760px) {
-  .asof-control {
-    width: 100%;
+  .topbar-actions .today-btn {
+    height: 30px;
+    padding: 0 8px;
+    gap: 5px;
+    font-size: 0.74rem;
   }
 
-  .asof-input {
-    height: 34px;
+  .topbar-actions .today-btn svg {
+    width: 13px;
+    height: 13px;
   }
 
-  .asof-note {
-    flex: 1 1 100%;
+  .today-pop {
+    width: min(292px, calc(100vw - 28px));
+  }
+}
+
+@media (max-width: 520px) {
+  .today-btn-label {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .today-btn-date {
+    display: none;
+  }
+
+  .today-btn.is-override::after {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
   }
 }

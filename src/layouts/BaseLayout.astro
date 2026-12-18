@@ -168,6 +168,128 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
           } catch (e) {}
         }
 
+        function pad2(n) {
+          return (n < 10 ? '0' : '') + n;
+        }
+
+        function todayISO() {
+          var d = new Date();
+          return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+        }
+
+        function syncTodayUI() {
+          var actual = todayISO();
+          var active = !!window.__asOf;
+          var effective = active ? window.__asOf : actual;
+          var btn = document.getElementById('today-toggle');
+          if (btn) {
+            var labelEl = btn.querySelector('.today-btn-label');
+            var prefix = labelEl ? labelEl.textContent : '';
+            var labelText = (prefix ? prefix + ' ' : '') + effective;
+            btn.classList.toggle('is-override', active);
+            btn.setAttribute('title', labelText);
+            btn.setAttribute('aria-label', labelText);
+          }
+          var dateEl = document.getElementById('today-btn-date');
+          if (dateEl) dateEl.textContent = effective;
+          var input = document.getElementById('today-input');
+          if (input && document.activeElement !== input) input.value = effective;
+          var pop = document.getElementById('today-pop');
+          var stateEl = document.getElementById('today-pop-state');
+          if (stateEl && pop) {
+            var actualTpl = pop.getAttribute('data-actual') || '{date}';
+            var overrideTpl = pop.getAttribute('data-override') || '{date}';
+            stateEl.textContent = (active ? overrideTpl : actualTpl).replace('{date}', effective);
+          }
+          var reset = document.getElementById('today-reset');
+          if (reset) reset.hidden = !active;
+        }
+
+        var todayBound = false;
+        function bindTodayUI() {
+          if (todayBound) return;
+          var btn = document.getElementById('today-toggle');
+          if (!btn) return;
+          todayBound = true;
+          var pop = document.getElementById('today-pop');
+          var input = document.getElementById('today-input');
+          var reset = document.getElementById('today-reset');
+
+          function positionPop() {
+            if (!pop) return;
+            var narrow = window.matchMedia && window.matchMedia('(max-width: 760px)').matches;
+            if (narrow) {
+              var r = btn.getBoundingClientRect();
+              pop.style.position = 'fixed';
+              pop.style.top = Math.round(r.bottom + 8) + 'px';
+              pop.style.left = '14px';
+              pop.style.right = '14px';
+              pop.style.width = 'auto';
+            } else {
+              pop.style.position = '';
+              pop.style.top = '';
+              pop.style.left = '';
+              pop.style.right = '';
+              pop.style.width = '';
+            }
+          }
+
+          function setOpen(open) {
+            if (!pop) return;
+            if (open) positionPop();
+            pop.hidden = !open;
+            btn.classList.toggle('is-open', open);
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            if (open) {
+              syncTodayUI();
+              if (input) {
+                try {
+                  input.focus();
+                } catch (e) {}
+              }
+            }
+          }
+
+          btn.addEventListener('click', function (ev) {
+            ev.stopPropagation();
+            setOpen(pop ? pop.hidden : false);
+          });
+          if (pop) {
+            pop.addEventListener('click', function (ev) {
+              ev.stopPropagation();
+            });
+          }
+          document.addEventListener('click', function () {
+            if (pop && !pop.hidden) setOpen(false);
+          });
+          window.addEventListener('resize', function () {
+            if (pop && !pop.hidden) positionPop();
+          });
+          document.addEventListener('keydown', function (ev) {
+            if (ev.key === 'Escape' && pop && !pop.hidden) {
+              setOpen(false);
+              try {
+                btn.focus();
+              } catch (e) {}
+            }
+          });
+          if (input) {
+            input.addEventListener('change', function () {
+              window.__setAsOf(input.value);
+            });
+            input.addEventListener('input', function () {
+              if (!input.value) window.__setAsOf('');
+            });
+          }
+          if (reset) {
+            reset.addEventListener('click', function () {
+              window.__setAsOf('');
+              if (input) input.value = todayISO();
+            });
+          }
+          syncTodayUI();
+        }
+
         window.__getTheme = function () {
           return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
         };
@@ -199,12 +321,14 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
             else localStorage.removeItem(ASOF_KEY);
           } catch (e) {}
           decorate(window.__theme);
+          syncTodayUI();
           notifyAsOf(next);
         };
 
         window.__syncAsOf = function () {
           window.__asOf = readStoredAsOf() || '';
           decorate(window.__theme);
+          syncTodayUI();
           notifyAsOf(window.__asOf);
         };
 
@@ -226,6 +350,8 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
         document.addEventListener('DOMContentLoaded', function () {
           apply(root.getAttribute('data-theme'), false);
           decorate(window.__theme);
+          bindTodayUI();
+          syncTodayUI();
         });
 
         // Browser back/forward cache can restore an old DOM; resync.

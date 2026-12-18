@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import TodayControl from './TodayControl.astro';
 import { events, groupByYearMonth, computeStats } from '../lib/events';
 import { getUI } from '../lib/i18n';
 import { CATEGORIES, CATEGORY_KEYS, REGION_KEYS, SOURCE_TYPES } from '../lib/schema';
@@ -102,6 +103,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         <a href="#about">{locale === 'zh' ? '关于' : 'About'}</a>
       </nav>
       <div class="topbar-actions">
+        <TodayControl locale={locale} />
         <a class="lang-switch" href={t.langSwitchHref}>{t.langSwitch}</a>
         <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle} data-label-dark={t.themeToDark} data-label-light={t.themeToLight}>
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -244,22 +246,6 @@ function sourceTypeSummary(e: TimelineEvent) {
                   <span class="chip-count">{chip.count}</span>
                 </button>
               ))}
-            </div>
-          </div>
-
-          <div class="filter-row asof-row">
-            <span class="filter-label">{t.asOfLabel}</span>
-            <div class="asof-control" id="asof-control">
-              <input
-                id="asof-input"
-                class="asof-input"
-                type="date"
-                min={stats.firstDate}
-                max={buildDate}
-                aria-label={t.asOfLabel}
-              />
-              <button id="asof-clear" class="asof-clear" type="button" hidden>{t.asOfClear}</button>
-              <span id="asof-note" class="asof-note" aria-live="polite">{t.asOfHint}</span>
             </div>
           </div>
 
@@ -551,8 +537,6 @@ function sourceTypeSummary(e: TimelineEvent) {
     closeLabel: t.closeLabel,
     recentFrom: RECENT_FROM,
     otherYear: OTHER_YEAR,
-    asOfHint: t.asOfHint,
-    asOfActive: t.asOfActiveEvents,
   } }}>
     (function () {
       const state = {
@@ -902,21 +886,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         detailClose.addEventListener('click', closeDetail);
       }
 
-      // ---------- "as of" time point (hide future events) ----------
-      const asofInput = $('#asof-input');
-      const asofClear = $('#asof-clear');
-      const asofNote = $('#asof-note');
-      const asofControl = $('#asof-control');
-
-      function countFuture() {
-        if (!state.asOf) return 0;
-        let n = 0;
-        for (const el of events) {
-          if (el.dataset.date > state.asOf) n++;
-        }
-        return n;
-      }
-
+      // ---------- global "today" cut-off (hide future events) ----------
       function syncChipCounts() {
         const cat = {};
         const reg = {};
@@ -948,43 +918,13 @@ function sourceTypeSummary(e: TimelineEvent) {
         }
       }
 
-      function syncAsOfUI() {
-        if (asofInput && document.activeElement !== asofInput) asofInput.value = state.asOf;
-        if (asofControl) asofControl.classList.toggle('is-active', !!state.asOf);
-        if (asofClear) asofClear.hidden = !state.asOf;
-        if (asofNote) {
-          asofNote.textContent = state.asOf
-            ? i18n.asOfActive.replace('{date}', state.asOf).replace('{n}', String(countFuture()))
-            : i18n.asOfHint;
-        }
-      }
-
       function applyAsOfState(value) {
         state.asOf = value || '';
-        if (asofInput) asofInput.value = state.asOf;
-        syncAsOfUI();
         syncChipCounts();
         if (state.asOf && overlay && !overlay.hidden) closeDetail();
         apply();
       }
 
-      function commitAsOf(value) {
-        if (window.__setAsOf) window.__setAsOf(value || '');
-        else applyAsOfState(value);
-      }
-
-      if (asofInput) {
-        asofInput.addEventListener('change', () => commitAsOf(asofInput.value));
-        asofInput.addEventListener('input', () => {
-          if (!asofInput.value) commitAsOf('');
-        });
-      }
-      if (asofClear) {
-        asofClear.addEventListener('click', () => {
-          if (asofInput) asofInput.value = '';
-          commitAsOf('');
-        });
-      }
       window.addEventListener('asofchange', (ev) => applyAsOfState(ev.detail || ''));
 
       // theme toggle
@@ -1012,8 +952,6 @@ function sourceTypeSummary(e: TimelineEvent) {
         chip.setAttribute('aria-pressed', chip.classList.contains('is-active') ? 'true' : 'false');
       });
 
-      if (asofInput) asofInput.value = state.asOf;
-      syncAsOfUI();
       syncChipCounts();
       reorderCards();
       apply();
