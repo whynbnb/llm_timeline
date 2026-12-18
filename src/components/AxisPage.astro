@@ -81,6 +81,7 @@ const clientI18n = {
     of: t.of,
     pointsUnit: isZh ? '个事件点' : 'event dots',
     noMatch: t.axisNoMatch,
+    copied: t.copied,
     zh: isZh,
   },
 };
@@ -299,6 +300,12 @@ const clientI18n = {
 
   <aside class="axis-panel" id="axis-panel" aria-hidden="true">
     <div class="axis-panel-inner">
+      <button class="detail-share" id="axis-detail-share" type="button" aria-label={t.copyLink} title={t.copyLink}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 13a5 5 0 007.07 0l3-3a5 5 0 00-7.07-7.07l-1.5 1.5"></path>
+          <path d="M14 11a5 5 0 00-7.07 0l-3 3a5 5 0 007.07 7.07l1.5-1.5"></path>
+        </svg>
+      </button>
       <button class="detail-close" id="axis-panel-close" type="button" aria-label={t.closeLabel}>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M6 6l12 12M18 6L6 18"></path>
@@ -1227,6 +1234,8 @@ const clientI18n = {
       const panel = document.getElementById('axis-panel');
       const panelBody = document.getElementById('axis-panel-body');
       const panelClose = document.getElementById('axis-panel-close');
+      const panelShare = document.getElementById('axis-detail-share');
+      let toastTimer = null;
 
       function el(tag, cls, text) {
         const n = document.createElement(tag);
@@ -1235,8 +1244,61 @@ const clientI18n = {
         return n;
       }
 
+      function eventIdFromHash() {
+        const m = /^#event-(.+)$/.exec(location.hash || '');
+        return m ? decodeURIComponent(m[1]) : '';
+      }
+
+      function syncPanelHash(id) {
+        try {
+          const url = new URL(location.href);
+          if (id) url.hash = 'event-' + id;
+          else if (/^#event-/.test(url.hash)) url.hash = '';
+          if (url.href !== location.href) history.replaceState(null, '', url.href);
+        } catch (e) {}
+      }
+
+      function fallbackCopy(text) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.top = '-9999px';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+        } catch (e) {}
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+        }
+        fallbackCopy(text);
+        return Promise.resolve();
+      }
+
+      function showToast(msg) {
+        let toast = document.getElementById('copy-toast');
+        if (!toast) {
+          toast = el('div', 'copy-toast');
+          toast.id = 'copy-toast';
+          toast.setAttribute('role', 'status');
+          document.body.appendChild(toast);
+        }
+        toast.textContent = msg;
+        toast.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 1800);
+      }
+
       function openPanel(e) {
+        if (state.asOf && e.date > state.asOf) return;
         selectedId = e.id;
+        syncPanelHash(e.id);
         panelBody.replaceChildren();
         const color = I18N.catColors[e.category];
         const meta = el('div', 'detail-meta');
@@ -1301,9 +1363,27 @@ const clientI18n = {
         panel.classList.remove('is-open');
         panel.setAttribute('aria-hidden', 'true');
         selectedId = null;
+        syncPanelHash('');
         draw();
       }
       panelClose.addEventListener('click', closePanel);
+      if (panelShare) {
+        panelShare.addEventListener('click', () => {
+          if (!selectedId) return;
+          const url = new URL(location.href);
+          url.hash = 'event-' + selectedId;
+          copyText(url.href).then(() => showToast(I18N.text.copied));
+        });
+      }
+      window.addEventListener('hashchange', () => {
+        const id = eventIdFromHash();
+        if (id) {
+          const ev = events.find((e) => e.id === id);
+          if (ev && !(state.asOf && ev.date > state.asOf)) openPanel(ev);
+        } else if (selectedId) {
+          closePanel();
+        }
+      });
 
       // ---------- filters ----------
       const catGroup = document.querySelector('[data-axis-group="category"]');
@@ -1569,6 +1649,11 @@ const clientI18n = {
       setMode(state.mode, false);
       updateCount();
       resize();
+      const initialEventId = eventIdFromHash();
+      if (initialEventId) {
+        const ev = events.find((e) => e.id === initialEventId);
+        if (ev) openPanel(ev);
+      }
     })();
   </script>
 </BaseLayout>

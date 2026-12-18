@@ -518,6 +518,12 @@ function sourceTypeSummary(e: TimelineEvent) {
   <!-- ===================== 事件详情弹层 ===================== -->
   <div class="detail-overlay" id="detail-overlay" hidden>
     <div class="detail-panel" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <button class="detail-share" id="detail-share" type="button" aria-label={t.copyLink} title={t.copyLink}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 13a5 5 0 007.07 0l3-3a5 5 0 00-7.07-7.07l-1.5 1.5"></path>
+          <path d="M14 11a5 5 0 00-7.07 0l-3 3a5 5 0 007.07 7.07l1.5-1.5"></path>
+        </svg>
+      </button>
       <button class="detail-close" id="detail-close" type="button" aria-label={t.closeLabel}>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M6 6l12 12M18 6L6 18"></path>
@@ -535,6 +541,7 @@ function sourceTypeSummary(e: TimelineEvent) {
     orderOldest: t.orderOldest,
     emptyText: t.noResults,
     closeLabel: t.closeLabel,
+    copied: t.copied,
     recentFrom: RECENT_FROM,
     otherYear: OTHER_YEAR,
   } }}>
@@ -577,6 +584,76 @@ function sourceTypeSummary(e: TimelineEvent) {
         const qv = new URLSearchParams(location.search).get('view');
         if (qv === 'cards' || qv === 'timeline') state.view = qv;
       } catch (e) {}
+
+      function syncUrl() {
+        try {
+          const url = new URL(location.href);
+          const put = (key, value) => {
+            if (value) url.searchParams.set(key, value);
+            else url.searchParams.delete(key);
+          };
+          put('q', state.q);
+          put('cat', Array.from(state.cats).join(','));
+          put('region', Array.from(state.regions).join(','));
+          put('year', Array.from(state.years).join(','));
+          put('imp', state.imp === 'all' ? '' : state.imp);
+          put('order', state.order === 'desc' ? '' : state.order);
+          put('view', state.view === 'cards' ? 'cards' : '');
+          if (url.href !== location.href) history.replaceState(null, '', url.href);
+        } catch (e) {}
+      }
+
+      function syncAllChips() {
+        $$('.chips[data-filter]').forEach((group) => {
+          const name = group.dataset.filter;
+          Array.from(group.querySelectorAll('.chip')).forEach((chip) => {
+            const v = chip.dataset.value;
+            let on;
+            if (name === 'category') on = v === 'all' ? state.cats.size === 0 : state.cats.has(v);
+            else if (name === 'region') on = v === 'all' ? state.regions.size === 0 : state.regions.has(v);
+            else if (name === 'year') on = v === 'all' ? state.years.size === 0 : state.years.has(v);
+            else if (name === 'importance') on = v === state.imp;
+            else return;
+            chip.classList.toggle('is-active', on);
+            chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+        });
+      }
+
+      function syncOrderUI() {
+        if (orderLabel) orderLabel.textContent = state.order === 'desc' ? i18n.orderNewest : i18n.orderOldest;
+        if (orderBtn) orderBtn.setAttribute('aria-label', orderLabel ? orderLabel.textContent : '');
+        if (timeline) timeline.dataset.order = state.order;
+        if (cardsList) cardsList.dataset.order = state.order;
+      }
+
+      function restoreUrlState() {
+        const params = new URLSearchParams(location.search);
+        const q = params.get('q');
+        if (q !== null) {
+          input.value = q;
+          state.q = norm(q);
+        }
+        const chipValues = (filter) =>
+          new Set($$('.chips[data-filter="' + filter + '"] .chip[data-value]').map((c) => c.dataset.value));
+        const addValues = (key, target, valid) => {
+          const raw = params.get(key);
+          if (!raw) return;
+          for (const part of raw.split(',')) {
+            const v = part.trim();
+            if (v && v !== 'all' && (!valid || valid.has(v))) target.add(v);
+          }
+        };
+        addValues('cat', state.cats, chipValues('category'));
+        addValues('region', state.regions, chipValues('region'));
+        addValues('year', state.years, chipValues('year'));
+        const imp = params.get('imp');
+        if (imp === 'major' || imp === 'milestone') state.imp = imp;
+        const order = params.get('order');
+        if (order === 'asc' || order === 'desc') state.order = order;
+        const view = params.get('view');
+        if (view === 'cards' || view === 'timeline') state.view = view;
+      }
 
       function matches(el) {
         if (state.asOf && el.dataset.date > state.asOf) return false;
@@ -628,6 +705,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         $$('.chip-quick').forEach((chip) => {
           chip.classList.toggle('is-active', norm(chip.dataset.quick) === state.q);
         });
+        syncUrl();
       }
 
       // ---------- view switching ----------
@@ -643,14 +721,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         });
         if (persist !== false) {
           try { localStorage.setItem('ai-timeline-view', state.view); } catch (e) {}
-          try {
-            if (location.protocol === 'http:' || location.protocol === 'https:') {
-              const url = new URL(location.href);
-              if (state.view === 'cards') url.searchParams.set('view', 'cards');
-              else url.searchParams.delete('view');
-              history.replaceState(null, '', url.toString());
-            }
-          } catch (e) {}
+          syncUrl();
         }
       }
       $$('.view-btn').forEach((btn) => {
@@ -753,9 +824,9 @@ function sourceTypeSummary(e: TimelineEvent) {
       // order toggle
       orderBtn.addEventListener('click', () => {
         state.order = state.order === 'desc' ? 'asc' : 'desc';
-        orderLabel.textContent = state.order === 'desc' ? i18n.orderNewest : i18n.orderOldest;
-        orderBtn.setAttribute('aria-label', orderLabel.textContent);
+        syncOrderUI();
         reorderCards();
+        syncUrl();
       });
 
       // reset
@@ -766,13 +837,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         state.regions.clear();
         state.years.clear();
         state.imp = 'all';
-        $$('.chips').forEach((group) => {
-          Array.from(group.querySelectorAll('.chip')).forEach((chip) => {
-            const on = chip.dataset.value === 'all';
-            chip.classList.toggle('is-active', on);
-            if (on || group.dataset.filter) chip.setAttribute('aria-pressed', on ? 'true' : 'false');
-          });
-        });
+        syncAllChips();
         apply();
       });
 
@@ -780,7 +845,10 @@ function sourceTypeSummary(e: TimelineEvent) {
       const overlay = $('#detail-overlay');
       const detailBody = $('#detail-body');
       const detailClose = $('#detail-close');
+      const detailShare = $('#detail-share');
       let lastFocus = null;
+      let currentDetailId = null;
+      let toastTimer = null;
 
       function el(tag, cls, text) {
         const node = document.createElement(tag);
@@ -789,9 +857,63 @@ function sourceTypeSummary(e: TimelineEvent) {
         return node;
       }
 
+      function eventIdFromHash() {
+        const m = /^#event-(.+)$/.exec(location.hash || '');
+        return m ? decodeURIComponent(m[1]) : '';
+      }
+
+      function syncDetailHash(id) {
+        try {
+          const url = new URL(location.href);
+          if (id) url.hash = 'event-' + id;
+          else if (/^#event-/.test(url.hash)) url.hash = '';
+          if (url.href !== location.href) history.replaceState(null, '', url.href);
+        } catch (e) {}
+      }
+
+      function fallbackCopy(text) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.top = '-9999px';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+        } catch (e) {}
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+        }
+        fallbackCopy(text);
+        return Promise.resolve();
+      }
+
+      function showToast(msg) {
+        let toast = document.getElementById('copy-toast');
+        if (!toast) {
+          toast = el('div', 'copy-toast');
+          toast.id = 'copy-toast';
+          toast.setAttribute('role', 'status');
+          document.body.appendChild(toast);
+        }
+        toast.textContent = msg;
+        toast.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 1800);
+      }
+
       function openDetail(id) {
         const src = document.getElementById(id);
         if (!src) return;
+        if (state.asOf && src.dataset.date > state.asOf) return;
+        currentDetailId = id;
+        syncDetailHash(id);
         lastFocus = document.activeElement;
         detailBody.replaceChildren();
 
@@ -858,10 +980,16 @@ function sourceTypeSummary(e: TimelineEvent) {
       }
 
       function closeDetail() {
-        if (!overlay || overlay.hidden) return;
+        if (!overlay || overlay.hidden) {
+          currentDetailId = null;
+          syncDetailHash('');
+          return;
+        }
         overlay.classList.remove('is-open');
         document.body.style.overflow = '';
         window.setTimeout(() => { overlay.hidden = true; }, 160);
+        currentDetailId = null;
+        syncDetailHash('');
         if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
       }
 
@@ -885,6 +1013,22 @@ function sourceTypeSummary(e: TimelineEvent) {
         });
         detailClose.addEventListener('click', closeDetail);
       }
+      if (detailShare) {
+        detailShare.addEventListener('click', () => {
+          if (!currentDetailId) return;
+          const url = new URL(location.href);
+          url.hash = 'event-' + currentDetailId;
+          copyText(url.href).then(() => showToast(i18n.copied));
+        });
+      }
+      window.addEventListener('hashchange', () => {
+        const id = eventIdFromHash();
+        if (id && document.getElementById(id)) {
+          if (!overlay || overlay.hidden) openDetail(id);
+        } else if (overlay && !overlay.hidden) {
+          closeDetail();
+        }
+      });
 
       // ---------- global "today" cut-off (hide future events) ----------
       function syncChipCounts() {
@@ -947,14 +1091,15 @@ function sourceTypeSummary(e: TimelineEvent) {
         }
       });
 
-      // sync initial aria states
-      $$('.chip').forEach((chip) => {
-        chip.setAttribute('aria-pressed', chip.classList.contains('is-active') ? 'true' : 'false');
-      });
-
+      restoreUrlState();
+      syncAllChips();
+      syncOrderUI();
       syncChipCounts();
       reorderCards();
       apply();
+
+      const initialEventId = eventIdFromHash();
+      if (initialEventId && document.getElementById(initialEventId)) openDetail(initialEventId);
     })();
   </script>
 </BaseLayout>
