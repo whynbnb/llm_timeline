@@ -263,6 +263,30 @@
     - type: gov
       title: Élysée：Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet
       url: https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet
+- id: 2025-02-18-thinking-machines-lab
+  date: 2025-02-18
+  category: business
+  importance: 4
+  region: us
+  org: Thinking Machines Lab
+  tags:
+    - Thinking Machines
+    - Mira Murati
+    - 创业公司
+    - 多模态
+  title:
+    zh: Mira Murati 宣布成立 Thinking Machines Lab
+    en: Mira Murati launches Thinking Machines Lab with former OpenAI leaders
+  summary:
+    zh: 前 OpenAI CTO Mira Murati 宣布成立人工智能研究与产品公司 Thinking Machines Lab，团队包括 John Schulman、Barret Zoph、Lilian Weng、Andrew Tulloch 与 Luke Metz 等前 OpenAI 成员；公司定位为公共利益公司，目标是打造更可理解、可定制且多模态的人机协作 AI 系统，并承诺通过论文与代码发布推进开放科学。
+    en: Former OpenAI CTO Mira Murati launched Thinking Machines Lab, an AI research and product company whose founding team includes former OpenAI members John Schulman, Barret Zoph, Lilian Weng, Andrew Tulloch and Luke Metz. Structured as a public benefit corporation, it aims to build more understandable, customizable and multimodal human-AI collaborative systems and pledged to advance open science through papers and code releases.
+  sources:
+    - type: official
+      title: Thinking Machines Lab launch announcement (Thinking Machines on X)
+      url: https://x.com/thinkymachines/status/1891919141151572094
+    - type: official
+      title: Thinking Machines Lab
+      url: https://thinkingmachines.ai/
 - id: 2025-02-19-xai-grok-3
   date: 2025-02-19
   category: model
@@ -816,30 +840,6 @@
     - type: official
       title: Introducing Gen-4 (Runway on X)
       url: https://x.com/runwayml/status/1906718935778545964
-- id: 2025-04-03-xai-grok-3-api
-  date: 2025-04-03
-  category: model
-  importance: 3
-  region: us
-  org: xAI
-  tags:
-    - Grok 3
-    - API
-    - 定价
-    - xAI
-  title:
-    zh: xAI 将 Grok 3 系列上线 API
-    en: xAI Launches Grok 3 Models on Its API
-  summary:
-    zh: xAI 将 Grok 3 系列上线 API，提供 grok-3-beta、grok-3-fast-beta、grok-3-mini-beta 与 grok-3-mini-fast-beta 四个模型，上下文均为 131,072 token，支持函数调用与结构化输出；四者每百万 token 输入/输出定价分别为 $3/$15、$5/$25、$0.30/$0.50 与 $0.60/$4.00。
-    en: xAI launched the Grok 3 family on its API with grok-3-beta, grok-3-fast-beta, grok-3-mini-beta and grok-3-mini-fast-beta; all four offer a 131,072-token context window plus function calling and structured outputs, priced per million input/output tokens at $3/$15, $5/$25, $0.30/$0.50 and $0.60/$4.00 respectively.
-  sources:
-    - type: official
-      title: xAI Docs Release Notes（2025-04-13 存档）：Grok 3 models launch on API
-      url: https://web.archive.org/web/20250413155902/https://docs.x.ai/docs/release-notes
-    - type: official
-      title: xAI Docs（2025-04-15 存档）：Models and Pricing
-      url: https://web.archive.org/web/20250415074433/https://docs.x.ai/docs/models
 - id: 2025-04-03-midjourney-v7
   date: 2025-04-03
   category: model
@@ -864,6 +864,30 @@
     - type: official
       title: Midjourney Version documentation
       url: https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version
+- id: 2025-04-03-xai-grok-3-api
+  date: 2025-04-03
+  category: model
+  importance: 3
+  region: us
+  org: xAI
+  tags:
+    - Grok 3
+    - API
+    - 定价
+    - xAI
+  title:
+    zh: xAI 将 Grok 3 系列上线 API
+    en: xAI Launches Grok 3 Models on Its API
+  summary:
+    zh: xAI 将 Grok 3 系列上线 API，提供 grok-3-beta、grok-3-fast-beta、grok-3-mini-beta 与 grok-3-mini-fast-beta 四个模型，上下文均为 131,072 token，支持函数调用与结构化输出；四者每百万 token 输入/输出定价分别为 $3/$15、$5/$25、$0.30/$0.50 与 $0.60/$4.00。
+    en: xAI launched the Grok 3 family on its API with grok-3-beta, grok-3-fast-beta, grok-3-mini-beta and grok-3-mini-fast-beta; all four offer a 131,072-token context window plus function calling and structured outputs, priced per million input/output tokens at $3/$15, $5/$25, $0.30/$0.50 and $0.60/$4.00 respectively.
+  sources:
+    - type: official
+      title: xAI Docs Release Notes（2025-04-13 存档）：Grok 3 models launch on API
+      url: https://web.archive.org/web/20250413155902/https://docs.x.ai/docs/release-notes
+    - type: official
+      title: xAI Docs（2025-04-15 存档）：Models and Pricing
+      url: https://web.archive.org/web/20250415074433/https://docs.x.ai/docs/models
 - id: 2025-04-05-meta-llama-4
   date: 2025-04-05
   category: opensource
@@ -1442,6 +1466,30 @@
     - type: official
       title: "OpenAI API: o3-pro Model"
       url: https://developers.openai.com/api/docs/models/o3-pro
+- id: 2025-06-11-bytedance-seedance-1-0
+  date: 2025-06-11
+  category: model
+  importance: 4
+  region: cn
+  org: ByteDance
+  tags:
+    - Seedance 1.0
+    - 字节跳动
+    - 文生视频
+    - 视频生成
+  title:
+    zh: 字节发布 Seedance 1.0：原生多镜头 1080p 视频模型
+    en: ByteDance releases Seedance 1.0, a 1080p video model with native multi-shot storytelling
+  summary:
+    zh: 字节跳动 Seed 团队发布视频生成基础模型 Seedance 1.0 并公开技术报告：支持文本与图像输入，可生成 1080p 高品质视频，原生支持 2–3 个镜头切换的 10 秒视频，提升主体运动稳定性与画面自然度；Seedance 1.0 Pro 与 Lite 通过即梦、豆包及火山引擎 API 开放使用。
+    en: "ByteDance Seed released its Seedance 1.0 video foundation model with a public technical report: it accepts text and images, generates 1080p video with native two-to-three-shot transitions in 10-second clips, and improves motion stability and naturalness. Seedance 1.0 Pro and Lite became available through Jimeng, Doubao and the Volcano Engine API."
+  sources:
+    - type: official
+      title: Seedance 1.0 视频生成模型技术报告公开（字节跳动 Seed）
+      url: https://seed.bytedance.com/zh/blog/tech-report-of-seedance-1-0-is-now-publicly-available
+    - type: official
+      title: Seedance project page (ByteDance Seed)
+      url: https://seed.bytedance.com/seedance
 - id: 2025-06-11-doubao-1-6-seed
   date: 2025-06-11
   category: model
@@ -1513,30 +1561,6 @@
     - type: paper
       title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning（arXiv:2506.09985）"
       url: https://arxiv.org/abs/2506.09985
-- id: 2025-06-11-bytedance-seedance-1-0
-  date: 2025-06-11
-  category: model
-  importance: 4
-  region: cn
-  org: ByteDance
-  tags:
-    - Seedance 1.0
-    - 字节跳动
-    - 文生视频
-    - 视频生成
-  title:
-    zh: 字节发布 Seedance 1.0：原生多镜头 1080p 视频模型
-    en: ByteDance releases Seedance 1.0, a 1080p video model with native multi-shot storytelling
-  summary:
-    zh: 字节跳动 Seed 团队发布视频生成基础模型 Seedance 1.0 并公开技术报告：支持文本与图像输入，可生成 1080p 高品质视频，原生支持 2–3 个镜头切换的 10 秒视频，提升主体运动稳定性与画面自然度；Seedance 1.0 Pro 与 Lite 通过即梦、豆包及火山引擎 API 开放使用。
-    en: "ByteDance Seed released its Seedance 1.0 video foundation model with a public technical report: it accepts text and images, generates 1080p video with native two-to-three-shot transitions in 10-second clips, and improves motion stability and naturalness. Seedance 1.0 Pro and Lite became available through Jimeng, Doubao and the Volcano Engine API."
-  sources:
-    - type: official
-      title: Seedance 1.0 视频生成模型技术报告公开（字节跳动 Seed）
-      url: https://seed.bytedance.com/zh/blog/tech-report-of-seedance-1-0-is-now-publicly-available
-    - type: official
-      title: Seedance project page (ByteDance Seed)
-      url: https://seed.bytedance.com/seedance
 - id: 2025-06-12-meta-scale-ai-investment
   date: 2025-06-12
   category: business
@@ -1791,29 +1815,6 @@
     - type: news
       title: 腾讯，重磅开源！(证券时报)
       url: https://www.stcn.com/article/detail/2304479.html
-- id: 2025-06-30-meta-superintelligence-labs
-  date: 2025-06-30
-  category: business
-  importance: 4
-  region: us
-  org: Meta
-  tags:
-    - Meta Superintelligence Labs
-    - 组织重组
-    - Alexandr Wang
-  title:
-    zh: Meta 成立超级智能实验室 MSL 并任命首席 AI 官
-    en: Meta creates Meta Superintelligence Labs under Alexandr Wang
-  summary:
-    zh: Zuckerberg 在内部备忘录中宣布把基础模型、产品与 FAIR 团队整合为 Meta Superintelligence Labs（MSL），由 Scale AI 前 CEO Alexandr Wang 出任首席 AI 官领导，前 GitHub CEO Nat Friedman 共同领导产品与应用研究，并引入 Trapit Bansal、Shengjia Zhao、Jack Rae 等十余名研究人员。备忘录称 Meta AI 月活超过 10 亿，并称 Llama 4.1 与 4.2 正在推进中。
-    en: Zuckerberg announced in an internal memo that Meta's foundation-model, product and FAIR teams would be consolidated into Meta Superintelligence Labs (MSL), led by former Scale AI CEO Alexandr Wang as chief AI officer, with former GitHub CEO Nat Friedman heading products and applied research and a dozen researchers joining including Trapit Bansal, Shengjia Zhao and Jack Rae. The memo said Meta AI had more than 1 billion monthly actives and that Llama 4.1 and 4.2 were in progress.
-  sources:
-    - type: news
-      title: Mark Zuckerberg announces creation of Meta Superintelligence Labs. Read the memo（CNBC，含完整内部备忘录）
-      url: https://www.cnbc.com/2025/06/30/mark-zuckerberg-creating-meta-superintelligence-labs-read-the-memo.html
-    - type: official
-      title: Personal Superintelligence for Everyone（Meta Newsroom）
-      url: https://about.fb.com/news/2025/07/personal-superintelligence-for-everyone/
 - id: 2025-06-30-baidu-ernie-4-5-open-source
   date: 2025-06-30
   category: opensource
@@ -1841,6 +1842,29 @@
     - type: repo
       title: Baidu ERNIE models on Hugging Face
       url: https://huggingface.co/baidu
+- id: 2025-06-30-meta-superintelligence-labs
+  date: 2025-06-30
+  category: business
+  importance: 4
+  region: us
+  org: Meta
+  tags:
+    - Meta Superintelligence Labs
+    - 组织重组
+    - Alexandr Wang
+  title:
+    zh: Meta 成立超级智能实验室 MSL 并任命首席 AI 官
+    en: Meta creates Meta Superintelligence Labs under Alexandr Wang
+  summary:
+    zh: Zuckerberg 在内部备忘录中宣布把基础模型、产品与 FAIR 团队整合为 Meta Superintelligence Labs（MSL），由 Scale AI 前 CEO Alexandr Wang 出任首席 AI 官领导，前 GitHub CEO Nat Friedman 共同领导产品与应用研究，并引入 Trapit Bansal、Shengjia Zhao、Jack Rae 等十余名研究人员。备忘录称 Meta AI 月活超过 10 亿，并称 Llama 4.1 与 4.2 正在推进中。
+    en: Zuckerberg announced in an internal memo that Meta's foundation-model, product and FAIR teams would be consolidated into Meta Superintelligence Labs (MSL), led by former Scale AI CEO Alexandr Wang as chief AI officer, with former GitHub CEO Nat Friedman heading products and applied research and a dozen researchers joining including Trapit Bansal, Shengjia Zhao and Jack Rae. The memo said Meta AI had more than 1 billion monthly actives and that Llama 4.1 and 4.2 were in progress.
+  sources:
+    - type: news
+      title: Mark Zuckerberg announces creation of Meta Superintelligence Labs. Read the memo（CNBC，含完整内部备忘录）
+      url: https://www.cnbc.com/2025/06/30/mark-zuckerberg-creating-meta-superintelligence-labs-read-the-memo.html
+    - type: official
+      title: Personal Superintelligence for Everyone（Meta Newsroom）
+      url: https://about.fb.com/news/2025/07/personal-superintelligence-for-everyone/
 - id: 2025-07-09-nvidia-4-trillion-market-cap
   date: 2025-07-09
   category: compute
@@ -1864,6 +1888,27 @@
     - type: news
       title: "CNBC: Trump hosts Jensen Huang at White House as Nvidia tops $4 trillion market cap"
       url: https://www.cnbc.com/2025/07/10/nvidia-jensen-huang-donald-trump-4-trillion.html
+- id: 2025-07-09-perplexity-comet
+  date: 2025-07-09
+  category: model
+  importance: 4
+  region: us
+  org: Perplexity
+  tags:
+    - Perplexity
+    - Comet
+    - AI浏览器
+    - Agent
+  title:
+    zh: Perplexity 发布 AI 浏览器 Comet
+    en: Perplexity launches Comet, an agentic AI browser
+  summary:
+    zh: Perplexity 发布 AI 浏览器 Comet，将多标签页研究、跨页面提问与代理式任务执行合并在同一浏览器中，首发面向 Perplexity Max 订阅用户并逐步向 waitlist 邀请开放；官方称 Comet 可基于当前页面上下文执行预订会议、发送邮件等完整工作流，标志 AI 搜索公司正式进军浏览器市场。
+    en: Perplexity launched Comet, an AI-native browser that combines multi-tab research, page-aware questions and agentic task execution; it debuted for Perplexity Max subscribers with an invite-only waitlist rollout. Perplexity said Comet could execute complete workflows such as booking meetings or sending emails from page context, marking the AI search company's entry into the browser market.
+  sources:
+    - type: official
+      title: "Introducing Comet: Browse at the speed of thought (Perplexity Blog)"
+      url: https://www.perplexity.ai/hub/blog/introducing-comet
 - id: 2025-07-09-xai-grok-4
   date: 2025-07-09
   category: model
@@ -1908,6 +1953,30 @@
     - type: official
       title: "Kimi K2: Open Agentic Intelligence (Moonshot AI)"
       url: https://moonshotai.github.io/Kimi-K2/
+- id: 2025-07-15-thinking-machines-2b-seed
+  date: 2025-07-15
+  category: business
+  importance: 4
+  region: us
+  org: Thinking Machines Lab
+  tags:
+    - Thinking Machines
+    - 融资
+    - 种子轮
+    - 估值
+  title:
+    zh: Thinking Machines 完成 20 亿美元种子轮融资
+    en: Thinking Machines Lab raises a $2B seed round at a $12B valuation
+  summary:
+    zh: Thinking Machines Lab 宣布完成约 20 亿美元种子轮融资，由 Andreessen Horowitz 领投，NVIDIA、Accel、ServiceNow、Cisco、AMD 与 Jane Street 等参投，投后估值 120 亿美元；这是当时规模最大的种子轮融资之一，资金将用于建设前沿多模态模型、推理基础设施与开放研究。
+    en: Thinking Machines Lab raised an approximately $2B seed round led by Andreessen Horowitz with participation from NVIDIA, Accel, ServiceNow, Cisco, AMD and Jane Street at a $12B post-money valuation. One of the largest seed rounds on record, it was intended to fund frontier multimodal models, inference infrastructure and open research.
+  sources:
+    - type: official
+      title: Thinking Machines Lab raises $2B seed round (Mira Murati on X)
+      url: https://x.com/miramurati/status/1945166365834535247
+    - type: news
+      title: Mira Murati's Thinking Machines Lab is worth $12B in seed round (TechCrunch)
+      url: https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/
 - id: 2025-07-19-openai-imo-2025-gold
   date: 2025-07-19
   category: research
@@ -1951,25 +2020,6 @@
     - type: official
       title: "Google DeepMind: Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad"
       url: https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/
-- id: 2025-07-22-google-gemini-2-5-flash-lite-ga
-  date: 2025-07-22
-  category: model
-  importance: 3
-  region: us
-  org: Google
-  tags:
-    - Gemini 2.5 Flash-Lite
-    - 低价模型
-  title:
-    zh: Gemini 2.5 Flash-Lite 转正式版，每百万输入 0.10 美元
-    en: Gemini 2.5 Flash-Lite reaches GA at $0.10 per million input tokens
-  summary:
-    zh: 谷歌将 Gemini 2.5 Flash-Lite 转为正式可用，定位最快、最便宜的 2.5 模型，每百万 token 输入 0.10 美元、输出 0.40 美元，支持 100 万 token 上下文、64K 输出、可控思考预算以及 Google 搜索、代码执行、URL 上下文等工具；官方称其延迟低于 2.0 Flash-Lite 与 2.0 Flash，思考模式下 GPQA Diamond 66.7%、HLE 无工具 6.9%。
-    en: Google made Gemini 2.5 Flash-Lite generally available as the fastest and cheapest 2.5 model at $0.10 per million input and $0.40 per million output tokens, with a 1M-token context, 64K output, togglable thinking budgets and tools including Google Search, code execution and URL context; Google said its latency is lower than 2.0 Flash-Lite and 2.0 Flash, with 66.7% on GPQA Diamond and 6.9% on HLE (thinking).
-  sources:
-    - type: official
-      title: "Google Developers Blog: Gemini 2.5 Flash-Lite is now stable and generally available"
-      url: https://developers.googleblog.com/en/gemini-25-flash-lite-is-now-stable-and-generally-available/
 - id: 2025-07-22-alibaba-qwen3-coder
   date: 2025-07-22
   category: opensource
@@ -1997,6 +2047,25 @@
     - type: repo
       title: Qwen/Qwen3-Coder-480B-A35B-Instruct (Hugging Face)
       url: https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct
+- id: 2025-07-22-google-gemini-2-5-flash-lite-ga
+  date: 2025-07-22
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Gemini 2.5 Flash-Lite
+    - 低价模型
+  title:
+    zh: Gemini 2.5 Flash-Lite 转正式版，每百万输入 0.10 美元
+    en: Gemini 2.5 Flash-Lite reaches GA at $0.10 per million input tokens
+  summary:
+    zh: 谷歌将 Gemini 2.5 Flash-Lite 转为正式可用，定位最快、最便宜的 2.5 模型，每百万 token 输入 0.10 美元、输出 0.40 美元，支持 100 万 token 上下文、64K 输出、可控思考预算以及 Google 搜索、代码执行、URL 上下文等工具；官方称其延迟低于 2.0 Flash-Lite 与 2.0 Flash，思考模式下 GPQA Diamond 66.7%、HLE 无工具 6.9%。
+    en: Google made Gemini 2.5 Flash-Lite generally available as the fastest and cheapest 2.5 model at $0.10 per million input and $0.40 per million output tokens, with a 1M-token context, 64K output, togglable thinking budgets and tools including Google Search, code execution and URL context; Google said its latency is lower than 2.0 Flash-Lite and 2.0 Flash, with 66.7% on GPQA Diamond and 6.9% on HLE (thinking).
+  sources:
+    - type: official
+      title: "Google Developers Blog: Gemini 2.5 Flash-Lite is now stable and generally available"
+      url: https://developers.googleblog.com/en/gemini-25-flash-lite-is-now-stable-and-generally-available/
 - id: 2025-07-23-us-ai-action-plan
   date: 2025-07-23
   category: policy
@@ -2067,33 +2136,6 @@
     - type: repo
       title: tencent/HunyuanWorld-1.0 (Hugging Face)
       url: https://huggingface.co/tencent/HunyuanWorld-1.0
-- id: 2025-07-28-glm-4-5
-  date: 2025-07-28
-  category: opensource
-  importance: 4
-  region: cn
-  org: Zhipu AI (Z.ai)
-  tags:
-    - GLM-4.5
-    - 开源模型
-    - 智能体
-    - MIT许可
-  title:
-    zh: 智谱开源 GLM-4.5：355B 总参数、32B 激活的智能体模型
-    en: Zhipu releases and open-sources GLM-4.5, a 355B-parameter agentic model
-  summary:
-    zh: 智谱（Z.ai）发布并开源 GLM-4.5 与 GLM-4.5-Air，分别采用 355B 总参数/32B 激活与 106B 总参数/12B 激活的 MoE 架构，原生融合推理、编码与智能体（ARC）能力，支持思考/非思考混合模式与 128K 上下文，以 MIT 许可开源。
-    en: Zhipu (Z.ai) released and open-sourced GLM-4.5 and GLM-4.5-Air, MoE models with 355B total/32B active and 106B total/12B active parameters respectively, natively combining reasoning, coding and agentic (ARC) capabilities with hybrid thinking/non-thinking modes and a 128K context under the MIT license.
-  sources:
-    - type: official
-      title: "GLM-4.5: Reasoning, Coding, and Agentic Abilities (Z.ai)"
-      url: https://z.ai/blog/glm-4.5
-    - type: repo
-      title: zai-org/GLM-4.5 (GitHub)
-      url: https://github.com/zai-org/GLM-4.5
-    - type: official
-      title: Z.ai Releases GLM-4.5, Setting New Standards for AI Performance and Accessibility While Improving Affordability (PR Newswire)
-      url: https://www.prnewswire.com/news-releases/zai-releases-glm-4-5--setting-new-standards-for-ai-performance-and-accessibility-while-improving-affordability-302514803.html
 - id: 2025-07-28-alibaba-wan-2-2
   date: 2025-07-28
   category: opensource
@@ -2121,6 +2163,33 @@
     - type: repo
       title: Wan-AI/Wan2.2-T2V-A14B (Hugging Face)
       url: https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B
+- id: 2025-07-28-glm-4-5
+  date: 2025-07-28
+  category: opensource
+  importance: 4
+  region: cn
+  org: Zhipu AI (Z.ai)
+  tags:
+    - GLM-4.5
+    - 开源模型
+    - 智能体
+    - MIT许可
+  title:
+    zh: 智谱开源 GLM-4.5：355B 总参数、32B 激活的智能体模型
+    en: Zhipu releases and open-sources GLM-4.5, a 355B-parameter agentic model
+  summary:
+    zh: 智谱（Z.ai）发布并开源 GLM-4.5 与 GLM-4.5-Air，分别采用 355B 总参数/32B 激活与 106B 总参数/12B 激活的 MoE 架构，原生融合推理、编码与智能体（ARC）能力，支持思考/非思考混合模式与 128K 上下文，以 MIT 许可开源。
+    en: Zhipu (Z.ai) released and open-sourced GLM-4.5 and GLM-4.5-Air, MoE models with 355B total/32B active and 106B total/12B active parameters respectively, natively combining reasoning, coding and agentic (ARC) capabilities with hybrid thinking/non-thinking modes and a 128K context under the MIT license.
+  sources:
+    - type: official
+      title: "GLM-4.5: Reasoning, Coding, and Agentic Abilities (Z.ai)"
+      url: https://z.ai/blog/glm-4.5
+    - type: repo
+      title: zai-org/GLM-4.5 (GitHub)
+      url: https://github.com/zai-org/GLM-4.5
+    - type: official
+      title: Z.ai Releases GLM-4.5, Setting New Standards for AI Performance and Accessibility While Improving Affordability (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/zai-releases-glm-4-5--setting-new-standards-for-ai-performance-and-accessibility-while-improving-affordability-302514803.html
 - id: 2025-07-31-cac-summons-nvidia
   date: 2025-07-31
   category: policy
@@ -2195,30 +2264,6 @@
     - type: official
       title: Gemini 2.5 Deep Think Model Card (PDF)
       url: https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf
-- id: 2025-08-04-xai-grok-imagine
-  date: 2025-08-04
-  category: model
-  importance: 4
-  region: us
-  org: xAI
-  tags:
-    - Grok Imagine
-    - 视频生成
-    - 图像生成
-    - xAI
-  title:
-    zh: xAI 推出图像与视频生成工具 Grok Imagine
-    en: xAI Launches Grok Imagine Image and Video Generator
-  summary:
-    zh: xAI 在 Grok iOS 应用面向 SuperGrok 与 X Premium+ 订阅者上线 Grok Imagine，支持由文本生成图像并一键转为最长 15 秒、带原生音频的视频；产品内置允许部分裸露内容的“Spicy”模式，标志 xAI 正式进入图像与视频生成模型赛道。
-    en: xAI launched Grok Imagine in its Grok iOS app for SuperGrok and X Premium+ subscribers, generating images from text and turning them into clips of up to 15 seconds with native audio; the tool includes a 'Spicy' mode that permits partial nudity and marks xAI's entry into image and video generation models.
-  sources:
-    - type: official
-      title: "Elon Musk on X: Imagine with @Grok"
-      url: https://x.com/elonmusk/status/1952176488167649342
-    - type: news
-      title: "TechCrunch: Grok Imagine, xAI's new AI image and video generator, lets you make NSFW content"
-      url: https://techcrunch.com/2025/08/04/grok-imagine-xais-new-ai-image-and-video-generator-lets-you-make-nsfw-content/
 - id: 2025-08-04-alibaba-qwen-image
   date: 2025-08-04
   category: opensource
@@ -2246,6 +2291,30 @@
     - type: paper
       title: Qwen-Image Technical Report (arXiv)
       url: https://arxiv.org/abs/2508.02324
+- id: 2025-08-04-xai-grok-imagine
+  date: 2025-08-04
+  category: model
+  importance: 4
+  region: us
+  org: xAI
+  tags:
+    - Grok Imagine
+    - 视频生成
+    - 图像生成
+    - xAI
+  title:
+    zh: xAI 推出图像与视频生成工具 Grok Imagine
+    en: xAI Launches Grok Imagine Image and Video Generator
+  summary:
+    zh: xAI 在 Grok iOS 应用面向 SuperGrok 与 X Premium+ 订阅者上线 Grok Imagine，支持由文本生成图像并一键转为最长 15 秒、带原生音频的视频；产品内置允许部分裸露内容的“Spicy”模式，标志 xAI 正式进入图像与视频生成模型赛道。
+    en: xAI launched Grok Imagine in its Grok iOS app for SuperGrok and X Premium+ subscribers, generating images from text and turning them into clips of up to 15 seconds with native audio; the tool includes a 'Spicy' mode that permits partial nudity and marks xAI's entry into image and video generation models.
+  sources:
+    - type: official
+      title: "Elon Musk on X: Imagine with @Grok"
+      url: https://x.com/elonmusk/status/1952176488167649342
+    - type: news
+      title: "TechCrunch: Grok Imagine, xAI's new AI image and video generator, lets you make NSFW content"
+      url: https://techcrunch.com/2025/08/04/grok-imagine-xais-new-ai-image-and-video-generator-lets-you-make-nsfw-content/
 - id: 2025-08-05-claude-opus-4-1
   date: 2025-08-05
   category: model
@@ -2360,6 +2429,27 @@
     - type: official
       title: 智谱AI开放文档：新品发布（2025-08-11 GLM-4.5V）
       url: https://docs.bigmodel.cn/cn/update/new-releases
+- id: 2025-08-14-cohere-500m-funding
+  date: 2025-08-14
+  category: business
+  importance: 4
+  region: ca
+  org: Cohere
+  tags:
+    - Cohere
+    - 融资
+    - 企业AI
+    - 估值
+  title:
+    zh: Cohere 融资 5 亿美元，估值达 68 亿美元
+    en: Cohere raises $500M at a $6.8B valuation for enterprise and sovereign AI
+  summary:
+    zh: Cohere 宣布完成 5 亿美元融资，由 Radical Ventures 与 Inovia Capital 联合领投，AMD Ventures、NVIDIA、PSP Investments、Salesforce Ventures 与 HOOPP 等参投，投后估值 68 亿美元；公司同时任命前 Meta FAIR 负责人 Joelle Pineau 为首席 AI 官、前 Uber 高管 Francois Chadwick 为 CFO，资金用于扩展企业级与主权 AI 业务及 agentic AI 平台 North。
+    en: Cohere announced a $500M round co-led by Radical Ventures and Inovia Capital with participation from AMD Ventures, NVIDIA, PSP Investments, Salesforce Ventures and HOOPP at a $6.8B post-money valuation. Cohere also named former Meta FAIR head Joelle Pineau as Chief AI Officer and former Uber executive Francois Chadwick as CFO, with the funds aimed at expanding enterprise and sovereign AI and its agentic AI platform North.
+  sources:
+    - type: official
+      title: Cohere raises $500M at $6.8B valuation to accelerate enterprise efficiency with agentic AI
+      url: https://cohere.com/blog/august-2025-funding-round
 - id: 2025-08-14-dinov3
   date: 2025-08-14
   category: opensource
@@ -2610,29 +2700,6 @@
     - type: repo
       title: google/embeddinggemma-300m (Hugging Face)
       url: https://huggingface.co/google/embeddinggemma-300m
-- id: 2025-09-09-mistral-asml-series-c
-  date: 2025-09-09
-  category: business
-  importance: 3
-  region: eu
-  org: Mistral AI, ASML
-  tags:
-    - Mistral
-    - ASML
-    - 欧洲 AI
-  title:
-    zh: Mistral AI 完成 17 亿欧元 C 轮，ASML 领投 13 亿欧元
-    en: Mistral AI raises €1.7B Series C led by ASML's €1.3B investment
-  summary:
-    zh: 法国 Mistral AI 宣布 17 亿欧元 C 轮融资，投后估值 117 亿欧元（约 138 亿美元），荷兰光刻机巨头 ASML 以 13 亿欧元领投并获得约 11% 股权，双方同时建立将 Mistral 模型用于 ASML 产品与研发的战略合作；NVIDIA、DST Global、a16z、Bpifrance 等现有股东跟投。
-    en: France's Mistral AI announced a €1.7 billion Series C at a €11.7 billion post-money valuation (about $13.8 billion), led by ASML's €1.3 billion investment for roughly an 11% fully diluted stake, alongside a strategic partnership to apply Mistral models across ASML's products and R&D; existing investors including NVIDIA, DST Global and a16z participated.
-  sources:
-    - type: official
-      title: "Mistral AI: Mistral AI raises 1.7B€ to accelerate technological progress with AI"
-      url: https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/
-    - type: news
-      title: "Business Insider: French AI startup Mistral raises $1.5 billion from chip giant ASML"
-      url: https://www.businessinsider.com/mistral-funding-asml-chips-ai-europe-2025-9
 - id: 2025-09-09-baidu-ernie-x1-1-thinking
   date: 2025-09-09
   category: opensource
@@ -2684,6 +2751,29 @@
     - type: paper
       title: "Seedream 4.0: Toward Next-generation Multimodal Image Generation (arXiv)"
       url: https://arxiv.org/abs/2509.20427
+- id: 2025-09-09-mistral-asml-series-c
+  date: 2025-09-09
+  category: business
+  importance: 3
+  region: eu
+  org: Mistral AI, ASML
+  tags:
+    - Mistral
+    - ASML
+    - 欧洲 AI
+  title:
+    zh: Mistral AI 完成 17 亿欧元 C 轮，ASML 领投 13 亿欧元
+    en: Mistral AI raises €1.7B Series C led by ASML's €1.3B investment
+  summary:
+    zh: 法国 Mistral AI 宣布 17 亿欧元 C 轮融资，投后估值 117 亿欧元（约 138 亿美元），荷兰光刻机巨头 ASML 以 13 亿欧元领投并获得约 11% 股权，双方同时建立将 Mistral 模型用于 ASML 产品与研发的战略合作；NVIDIA、DST Global、a16z、Bpifrance 等现有股东跟投。
+    en: France's Mistral AI announced a €1.7 billion Series C at a €11.7 billion post-money valuation (about $13.8 billion), led by ASML's €1.3 billion investment for roughly an 11% fully diluted stake, alongside a strategic partnership to apply Mistral models across ASML's products and R&D; existing investors including NVIDIA, DST Global and a16z participated.
+  sources:
+    - type: official
+      title: "Mistral AI: Mistral AI raises 1.7B€ to accelerate technological progress with AI"
+      url: https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/
+    - type: news
+      title: "Business Insider: French AI startup Mistral raises $1.5 billion from chip giant ASML"
+      url: https://www.businessinsider.com/mistral-funding-asml-chips-ai-europe-2025-9
 - id: 2025-09-11-alibaba-qwen3-next
   date: 2025-09-11
   category: opensource
@@ -2832,32 +2922,6 @@
     - type: repo
       title: XiaomiMiMo/MiMo-Audio-7B-Instruct (Hugging Face)
       url: https://huggingface.co/XiaomiMiMo/MiMo-Audio-7B-Instruct
-- id: 2025-09-22-deepseek-v3-1-terminus
-  date: 2025-09-22
-  category: model
-  importance: 3
-  region: cn
-  org: DeepSeek
-  tags:
-    - DeepSeek-V3.1
-    - Terminus
-    - 版本更新
-  title:
-    zh: DeepSeek 发布 V3.1-Terminus 更新，强化 Agent 能力
-    en: DeepSeek releases V3.1-Terminus, fixing language mixing and boosting agents
-  summary:
-    zh: V3.1-Terminus 针对用户反馈减少中英文混杂与异常字符，并优化 Code Agent 与 Search Agent：HLE 从 15.9 升至 21.7、BrowseComp 30.0→38.5、SWE-bench Verified 66.0→68.4、SWE-bench Multilingual 54.5→57.8、Terminal-bench 31.3→36.7，权重以 MIT 许可开源。
-    en: "DeepSeek-V3.1-Terminus addresses user feedback by reducing Chinese-English mixing and stray characters and strengthening its Code and Search agents: HLE rose from 15.9 to 21.7, BrowseComp from 30.0 to 38.5, SWE-bench Verified from 66.0 to 68.4, SWE-bench Multilingual from 54.5 to 57.8 and Terminal-bench from 31.3 to 36.7, with MIT-licensed open weights."
-  sources:
-    - type: official
-      title: DeepSeek-V3.1 is now DeepSeek-V3.1-Terminus (DeepSeek)
-      url: https://www.deepseek.com/en/news/v3-1-terminus/
-    - type: repo
-      title: deepseek-ai/DeepSeek-V3.1-Terminus (Hugging Face)
-      url: https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus
-    - type: official
-      title: "Change Log: 2025-09-22 DeepSeek-V3.1-Terminus (DeepSeek API Docs)"
-      url: https://api-docs.deepseek.com/updates
 - id: 2025-09-22-alibaba-qwen3-omni
   date: 2025-09-22
   category: opensource
@@ -2885,6 +2949,32 @@
     - type: paper
       title: Qwen3-Omni Technical Report (arXiv)
       url: https://arxiv.org/abs/2509.17765
+- id: 2025-09-22-deepseek-v3-1-terminus
+  date: 2025-09-22
+  category: model
+  importance: 3
+  region: cn
+  org: DeepSeek
+  tags:
+    - DeepSeek-V3.1
+    - Terminus
+    - 版本更新
+  title:
+    zh: DeepSeek 发布 V3.1-Terminus 更新，强化 Agent 能力
+    en: DeepSeek releases V3.1-Terminus, fixing language mixing and boosting agents
+  summary:
+    zh: V3.1-Terminus 针对用户反馈减少中英文混杂与异常字符，并优化 Code Agent 与 Search Agent：HLE 从 15.9 升至 21.7、BrowseComp 30.0→38.5、SWE-bench Verified 66.0→68.4、SWE-bench Multilingual 54.5→57.8、Terminal-bench 31.3→36.7，权重以 MIT 许可开源。
+    en: "DeepSeek-V3.1-Terminus addresses user feedback by reducing Chinese-English mixing and stray characters and strengthening its Code and Search agents: HLE rose from 15.9 to 21.7, BrowseComp from 30.0 to 38.5, SWE-bench Verified from 66.0 to 68.4, SWE-bench Multilingual from 54.5 to 57.8 and Terminal-bench from 31.3 to 36.7, with MIT-licensed open weights."
+  sources:
+    - type: official
+      title: DeepSeek-V3.1 is now DeepSeek-V3.1-Terminus (DeepSeek)
+      url: https://www.deepseek.com/en/news/v3-1-terminus/
+    - type: repo
+      title: deepseek-ai/DeepSeek-V3.1-Terminus (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus
+    - type: official
+      title: "Change Log: 2025-09-22 DeepSeek-V3.1-Terminus (DeepSeek API Docs)"
+      url: https://api-docs.deepseek.com/updates
 - id: 2025-09-23-stargate-five-sites-oracle
   date: 2025-09-23
   category: compute
@@ -2908,30 +2998,6 @@
     - type: official
       title: "SoftBank Group: OpenAI, Oracle, and SoftBank Group expand Stargate with five new AI data center sites"
       url: https://group.softbank/en/news/press/20250924
-- id: 2025-09-24-code-world-model
-  date: 2025-09-24
-  category: research
-  importance: 3
-  region: us
-  org: Meta
-  tags:
-    - CWM
-    - 代码生成
-    - 世界模型
-    - FAIR
-  title:
-    zh: Meta 开源 32B 代码世界模型 CWM
-    en: Meta releases Code World Model (CWM), a 32B open-weights LLM
-  summary:
-    zh: Meta FAIR 发布 32B 参数稠密解码器代码模型 Code World Model（CWM），在 Python 解释器与容器化智能体环境的观测-动作轨迹上中期训练，并针对可验证编程、数学与多轮软件工程环境做多任务强化学习。Meta 以 FAIR 非商业研究许可开放预训练、SFT 与指令微调权重，支持最高 131k token 上下文。
-    en: Meta FAIR released Code World Model (CWM), a 32B dense decoder-only LLM mid-trained on observation-action trajectories from the Python interpreter and agentic Docker environments and post-trained with multi-task reasoning RL for coding, math and multi-turn software engineering. Meta published pre-trained, SFT and instruction-tuned weights under a non-commercial FAIR research license with context up to 131k tokens.
-  sources:
-    - type: paper
-      title: "CWM: An Open-Weights LLM for Research on Code Generation with World Models（AI at Meta Research）"
-      url: https://ai.meta.com/research/publications/cwm-an-open-weights-llm-for-research-on-code-generation-with-world-models/
-    - type: repo
-      title: GitHub facebookresearch/cwm
-      url: https://github.com/facebookresearch/cwm
 - id: 2025-09-24-alibaba-qwen3-max
   date: 2025-09-24
   category: model
@@ -2980,6 +3046,30 @@
     - type: official
       title: Wan2.5-Preview launch announcement (Alibaba Wan on X)
       url: https://x.com/Alibaba_Wan/status/1970697244740591917
+- id: 2025-09-24-code-world-model
+  date: 2025-09-24
+  category: research
+  importance: 3
+  region: us
+  org: Meta
+  tags:
+    - CWM
+    - 代码生成
+    - 世界模型
+    - FAIR
+  title:
+    zh: Meta 开源 32B 代码世界模型 CWM
+    en: Meta releases Code World Model (CWM), a 32B open-weights LLM
+  summary:
+    zh: Meta FAIR 发布 32B 参数稠密解码器代码模型 Code World Model（CWM），在 Python 解释器与容器化智能体环境的观测-动作轨迹上中期训练，并针对可验证编程、数学与多轮软件工程环境做多任务强化学习。Meta 以 FAIR 非商业研究许可开放预训练、SFT 与指令微调权重，支持最高 131k token 上下文。
+    en: Meta FAIR released Code World Model (CWM), a 32B dense decoder-only LLM mid-trained on observation-action trajectories from the Python interpreter and agentic Docker environments and post-trained with multi-task reasoning RL for coding, math and multi-turn software engineering. Meta published pre-trained, SFT and instruction-tuned weights under a non-commercial FAIR research license with context up to 131k tokens.
+  sources:
+    - type: paper
+      title: "CWM: An Open-Weights LLM for Research on Code Generation with World Models（AI at Meta Research）"
+      url: https://ai.meta.com/research/publications/cwm-an-open-weights-llm-for-research-on-code-generation-with-world-models/
+    - type: repo
+      title: GitHub facebookresearch/cwm
+      url: https://github.com/facebookresearch/cwm
 - id: 2025-09-25-anthropic-copyright-settlement-preliminary
   date: 2025-09-25
   category: policy
@@ -3216,6 +3306,27 @@
     - type: news
       title: "CNBC: OpenAI wraps $6.6 billion share sale at $500 billion valuation"
       url: https://www.cnbc.com/2025/10/02/openai-share-sale-500-billion-valuation.html
+- id: 2025-10-02-perplexity-comet-free
+  date: 2025-10-02
+  category: model
+  importance: 3
+  region: us
+  org: Perplexity
+  tags:
+    - Perplexity
+    - Comet
+    - AI浏览器
+    - 免费
+  title:
+    zh: Perplexity 向全球用户免费开放 Comet 浏览器
+    en: Perplexity makes its Comet browser free worldwide
+  summary:
+    zh: Perplexity 宣布 Comet 浏览器面向全球所有用户免费开放下载，此前自 7 月 9 日起仅向 Max 订阅者与邀请名单分批提供；官方称等待名单此前已达数百万量级，并同步开放更多跨页面助手与代理功能，使 AI 浏览器从付费尝鲜进入大众分发阶段。
+    en: Perplexity released Comet for free to users worldwide after launching it on July 9 for Perplexity Max subscribers and an invite-only waitlist. Perplexity said millions had joined the waitlist and released additional page-aware assistant and agent features, moving its AI browser from paid early access into broad distribution.
+  sources:
+    - type: official
+      title: The Internet is Better on Comet (Perplexity Blog)
+      url: https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide
 - id: 2025-10-06-openai-amd-6gw
   date: 2025-10-06
   category: compute
@@ -3733,27 +3844,6 @@
     - type: official
       title: "OpenAI API: GPT-5.1-Codex-Mini Model"
       url: https://developers.openai.com/api/docs/models/gpt-5.1-codex-mini
-- id: 2025-11-17-xai-grok-4-1
-  date: 2025-11-17
-  category: model
-  importance: 4
-  region: us
-  org: xAI
-  tags:
-    - Grok 4.1
-    - 旗舰模型
-    - 情商
-    - xAI
-  title:
-    zh: xAI 发布 Grok 4.1 并全量上线
-    en: xAI Releases Grok 4.1 Across Its Apps
-  summary:
-    zh: xAI 发布 Grok 4.1，在 LMArena 文本榜以 1483 Elo（Thinking）排名第一、非推理模式 1465 Elo 排名第二，较前代生产模型的盲测胜率 64.78%；EQ-Bench3 情感智能得 1586 Elo、Creative Writing v3 得 1721.9，已在 grok.com、X、iOS 与 Android 全量推送。
-    en: "xAI released Grok 4.1, which ranks #1 on LMArena Text with 1483 Elo in thinking mode and #2 at 1465 Elo in non-reasoning mode, winning 64.78% of blind pairwise comparisons against the prior production model; it scored 1586 Elo on EQ-Bench3 and 1721.9 on Creative Writing v3, rolling out on grok.com, X, iOS and Android."
-  sources:
-    - type: official
-      title: "xAI: Grok 4.1"
-      url: https://spacexsi.com/news/grok-4-1
 - id: 2025-11-17-alibaba-qwen-app
   date: 2025-11-17
   category: model
@@ -3778,6 +3868,27 @@
     - type: news
       title: 23天月活破3000万，千问成为全球增长最快AI应用（观察者网）
       url: https://www.guancha.cn/economy/2025_12_10_800048.shtml
+- id: 2025-11-17-xai-grok-4-1
+  date: 2025-11-17
+  category: model
+  importance: 4
+  region: us
+  org: xAI
+  tags:
+    - Grok 4.1
+    - 旗舰模型
+    - 情商
+    - xAI
+  title:
+    zh: xAI 发布 Grok 4.1 并全量上线
+    en: xAI Releases Grok 4.1 Across Its Apps
+  summary:
+    zh: xAI 发布 Grok 4.1，在 LMArena 文本榜以 1483 Elo（Thinking）排名第一、非推理模式 1465 Elo 排名第二，较前代生产模型的盲测胜率 64.78%；EQ-Bench3 情感智能得 1586 Elo、Creative Writing v3 得 1721.9，已在 grok.com、X、iOS 与 Android 全量推送。
+    en: "xAI released Grok 4.1, which ranks #1 on LMArena Text with 1483 Elo in thinking mode and #2 at 1465 Elo in non-reasoning mode, winning 64.78% of blind pairwise comparisons against the prior production model; it scored 1586 Elo on EQ-Bench3 and 1721.9 on Creative Writing v3, rolling out on grok.com, X, iOS and Android."
+  sources:
+    - type: official
+      title: "xAI: Grok 4.1"
+      url: https://spacexsi.com/news/grok-4-1
 - id: 2025-11-18-google-gemini-3
   date: 2025-11-18
   category: model
@@ -4337,6 +4448,30 @@
     - type: official
       title: Gemini API Release notes (December 12, 2025)
       url: https://ai.google.dev/gemini-api/docs/changelog
+- id: 2025-12-16-alibaba-wan-2-6
+  date: 2025-12-16
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba, Alibaba Cloud
+  tags:
+    - Wan 2.6
+    - 通义万相
+    - 角色扮演
+    - 视频生成
+  title:
+    zh: 阿里发布 Wan 2.6：支持角色扮演与 15 秒多镜头
+    en: Alibaba launches Wan 2.6 with role-play video references and 15-second multi-shot clips
+  summary:
+    zh: 阿里发布通义万相 Wan 2.6 系列，涵盖文生视频、图生视频、参考生视频、文生图与图像编辑五款模型；新增 Wan2.6-R2V 参考生视频，可参考输入视频中人或物的外观与音色实现单人、多人或人与物合拍，官方称为国内首个支持角色扮演的视频模型；支持音画同步、智能分镜、音频驱动与最长 15 秒（参考生视频 10 秒）生成，同步上线阿里云百炼与万相官网。
+    en: Alibaba launched the Wan 2.6 series covering text-to-video, image-to-video, reference-to-video, text-to-image and image editing. The new Wan2.6-R2V references a person's or object's appearance and voice from an input video to star in solo, multi-person or human-object performances, which Alibaba called China's first role-playing video model; it adds synchronized audio, intelligent storyboarding, audio-driven generation and clips up to 15 seconds (10 seconds for reference-to-video) on Model Studio and wan.video.
+  sources:
+    - type: official
+      title: 阿里巴巴发布 Wan2.6 系列模型，人人皆可成为视频主角（阿里云）
+      url: https://www.alibabacloud.com/zh/press-room/alibaba-unveils-wan2-6-series-enabling-everyone
+    - type: official
+      title: Wan2.6 系列模型正式发布（通义万相）
+      url: https://tongyi.aliyun.com/news?id=pxwhvf%2Fsuodqg%2Fqkhh70wdrlgwogs2
 - id: 2025-12-16-openai-gpt-image-1-5
   date: 2025-12-16
   category: model
@@ -4411,30 +4546,6 @@
     - type: repo
       title: XiaomiMiMo/MiMo-V2-Flash (Hugging Face)
       url: https://huggingface.co/XiaomiMiMo/MiMo-V2-Flash
-- id: 2025-12-16-alibaba-wan-2-6
-  date: 2025-12-16
-  category: model
-  importance: 4
-  region: cn
-  org: Alibaba, Alibaba Cloud
-  tags:
-    - Wan 2.6
-    - 通义万相
-    - 角色扮演
-    - 视频生成
-  title:
-    zh: 阿里发布 Wan 2.6：支持角色扮演与 15 秒多镜头
-    en: Alibaba launches Wan 2.6 with role-play video references and 15-second multi-shot clips
-  summary:
-    zh: 阿里发布通义万相 Wan 2.6 系列，涵盖文生视频、图生视频、参考生视频、文生图与图像编辑五款模型；新增 Wan2.6-R2V 参考生视频，可参考输入视频中人或物的外观与音色实现单人、多人或人与物合拍，官方称为国内首个支持角色扮演的视频模型；支持音画同步、智能分镜、音频驱动与最长 15 秒（参考生视频 10 秒）生成，同步上线阿里云百炼与万相官网。
-    en: Alibaba launched the Wan 2.6 series covering text-to-video, image-to-video, reference-to-video, text-to-image and image editing. The new Wan2.6-R2V references a person's or object's appearance and voice from an input video to star in solo, multi-person or human-object performances, which Alibaba called China's first role-playing video model; it adds synchronized audio, intelligent storyboarding, audio-driven generation and clips up to 15 seconds (10 seconds for reference-to-video) on Model Studio and wan.video.
-  sources:
-    - type: official
-      title: 阿里巴巴发布 Wan2.6 系列模型，人人皆可成为视频主角（阿里云）
-      url: https://www.alibabacloud.com/zh/press-room/alibaba-unveils-wan2-6-series-enabling-everyone
-    - type: official
-      title: Wan2.6 系列模型正式发布（通义万相）
-      url: https://tongyi.aliyun.com/news?id=pxwhvf%2Fsuodqg%2Fqkhh70wdrlgwogs2
 - id: 2025-12-17-chinese-gpu-ipos
   date: 2025-12-17
   category: compute
@@ -4507,33 +4618,6 @@
     - type: paper
       title: "Addendum to GPT-5.2 System Card: GPT-5.2-Codex"
       url: https://openai.com/index/gpt-5-2-codex-system-card/
-- id: 2025-12-22-zhipu-minimax-hk-ipo-filing
-  date: 2025-12-22
-  category: business
-  importance: 4
-  region: cn
-  org: Zhipu AI, MiniMax, CSRC
-  tags:
-    - IPO
-    - 港交所
-    - 智谱
-    - MiniMax
-  title:
-    zh: 智谱、MiniMax 港股 IPO 获证监会备案，拟合计发行约 7660 万股
-    en: Zhipu and MiniMax clear CSRC filing for Hong Kong IPOs
-  summary:
-    zh: 中国证监会国际合作司披露备案通知书，MiniMax 拟发行不超过 3357.72 万股境外上市普通股并在港交所上市，智谱拟发行不超过 4303.24 万股、另有 57 名股东所持 1.78 亿股境内股份“全流通”。此前智谱（12 月 19 日）与 MiniMax（12 月 21 日）已先后通过港交所聆讯，MiniMax 2025 年前三季度营收 5343.7 万美元、同比增长约 174%。
-    en: CSRC's international department published filing notices allowing MiniMax to issue up to 33.5772 million shares and Zhipu up to 43.0324 million shares on the Hong Kong Stock Exchange, plus full circulation of 178.28 million domestic Zhipu shares held by 57 shareholders. Zhipu (Dec 19) and MiniMax (Dec 21) had already passed HKEX hearings, with MiniMax posting US$53.437 million revenue in the first nine months of 2025, up about 174% year on year.
-  sources:
-    - type: gov
-      title: 关于MiniMax Group Inc.境外发行上市备案通知书 (中国证监会)
-      url: https://www.csrc.gov.cn/csrc/c105984/c7603849/content.shtml
-    - type: gov
-      title: 关于北京智谱华章科技股份有限公司境外发行上市及境内未上市股份“全流通”备案通知书 (中国证监会)
-      url: https://www.csrc.gov.cn/csrc/c105984/c7603851/content.shtml
-    - type: news
-      title: 智谱、MiniMax陆续通过港交所聆讯 国产AI大模型公司角逐“大模型第一股” (证券时报)
-      url: https://www.stcn.com/article/detail/3554740.html
 - id: 2025-12-22-zhipu-glm-4-7
   date: 2025-12-22
   category: opensource
@@ -4561,6 +4645,33 @@
     - type: official
       title: Z.AI 开发者文档：GLM-4.7 概览
       url: https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7
+- id: 2025-12-22-zhipu-minimax-hk-ipo-filing
+  date: 2025-12-22
+  category: business
+  importance: 4
+  region: cn
+  org: Zhipu AI, MiniMax, CSRC
+  tags:
+    - IPO
+    - 港交所
+    - 智谱
+    - MiniMax
+  title:
+    zh: 智谱、MiniMax 港股 IPO 获证监会备案，拟合计发行约 7660 万股
+    en: Zhipu and MiniMax clear CSRC filing for Hong Kong IPOs
+  summary:
+    zh: 中国证监会国际合作司披露备案通知书，MiniMax 拟发行不超过 3357.72 万股境外上市普通股并在港交所上市，智谱拟发行不超过 4303.24 万股、另有 57 名股东所持 1.78 亿股境内股份“全流通”。此前智谱（12 月 19 日）与 MiniMax（12 月 21 日）已先后通过港交所聆讯，MiniMax 2025 年前三季度营收 5343.7 万美元、同比增长约 174%。
+    en: CSRC's international department published filing notices allowing MiniMax to issue up to 33.5772 million shares and Zhipu up to 43.0324 million shares on the Hong Kong Stock Exchange, plus full circulation of 178.28 million domestic Zhipu shares held by 57 shareholders. Zhipu (Dec 19) and MiniMax (Dec 21) had already passed HKEX hearings, with MiniMax posting US$53.437 million revenue in the first nine months of 2025, up about 174% year on year.
+  sources:
+    - type: gov
+      title: 关于MiniMax Group Inc.境外发行上市备案通知书 (中国证监会)
+      url: https://www.csrc.gov.cn/csrc/c105984/c7603849/content.shtml
+    - type: gov
+      title: 关于北京智谱华章科技股份有限公司境外发行上市及境内未上市股份“全流通”备案通知书 (中国证监会)
+      url: https://www.csrc.gov.cn/csrc/c105984/c7603851/content.shtml
+    - type: news
+      title: 智谱、MiniMax陆续通过港交所聆讯 国产AI大模型公司角逐“大模型第一股” (证券时报)
+      url: https://www.stcn.com/article/detail/3554740.html
 - id: 2025-12-23-minimax-m2-1
   date: 2025-12-23
   category: opensource

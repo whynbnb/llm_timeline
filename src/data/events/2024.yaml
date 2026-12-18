@@ -268,6 +268,27 @@
     - type: paper
       title: "Gemma: Open Models Based on Gemini Research and Technology (arXiv:2403.08295)"
       url: https://arxiv.org/abs/2403.08295
+- id: 2024-02-29-figure-675m-series-b
+  date: 2024-02-29
+  category: business
+  importance: 4
+  region: us
+  org: Figure AI, OpenAI
+  tags:
+    - Figure AI
+    - 人形机器人
+    - 融资
+    - OpenAI
+  title:
+    zh: Figure 融资 6.75 亿美元并与 OpenAI 合作
+    en: Figure raises $675M at a $2.6B valuation and partners with OpenAI
+  summary:
+    zh: 人形机器人公司 Figure 宣布完成 6.75 亿美元 B 轮融资，投后估值 26 亿美元，投资方包括 Microsoft、OpenAI Startup Fund、NVIDIA、Jeff Bezos、Parkway Venture Capital、Intel Capital、Align Ventures 与 ARK Invest；同时 Figure 与 OpenAI 签署合作协议，共同开发下一代人形机器人 AI 模型，并将在 Microsoft Azure 上进行 AI 训练与存储。
+    en: Humanoid robotics company Figure announced a $675M Series B at a $2.6B post-money valuation, with investors including Microsoft, the OpenAI Startup Fund, NVIDIA, Jeff Bezos, Parkway Venture Capital, Intel Capital, Align Ventures and ARK Invest. Figure also signed a collaboration agreement with OpenAI to develop next-generation AI models for humanoid robots and will use Microsoft Azure for AI training and storage.
+  sources:
+    - type: official
+      title: Figure Raises $675M at $2.6B Valuation and Signs Collaboration Agreement with OpenAI
+      url: https://www.prnewswire.com/news-releases/figure-raises-675m-at-2-6b-valuation-and-signs-collaboration-agreement-with-openai-302074897.html
 - id: 2024-03-04-anthropic-claude-3
   date: 2024-03-04
   category: model
@@ -474,6 +495,30 @@
     - type: official
       title: NVIDIA Blackwell Platform Arrives to Power a New Era of Computing
       url: https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing
+- id: 2024-03-19-inflection-microsoft-licensing
+  date: 2024-03-19
+  category: business
+  importance: 4
+  region: us
+  org: Microsoft, Inflection AI
+  tags:
+    - Inflection AI
+    - 微软
+    - 授权
+    - 人才收购
+  title:
+    zh: 微软招募 Inflection 团队并获模型非独家授权
+    en: Microsoft hires Inflection's founders and licenses its models
+  summary:
+    zh: Inflection AI 联合创始人 Mustafa Suleyman 与 Karén Simonyan 及多数员工加入微软新成立的 Microsoft AI 部门，Inflection 则转向企业 AI 工作室并向 Microsoft Azure 提供 Inflection-2.5；据 Reuters 报道，微软同意支付约 6.5 亿美元获得模型非独家授权及相关法律豁免，这一“授权加招募”结构成为 AI 行业标志性交易。
+    en: Inflection AI co-founders Mustafa Suleyman and Karén Simonyan joined Microsoft's new Microsoft AI division along with most of the startup's staff, while Inflection pivoted to an enterprise AI studio and made Inflection-2.5 available on Microsoft Azure. Reuters reported that Microsoft agreed to pay about $650 million for a non-exclusive license and related legal waivers, a licensing-and-hiring structure that became a hallmark AI deal.
+  sources:
+    - type: official
+      title: Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot (Official Microsoft Blog)
+      url: https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/
+    - type: news
+      title: Microsoft agreed to pay Inflection $650 mln while hiring its staff (Reuters)
+      url: https://www.reuters.com/technology/microsoft-agreed-pay-inflection-650-mln-while-hiring-its-staff-information-2024-03-21/
 - id: 2024-03-21-china-mobile-compute-capex
   date: 2024-03-21
   category: compute
@@ -542,6 +587,30 @@
     - type: news
       title: 117款生成式人工智能服务已备案，大模型底层创新够了吗？（澎湃新闻）
       url: https://www.thepaper.cn/newsDetail_forward_26910802
+- id: 2024-04-04-cohere-command-r-plus
+  date: 2024-04-04
+  category: model
+  importance: 4
+  region: ca
+  org: Cohere
+  tags:
+    - Cohere
+    - Command R+
+    - 开源权重
+    - RAG
+  title:
+    zh: Cohere 发布 Command R+：104B 参数、128K 上下文
+    en: Cohere launches Command R+, a 104B-parameter 128K-context enterprise LLM
+  summary:
+    zh: Cohere 发布面向企业工作负载的 Command R+ 大模型，具备 104B 参数与 128K token 上下文，支持带引用的检索增强生成（RAG）、10 种关键语言与多步工具调用，率先在 Microsoft Azure 与 Cohere API 上线，并在 Hugging Face 开放 CC-BY-NC 研究权重，官方称其为其最强的企业级 RAG 优化模型。
+    en: Cohere launched Command R+, an enterprise-focused LLM with 104 billion parameters and a 128K-token context window, supporting RAG with citations, 10 key languages and multi-step tool use. It launched first on Microsoft Azure and Cohere's API, with research weights released on Hugging Face under a CC-BY-NC license; Cohere positioned it as its most powerful RAG-optimized enterprise model.
+  sources:
+    - type: official
+      title: "Introducing Command R+: A scalable LLM built for business (Cohere Blog)"
+      url: https://cohere.com/blog/command-r-plus-microsoft-azure
+    - type: repo
+      title: CohereLabs/c4ai-command-r-plus (Hugging Face)
+      url: https://huggingface.co/CohereLabs/c4ai-command-r-plus
 - id: 2024-04-09-google-codegemma-recurrentgemma
   date: 2024-04-09
   category: opensource
@@ -1038,6 +1107,27 @@
     - type: gov
       title: SB24-205 Consumer Protections for Artificial Intelligence (Colorado General Assembly)
       url: https://leg.colorado.gov/bills/sb24-205
+- id: 2024-05-21-scale-ai-series-f
+  date: 2024-05-21
+  category: business
+  importance: 4
+  region: us
+  org: Scale AI
+  tags:
+    - Scale AI
+    - 融资
+    - 数据标注
+    - 估值
+  title:
+    zh: Scale AI 完成 10 亿美元 F 轮融资，估值 138 亿
+    en: Scale AI raises $1B Series F at a $13.8B valuation
+  summary:
+    zh: Scale AI 宣布完成 10 亿美元 F 轮融资，由 Accel 领投，NVIDIA、Amazon、Meta、Intel Capital、AMD Ventures、Cisco Investments、ServiceNow Ventures 与 Qualcomm Ventures 等参投，投后估值 138 亿美元；资金用于扩展面向大模型与智能体的“AI 数据铸造厂”，提供数据标注、评测与后训练数据服务。
+    en: Scale AI announced a $1B Series F led by Accel, with participation from NVIDIA, Amazon, Meta, Intel Capital, AMD Ventures, Cisco Investments, ServiceNow Ventures and Qualcomm Ventures at a $13.8B post-money valuation. The financing was aimed at expanding its AI data foundry for large models and agents, spanning data labeling, evaluation and post-training data services.
+  sources:
+    - type: official
+      title: "Scale's Series F: Expanding the Data Foundry for AI (Scale Blog)"
+      url: https://scale.com/blog/scale-ai-series-f
 - id: 2024-05-23-deepseek-prover
   date: 2024-05-23
   category: research
@@ -1749,26 +1839,6 @@
     - type: paper
       title: "Gemma 2: Improving Open Language Models at a Practical Size (arXiv:2408.00118)"
       url: https://arxiv.org/abs/2408.00118
-- id: 2024-08-01-eu-ai-act-enters-into-force
-  date: 2024-08-01
-  category: policy
-  importance: 5
-  region: eu
-  org: European Union
-  tags:
-    - 欧盟AI法案
-    - 监管
-    - 风险分级
-  title:
-    zh: 欧盟《人工智能法案》正式生效
-    en: The EU AI Act enters into force
-  summary:
-    zh: 全球首部综合性 AI 监管法规《欧盟人工智能法案》于 2024 年 8 月 1 日生效，按风险将 AI 系统分为最低、特定透明度、高和不可接受四级：不可接受风险系统（如政府社会评分）将被禁止，高风险系统须满足风险管理、数据质量与人类监督等要求，违规最高可处全球年营业额 7% 或 3500 万欧元罚款。
-    en: "The EU AI Act, the first comprehensive AI regulation, entered into force on August 1, 2024, with a risk-based framework spanning minimal, transparency, high and unacceptable risk: unacceptable-risk systems such as government social scoring are banned, high-risk systems must meet risk-management, data-quality and human-oversight requirements, and fines can reach €35 million or 7% of global annual turnover."
-  sources:
-    - type: gov
-      title: AI Act enters into force (European Commission)
-      url: https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en
 - id: 2024-08-01-black-forest-flux-1
   date: 2024-08-01
   category: opensource
@@ -1796,6 +1866,50 @@
     - type: repo
       title: black-forest-labs/FLUX.1-schnell (Hugging Face)
       url: https://huggingface.co/black-forest-labs/FLUX.1-schnell
+- id: 2024-08-01-eu-ai-act-enters-into-force
+  date: 2024-08-01
+  category: policy
+  importance: 5
+  region: eu
+  org: European Union
+  tags:
+    - 欧盟AI法案
+    - 监管
+    - 风险分级
+  title:
+    zh: 欧盟《人工智能法案》正式生效
+    en: The EU AI Act enters into force
+  summary:
+    zh: 全球首部综合性 AI 监管法规《欧盟人工智能法案》于 2024 年 8 月 1 日生效，按风险将 AI 系统分为最低、特定透明度、高和不可接受四级：不可接受风险系统（如政府社会评分）将被禁止，高风险系统须满足风险管理、数据质量与人类监督等要求，违规最高可处全球年营业额 7% 或 3500 万欧元罚款。
+    en: "The EU AI Act, the first comprehensive AI regulation, entered into force on August 1, 2024, with a risk-based framework spanning minimal, transparency, high and unacceptable risk: unacceptable-risk systems such as government social scoring are banned, high-risk systems must meet risk-management, data-quality and human-oversight requirements, and fines can reach €35 million or 7% of global annual turnover."
+  sources:
+    - type: gov
+      title: AI Act enters into force (European Commission)
+      url: https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en
+- id: 2024-08-02-character-ai-google-deal
+  date: 2024-08-02
+  category: business
+  importance: 4
+  region: us
+  org: Character.AI, Google
+  tags:
+    - Character.AI
+    - Google
+    - 授权
+    - 创始人
+  title:
+    zh: Character.AI 与 Google 达成模型授权协议
+    en: Character.AI licenses its LLM technology to Google as founders join Google
+  summary:
+    zh: Character.AI 宣布与 Google 达成协议，向 Google 提供其当前 LLM 技术的非独家授权，联合创始人 Noam Shazeer、Daniel De Freitas 及部分研究成员加入 Google，公司由总法律顾问 Dominic Perella 出任临时 CEO 并继续运营面向消费者的角色聊天产品；该交易延续了大型科技公司通过授权加招募团队整合 AI 初创公司的模式。
+    en: Character.AI announced an agreement granting Google a non-exclusive license to its current LLM technology, while co-founders Noam Shazeer and Daniel De Freitas and some research staff joined Google. General Counsel Dominic Perella became interim CEO and Character.AI continued operating its consumer character-chat products, extending the big-tech playbook of licensing technology while hiring away startup teams.
+  sources:
+    - type: news
+      title: Ex-Google engineers from Character.AI rejoin company with AI partnership (CNBC)
+      url: https://www.cnbc.com/2024/08/02/ex-google-engineers-from-characterai-re-join-company-with-ai-partnership-.html
+    - type: news
+      title: Google hires top talent from startup Character.AI, signs licensing deal (Reuters)
+      url: https://www.reuters.com/technology/artificial-intelligence/google-hires-characterai-cofounders-licenses-its-models-information-reports-2024-08-02/
 - id: 2024-08-02-deepseek-context-caching
   date: 2024-08-02
   category: model
@@ -2206,6 +2320,30 @@
     - type: official
       title: BlackRock, Global Infrastructure Partners, Microsoft and MGX launch new AI partnership (Microsoft Source)
       url: https://news.microsoft.com/source/2024/09/17/blackrock-global-infrastructure-partners-microsoft-and-mgx-launch-new-ai-partnership-to-invest-in-data-centers-and-supporting-power-infrastructure/
+- id: 2024-09-17-sakana-ai-series-a
+  date: 2024-09-17
+  category: business
+  importance: 4
+  region: jp
+  org: Sakana AI
+  tags:
+    - Sakana AI
+    - 日本
+    - 融资
+    - 基础模型
+  title:
+    zh: Sakana AI 完成约 2.14 亿美元 A 轮融资
+    en: Tokyo's Sakana AI raises about $214M in Series A at a $1.5B valuation
+  summary:
+    zh: 东京 AI 初创公司 Sakana AI 宣布完成约 300 亿日元（约 2.14 亿美元）A 轮融资，投资方包括 NEA、Khosla Ventures、Lux Capital、NVIDIA 以及三菱 UFJ、三井住友、瑞穗、NEC、KDDI、富士通等日本企业；据 Bloomberg 报道投后估值约 15 亿美元，Sakana 以自然启发的模型合并与演化方法著称，成为日本代表性 AI 独角兽。
+    en: Tokyo-based AI startup Sakana AI completed a Series A of about ¥30 billion (roughly $214 million), backed by NEA, Khosla Ventures, Lux Capital, NVIDIA and Japanese companies including MUFG, SMBC, Mizuho, NEC, KDDI and Fujitsu. Bloomberg reported a post-money valuation of about $1.5 billion; Sakana, known for nature-inspired model merging and evolutionary methods, became a flagship Japanese AI unicorn.
+  sources:
+    - type: official
+      title: Announcing Our Series A (Sakana AI)
+      url: https://sakana.ai/series-a/
+    - type: news
+      title: Nvidia-Backed AI Startup Sakana Hits $1.5 Billion Value as Japan Firms Pile In (Bloomberg)
+      url: https://www.bloomberg.com/news/articles/2024-09-17/ai-startup-sakana-hits-1-5-billion-value-as-japan-inc-piles-in
 - id: 2024-09-19-qwen2-5-open-source
   date: 2024-09-19
   category: opensource
@@ -2628,6 +2766,30 @@
     - type: news
       title: 讯飞星火4.0 Turbo正式发布，7项“第一”引领大模型规模化应用落地（C114通信网）
       url: https://m.c114.com.cn/w16-1276299.html
+- id: 2024-10-25-waymo-5-6b-funding
+  date: 2024-10-25
+  category: business
+  importance: 4
+  region: us
+  org: Waymo
+  tags:
+    - Waymo
+    - 自动驾驶
+    - 融资
+    - Alphabet
+  title:
+    zh: Waymo 完成 56 亿美元融资，估值超 450 亿
+    en: Waymo closes a $5.6B funding round at a reported $45B+ valuation
+  summary:
+    zh: Alphabet 旗下 Waymo 宣布完成 56 亿美元超额认购融资，由 Alphabet 领投，Andreessen Horowitz、Fidelity、Perry Creek、Silver Lake、Tiger Global 与 T. Rowe Price 参投；据 Bloomberg 与 TechCrunch 报道投后估值超过 450 亿美元，资金用于在旧金山、凤凰城、洛杉矶及奥斯汀、亚特兰大等地扩展 Waymo One 无人驾驶出租车服务并继续推进 Waymo Driver。
+    en: Alphabet's Waymo closed an oversubscribed $5.6B funding round led by Alphabet, with Andreessen Horowitz, Fidelity, Perry Creek, Silver Lake, Tiger Global and T. Rowe Price participating. Bloomberg and TechCrunch reported a post-money valuation above $45 billion; the funds were to expand the Waymo One robotaxi service in San Francisco, Phoenix, Los Angeles, Austin and Atlanta and continue developing the Waymo Driver.
+  sources:
+    - type: official
+      title: Investing to bring the Waymo Driver to more riders (Waymo Blog)
+      url: https://waymo.com/blog/2024/10/investing-to-bring-the-waymo-driver-to-more-riders
+    - type: news
+      title: Waymo's latest funding round boosts it to a $45B valuation (TechCrunch)
+      url: https://techcrunch.com/2024/11/05/waymos-latest-funding-round-boosts-it-to-45b-valuation/
 - id: 2024-10-31-openai-chatgpt-search
   date: 2024-10-31
   category: model

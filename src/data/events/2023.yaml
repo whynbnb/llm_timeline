@@ -195,26 +195,6 @@
     - type: official
       title: Baidu Unveils ERNIE Bot, the Latest Generative AI Mastering Chinese Language and Multi-Modal Generation (PR Newswire)
       url: https://www.prnewswire.com/news-releases/baidu-unveils-ernie-bot-the-latest-generative-ai-mastering-chinese-language-and-multi-modal-generation-301774240.html
-- id: 2023-03-21-google-bard-waitlist
-  date: 2023-03-21
-  category: model
-  importance: 3
-  region: us
-  org: Google
-  tags:
-    - Bard
-    - LaMDA
-    - 候补名单
-  title:
-    zh: Google Bard 开放美国与英国用户候补申请
-    en: Google opens Bard waitlist in the U.S. and U.K.
-  summary:
-    zh: Google 开始向美国和英国用户开放 Bard 访问申请，Bard 由轻量优化版 LaMDA 大模型驱动；Google 表示将随测试反馈持续换用更强模型，并逐步扩展到更多国家和地区与语言。
-    en: Google began rolling out waitlist access to Bard in the United States and the United Kingdom; the assistant runs on a lightweight, optimized version of LaMDA, and Google said it would update Bard with newer models and expand to more countries and languages.
-  sources:
-    - type: official
-      title: Sign up to try Bard from Google
-      url: https://blog.google/innovation-and-ai/products/try-bard/
 - id: 2023-03-21-adobe-firefly
   date: 2023-03-21
   category: model
@@ -239,6 +219,26 @@
     - type: official
       title: Bringing Generative AI into Creative Cloud with Adobe Firefly (Adobe Blog)
       url: https://blog.adobe.com/en/publish/2023/03/21/bringing-gen-ai-to-creative-cloud-adobe-firefly
+- id: 2023-03-21-google-bard-waitlist
+  date: 2023-03-21
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Bard
+    - LaMDA
+    - 候补名单
+  title:
+    zh: Google Bard 开放美国与英国用户候补申请
+    en: Google opens Bard waitlist in the U.S. and U.K.
+  summary:
+    zh: Google 开始向美国和英国用户开放 Bard 访问申请，Bard 由轻量优化版 LaMDA 大模型驱动；Google 表示将随测试反馈持续换用更强模型，并逐步扩展到更多国家和地区与语言。
+    en: Google began rolling out waitlist access to Bard in the United States and the United Kingdom; the assistant runs on a lightweight, optimized version of LaMDA, and Google said it would update Bard with newer models and expand to more countries and languages.
+  sources:
+    - type: official
+      title: Sign up to try Bard from Google
+      url: https://blog.google/innovation-and-ai/products/try-bard/
 - id: 2023-03-23-openai-chatgpt-plugins
   date: 2023-03-23
   category: model
@@ -568,6 +568,30 @@
     - type: news
       title: Nvidia crosses into $1 trillion market cap before giving back gains (CNBC)
       url: https://www.cnbc.com/2023/05/30/nvidia-on-track-to-hit-1-trillion-market-cap-when-market-opens.html
+- id: 2023-06-08-cohere-series-c
+  date: 2023-06-08
+  category: business
+  importance: 4
+  region: ca
+  org: Cohere
+  tags:
+    - Cohere
+    - 融资
+    - 企业AI
+    - 加拿大
+  title:
+    zh: Cohere 完成 2.7 亿美元 C 轮融资
+    en: Cohere raises a $270M Series C led by Inovia Capital
+  summary:
+    zh: 多伦多 AI 公司 Cohere 宣布完成 2.7 亿美元 C 轮融资，由 Inovia Capital 领投，NVIDIA、Oracle、Salesforce Ventures、DTCP、Mirae Asset、Schroders Capital、SentinelOne、Thomvest Ventures 与 Index Ventures 参投；据 TechCrunch 报道投后估值约 21–22 亿美元，资金用于扩展企业级生成式 AI 平台与云中立部署。
+    en: Toronto-based AI company Cohere announced a $270M Series C led by Inovia Capital, with participation from NVIDIA, Oracle, Salesforce Ventures, DTCP, Mirae Asset, Schroders Capital, SentinelOne, Thomvest Ventures and Index Ventures. TechCrunch reported a post-money valuation of roughly $2.1–2.2 billion; the funding was aimed at expanding Cohere's enterprise generative AI platform and cloud-agnostic deployment.
+  sources:
+    - type: official
+      title: Cohere Announces $270M Series C to Bring Generative AI to Enterprises
+      url: https://cohere.com/blog/announcement
+    - type: news
+      title: AI startup Cohere, now valued at over $2.1B, raises $270M (TechCrunch)
+      url: https://techcrunch.com/2023/06/08/ai-startup-cohere-now-valued-at-over-2-1b-raises-270m/
 - id: 2023-06-09-baai-wudao-3
   date: 2023-06-09
   category: research
@@ -701,27 +725,6 @@
     - type: official
       title: AI重塑千行百业 华为云发布盘古大模型3.0和昇腾AI云服务（华为云）
       url: https://www.huaweicloud.com/news/2023/20230707171403928.html
-- id: 2023-07-07-huawei-pangu-3
-  date: 2023-07-07
-  category: model
-  importance: 4
-  region: cn
-  org: Huawei Cloud, Huawei
-  tags:
-    - 盘古大模型
-    - 行业大模型
-    - 昇腾
-    - 华为云
-  title:
-    zh: 华为云发布盘古大模型3.0
-    en: Huawei Cloud Launches Pangu Models 3.0
-  summary:
-    zh: 华为开发者大会2023（Cloud）上，华为云发布盘古大模型3.0，采用“5+N+X”三层架构，提供100亿、380亿、710亿和1000亿参数系列化基础模型；同日昇腾AI云服务单集群2000P Flops在乌兰察布和贵安上线，千卡训练30天长稳率达90%。
-    en: At HUAWEI Developer Conference 2023 (Cloud), Huawei Cloud launched Pangu Models 3.0 with a '5+N+X' three-tier architecture and foundation models at 10 billion, 38 billion, 71 billion and 100 billion parameters. Ascend AI Cloud Service clusters providing 2,000 PFLOPS went live in Ulanqab and Gui'an, with a 30-day stability rate of 90% for thousand-card training.
-  sources:
-    - type: official
-      title: AI重塑千行百业 华为云发布盘古大模型3.0和昇腾AI云服务（华为云）
-      url: https://www.huaweicloud.com/news/2023/20230707171403928.html
 - id: 2023-07-07-alibaba-tongyi-wanxiang
   date: 2023-07-07
   category: model
@@ -746,6 +749,27 @@
     - type: paper
       title: "Composer: Creative and Controllable Image Synthesis with Composable Conditions (arXiv)"
       url: https://arxiv.org/abs/2302.09778
+- id: 2023-07-07-huawei-pangu-3
+  date: 2023-07-07
+  category: model
+  importance: 4
+  region: cn
+  org: Huawei Cloud, Huawei
+  tags:
+    - 盘古大模型
+    - 行业大模型
+    - 昇腾
+    - 华为云
+  title:
+    zh: 华为云发布盘古大模型3.0
+    en: Huawei Cloud Launches Pangu Models 3.0
+  summary:
+    zh: 华为开发者大会2023（Cloud）上，华为云发布盘古大模型3.0，采用“5+N+X”三层架构，提供100亿、380亿、710亿和1000亿参数系列化基础模型；同日昇腾AI云服务单集群2000P Flops在乌兰察布和贵安上线，千卡训练30天长稳率达90%。
+    en: At HUAWEI Developer Conference 2023 (Cloud), Huawei Cloud launched Pangu Models 3.0 with a '5+N+X' three-tier architecture and foundation models at 10 billion, 38 billion, 71 billion and 100 billion parameters. Ascend AI Cloud Service clusters providing 2,000 PFLOPS went live in Ulanqab and Gui'an, with a 30-day stability rate of 90% for thousand-card training.
+  sources:
+    - type: official
+      title: AI重塑千行百业 华为云发布盘古大模型3.0和昇腾AI云服务（华为云）
+      url: https://www.huaweicloud.com/news/2023/20230707171403928.html
 - id: 2023-07-11-anthropic-claude-2
   date: 2023-07-11
   category: model
@@ -2085,6 +2109,27 @@
     - type: repo
       title: "GitHub: meta-llama/PurpleLlama (Llama-Guard Model Card)"
       url: https://github.com/meta-llama/PurpleLlama/blob/main/Llama-Guard/MODEL_CARD.md
+- id: 2023-12-07-sarvam-ai-series-a
+  date: 2023-12-07
+  category: business
+  importance: 4
+  region: in
+  org: Sarvam AI
+  tags:
+    - Sarvam AI
+    - 印度
+    - 融资
+    - 多语言
+  title:
+    zh: Sarvam AI 完成 4100 万美元 A 轮融资
+    en: India's Sarvam AI raises a $41M Series A led by Lightspeed
+  summary:
+    zh: 印度生成式 AI 初创公司 Sarvam AI 宣布完成 4100 万美元 A 轮融资，由 Lightspeed 领投，Peak XV Partners 与 Khosla Ventures 参投；公司由 Vivek Raghavan 与 Pratyush Kumar 创立，专注面向印度多种语言的生成式模型与语音优先应用，是当时印度 AI 初创公司规模最大的融资之一。
+    en: Indian generative AI startup Sarvam AI announced a $41M Series A led by Lightspeed with participation from Peak XV Partners and Khosla Ventures. Founded by Vivek Raghavan and Pratyush Kumar, Sarvam focuses on generative models and voice-first applications for India's many languages; the round was one of the largest for an Indian AI startup at the time.
+  sources:
+    - type: official
+      title: Sarvam AI secures a landmark $41 million in Series A funding
+      url: https://sarvam.ai/blogs/announcing-series-a
 - id: 2023-12-09-eu-ai-act-political-agreement
   date: 2023-12-09
   category: policy
