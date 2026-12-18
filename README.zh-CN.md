@@ -15,12 +15,12 @@
 
 **792 条事件 · 1594 条来源链接 · 89% 为一手资料**（截至 2026-12-18）
 
-- **年份：** 2023（97）· 2024（147）· 2025（196）· 2026（277）· 1986–2022 历史奠基（72）
+- **年份：** 2023（97）· 2024（147）· 2025（196）· 2026（277）· 1986–2022 历史奠基（75）
 - **分类：** 模型与产品 337 · 研究与论文 116 · 开源与工具 156 · 融资与商业 78 · 政策与安全 63 · 算力与硬件 42
 - **地区：** 美国 455 · 中国 270 · 英国 33 · 欧盟 21 · 全球 7 · 加拿大 5 · 韩国 1
 - **来源：** 官方博客/公告 862 · 论文 203 · 媒体报道 175 · 代码仓库 243 · 政府与监管文件 74 · 交易所文件 37
 - **重点覆盖：** Google / DeepMind、OpenAI、Anthropic、Meta、DeepSeek、xAI（Grok）、月之暗面（Kimi）、MiniMax、智谱（GLM）、小米（MiMo）、阿里（Qwen 通义千问）、腾讯（混元 Hy）、百度（文心 ERNIE），以及视频与图像生成（Sora、Veo、Midjourney、FLUX、Runway、Seedance、Seedream、Kling、Wan、Vidu）—— 2023–2026 全部模型版本与关键事件
-- **历史脉络（1986–2022，72 条）：** 反向传播、LSTM、LeNet、CUDA 与 GPU 通用计算、ImageNet、AlexNet、ResNet、Transformer（Attention Is All You Need）、BERT、GPT-1/2/3、Chinchilla、InstructGPT、ChatGPT、Stable Diffusion 等，57 条来源为论文
+- **历史脉络（1986–2022，75 条）：** 反向传播、LSTM、LeNet、CUDA 与 GPU 通用计算、ImageNet、AlexNet、ResNet、Transformer（Attention Is All You Need）、BERT、GPT-1/2/3、Chinchilla、InstructGPT、ChatGPT、Stable Diffusion 等，57 条来源为论文
 
 数据原则：
 

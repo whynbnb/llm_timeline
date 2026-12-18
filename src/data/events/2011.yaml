@@ -12,7 +12,7 @@
     - Google Brain
     - 大规模训练
   title:
-    zh: Google 发表 10 亿参数无监督学习论文，用 1.6 万 CPU 核心训练 3 天
+    zh: "Google 发表 10 亿参数无监督学习论文"
     en: "Google paper trains a billion-connection model on 16,000 CPU cores"
   summary:
     zh: "Quoc Le 等 Google 研究者发表《Building High-Level Features Using Large Scale Unsupervised Learning》，用 9 层局部连接稀疏自编码器（10 亿连接）在 1,000 台机器、16,000 个 CPU 核心上训练 3 天，处理 1,000 万张 200×200 无标注图像，模型自发学出人脸检测器等高层特征；论文后发表于 ICML 2012，是 Google 早期大规模深度学习代表作。"

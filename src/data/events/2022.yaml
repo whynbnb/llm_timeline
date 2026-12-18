@@ -12,7 +12,7 @@
     - 推理
     - Google
   title:
-    zh: Google 发表思维链论文：8 个示例让 540B 模型解决 GSM8K 应用题
+    zh: "Google 发表思维链论文：540B 模型解题 GSM8K"
     en: "Google posts chain-of-thought paper: reasoning emerges at scale"
   summary:
     zh: Jason Wei 等 Google 研究者发表《Chain-of-Thought Prompting Elicits Reasoning in Large Language Models》，提出在提示中给出包含中间推理步骤的示例（思维链）；在 540B 参数 PaLM 上，仅用 8 个思维链示例就在 GSM8K 小学数学应用题上达到当时最优，超过带验证器微调的 GPT-3，并在常识与符号推理任务上显著提升，揭示推理能力随模型规模涌现。
@@ -33,7 +33,7 @@
     - RLHF
     - 对齐
   title:
-    zh: OpenAI 发表 InstructGPT 论文：13 亿参数模型输出胜过 1750 亿 GPT-3
+    zh: "OpenAI 发表 InstructGPT：1.3B 胜过 175B GPT-3"
     en: OpenAI posts InstructGPT paper on aligning language models with human feedback
   summary:
     zh: Long Ouyang 等 OpenAI 研究者发表《Training language models to follow instructions with human feedback》，提出监督微调、奖励模型与 PPO 强化学习三阶段 RLHF 流程；在人类评估中，13 亿参数的 InstructGPT 输出比 1750 亿参数的 GPT-3 更受偏好（参数量少 100 倍），并在真实性上有所提升、毒性输出减少；该方法是 ChatGPT 的直接技术前身。
@@ -57,7 +57,7 @@
     - H100
     - Hopper
   title:
-    zh: NVIDIA 发布 Hopper 与 H100：800 亿晶体管、Transformer Engine
+    zh: "NVIDIA 发布 Hopper 与 H100：800 亿晶体管"
     en: NVIDIA announces Hopper and H100 with a Transformer Engine
   summary:
     zh: NVIDIA 在 GTC 2022 发布下一代 Hopper 架构与首款 GPU H100：800 亿晶体管、TSMC 4N 制程，首次采用 HBM3 显存，带宽 3TB/s，支持 PCIe Gen5；内置 Transformer Engine，官方称可将 Transformer 训练最高加速 6 倍，第四代 NVLink 可扩展至 256 块 H100；DGX H100 8 卡系统提供 32 PFLOPS FP8 算力，成为 2023–2024 年大模型训练的主力硬件。
@@ -78,7 +78,7 @@
     - 缩放定律
     - DeepMind
   title:
-    zh: DeepMind 发表 Chinchilla 论文：70B 参数配 1.4T token 击败 280B Gopher
+    zh: "DeepMind 发表 Chinchilla：70B 配 1.4T token"
     en: "DeepMind posts Chinchilla, showing models are undertrained"
   summary:
     zh: "DeepMind 发表《Training Compute-Optimal Large Language Models》，训练 400 多个模型（70M–16B 参数）后发现，在给定算力下模型参数量与训练 token 数应按相同比例扩展；据此训练的 Chinchilla 用 700 亿参数与 1.4 万亿 token（与 280B Gopher 相同算力，数据量 4 倍），在大量下游任务上全面超越 Gopher（280B）、GPT-3（175B）、Jurassic-1（178B）与 Megatron-Turing NLG（530B），MMLU 平均准确率达 67.5%。"
@@ -123,7 +123,7 @@
     - 扩散模型
     - OpenAI
   title:
-    zh: OpenAI 发布 DALL·E 2：1024×1024 文生图，采用 CLIP 潜变量
+    zh: "OpenAI 发布 DALL·E 2：1024×1024 文生图"
     en: "OpenAI unveils DALL·E 2, generating 1024x1024 images from text"
   summary:
     zh: "OpenAI 发布 DALL·E 2，相比 2021 年的 DALL·E 分辨率提升 4 倍（1024×1024），采用 CLIP 图像嵌入的先验模型加扩散解码器两阶段架构，可生成更真实准确的图像并支持变体、修补与扩展（outpainting）；评估中 71.7% 的对比偏好其文本匹配、88.8% 偏好其照片真实感；系统先向受限可信用户预览，论文《Hierarchical Text-Conditional Image Generation with CLIP Latents》于 4 月 13 日上传 arXiv。"
@@ -192,7 +192,7 @@
     - GPU
     - 注意力机制
   title:
-    zh: Stanford 发表 FlashAttention：IO 感知的精确注意力，长序列提速 2–4 倍
+    zh: "Stanford 发表 FlashAttention：长序列提速 2–4 倍"
     en: "Stanford posts FlashAttention, IO-aware exact attention for long sequences"
   summary:
     zh: "Tri Dao 等斯坦福研究者发表《FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness》，通过分块（tiling）减少 GPU HBM 与片上 SRAM 之间的读写次数，在不近似注意力的前提下加速 Transformer：相比 MLPerf 1.1 BERT-large 训练纪录提速 15%，GPT-2 训练提速 3 倍，并首次让 Transformer 在 16K 序列的 Path-X 与 64K 的 Path-256 上取得优于随机的表现；FlashAttention 后来成为大模型训练与推理的标准算子。"
@@ -213,7 +213,7 @@
     - 大语言模型
     - 缩放
   title:
-    zh: Google 与 DeepMind 发表“涌现能力”论文：大模型能力不可由小模型外推
+    zh: "Google 与 DeepMind 发表“涌现能力”论文"
     en: Google and DeepMind post paper on emergent abilities of large language models
   summary:
     zh: Jason Wei、Yi Tay、Rishi Bommasani 等来自 Google、DeepMind 与斯坦福的作者发表《Emergent Abilities of Large Language Models》，把“小模型中不存在、超过某一规模后才出现”的能力定义为涌现能力；论文系统整理了多步算术、思维链、指令遵循、程序执行等任务上的涌现现象，指出这些能力无法通过小模型性能曲线外推预测，引发学界对“规模是否带来质变”的广泛讨论。
@@ -234,7 +234,7 @@
     - 文本生成图像
     - 扩散模型
   title:
-    zh: Stability AI 公开发布 Stable Diffusion：消费级显卡可运行的文生图模型
+    zh: "Stability AI 发布 Stable Diffusion：消费级显卡可用"
     en: Stability AI releases Stable Diffusion to the public
   summary:
     zh: Stability AI 联合 LMU Munich、Runway 等公开发布 Stable Diffusion 1.4 权重与代码：基于潜空间扩散，在 LAION-5B 子集（512×512 图像）上训练，推理显存占用约 6.9GB，可在消费级 GPU 上数秒内生成 512×512 图像；模型以 CreativeML OpenRAIL-M 许可开放商用，Hugging Face 同步提供模型与演示，被视为开源图像生成的转折点与 2023 年开源大模型浪潮的先声。
@@ -351,7 +351,7 @@
     - 代码生成
     - DeepMind
   title:
-    zh: "DeepMind 的 AlphaCode 登上《Science》：Codeforces 模拟赛排名前 54.3%"
+    zh: "AlphaCode 登《Science》：Codeforces 进前 54.3%"
     en: "DeepMind's AlphaCode reaches top 54.3% in simulated Codeforces contests"
   summary:
     zh: "DeepMind 在《Science》发表《Competition-level code generation with AlphaCode》：系统基于编码器—解码器 Transformer，先大规模采样生成数百万个候选程序，再经测试过滤与聚类，每题最多提交 10 个；在 10 场近期 Codeforces 模拟赛（每场超 5,000 人）中平均排名前 54.3%，估计 Elo 评分 1238，首次让 AI 在编程竞赛中达到人类中等选手水平；论文预印本于 2022 年 2 月发布，并开源竞赛编程数据集。"
@@ -378,7 +378,7 @@
     - RLAIF
     - 对齐
   title:
-    zh: Anthropic 发表 Constitutional AI 论文：用 AI 反馈训练无害助手
+    zh: "Anthropic 发表 Constitutional AI：AI 反馈训练"
     en: Anthropic posts Constitutional AI paper on training harmless assistants with AI feedback
   summary:
     zh: "Anthropic 发表《Constitutional AI: Harmlessness from AI Feedback》，提出不依赖人类标注有害内容、仅依据一组书面原则（“宪法”）训练无害 AI 助手的两阶段方法：监督阶段让模型自我批评并改写回答，强化学习阶段用模型评估两个回答的优劣并训练偏好模型（RLAIF）；该工作成为 Anthropic Claude 的核心对齐方法之一。"

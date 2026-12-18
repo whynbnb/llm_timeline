@@ -54,7 +54,7 @@
     - DGX-1
     - 深度学习
   title:
-    zh: NVIDIA 发布 DGX-1：8 块 P100、170 TFLOPS 的深度学习超算
+    zh: "NVIDIA 发布 DGX-1：8 块 P100、170 TFLOPS"
     en: "NVIDIA unveils DGX-1, an 8-GPU deep learning supercomputer"
   summary:
     zh: "NVIDIA 在 GTC 2016 发布首款专为深度学习设计的 DGX-1 系统：8 块 Tesla P100 GPU（每块 16GB HBM2）、512GB 内存、7TB SSD，FP16 峰值 170 TFLOPS，整机 3U、功耗 3,200W，官方称吞吐相当于 250 台 x86 服务器，售价 12.9 万美元，2016 年 6 月起在美国发货。"

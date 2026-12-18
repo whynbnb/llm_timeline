@@ -75,7 +75,7 @@
     - Inception
     - 计算机视觉
   title:
-    zh: Google 发表 GoogLeNet：22 层 Inception 网络夺冠 ILSVRC 2014
+    zh: "Google 发表 GoogLeNet：22 层网络夺冠 ILSVRC"
     en: "Google posts GoogLeNet, a 22-layer Inception network"
   summary:
     zh: "Christian Szegedy 等 Google 研究者发表《Going Deeper with Convolutions》，提出 Inception 模块与 22 层的 GoogLeNet；论文称其参数量约为 AlexNet 的 1/12（约 700 万），最终提交以 7 模型集成在 ILSVRC 2014 分类任务夺冠，top-5 错误率 6.67%，同时赢得检测任务，成为 Google 早期卷积网络的代表作并启发了后续 Inception 系列。"

@@ -12,7 +12,7 @@
     - 多模态
     - 零样本
   title:
-    zh: OpenAI 发布 CLIP：4 亿图文对训练，零样本 ImageNet 追平 ResNet-50
+    zh: "OpenAI 发布 CLIP：4 亿图文对，零样本追平 ResNet"
     en: "OpenAI introduces CLIP, trained on 400M image-text pairs"
   summary:
     zh: OpenAI 发布 CLIP（对比语言—图像预训练）模型与论文：在互联网收集的 4 亿图文对上用对比学习预训练，把自然语言作为分类器，无需微调即可零样本迁移到 30 多个视觉数据集，在 ImageNet 零样本准确率上追平使用 128 万标注样本训练的原始 ResNet-50；CLIP 使用 ViT-L/14 视觉编码器，最佳模型在 256 块 GPU 上训练两周，并开源代码与权重。
@@ -57,7 +57,7 @@
     - Switch Transformer
     - Google
   title:
-    zh: Google 发表 Switch Transformer：1.6 万亿参数稀疏模型
+    zh: "Google 发表 Switch Transformer：1.6 万亿参数"
     en: "Google posts Switch Transformer, scaling sparse models to 1.6T parameters"
   summary:
     zh: "William Fedus、Barret Zoph 与 Noam Shazeer 发表《Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity》，把 MoE 路由简化为每个 token 只选一个专家，基于 T5 将预训练速度提升最高 7 倍，并首次用 bfloat16 训练超大稀疏模型，预训练出最高 1.6 万亿参数的模型（2,048 个专家），相比 T5-XXL 取得约 4 倍加速；它推动了后续 MoE 大模型路线。"
@@ -141,7 +141,7 @@
     - Codex
     - 开发者工具
   title:
-    zh: GitHub 发布 Copilot 技术预览：OpenAI Codex 驱动的 AI 编程助手
+    zh: "GitHub 发布 Copilot 技术预览：Codex 驱动"
     en: "GitHub launches Copilot technical preview, powered by OpenAI Codex"
   summary:
     zh: GitHub 发布 AI 结对编程工具 Copilot 的技术预览，基于 OpenAI Codex 模型，在编辑器内根据注释与代码上下文实时补全整行或整段代码，支持 Python、JavaScript、TypeScript、Ruby、Go 等多种语言；它被视为生成式 AI 进入主流软件开发工作流的标志性产品，2022 年 6 月转为正式商用。
@@ -162,7 +162,7 @@
     - 代码生成
     - OpenAI
   title:
-    zh: "OpenAI 发表 Codex 论文：12B 模型 HumanEval 通过率 28.8%"
+    zh: "OpenAI 发表 Codex 论文：HumanEval 通过率 28.8%"
     en: "OpenAI posts Codex paper: 12B model solves 28.8% of HumanEval"
   summary:
     zh: "OpenAI 发表《Evaluating Large Language Models Trained on Code》，发布基于 GPT 并在 GitHub 公开代码上微调的 120 亿参数 Codex 模型；在包含 164 道手写编程题的新基准 HumanEval 上，Codex 一次通过率为 28.8%，而 GPT-3 为 0%、GPT-J 为 11.4%，每题采样 100 次可达 70.2%；论文还讨论了长链条指令与变量绑定等局限，并说明生产版 Codex 驱动 GitHub Copilot。"
@@ -204,7 +204,7 @@
     - FLAN
     - Google
   title:
-    zh: Google 发表 FLAN 论文：指令微调让 137B 模型零样本超越 GPT-3
+    zh: "Google 发表 FLAN：指令微调让 137B 零样本超 GPT-3"
     en: "Google posts FLAN, showing instruction tuning boosts zero-shot learning"
   summary:
     zh: Jason Wei 等 Google 研究者发表《Finetuned Language Models Are Zero-Shot Learners》，提出指令微调（instruction tuning）：把 137B 参数预训练语言模型在 60 多个通过自然语言指令描述的任务上微调，得到 FLAN；在未见过的任务类型上，FLAN 在 25 个评估任务中的 20 个上零样本表现超过 175B 的 GPT-3，并在 ANLI、RTE、BoolQ 等任务上大幅超过少样本 GPT-3，为 InstructGPT 与 ChatGPT 的指令对齐奠定基础。
@@ -225,7 +225,7 @@
     - 大语言模型
     - DeepMind
   title:
-    zh: DeepMind 发表 Gopher 论文：2800 亿参数模型评估 152 项任务
+    zh: "DeepMind 发表 Gopher：2800 亿参数评估 152 项任务"
     en: "DeepMind posts Gopher paper, a 280B-parameter model evaluated on 152 tasks"
   summary:
     zh: "DeepMind 发表《Scaling Language Models: Methods, Analysis & Insights from Training Gopher》，训练 2800 亿参数的 Transformer 语言模型 Gopher，并在 152 项多样化任务上系统评估规模效应：在大多数任务上取得当时最优，阅读理解、事实核查与毒性识别受益最明显，而逻辑与数学推理提升有限；论文还分析了训练数据、偏见与毒性，成为 Chinchilla 的直接前作。"
@@ -246,7 +246,7 @@
     - 潜空间
     - Stable Diffusion
   title:
-    zh: LMU 慕尼黑与 Runway 发表潜空间扩散论文，成为 Stable Diffusion 基础
+    zh: "LMU 与 Runway 发表潜空间扩散论文"
     en: "LMU Munich and Runway post Latent Diffusion, the basis of Stable Diffusion"
   summary:
     zh: Robin Rombach 等来自慕尼黑大学与 Runway 的研究者发表《High-Resolution Image Synthesis with Latent Diffusion Models》，把扩散过程从像素空间移到预训练自编码器的潜空间，并引入交叉注意力条件机制，在保持 512×512 高分辨率生成质量的同时大幅降低训练与推理算力需求；该模型（LDM）是 Stable Diffusion 的直接技术基础，论文发表于 CVPR 2022。

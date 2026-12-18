@@ -15,12 +15,12 @@ A bilingual (English / Chinese) archive of key AI events from 1986 to today: a *
 
 **792 events · 1,594 source links · 89% primary sources** (as of 2026-12-18)
 
-- **Years:** 2023 (97) · 2024 (147) · 2025 (196) · 2026 (277) · historical foundations 1986–2022 (72)
+- **Years:** 2023 (97) · 2024 (147) · 2025 (196) · 2026 (277) · historical foundations 1986–2022 (75)
 - **Categories:** `model` 337 · `research` 116 · `opensource` 156 · `business` 78 · `policy` 63 · `compute` 42
 - **Regions:** US 455 · China 270 · UK 33 · EU 21 · Global 7 · Canada 5 · Korea 1
 - **Sources:** official blogs/announcements 862 · papers 203 · media 175 · repos 243 · government 74 · filings 37
 - **Deep coverage:** Google / DeepMind, OpenAI, Anthropic, Meta, DeepSeek, xAI (Grok), Moonshot AI (Kimi), MiniMax, Zhipu AI (GLM), Xiaomi (MiMo), Alibaba / Qwen, Tencent (Hunyuan / Hy), Baidu (ERNIE), plus video & image generation (Sora, Veo, Midjourney, FLUX, Runway, Seedance, Seedream, Kling, Wan, Vidu) — every model release and key event from 2023–2026
-- **Historical foundations (1986–2022, 72 entries):** backpropagation, LSTM, LeNet, CUDA and general-purpose GPU computing, ImageNet, AlexNet, ResNet, Transformer (Attention Is All You Need), BERT, GPT-1/2/3, Chinchilla, InstructGPT, ChatGPT, Stable Diffusion and more — 57 of their sources are papers
+- **Historical foundations (1986–2022, 75 entries):** backpropagation, LSTM, LeNet, CUDA and general-purpose GPU computing, ImageNet, AlexNet, ResNet, Transformer (Attention Is All You Need), BERT, GPT-1/2/3, Chinchilla, InstructGPT, ChatGPT, Stable Diffusion and more — 57 of their sources are papers
 
 Data principles:
 

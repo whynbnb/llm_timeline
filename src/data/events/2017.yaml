@@ -12,7 +12,7 @@
     - Volta
     - Tensor Core
   title:
-    zh: NVIDIA 发布 Volta 与 Tesla V100：640 个 Tensor Core，120 TFLOPS
+    zh: "NVIDIA 发布 Volta 与 Tesla V100"
     en: NVIDIA launches Volta and Tesla V100 with 640 Tensor Cores
   summary:
     zh: NVIDIA 在 GTC 2017 发布第七代 GPU 架构 Volta 及首款产品 Tesla V100：210 亿晶体管，首次加入 640 个 Tensor Core，深度学习性能达 120 TFLOPS，配备 900 GB/s HBM2 显存，峰值 TFLOPS 为 Pascal 的 5 倍；Volta 把矩阵乘加单元做成专用硬件，成为大模型训练算力的关键基石。
@@ -57,7 +57,7 @@
     - 强化学习
     - 人类反馈
   title:
-    zh: DeepMind 与 OpenAI 发表人类偏好强化学习论文，奠定 RLHF 基础
+    zh: "DeepMind 与 OpenAI 发表 RLHF 奠基论文"
     en: "DeepMind and OpenAI post human-preference RL paper, a precursor to RLHF"
   summary:
     zh: "Paul Christiano、Jan Leike、Tom B. Brown 等来自 OpenAI 与 DeepMind 的作者发表《Deep reinforcement learning from human preferences》，让智能体从人类对轨迹片段的成对偏好中学习奖励模型，在 Atari 游戏与模拟机器人运动任务上仅用不到 1% 的人类反馈即可训练出复杂行为；该工作为后来的 RLHF 对齐技术奠定基础。"
@@ -120,7 +120,7 @@
     - 强化学习
     - DeepMind
   title:
-    zh: DeepMind 发表 AlphaZero 论文：通用自我对弈 24 小时超越国际象棋程序
+    zh: "DeepMind 发表 AlphaZero 论文：24 小时超越国际象棋"
     en: "DeepMind posts AlphaZero, mastering chess, shogi and Go by self-play"
   summary:
     zh: DeepMind 发表《Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm》，提出从零开始、仅知规则的通用算法 AlphaZero；从随机落子起步，在 24 小时内通过自我对弈达到国际象棋、将棋与围棋的超人类水平，并分别击败各自的世界冠军程序；相关成果随后于 2018 年 12 月发表在《Science》。

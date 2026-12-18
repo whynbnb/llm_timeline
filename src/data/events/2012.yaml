@@ -33,7 +33,7 @@
     - 卷积神经网络
     - GPU
   title:
-    zh: AlexNet 赢得 ImageNet 2012：两块 GTX 580 训练 5–6 天
+    zh: "AlexNet 夺冠 ImageNet 2012：双 GTX 580 训练"
     en: "AlexNet wins ImageNet 2012, trained on two GTX 580 GPUs"
   summary:
     zh: "Krizhevsky、Sutskever 与 Hinton 的 8 层卷积网络（5 卷积 + 3 全连接，约 6,000 万参数、65 万神经元）在 2 块 NVIDIA GTX 580 3GB 显卡上用 ReLU、Dropout 与数据增强训练 120 万张图像约 5–6 天；其 ILSVRC-2012 提交（7 模型集成，其中 2 个在 ImageNet Fall 2011 上预训练）取得 15.3% top-5 错误率，远低于第二名 26.2%（单模型 18.2%）；论文发表于 NIPS 2012，被视为深度学习与 GPU 训练时代的开端。"

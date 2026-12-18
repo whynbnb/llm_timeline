@@ -1662,7 +1662,7 @@
     - 编程
     - 长程任务
   title:
-    zh: 智谱开源 GLM-5.1：SWE-Bench Pro 58.4%，可运行 8 小时
+    zh: "智谱开源 GLM-5.1：SWE-Bench Pro 58.4%"
     en: Zhipu releases GLM-5.1 under MIT, targeting long-horizon agentic coding
   summary:
     zh: 智谱发布并开源 GLM-5.1（MIT 许可），面向长程智能体工程，支持 200K 输入与 128K 输出，可在单次任务中自主规划、执行与迭代最长 8 小时；官方称 SWE-Bench Pro 得 58.4% 超过 GPT-5.4 的 57.7% 与 Claude Opus 4.6 的 57.3%，Terminal-Bench 2.0 得 63.5%、NL2Repo 42.7%、CyberGym 68.7%，Artificial Analysis 智能指数 51 为当时开源最高。

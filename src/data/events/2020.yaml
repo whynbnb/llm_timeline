@@ -12,7 +12,7 @@
     - 缩放定律
     - OpenAI
   title:
-    zh: OpenAI 发表 Scaling Laws 论文：性能随参数、数据与算力呈幂律提升
+    zh: "OpenAI 发表 Scaling Laws：性能随规模幂律提升"
     en: OpenAI posts Scaling Laws for Neural Language Models
   summary:
     zh: Jared Kaplan 等 OpenAI 研究者发表《Scaling Laws for Neural Language Models》，在跨越 7 个数量级的实验中总结出语言模型交叉熵损失随参数量、数据量与训练算力呈平滑幂律下降，而网络宽度、深度等架构细节影响较小；论文还给出固定算力预算下的最优分配，成为 GPT-3 及此后大模型“规模优先”路线的理论依据。
@@ -33,7 +33,7 @@
     - A100
     - Ampere
   title:
-    zh: NVIDIA 发布 A100：7nm 制程、540 亿晶体管、AI 性能提升 20 倍
+    zh: "NVIDIA 发布 A100：7nm 制程、AI 性能提升 20 倍"
     en: "NVIDIA unveils A100, a 7nm Ampere GPU with 54 billion transistors"
   summary:
     zh: NVIDIA 在 GTC 2020 发布首款 Ampere 架构 GPU A100：7nm 制程、超过 540 亿晶体管，第三代 Tensor Core 新增 TF32 支持，官方称 AI 训练与推理性能较前代最高提升 20 倍；支持最多 7 个实例的多实例 GPU（MIG）分区，40GB HBM2 显存带宽 1.55TB/s，同期发布 8 卡 DGX A100（5 PFLOPS AI 算力）；A100 成为 2020–2023 年大模型训练的主力显卡。
@@ -57,7 +57,7 @@
     - 少样本学习
     - 大语言模型
   title:
-    zh: OpenAI 发表 GPT-3 论文：1750 亿参数，少样本学习接近微调 SOTA
+    zh: "OpenAI 发表 GPT-3：1750 亿参数，少样本接近微调"
     en: "OpenAI posts GPT-3 paper: 175B parameters and few-shot learning"
   summary:
     zh: "Tom Brown 等 OpenAI 研究者发表《Language Models are Few-Shot Learners》，发布 1,750 亿参数的自回归语言模型 GPT-3（参数量为此前最大非稀疏模型的 10 倍），在 3,000 亿 token 上训练，无需梯度更新、仅凭提示中的少量示例即可完成翻译、问答、完形等任务，部分基准接近甚至超过微调 SOTA；论文同时记录其生成偏见与滥用风险。"
@@ -120,7 +120,7 @@
     - Transformer
     - 计算机视觉
   title:
-    zh: Google 发表 ViT 论文：纯 Transformer 直接处理 16×16 图像块
+    zh: "Google 发表 ViT：纯 Transformer 处理图像块"
     en: "Google posts ViT, a pure Transformer for image patches"
   summary:
     zh: "Alexey Dosovitskiy 等 Google Research 研究者发表《An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale》，把图像切成 16×16 像素块并线性嵌入后直接送入标准 Transformer，无需卷积；在 JFT-300M 等大规模数据上预训练后，ViT-H/14 在 518 分辨率微调下取得 88.55% ImageNet top-1 准确率，预训练算力显著低于同类卷积网络，把 Transformer 从 NLP 推向视觉。"
@@ -141,7 +141,7 @@
     - 蛋白质折叠
     - DeepMind
   title:
-    zh: DeepMind 的 AlphaFold 2 在 CASP14 达到 92.4 GDT，攻克蛋白质折叠难题
+    zh: "DeepMind AlphaFold 2 在 CASP14 达 92.4 GDT"
     en: "AlphaFold 2 scores 92.4 GDT at CASP14, solving protein folding"
   summary:
     zh: DeepMind 在 CASP14 评估中公布 AlphaFold 2：所有目标的中位 GDT 得分 92.4（相当于约 1.6 埃平均误差，接近实验方法水平），在最难的自由建模类别中位 GDT 为 87.0；系统使用约 16 个 TPUv3（128 个 TPUv3 核心）、基于约 17 万个已知蛋白结构训练，被 CASP 组织者称为 50 年蛋白质折叠难题的解决方案；方法论文于 2021 年 7 月发表在《自然》。
