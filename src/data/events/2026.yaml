@@ -186,6 +186,30 @@
     - type: official
       title: "Google AI for Developers: Gemma releases"
       url: https://ai.google.dev/gemma/docs/releases
+- id: 2026-01-15-alibaba-qwen-app-100m-users
+  date: 2026-01-15
+  category: model
+  importance: 3
+  region: cn
+  org: Alibaba, Qwen Team
+  tags:
+    - 千问 App
+    - Qwen App
+    - AI 助手
+    - 生态
+  title:
+    zh: 千问 App 月活破亿，升级点外卖、订票与任务助手
+    en: Qwen app passes 100M monthly users and adds food ordering, travel and a task assistant
+  summary:
+    zh: 阿里宣布千问 App 月活跃用户突破 1 亿（自 11 月 17 日公测不到两个月），并升级为可执行真实任务的 AI 助手，接入淘宝、飞猪、高德、支付宝等生态，支持点外卖、订机票酒店等操作；同时面向部分用户内测 Task Assistant，可代打电话、同时处理最多 100 份文档并规划多程行程。
+    en: Alibaba said the Qwen app passed 100 million monthly active users less than two months after its November 17 beta, and upgraded it into an assistant that executes real tasks across Taobao, Fliggy, Amap and Alipay, including food ordering and flight or hotel booking. It also began an invite-only beta of Task Assistant, which can make phone calls, process up to 100 documents at once and plan multi-stop itineraries.
+  sources:
+    - type: official
+      title: Alibaba Qwen App Agentic AI Announcement (Alibaba Group)
+      url: https://alibabagroup.com/document-1948497434959151104
+    - type: news
+      title: Alibaba upgrades Qwen app to order food, book travel (Reuters)
+      url: https://www.reuters.com/world/china/alibaba-upgrades-qwen-app-order-food-book-travel-2026-01-15
 - id: 2026-01-22-baidu-ernie-5-official
   date: 2026-01-22
   category: model
@@ -502,6 +526,30 @@
     - type: official
       title: "OpenAI API: GPT-5.3-Codex Model"
       url: https://developers.openai.com/api/docs/models/gpt-5.3-codex
+- id: 2026-02-06-baidu-ernie-5-0-tech-report
+  date: 2026-02-06
+  category: research
+  importance: 3
+  region: cn
+  org: Baidu
+  tags:
+    - ERNIE 5.0
+    - 技术报告
+    - 全模态
+    - 统一自回归
+  title:
+    zh: 百度发布 ERNIE 5.0 技术报告：2.4T 统一全模态自回归框架
+    en: Baidu publishes ERNIE 5.0 technical report on its 2.4T unified omni-modal framework
+  summary:
+    zh: 百度发布 ERNIE 5.0 技术报告（arXiv:2602.04705）：模型从零以统一自回归框架联合训练文本、图像、视频与音频，将各模态映射至共享 Token 空间并以统一的 Next-Group-of-Tokens Prediction 目标优化；文本采用 NTP 加多 Token 预测，视觉采用 Next-Frame-and-Scale Prediction，音频采用深度自回归 Next-Codec Prediction；基于飞桨训练，上下文由 8K 分阶段扩至 128K，后训练包含 SFT 与统一多模态强化学习。
+    en: "Baidu published the ERNIE 5.0 technical report (arXiv:2602.04705): the model is trained from scratch in a unified autoregressive framework over text, images, video and audio, mapping all modalities into a shared token space with a single Next-Group-of-Tokens Prediction objective. Text uses next-token prediction with multi-token prediction, vision uses Next-Frame-and-Scale Prediction and audio uses depth-wise autoregressive Next-Codec Prediction; trained on PaddlePaddle with context staged from 8K to 128K, its post-training includes SFT and unified multimodal RL."
+  sources:
+    - type: official
+      title: "ERNIE 5.0: A 2.4 Trillion-Parameter Unified Multimodal Foundation Model (ERNIE Blog)"
+      url: https://ernie.baidu.com/blog/posts/ernie5.0
+    - type: paper
+      title: ERNIE 5.0 Technical Report (arXiv)
+      url: https://arxiv.org/abs/2602.04705
 - id: 2026-02-11-zhipu-glm-5-open-source
   date: 2026-02-11
   category: opensource
@@ -813,6 +861,30 @@
     - type: official
       title: "Google Cloud: Gemini 3.1 Flash Image (Nano Banana 2) documentation"
       url: https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-flash-image
+- id: 2026-02-26-baidu-fy2025-results
+  date: 2026-02-26
+  category: business
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - 财报
+    - AI 云
+    - 文心一言
+    - 百度
+  title:
+    zh: 百度 2025 年 AI 业务营收 400 亿元，文心助手月活 2.02 亿
+    en: Baidu 2025 AI-powered business revenue reaches RMB 40B; ERNIE Assistant hits 202M MAU
+  summary:
+    zh: 百度公布 2025 年第四季度及全年业绩：Baidu Core AI-powered Business 全年营收 400 亿元、同比增长 48%，占百度一般业务营收 39%；其中 AI Cloud Infra 收入 198 亿元、同比增长 34%，AI Applications 收入超过 100 亿元；Q4 AI 业务营收 113 亿元、占一般业务 43%；截至 2025 年 12 月，文心助手月活达 2.02 亿，百度 App 月活 6.79 亿。
+    en: "Baidu reported Q4 and full-year 2025 results: Baidu Core AI-powered Business revenue reached RMB 40.0 billion for 2025, up 48% and 39% of Baidu General Business revenue, including AI Cloud Infra at RMB 19.8 billion (+34%) and AI Applications above RMB 10 billion. Fourth-quarter AI-powered revenue was RMB 11.3 billion, 43% of General Business; by December 2025 ERNIE Assistant had 202 million MAU and the Baidu App 679 million MAU."
+  sources:
+    - type: filing
+      title: Baidu Announcement of the Fourth Quarter and Full Year 2025 Results (HKEX)
+      url: https://www.hkexnews.hk/listedco/listconews/sehk/2026/0226/2026022600493.pdf
+    - type: filing
+      title: Baidu, Inc. 6-K exhibit 99.1, filed February 26, 2026 (SEC)
+      url: https://www.sec.gov/Archives/edgar/data/1329099/000119312526076505/d117608dex991.htm
 - id: 2026-03-02-minimax-fy2025-results
   date: 2026-03-02
   category: business
@@ -837,6 +909,33 @@
     - type: official
       title: MiniMax Global Announces Full Year 2025 Financial Results (MiniMax)
       url: https://www.minimax.io/news/minimax-global-announces-full-year-2025-financial-results
+- id: 2026-03-02-alibaba-qwen-3-5-family
+  date: 2026-03-02
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3.5
+    - 开源模型
+    - 多模态
+    - 端侧
+  title:
+    zh: 阿里补齐 Qwen3.5 开源家族：0.8B 至 397B 八款模型
+    en: Alibaba completes the Qwen3.5 open family from 0.8B to 397B
+  summary:
+    zh: 阿里在 2 月 16 日开源 Qwen3.5-397B-A17B 后，于 2 月 24 日与 3 月 2 日陆续开源 Qwen3.5-122B-A10B、35B-A3B、27B 及 9B、4B、2B、0.8B，共八款开源视觉语言模型，全部 Apache 2.0、原生 262K 上下文；其中 Qwen3.5-9B 在 Artificial Analysis 智能指数得 32，为 10B 以下最高，MMMU-Pro 达 70.1，35B-A3B 超过上一代 Qwen3-235B-A22B-2507。
+    en: After releasing Qwen3.5-397B-A17B on February 16, Alibaba released Qwen3.5-122B-A10B, 35B-A3B and 27B on February 24 and 9B, 4B, 2B and 0.8B on March 2, completing an eight-model open vision-language family under Apache 2.0 with a native 262K context. Qwen3.5-9B scored 32 on the Artificial Analysis Intelligence Index, the highest under 10B parameters, and 70.1 on MMMU-Pro, while Qwen3.5-35B-A3B surpassed Qwen3-235B-A22B-2507.
+  sources:
+    - type: official
+      title: "Qwen3.5: Towards Native Multimodal Agents (Qwen)"
+      url: https://qwen.ai/blog?id=qwen3.5
+    - type: repo
+      title: Qwen3.5 Collection (Hugging Face)
+      url: https://huggingface.co/collections/Qwen/qwen35
+    - type: repo
+      title: Qwen/Qwen3.5-9B (Hugging Face)
+      url: https://huggingface.co/Qwen/Qwen3.5-9B
 - id: 2026-03-03-google-gemini-3-1-flash-lite
   date: 2026-03-03
   category: model
@@ -1265,6 +1364,33 @@
     - type: repo
       title: facebook/sam3.1（Hugging Face 模型卡）
       url: https://huggingface.co/facebook/sam3.1
+- id: 2026-03-30-alibaba-qwen-3-5-omni
+  date: 2026-03-30
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3.5-Omni
+    - 全模态
+    - 实时语音
+    - 音视频
+  title:
+    zh: 阿里发布 Qwen3.5-Omni：256K 上下文，215 项音视频 SOTA
+    en: Alibaba launches Qwen3.5-Omni with 256K context and 215 audio-visual SOTA claims
+  summary:
+    zh: 阿里发布 Qwen3.5-Omni，提供 Plus、Flash、Light 三档，Thinker 与 Talker 均采用混合注意力 MoE 架构，训练使用超 1 亿小时音视频数据，支持 256K 上下文、10 小时音频或约 400 秒 720P 视频输入；语音识别覆盖 74 种语言与 39 种中文方言，官方称在 215 项音频及音视频理解、推理与交互基准取得 SOTA，通用音频任务超越 Gemini 3.1 Pro，并新增语义打断、音色克隆与语音控制。
+    en: Alibaba launched Qwen3.5-Omni in Plus, Flash and Light tiers, with hybrid-attention MoE Thinker and Talker models trained on over 100 million hours of audio-visual content, a 256K context and support for up to 10 hours of audio or about 400 seconds of 720p video. Speech recognition covers 74 languages and 39 Chinese dialects; Alibaba claimed state of the art on 215 audio and audio-visual subtasks, surpassing Gemini 3.1 Pro on general audio tasks, and added semantic interruption, voice cloning and speech-style controls.
+  sources:
+    - type: official
+      title: Qwen3.5-Omni (Qwen)
+      url: https://qwen.ai/blog?id=qwen3.5-omni
+    - type: paper
+      title: Qwen3.5-Omni Technical Report (arXiv)
+      url: https://arxiv.org/abs/2604.15804
+    - type: news
+      title: 实测拿215项SOTA的Qwen3.5-Omni（量子位）
+      url: https://www.qbitai.com/2026/03/393941.html
 - id: 2026-03-31-google-veo-3-1-lite
   date: 2026-03-31
   category: model
@@ -1338,6 +1464,30 @@
     - type: news
       title: China's Zhipu posts 132% rise in annual revenue on AI boom (Reuters)
       url: https://www.reuters.com/world/asia-pacific/chinas-zhipu-posts-132-rise-annual-revenue-ai-boom-2026-03-31
+- id: 2026-04-01-alibaba-qwen3-6-plus
+  date: 2026-04-01
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3.6-Plus
+    - Agent
+    - 1M 上下文
+    - 多模态
+  title:
+    zh: 阿里发布 Qwen3.6-Plus：默认 1M 上下文，强化仓库级编程
+    en: Alibaba launches Qwen3.6-Plus with a default 1M context and repository-level coding
+  summary:
+    zh: 阿里发布闭源旗舰 Qwen3.6-Plus，通过阿里云百炼提供 API，默认提供 100 万 Token 上下文，原生支持文本、图像、视频输入，重点提升智能体编程、前端开发与仓库级工程能力，并支持思考/非思考模式；官方称其在 SWE-bench Verified、Terminal-Bench 2.0、SWE-bench Pro 等编码基准及多模态感知与推理上较 Qwen3.5 系列显著提升，模型权重未公开。
+    en: Alibaba launched the proprietary Qwen3.6-Plus on Model Studio with a default 1M-token context, native text, image and video input, thinking and non-thinking modes, and major upgrades in agentic coding, front-end development and repository-scale engineering. Alibaba reported sizeable gains over Qwen3.5 on SWE-bench Verified, Terminal-Bench 2.0, SWE-bench Pro and multimodal perception tasks; weights were not released.
+  sources:
+    - type: official
+      title: "Qwen3.6-Plus: Towards Real World Agents (Qwen)"
+      url: https://qwen.ai/blog?id=qwen3.6
+    - type: official
+      title: Alibaba Unveils Qwen3.6-Plus to Accelerate Agentic AI Deployment (Alibaba Cloud)
+      url: https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen3-6-plus-to-accelerate-agentic
 - id: 2026-04-02-gemma-4
   date: 2026-04-02
   category: opensource
@@ -1540,6 +1690,33 @@
     - type: official
       title: "Google Cloud Blog: Gemini 3.1 Flash TTS on Google Cloud"
       url: https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-1-flash-tts-on-google-cloud
+- id: 2026-04-15-baidu-ernie-image
+  date: 2026-04-15
+  category: opensource
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - ERNIE-Image
+    - 文生图
+    - 开源模型
+    - Apache 2.0
+  title:
+    zh: 百度开源 ERNIE-Image：8B 单流 DiT 文生图模型
+    en: Baidu open-sources ERNIE-Image, an 8B single-stream DiT text-to-image model
+  summary:
+    zh: 百度开源 ERNIE-Image 文生图模型：8B 参数单流 Diffusion Transformer 搭配轻量 Prompt Enhancer，擅长图像内多行文字、中英文标识与信息图渲染；同步发布 50 步 SFT 质量版与经 DMD 加 RL 蒸馏的 8 步 Turbo 版，均采用 Apache 2.0 许可，可在单张 24GB 消费级 GPU 运行，官方称在开源文生图模型中达到 SOTA。
+    en: Baidu open-sourced ERNIE-Image, an 8B-parameter single-stream Diffusion Transformer with a lightweight Prompt Enhancer, strong at rendering multi-line in-image text, bilingual signage and infographics. It ships as a roughly 50-step SFT quality checkpoint and an 8-step Turbo variant distilled with DMD and RL, both under Apache 2.0 and runnable on a single 24GB consumer GPU; Baidu said it reaches state-of-the-art results among open-weight text-to-image models.
+  sources:
+    - type: official
+      title: Introducing ERNIE-Image (ERNIE Blog)
+      url: https://ernie.baidu.com/blog/posts/ernie-image/
+    - type: repo
+      title: baidu/ERNIE-Image (Hugging Face)
+      url: https://huggingface.co/baidu/ERNIE-Image
+    - type: repo
+      title: baidu/ernie-image (GitHub)
+      url: https://github.com/baidu/ernie-image
 - id: 2026-04-16-claude-opus-4-7
   date: 2026-04-16
   category: model
@@ -1707,6 +1884,33 @@
     - type: official
       title: "Xiaomi MiMo API Platform: Model Release Notes"
       url: https://platform.xiaomimimo.com/docs/en-US/updates/model
+- id: 2026-04-22-alibaba-qwen3-6-open-weights
+  date: 2026-04-22
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3.6-35B-A3B
+    - Qwen3.6-27B
+    - 开源模型
+    - Apache 2.0
+  title:
+    zh: 阿里开源 Qwen3.6-35B-A3B 与 Qwen3.6-27B
+    en: Alibaba open-sources Qwen3.6-35B-A3B and Qwen3.6-27B
+  summary:
+    zh: 阿里在 4 月 16 日与 22 日先后开源 Qwen3.6-35B-A3B（35B 总参数、3B 激活的 MoE）与 Qwen3.6-27B（27B 稠密模型），均采用 Apache 2.0 许可、支持 262K 原生上下文与文本、图像、视频多模态输入；官方称 Qwen3.6-35B-A3B 在 SWE-bench Verified 得 73.4%、Terminal-Bench 2.0 得 51.5%，以 3B 激活参数达到 Qwen3.6-Plus 编码基准的 85%–93%。
+    en: Alibaba open-sourced Qwen3.6-35B-A3B (35B-total/3B-active MoE) on April 16 and the dense Qwen3.6-27B on April 22, both Apache 2.0 with a native 262K context and text, image and video input. Qwen reported 73.4% on SWE-bench Verified and 51.5% on Terminal-Bench 2.0 for the 35B-A3B, reaching 85%–93% of Qwen3.6-Plus on coding benchmarks with only 3B active parameters.
+  sources:
+    - type: official
+      title: Qwen3.6-35B-A3B (Qwen)
+      url: https://qwen.ai/blog?id=qwen3.6-35b-a3b
+    - type: official
+      title: Qwen3.6-27B (Qwen)
+      url: https://qwen.ai/blog?id=qwen3.6-27b
+    - type: repo
+      title: Qwen/Qwen3.6-35B-A3B (Hugging Face)
+      url: https://huggingface.co/Qwen/Qwen3.6-35B-A3B
 - id: 2026-04-23-openai-gpt-5-5
   date: 2026-04-23
   category: model
@@ -1752,6 +1956,33 @@
     - type: official
       title: "xAI Docs: Voice overview"
       url: https://docs.x.ai/developers/model-capabilities/audio/voice
+- id: 2026-04-23-tencent-hy3-preview
+  date: 2026-04-23
+  category: opensource
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - Hy3 preview
+    - 混元
+    - 开源模型
+    - MoE
+  title:
+    zh: 腾讯开源 Hy3 preview：295B-A21B，重建训练基础设施
+    en: Tencent open-sources Hy3 preview, a 295B-A21B model on rebuilt training infrastructure
+  summary:
+    zh: 腾讯发布并开源 Hy3 preview（混元新系列）：295B 总参数、21B 激活参数的 MoE，另含 3.8B MTP 层参数，支持 256K 上下文与三档推理模式；这是混元在 2 月重建预训练与强化学习基础设施后的首个模型，同步上线元宝、CodeBuddy、WorkBuddy、QQ、ima、QQ 浏览器、腾讯文档与微信等产品，并开放腾讯云 TokenHub 与 OpenRouter API。
+    en: "Tencent released and open-sourced Hy3 preview, the first Hy model trained on its rebuilt pretraining and RL infrastructure: a 295B-total/21B-active MoE with 3.8B MTP params, a 256K context and three reasoning modes. It launched across Yuanbao, CodeBuddy, WorkBuddy, QQ, ima, QQ Browser, Tencent Docs and WeChat, with API access via Tencent Cloud TokenHub and OpenRouter."
+  sources:
+    - type: official
+      title: Tencent Unveils Hy3 preview; Model Enhances Agent Capabilities and Real-World Usability
+      url: https://www.tencent.com/tencent-unveils-hy3-preview-model-enhances-agent-capabilities-and-real-world-usability
+    - type: repo
+      title: tencent/Hy3-preview (Hugging Face)
+      url: https://huggingface.co/tencent/Hy3-preview
+    - type: repo
+      title: Tencent-Hunyuan/Hy3-preview (GitHub)
+      url: https://github.com/Tencent-Hunyuan/Hy3-preview
 - id: 2026-04-24-deepseek-v4-preview
   date: 2026-04-24
   category: model
@@ -1984,6 +2215,30 @@
     - type: news
       title: Kimi Chatbot Maker Moonshot AI Valued at $20 Billion in Meituan-Led Round (Bloomberg)
       url: https://www.bloomberg.com/news/articles/2026-05-07/kimi-chatbot-maker-moonshot-ai-valued-at-20-billion-in-meituan-led-round
+- id: 2026-05-09-baidu-ernie-5-1
+  date: 2026-05-09
+  category: model
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - ERNIE 5.1
+    - 文心 5.1
+    - 弹性预训练
+    - Agent
+  title:
+    zh: 百度发布文心 5.1：参数约为 5.0 三分之一，预训练成本仅 6%
+    en: Baidu releases ERNIE 5.1 with about one-third the parameters and 6% pretraining cost
+  summary:
+    zh: 百度发布 ERNIE 5.1，继承 ERNIE 5.0 预训练基础并通过 Once-For-All 弹性预训练提取子网络，总参数压缩至约三分之一、激活参数约二分之一，官方称以同类模型约 6% 的预训练成本达到领先基础性能；模型支持 128K 上下文，发布日以 1223 分在 Arena Search 排名全球第四、中国第一，官方称 AIME26 带工具得 99.6 分，API 上线千帆平台，权重未开源。
+    en: Baidu released ERNIE 5.1, derived from ERNIE 5.0's pretraining through an Once-For-All elastic framework that cuts total parameters to about one-third and active parameters to about one-half while using roughly 6% of the pretraining cost of comparable models, according to Baidu. It has a 128K context, scored 1,223 for fourth globally and first among Chinese models on Arena Search at launch, and Baidu reported 99.6 on AIME26 with tools; it is served via Qianfan without open weights.
+  sources:
+    - type: official
+      title: ERNIE 5.1 Officially Released! Topping Multiple Leaderboards (ERNIE Blog)
+      url: https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/
+    - type: official
+      title: ERNIE 5.1 Release (ERNIE Research)
+      url: https://ernie.baidu.com/research/posts/ernie-5.1-0508-release/
 - id: 2026-05-11-state-council-legislative-plan-ai
   date: 2026-05-11
   category: policy
@@ -2103,6 +2358,30 @@
     - type: official
       title: "OpenAI: An OpenAI model has disproved a central conjecture in discrete geometry"
       url: https://openai.com/index/model-disproves-discrete-geometry-conjecture/
+- id: 2026-05-20-alibaba-qwen3-7-max
+  date: 2026-05-20
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3.7-Max
+    - Agent
+    - 编程
+    - 闭源模型
+  title:
+    zh: 阿里发布 Qwen3.7-Max：Terminal Bench 69.7
+    en: Alibaba launches Qwen3.7-Max for the agent era, scoring 69.7 on Terminal Bench 2.0
+  summary:
+    zh: 阿里发布闭源模型 Qwen3.7-Max，主打可长时间自主执行数百至数千步的智能体基座，官方称在 Terminal Bench 2.0（Terminus）得 69.7、SWE-Bench Pro 60.6、SWE-Bench Verified 80.4、SWE-Multilingual 78.3、NL2Repo 47.2、MCP-Mark 60.8，KernelBench L3 可为 96% 场景生成加速内核；模型仅通过 API 提供，未公开权重。
+    en: Alibaba released the proprietary Qwen3.7-Max as an agent foundation able to sustain hundreds or thousands of autonomous steps. Qwen reported 69.7 on Terminal Bench 2.0 (Terminus), 60.6 on SWE-Bench Pro, 80.4 on SWE-Bench Verified, 78.3 on SWE-Multilingual, 47.2 on NL2Repo and 60.8 on MCP-Mark, and accelerated kernels for 96% of KernelBench L3 scenarios; it was API-only with no public weights.
+  sources:
+    - type: official
+      title: "Qwen3.7: The Agent Frontier (Qwen)"
+      url: https://qwen.ai/blog?id=qwen3.7
+    - type: official
+      title: 阿里云百炼：文本生成与视觉理解模型列表
+      url: https://help.aliyun.com/zh/model-studio/text-generation-model
 - id: 2026-05-28-anthropic-series-h
   date: 2026-05-28
   category: business
@@ -3188,6 +3467,30 @@
     - type: repo
       title: "openai/ten-proofs: Lean certificates for ten advances in mathematics"
       url: https://github.com/openai/ten-proofs
+- id: 2026-08-03-alibaba-qwen3-8-max
+  date: 2026-08-03
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3.8-Max
+    - 2.4T
+    - Agent
+    - 闭源模型
+  title:
+    zh: 阿里发布 Qwen3.8-Max：2.4T 参数、95B 激活
+    en: Alibaba launches Qwen3.8-Max at 2.4T/95B active and promises Max-class open weights
+  summary:
+    zh: 阿里发布 Qwen3.8-Max，总参数 2.4 万亿、每 Token 激活 95B，支持 100 万 Token 上下文、文本/图像/视频输入及 low/medium/xhigh 推理强度，API 定价每百万输入/输出 2/6 美元（缓存输入 0.25 美元）；官方同时宣布将首次开源 Qwen-Max 级模型权重，并称其编码、办公与长程任务能力较前代全面提升。
+    en: Alibaba launched Qwen3.8-Max with 2.4T total and 95B active parameters, a 1M-token context, text/image/video input and low/medium/xhigh reasoning effort, priced at $2/$6 per million input/output tokens ($0.25 cached). Alibaba also said it would open-source Qwen-Max-class weights for the first time, claiming broad gains in coding, office work and long-horizon tasks.
+  sources:
+    - type: official
+      title: "Qwen3.8-Max: A New Bar for Coding and Cowork (Qwen)"
+      url: https://qwen.ai/blog?id=qwen3.8
+    - type: news
+      title: Inside Alibaba's Two New Models, Qwen3.8-Max and Qwen3.8-27B (The Batch)
+      url: https://www.deeplearning.ai/the-batch/qwen-3-8-max-lands-with-a-bang
 - id: 2026-08-05-muse-code-spark-1-2
   date: 2026-08-05
   category: model
@@ -3330,6 +3633,33 @@
     - type: official
       title: "xAI Docs: Grok 4.6"
       url: https://docs.x.ai/developers/models/grok-4.6
+- id: 2026-08-12-alibaba-qwen3-8-open-weights
+  date: 2026-08-12
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3.8-Max
+    - Qwen3.8-27B
+    - 开源模型
+    - Apache 2.0
+  title:
+    zh: 阿里开源 Qwen3.8-Max 与 27B：首次开放 Max 权重
+    en: Alibaba open-sources Qwen3.8-Max and 27B, its first Max-class open weights
+  summary:
+    zh: 阿里先于 8 月 12 日开源 Qwen3.8-2.4T-A95B 权重，首次公开 Max 级模型（纯文本版本，采用 Qwen3.8-Max License：月活超 1 亿或月收入超 2000 万美元须署名，MaaS/编程助手年收入超 5000 万美元须单独授权）；8 月 14 日再开源 Qwen3.8-27B，27.8B 稠密多模态模型、262K 原生上下文，采用 Apache 2.0 许可，官方称其整体超过 Qwen3.7-Plus。
+    en: "Alibaba open-sourced Qwen3.8-2.4T-A95B weights on August 12, its first Max-class release: a text-only checkpoint under the Qwen3.8-Max License (attribution above 100M MAU or $20M monthly revenue; a separate licence for MaaS or coding-assistant businesses above $50M annual revenue). On August 14 it added Qwen3.8-27B, a 27.8B dense multimodal model with a 262K native context under Apache 2.0 that Qwen said beats Qwen3.7-Plus overall."
+  sources:
+    - type: repo
+      title: QwenLM/Qwen3.8 (GitHub)
+      url: https://github.com/QwenLM/Qwen3.8
+    - type: repo
+      title: Qwen/Qwen3.8-2.4T-A95B (Hugging Face)
+      url: https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B
+    - type: repo
+      title: Qwen/Qwen3.8-27B (Hugging Face)
+      url: https://huggingface.co/Qwen/Qwen3.8-27B
 - id: 2026-08-13-deepseek-harness-open-source
   date: 2026-08-13
   category: opensource
@@ -3636,6 +3966,33 @@
     - type: official
       title: MiniMax Announces First Half 2026 Financial Results (MiniMax)
       url: https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160
+- id: 2026-08-26-alibaba-qwen3-8-flash-next
+  date: 2026-08-26
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3.8-Flash-Next
+    - 开源模型
+    - Qwen4 架构
+    - GDN
+  title:
+    zh: 阿里开源 Qwen3.8-Flash-Next：125B-A6B 架构预览
+    en: Alibaba open-sources Qwen3.8-Flash-Next, a 125B-A6B preview of Qwen4 architecture
+  summary:
+    zh: 阿里开源 Qwen3.8-Flash-Next，作为 Qwen4 架构的早期预览：125B 主模型加 51B N-gram 嵌入、每 Token 激活 6B，48 层中 36 层 Gated DeltaNet 与 12 层 Qwen Sparse Attention 按 3:1 混合，并引入四分支 Gated Residual 与 Muon 优化器；原生 262,144 Token 上下文可经 YaRN 扩展至 100 万，采用 Qwen Community License 1.0，官方称训练成本约为 Qwen3.7-Plus 的 1/9，SWE-bench Pro 得 62.5%。
+    en: "Alibaba open-sourced Qwen3.8-Flash-Next as an early preview of Qwen4 architecture: a 125B main model plus 51B N-gram embeddings with 6B active per token, 48 layers mixing 36 Gated DeltaNet and 12 Qwen Sparse Attention layers at 3:1, a four-branch Gated Residual and the Muon optimizer. It has a native 262,144-token context extensible to 1M with YaRN, ships under Qwen Community License 1.0, trains at about one-ninth the cost of Qwen3.7-Plus and scores 62.5 on SWE-bench Pro, according to Qwen."
+  sources:
+    - type: official
+      title: "Qwen3.8-Flash-Next: A New Architecture, Towards Ultimate Cost-Efficiency (Qwen)"
+      url: https://qwen.ai/blog?id=qwen3.8-flash-next
+    - type: repo
+      title: QwenLM/Qwen3.8-Flash-Next (GitHub)
+      url: https://github.com/QwenLM/Qwen3.8-Flash-Next
+    - type: repo
+      title: Qwen/Qwen3.8-Flash-Next (Hugging Face)
+      url: https://huggingface.co/Qwen/Qwen3.8-Flash-Next
 - id: 2026-08-27-google-gemini-omni-1-1-flash
   date: 2026-08-27
   category: model
@@ -3662,6 +4019,33 @@
     - type: official
       title: Gemini API Release notes (August 27, 2026)
       url: https://ai.google.dev/gemini-api/docs/changelog
+- id: 2026-08-28-tencent-hy4-preview
+  date: 2026-08-28
+  category: opensource
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - Hy4 preview
+    - 混元
+    - 开源模型
+    - 770B
+  title:
+    zh: 腾讯开源 Hy4 preview：770B-A49B、1M 上下文
+    en: Tencent open-sources Hy4 preview with 770B total, 49B active and over 1M context
+  summary:
+    zh: 腾讯发布并开源 Hy4 preview，总参数 770B、激活参数 49B，支持超过 100 万 Token 上下文，采用 78 层主干、256 个路由专家加 1 个共享专家、每 Token 激活 8 个路由专家；官方称在 163 名内部专家、203 项工程任务盲测中均分 2.99/4，高于 GLM-5.3 的 2.92 与 Kimi K3 的 2.94；API 定价每百万输入/输出 0.834/2.501 美元，权重在 Hugging Face 以 Apache 2.0 许可发布。
+    en: Tencent released and open-sourced Hy4 preview with 770B total and 49B active parameters, over 1M tokens of context, a 78-layer backbone, 256 routed experts plus one shared expert and eight routed experts active per token. In an internal blind test of 203 engineering tasks by 163 experts it averaged 2.99/4 versus 2.92 for GLM-5.3 and 2.94 for Kimi K3; API pricing was $0.834/$2.501 per million input/output tokens and weights were published under Apache 2.0 on Hugging Face.
+  sources:
+    - type: official
+      title: Tencent Releases and Open-Sources Tencent Hy4 preview
+      url: https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview
+    - type: repo
+      title: tencent/Hy4-preview (Hugging Face)
+      url: https://huggingface.co/tencent/Hy4-preview
+    - type: repo
+      title: Tencent-Hunyuan/Hy4-preview (GitHub)
+      url: https://github.com/Tencent-Hunyuan/Hy4-preview
 - id: 2026-08-31-zhipu-h1-2026-results
   date: 2026-08-31
   category: business
@@ -4871,6 +5255,33 @@
     - type: official
       title: "OpenAI API Changelog: Nov 4, 2026"
       url: https://developers.openai.com/api/docs/changelog
+- id: 2026-11-04-tencent-hy4
+  date: 2026-11-04
+  category: model
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - Hy4
+    - 混元
+    - 开源权重
+    - 视觉理解
+  title:
+    zh: 腾讯发布 Hy4：770B-A49B，首次加入视觉与 1M 上下文
+    en: Tencent releases Hy4 with 770B/49B parameters, vision and 1M context
+  summary:
+    zh: 腾讯发布 Hy4，总参数 770B、每 Token 激活 49B 文本参数加 1.23B 视觉参数，另含 1.23B ViT 与 3.3B DFly2 参数，支持 100 万 Token 上下文与首次加入的图像输入；采用 Gated DeepSeek Sparse Attention（IndexCache）、MLA 与 iHC 残差连接，官方称幻觉率由 Hy4 preview 的 15.76% 降至 5.45%、投机错误率由 23.1% 降至 5.6%；Artificial Analysis 智能指数得 35，完整权重于 11 月 20 日以 Tencent Hy License 开放。
+    en: Tencent released Hy4 with 770B total parameters, 49B text plus 1.23B vision parameters active per token, a 1.23B ViT and 3.3B DFly2 parameters, a 1M-token context and image input for the first time. It uses Gated DeepSeek Sparse Attention with IndexCache, MLA and iHC residual connections; Tencent said hallucination fell from 15.76% in Hy4 preview to 5.45% and speculative errors from 23.1% to 5.6%. Artificial Analysis scored it 35 on its Intelligence Index, and full weights followed on November 20 under the Tencent Hy License.
+  sources:
+    - type: official
+      title: Introducing Hy4 (Tencent Hy)
+      url: https://hy.tencent.ai/research/hy4
+    - type: repo
+      title: Tencent-Hunyuan/Hy4 (GitHub)
+      url: https://github.com/Tencent-Hunyuan/Hy4
+    - type: repo
+      title: tencent/Hy4 (Hugging Face)
+      url: https://huggingface.co/tencent/Hy4
 - id: 2026-11-05-google-gemini-omni-1-2-flash
   date: 2026-11-05
   category: model
@@ -4943,6 +5354,33 @@
     - type: official
       title: "OpenAI API: GPT-6 Cyber Model"
       url: https://developers.openai.com/api/docs/models/gpt-6-cyber
+- id: 2026-11-05-baidu-ernie-5-5-flash-base
+  date: 2026-11-05
+  category: opensource
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - ERNIE 5.5 Flash
+    - 开源权重
+    - MoE
+    - 280B
+  title:
+    zh: 百度开源 ERNIE 5.5 Flash Base：280B-A14B
+    en: Baidu open-sources ERNIE 5.5 Flash Base at 280B-A14B with 1M context
+  summary:
+    zh: 百度开源 ERNIE 5.5 Flash Base 预训练终点权重：稀疏 MoE 架构，总参数 280B、每 Token 激活 14B，在 33.5T Token 上从零预训练，训练上下文最高 128K、微调与推理支持 100 万 Token；43 层中 37 层为 HCA 注意力、6 层为 MLA-DSA，512 个路由专家激活前 10 加 1 个共享专家，使用 Muon 优化器与 FP8 混合精度，同步发布 FP8 与 BF16 权重，采用 ERNIE 5.5 Flash Base 自定义许可。
+    en: "Baidu released ERNIE 5.5 Flash Base at the end of pretraining: a sparse MoE with 280B total and 14B active parameters per token, pretrained from scratch on 33.5T tokens with up to a 128K training context and 1M-token context for fine-tuning and inference. Its 43 layers combine 37 HCA attention layers and six MLA-DSA layers, with 512 routed experts (top-10 plus one shared), the Muon optimizer and FP8 mixed precision; FP8 and BF16 weights are released under the ERNIE 5.5 Flash Base Model License v1.0."
+  sources:
+    - type: official
+      title: ERNIE 5.5 Flash Base (ERNIE Release)
+      url: https://ernie.baidu.com/release/ernie-5-5-flash-base
+    - type: repo
+      title: baidu/ERNIE-5.5-Flash-Base (Hugging Face)
+      url: https://huggingface.co/baidu/ERNIE-5.5-Flash-Base
+    - type: news
+      title: 百度开源文心5.5 Flash Base（新华网）
+      url: http://www.news.cn/info/20261105/f3bbdb6854f5441ca9fb34062f213875/c.html
 - id: 2026-11-06-muse-specialized-models
   date: 2026-11-06
   category: model
@@ -5055,6 +5493,33 @@
     - type: official
       title: "Google: Introducing the Gemini Decisions API, powered by Gemini Decision 1"
       url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/
+- id: 2026-11-11-baidu-ernie-5-5-flash-preview
+  date: 2026-11-11
+  category: model
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - ERNIE 5.5 Flash Preview
+    - 文心
+    - 1M 上下文
+    - Apache 2.0
+  title:
+    zh: 百度发布 ERNIE 5.5 Flash Preview：280B-A14B
+    en: Baidu releases ERNIE 5.5 Flash Preview at 280B-A14B with 1M context
+  summary:
+    zh: 百度发布 ERNIE 5.5 Flash Preview，为基于 5.5 Flash Base 的首个后训练模型：280B 总参数、14B 激活参数、100 万 Token 上下文，默认开启思考并支持 low/medium/high 推理档位，重点面向编程、3D 建模、知识工作与内容创作；官方称 AutomationBench 61.9、MCP-Atlas 84.6、SpreadsheetBench V2 36.4、DeepSWE v1.1 71.2、Terminal-Bench 4.0 46.5、HLE 无工具 46.4，Artificial Analysis 智能指数 31；API 上线千帆与 OpenRouter，预览版权重于 11 月 24 日以 Apache 2.0 开源。
+    en: "Baidu released ERNIE 5.5 Flash Preview, the first post-trained model on ERNIE 5.5 Flash Base: 280B total and 14B active parameters, a 1M-token context, thinking on by default with low/medium/high reasoning effort, and a focus on coding, 3D modeling, knowledge work and content creation. Baidu reported AutomationBench 61.9, MCP-Atlas 84.6, SpreadsheetBench V2 36.4, DeepSWE v1.1 71.2, Terminal-Bench 4.0 46.5 and HLE without tools 46.4, with Artificial Analysis scoring it 31; it launched on Qianfan and OpenRouter and its preview weights were open-sourced under Apache 2.0 on November 24."
+  sources:
+    - type: official
+      title: Introducing ERNIE 5.5 Flash Preview (ERNIE)
+      url: https://ernie.baidu.com/release/ernie-5-5-flash-preview
+    - type: repo
+      title: baidu/ERNIE-5.5-Flash-Preview (Hugging Face)
+      url: https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview
+    - type: news
+      title: Baidu opens ERNIE 5.5 Flash Preview weights with million-token context (TechNode)
+      url: https://technode.com/2026/11/25/baidu-opens-ernie-5-5-flash-preview-weights-with-million-token-context
 - id: 2026-11-12-google-gemini-4-hydrogen
   date: 2026-11-12
   category: model
@@ -5153,6 +5618,57 @@
     - type: official
       title: "Alibaba Unveils Qwen4-Max: New AI Teammate for Work, Creativity, and Discovery (Alibaba Cloud)"
       url: https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max
+- id: 2026-11-16-tencent-hy4-flash
+  date: 2026-11-16
+  category: opensource
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - Hy4 flash
+    - 混元
+    - 开源权重
+    - 低成本
+  title:
+    zh: 腾讯发布并开源 Hy4 flash：224B-A12B
+    en: Tencent launches and open-sources Hy4 flash at 224B/12B active and about 1/20 the cost of Hy4
+  summary:
+    zh: 腾讯发布高性价比模型 Hy4 flash 并于 11 月 18 日开源权重：总参数 224B（含 64B Engram 参数）、每 Token 激活 12B，原生支持文本与图像输入及 100 万 Token 上下文；API 定价每百万输入/输出 0.070/0.281 美元（缓存输入 0.003 美元），官方称单任务成本约为 Hy4 的 1/20，权重以 Tencent Hy License 发布，同步提供 FP8 与 Base 版本。
+    en: "Tencent launched Hy4 flash and released its weights on November 18: 224B total parameters including 64B Engram parameters, 12B active per token, native text and image input and a 1M-token context. API pricing is $0.070/$0.281 per million input/output tokens ($0.003 cached), with Tencent claiming about 1/20 the per-task cost of Hy4; weights, an FP8 build and a Base checkpoint are under the Tencent Hy License."
+  sources:
+    - type: official
+      title: Introducing Hy4 flash (Tencent Hy)
+      url: https://hy.tencent.ai/research/hy4-flash
+    - type: official
+      title: Tencent Launches Hy4 flash to Power High-Speed, Cost-Efficient AI Deployment
+      url: https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows
+    - type: repo
+      title: tencent/Hy4-flash (Hugging Face)
+      url: https://huggingface.co/tencent/Hy4-flash
+- id: 2026-11-16-baidu-q3-2026-results
+  date: 2026-11-16
+  category: business
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - 财报
+    - AI 云
+    - GPU 云
+    - 昆仑芯
+  title:
+    zh: 百度 Q3 AI 云基础设施收入 82 亿元，同比增长 94%
+    en: Baidu Q3 AI Cloud Infra revenue rises 94% to RMB 8.2 billion
+  summary:
+    zh: 百度 2026 年第三季度业绩：百度一般业务营收 249.7 亿元、同比恢复 1% 增长，其中 AI 驱动业务收入 132 亿元、同比增长 37%，占比升至 53%；AI Cloud Infra 收入 82 亿元、同比增长 94%，GPU 云收入同比增长 191%、环比增长 43%，千帆 MaaS 平台外部客户 Token 收入同比增长 1,159%；AI Applications 收入 26 亿元持平，AI 原生营销服务 24 亿元同比下降 15%；昆仑芯 M100 推理芯片预计 2026 年底量产。
+    en: "Baidu's Q3 2026 results: Baidu General Business revenue returned to 1% year-on-year growth at RMB 24.97 billion, with AI-powered business revenue up 37% to RMB 13.2 billion, 53% of General Business. AI Cloud Infra revenue rose 94% to RMB 8.2 billion, GPU Cloud revenue grew 191% year on year and 43% sequentially, and external token revenue on the Qianfan MaaS platform jumped 1,159%; AI Applications revenue was flat at RMB 2.6 billion while AI-native marketing fell 15% to RMB 2.4 billion, and the Kunlunxin M100 inference chip was expected to enter volume production by end-2026."
+  sources:
+    - type: filing
+      title: Baidu Announces Third Quarter 2026 Results (SEC 6-K exhibit 99.1)
+      url: https://www.sec.gov/Archives/edgar/data/1329099/000119312526462286/d767848dex991.htm
+    - type: filing
+      title: Baidu 2026 Third Quarter Results Announcement (HKEX)
+      url: https://www.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600626.pdf
 - id: 2026-11-17-gpt-6-2-astra-sol
   date: 2026-11-17
   category: model
@@ -5254,6 +5770,30 @@
     - type: official
       title: Gemini API Release notes (November 18, 2026)
       url: https://ai.google.dev/gemini-api/docs/changelog
+- id: 2026-11-18-tencent-q3-2026-results
+  date: 2026-11-18
+  category: business
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - 财报
+    - 资本开支
+    - WorkBuddy
+    - Hy4
+  title:
+    zh: 腾讯 Q3 资本开支付款 651 亿元，WorkBuddy 日活超 1000 万
+    en: Tencent Q3 capex payments reach RMB 65.1B as WorkBuddy passes 10M DAU
+  summary:
+    zh: 腾讯 2026 年第三季度业绩：营收 2073.36 亿元、同比增长 8%，资本开支付款 651 亿元、同比增长 225%（现金资本开支 814 亿元），受大额算力采购预付款影响自由现金流为 -691 亿元，剔除预付款则为 +169 亿元；非国际财务报告准则经营利润 681 亿元、同比下降 6%，剔除 Hy、元宝、CodeBuddy、WorkBuddy、小微等新 AI 产品后为 833 亿元、同比增长 8%；WorkBuddy 日活超 1000 万、日均 Token 消耗超 100 万亿，云服务收入同比增长 35%，Hy4 发布时位列 Agent Arena 中国模型第一。
+    en: "Tencent's Q3 2026 results: revenue RMB 207.336B (+8% YoY); capex payments RMB 65.1B (+225%), cash capex RMB 81.4B, and free cash flow of -RMB 69.1B (positive RMB 16.9B excluding large compute prepayments). Non-IFRS operating profit was RMB 68.1B, down 6%, or RMB 83.3B and up 8% excluding new AI products (Hy, Yuanbao, CodeBuddy, WorkBuddy and Xiaowei). WorkBuddy passed 10M DAU and 100T tokens per day, cloud services revenue grew 35%, and Hy4 ranked first among Chinese models on Agent Arena at launch."
+  sources:
+    - type: official
+      title: Tencent Announces 2026 Third Quarter Results
+      url: https://tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf
+    - type: filing
+      title: Tencent Holdings 2026 Third Quarter Results Announcement (HKEX)
+      url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf
 - id: 2026-11-19-bis-remote-access-chip-rule
   date: 2026-11-19
   category: policy
@@ -5275,6 +5815,30 @@
     - type: gov
       title: Addressing Remote Access to Advanced Semiconductors（Federal Register 临时最终规则）
       url: https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors
+- id: 2026-11-19-alibaba-sep-quarter-results
+  date: 2026-11-19
+  category: business
+  importance: 4
+  region: cn
+  org: Alibaba Group
+  tags:
+    - 财报
+    - AI 云
+    - 资本开支
+    - Qwen
+  title:
+    zh: 阿里 AI 云收入单季增 53%，AI 产品年化收入超 100 亿美元
+    en: Alibaba AI Cloud revenue grows 53% as AI product ARR tops $10 billion
+  summary:
+    zh: 阿里巴巴公布截至 2026 年 9 月 30 日季度业绩：AI 云及算力服务收入 609.73 亿元、同比增长 53%，外部客户收入增长 64%；AI 相关产品收入 179.18 亿元、连续 13 个季度三位数增长，占外部经常性收入 49%，折算年化收入超过 100 亿美元；云业务经调整 EBITA 增长 121%、利润率 14.5%，季度资本开支 504.8 亿元、同比增长 60%，AI Labs and Applications 收入 44.35 亿元、同比增长 51%。
+    en: "Alibaba reported September-quarter 2026 results: AI Cloud and Compute Services revenue rose 53% year on year to RMB 60.973 billion, with external customer revenue up 64%. AI-related product revenue reached RMB 17.918 billion, the 13th consecutive quarter of triple-digit growth, at 49% of external recurring revenue and an annualised run rate above $10 billion; cloud adjusted EBITA grew 121% with a 14.5% margin, quarterly capex was RMB 50.48 billion (up 60%), and AI Labs and Applications revenue rose 51% to RMB 4.435 billion."
+  sources:
+    - type: official
+      title: Alibaba's Full-Stack AI Drives Continued Cloud Growth Acceleration as Adoption Deepens (Alibaba Group)
+      url: https://www.alibabagroup.com/en-US/document-2060213191907999744
+    - type: filing
+      title: Alibaba Group Announcement of the September Quarter 2026 Results (HKEX)
+      url: https://www.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900873.pdf
 - id: 2026-11-20-ai-stock-selloff-correction
   date: 2026-11-20
   category: business
@@ -5540,6 +6104,33 @@
     - type: official
       title: "MiniMax API Docs: Model Release Notes"
       url: https://platform.minimax.io/docs/release-notes/models
+- id: 2026-12-04-alibaba-qwen4-35b-a3b
+  date: 2026-12-04
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen4-35B-A3B
+    - 开源模型
+    - Apache 2.0
+    - 1M 上下文
+  title:
+    zh: 阿里开源 Qwen4-35B-A3B：Apache 2.0、1M 上下文
+    en: Alibaba open-sources Qwen4-35B-A3B under Apache 2.0 with native multimodality and 1M context
+  summary:
+    zh: 阿里开源 Qwen4 系列首款开放权重模型 Qwen4-35B-A3B：约 35B 主参数、每 Token 激活约 3.8B，另有约 20.5B Per-Layer N-gram Embedding 参数（合计约 56B），256 个路由专家；采用 Gated DeltaNet 与 Qwen Sparse Attention 混合架构，原生支持文本、图像、视频输入与 100 万 Token 上下文，Apache 2.0 许可并同步提供 FP8、GGUF 等量化版本；官方称在多项基准上可比更大的 Qwen3.8-Flash-Next，API 定价每百万输入/输出 0.06/0.36 美元。
+    en: "Alibaba open-sourced Qwen4-35B-A3B, the first open-weight Qwen4 model: about 35B main parameters with roughly 3.8B active per token plus about 20.5B per-layer n-gram embedding parameters (about 56B stored) across 256 routed experts. It uses a Gated DeltaNet and Qwen Sparse Attention hybrid, supports native text, image and video input with a 1M-token context, and ships under Apache 2.0 with FP8, GGUF and other quantized builds; Qwen said it is comparable to the larger Qwen3.8-Flash-Next on several benchmarks, with API pricing at $0.06/$0.36 per million input/output tokens."
+  sources:
+    - type: official
+      title: "Welcome Qwen 4: Cutting-edge intelligence on-device (Hugging Face Blog)"
+      url: https://huggingface.co/blog/qwen4
+    - type: repo
+      title: QwenLM/Qwen4 (GitHub)
+      url: https://github.com/QwenLM/Qwen4
+    - type: repo
+      title: Qwen/Qwen4-35B-A3B (Hugging Face)
+      url: https://huggingface.co/Qwen/Qwen4-35B-A3B
 - id: 2026-12-08-google-magenta-realtime-3
   date: 2026-12-08
   category: opensource

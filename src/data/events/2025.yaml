@@ -406,6 +406,33 @@
     - type: official
       title: OpenAI：Introducing GPT-4.5
       url: https://openai.com/index/introducing-gpt-4-5/
+- id: 2025-02-27-tencent-hunyuan-turbo-s
+  date: 2025-02-27
+  category: model
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - 混元 Turbo S
+    - Hybrid-Mamba-Transformer
+    - MoE
+    - 快思考
+  title:
+    zh: 腾讯发布混元 Turbo S：Hybrid-Mamba 快思考模型
+    en: Tencent launches Hunyuan Turbo S, a Hybrid-Mamba-Transformer fast-thinking model
+  summary:
+    zh: 腾讯发布混元新一代快思考模型 Turbo S，采用 Hybrid-Mamba-Transformer 融合 MoE 架构，官方称是工业界首次将 Mamba 架构无损应用于超大型 MoE 模型；模型首字时延较前代降低 44%、吐字速度提升一倍，API 定价每百万输入/输出 0.8/2 元，较前代 Turbo 下降数倍，并成为混元 T1 等衍生模型的基座。
+    en: Tencent released Hunyuan Turbo S, a fast-thinking model built on a Hybrid-Mamba-Transformer MoE that Tencent called the industry's first lossless application of Mamba to an ultra-large MoE model. It cut first-token latency 44% and doubled generation speed versus the prior Turbo, priced at RMB 0.8/2 per million input/output tokens, and became the base for derivatives such as Hunyuan T1.
+  sources:
+    - type: official
+      title: 混元 Turbo S 模型发布（腾讯云开发者社区）
+      url: https://cloud.tencent.com/developer/article/2500817
+    - type: repo
+      title: Tencent/Hunyuan-TurboS (GitHub)
+      url: https://github.com/Tencent/Hunyuan-TurboS
+    - type: news
+      title: Tencent releases new AI model, says replies faster than DeepSeek-R1 (Reuters)
+      url: https://www.reuters.com/technology/artificial-intelligence/tencent-releases-new-ai-model-says-replies-faster-than-deepseek-r1-2025-02-27
 - id: 2025-03-01-deepseek-v3-r1-inference-margin
   date: 2025-03-01
   category: business
@@ -576,6 +603,33 @@
     - type: official
       title: "OpenAI: Introducing next-generation audio models in the API"
       url: https://openai.com/index/introducing-our-next-generation-audio-models/
+- id: 2025-03-21-tencent-hunyuan-t1
+  date: 2025-03-21
+  category: model
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - 混元 T1
+    - 深度推理
+    - Hybrid-Mamba-Transformer
+    - 强化学习
+  title:
+    zh: 腾讯发布混元 T1 正式版：基于 Turbo S 的深度推理模型
+    en: Tencent releases Hunyuan T1, a deep-reasoning model built on Turbo S
+  summary:
+    zh: 腾讯推出混元 T1 正式版深度思考模型，基于 Turbo S 的 Hybrid-Mamba-Transformer MoE 基座，官方称 96.7% 的后训练算力投入强化学习，相同激活参数量下解码速度提升约 2 倍；MMLU-Pro 得 87.2、GPQA-Diamond 69.3、MATH-500 96.2、LiveCodeBench 64.9、ArenaHard 91.9，官方称整体对标 DeepSeek-R1，API 定价每百万输入/输出 1/4 元。
+    en: Tencent released Hunyuan T1, a deep-thinking model based on the Hybrid-Mamba-Transformer MoE Turbo S with 96.7% of post-training compute spent on reinforcement learning and about 2x faster decoding at similar active parameters. Tencent reported MMLU-Pro 87.2, GPQA-Diamond 69.3, MATH-500 96.2, LiveCodeBench 64.9 and ArenaHard 91.9, positioning it against DeepSeek-R1, with API pricing of RMB 1/4 per million input/output tokens.
+  sources:
+    - type: repo
+      title: Tencent/llm.hunyuan.T1 (GitHub)
+      url: https://github.com/Tencent/llm.hunyuan.T1
+    - type: official
+      title: Hunyuan-T1 Official README (Tencent)
+      url: https://tencent.github.io/llm.hunyuan.T1/README_EN.html
+    - type: official
+      title: hunyuan-t1-latest 重磅推出（腾讯云）
+      url: https://cloud.tencent.com/product/events/detail/6702
 - id: 2025-03-25-deepseek-v3-0324
   date: 2025-03-25
   category: opensource
@@ -1408,6 +1462,30 @@
     - type: news
       title: TechCrunch：Scale AI confirms 'significant' investment from Meta, says CEO Alexandr Wang is leaving
       url: https://techcrunch.com/2025/06/13/scale-ai-confirms-significant-investment-from-meta-says-ceo-alexandr-wang-is-leaving/
+- id: 2025-06-13-tencent-hunyuan3d-2-1
+  date: 2025-06-13
+  category: opensource
+  importance: 3
+  region: cn
+  org: Tencent
+  tags:
+    - Hunyuan3D 2.1
+    - 3D 生成
+    - PBR
+    - 开源模型
+  title:
+    zh: 腾讯开源 Hunyuan3D 2.1：全权重与训练代码、PBR 材质生成
+    en: Tencent open-sources Hunyuan3D 2.1 with full weights, training code and PBR materials
+  summary:
+    zh: 腾讯混元开源 Hunyuan3D 2.1，首次完整开放 3D 生成模型权重与训练代码：包含 3.3B 参数的图像到形状模型 Hunyuan3D-Shape-v2-1 与 2B 参数的 PBR 纹理生成模型 Hunyuan3D-Paint-v2-1，以物理渲染材质管线替代上一代 RGB 纹理模型；官方称在生成 3D 资产的纹理质量与条件遵循上超越所有对比基线，形状与纹理合计约需 29GB 显存。
+    en: "Tencent open-sourced Hunyuan3D 2.1 with full model weights and training code for the first time: a 3.3B-parameter image-to-shape model, Hunyuan3D-Shape-v2-1, and a 2B-parameter PBR texture model, Hunyuan3D-Paint-v2-1, replacing the earlier RGB texture pipeline with physically based rendering materials. Tencent said it outperforms all baselines in textured 3D asset quality and condition following, needing about 29GB of VRAM for shape and texture together."
+  sources:
+    - type: repo
+      title: Tencent-Hunyuan/Hunyuan3D-2.1 (GitHub)
+      url: https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1
+    - type: paper
+      title: "Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material (arXiv)"
+      url: https://arxiv.org/abs/2506.15442
 - id: 2025-06-16-minimax-m1
   date: 2025-06-16
   category: opensource
@@ -1613,6 +1691,33 @@
     - type: official
       title: Personal Superintelligence for Everyone（Meta Newsroom）
       url: https://about.fb.com/news/2025/07/personal-superintelligence-for-everyone/
+- id: 2025-06-30-baidu-ernie-4-5-open-source
+  date: 2025-06-30
+  category: opensource
+  importance: 5
+  region: cn
+  org: Baidu
+  tags:
+    - ERNIE 4.5
+    - 开源模型
+    - Apache 2.0
+    - 多模态
+  title:
+    zh: 百度开源文心 4.5 系列 10 款模型，全部采用 Apache 2.0
+    en: Baidu open-sources the 10-model ERNIE 4.5 family under Apache 2.0
+  summary:
+    zh: 百度宣布开源文心大模型 4.5 系列共 10 款模型，包括 0.3B 稠密模型以及 47B、3B 激活参数的 MoE 模型，最大为 424B 总参数的 ERNIE-4.5-VL-424B-A47B 与 300B-A47B 文本模型，全部采用 Apache 2.0 许可、支持 131K 上下文；模型基于飞桨训练，最大语言模型预训练 MFU 达 47%，同步开源 ERNIEKit 微调套件与 FastDeploy 部署工具，这是百度首次大规模开源旗舰模型。
+    en: "Baidu open-sourced 10 ERNIE 4.5 models: a 0.3B dense model and MoE models with 47B and 3B active parameters, up to the 424B-total ERNIE-4.5-VL-424B-A47B and 300B-A47B text model, all under Apache 2.0 with a 131K context. Trained on PaddlePaddle with 47% MFU in the largest language-model pretraining run, they shipped with the ERNIEKit fine-tuning toolkit and FastDeploy, marking Baidu's first large-scale open release of its flagship family."
+  sources:
+    - type: official
+      title: Announcing the Open Source Release of the ERNIE 4.5 Model Family (ERNIE)
+      url: https://ernie.baidu.com/blog/posts/ernie4.5/
+    - type: repo
+      title: PaddlePaddle/ERNIE (GitHub)
+      url: https://github.com/PaddlePaddle/ERNIE
+    - type: repo
+      title: Baidu ERNIE models on Hugging Face
+      url: https://huggingface.co/baidu
 - id: 2025-07-09-nvidia-4-trillion-market-cap
   date: 2025-07-09
   category: compute
@@ -1742,6 +1847,33 @@
     - type: official
       title: "Google Developers Blog: Gemini 2.5 Flash-Lite is now stable and generally available"
       url: https://developers.googleblog.com/en/gemini-25-flash-lite-is-now-stable-and-generally-available/
+- id: 2025-07-22-alibaba-qwen3-coder
+  date: 2025-07-22
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3-Coder
+    - Qwen Code
+    - 开源模型
+    - 编程
+  title:
+    zh: 阿里开源 Qwen3-Coder 与命令行工具 Qwen Code
+    en: Alibaba open-sources Qwen3-Coder and the Qwen Code CLI
+  summary:
+    zh: 阿里通义千问发布并开源编程模型 Qwen3-Coder，旗舰版 Qwen3-Coder-480B-A35B-Instruct 采用 480B 总参数、35B 激活参数的 MoE 架构，原生支持 256K 上下文并可外推至 100 万 Token，在智能体编程、浏览器操作与工具调用基准上取得开源 SOTA，官方称可比 Claude Sonnet 4；同步开源命令行工具 Qwen Code，支持接入 Claude Code 接口，另有 30B-A3B 轻量版本。
+    en: Alibaba's Qwen team released and open-sourced Qwen3-Coder, led by Qwen3-Coder-480B-A35B-Instruct, a 480B-total/35B-active MoE with a native 256K context extensible to 1M tokens that Qwen said set open-source state of the art on agentic coding, browser use and tool use and is comparable to Claude Sonnet 4. It also open-sourced the Qwen Code CLI with Claude Code interface compatibility and a smaller 30B-A3B variant.
+  sources:
+    - type: official
+      title: "Qwen3-Coder: Agentic Coding in the World (Qwen)"
+      url: https://qwenlm.github.io/blog/qwen3-coder/
+    - type: official
+      title: Alibaba Unveils Cutting-Edge AI Coding Model Qwen3-Coder (Alibaba Cloud)
+      url: https://www.alibabacloud.com/en/press-room/alibaba-unveils-cutting-edge-ai-coding-model-qwen3
+    - type: repo
+      title: Qwen/Qwen3-Coder-480B-A35B-Instruct (Hugging Face)
+      url: https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct
 - id: 2025-07-23-us-ai-action-plan
   date: 2025-07-23
   category: policy
@@ -1788,6 +1920,30 @@
     - type: gov
       title: 中国政府倡议成立世界人工智能合作组织 (中国政府网)
       url: https://www.gov.cn/yaowen/liebiao/202507/content_7033957.htm
+- id: 2025-07-27-tencent-hunyuanworld-1-0
+  date: 2025-07-27
+  category: opensource
+  importance: 3
+  region: cn
+  org: Tencent
+  tags:
+    - HunyuanWorld 1.0
+    - 3D 世界模型
+    - 开源模型
+    - 游戏开发
+  title:
+    zh: 腾讯开源 HunyuanWorld 1.0：可探索、可仿真的 3D 世界生成模型
+    en: Tencent open-sources HunyuanWorld 1.0 for explorable, simulation-ready 3D worlds
+  summary:
+    zh: 腾讯混元开源 HunyuanWorld 1.0，官方称为业界首个开源、支持仿真的沉浸式 3D 世界生成模型：可由一句话或一张图生成可探索、可交互的 3D 场景，兼容 CG 管线并支持完整编辑与仿真，面向游戏开发、VR 与数字内容创作；模型权重与代码在 GitHub 与 Hugging Face 发布。
+    en: Tencent open-sourced HunyuanWorld 1.0, which it called the industry's first open-source, simulation-capable immersive 3D world generation model. It creates explorable, interactive 3D scenes from a sentence or an image, works with CG pipelines and supports full editability and simulation for game development, VR and digital content creation; weights and code were published on GitHub and Hugging Face.
+  sources:
+    - type: repo
+      title: Tencent-Hunyuan/HunyuanWorld-1.0 (GitHub)
+      url: https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0
+    - type: repo
+      title: tencent/HunyuanWorld-1.0 (Hugging Face)
+      url: https://huggingface.co/tencent/HunyuanWorld-1.0
 - id: 2025-07-28-glm-4-5
   date: 2025-07-28
   category: opensource
@@ -2300,6 +2456,60 @@
     - type: news
       title: "Business Insider: French AI startup Mistral raises $1.5 billion from chip giant ASML"
       url: https://www.businessinsider.com/mistral-funding-asml-chips-ai-europe-2025-9
+- id: 2025-09-09-baidu-ernie-x1-1-thinking
+  date: 2025-09-09
+  category: opensource
+  importance: 4
+  region: cn
+  org: Baidu
+  tags:
+    - ERNIE X1.1
+    - ERNIE-4.5-21B-A3B-Thinking
+    - 推理模型
+    - 开源模型
+  title:
+    zh: 百度发布文心 X1.1，并开源 21B-A3B-Thinking 推理模型
+    en: Baidu launches ERNIE X1.1 and open-sources ERNIE-4.5-21B-A3B-Thinking
+  summary:
+    zh: 在 WAVE SUMMIT 2025 上，百度发布文心大模型 X1.1 深度思考模型，称在事实性、指令遵循与智能体能力上显著提升，并上线文心一言、文小言与百度智能云千帆平台；同时开源 ERNIE-4.5-21B-A3B-Thinking：21B 总参数、3B 激活的文本 MoE，支持 128K 上下文与工具调用，以 SFT 加 RL 训练，Apache 2.0 许可，官方称逻辑推理、数学、代码与写作等任务紧追大尺寸模型。
+    en: At WAVE SUMMIT 2025 Baidu launched the ERNIE X1.1 deep-thinking model with gains in factuality, instruction following and agent capabilities, available on ERNIE Bot, Xiaoyan and Baidu AI Cloud's Qianfan platform. It also open-sourced ERNIE-4.5-21B-A3B-Thinking, a 21B-total/3B-active text MoE with a 128K context, tool use, SFT plus RL training and Apache 2.0 licensing, which Baidu said matches much larger models on reasoning, math, coding and writing tasks.
+  sources:
+    - type: official
+      title: Baidu Unveils Reasoning Model ERNIE X1.1 with Upgrades in Key Capabilities (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/baidu-unveils-reasoning-model-ernie-x1-1-with-upgrades-in-key-capabilities-302551170.html
+    - type: official
+      title: 文心大模型 X1.1 正式发布（百度）
+      url: https://home.baidu.com/home/index/news_detail/id/18038
+    - type: repo
+      title: baidu/ERNIE-4.5-21B-A3B-Thinking (Hugging Face)
+      url: https://huggingface.co/baidu/ERNIE-4.5-21B-A3B-Thinking
+- id: 2025-09-11-alibaba-qwen3-next
+  date: 2025-09-11
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3-Next
+    - 混合注意力
+    - 开源模型
+    - 超稀疏 MoE
+  title:
+    zh: 阿里开源 Qwen3-Next-80B-A3B：混合注意力与超稀疏 MoE
+    en: Alibaba open-sources Qwen3-Next-80B-A3B with hybrid attention and ultra-sparse MoE
+  summary:
+    zh: 阿里开源 Qwen3-Next-80B-A3B（Instruct 与 Thinking 版本），总参数 80B、每 Token 仅激活 3B，采用 3:1 的 Gated DeltaNet 线性注意力与 Gated Attention 混合架构，以及 512 个路由专家中激活 10 个加 1 个共享专家的超稀疏 MoE，并引入多 Token 预测（MTP），原生支持 262K 上下文、Apache 2.0 许可；该架构随后延续至 Qwen3.5 系列。
+    en: "Alibaba open-sourced Qwen3-Next-80B-A3B in Instruct and Thinking versions: 80B total with 3B activated per token, a 3:1 hybrid of Gated DeltaNet linear attention and Gated Attention, ultra-sparse MoE with 10 of 512 routed experts plus one shared expert, multi-token prediction and a native 262K context under Apache 2.0. The design carried into the Qwen3.5 family."
+  sources:
+    - type: official
+      title: Qwen3-Next (Qwen)
+      url: https://qwen.ai/blog?id=qwen3-next
+    - type: repo
+      title: QwenLM/Qwen3-Next (GitHub)
+      url: https://github.com/QwenLM/Qwen3-Next
+    - type: repo
+      title: Qwen/Qwen3-Next-80B-A3B-Instruct (Hugging Face)
+      url: https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct
 - id: 2025-09-15-openai-gpt-5-codex
   date: 2025-09-15
   category: model
@@ -2447,6 +2657,33 @@
     - type: official
       title: "Change Log: 2025-09-22 DeepSeek-V3.1-Terminus (DeepSeek API Docs)"
       url: https://api-docs.deepseek.com/updates
+- id: 2025-09-22-alibaba-qwen3-omni
+  date: 2025-09-22
+  category: opensource
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3-Omni
+    - 全模态
+    - 开源模型
+    - 端到端语音
+  title:
+    zh: 阿里开源 Qwen3-Omni-30B-A3B：端到端全模态与实时语音
+    en: Alibaba open-sources Qwen3-Omni-30B-A3B, an end-to-end omni-modal model
+  summary:
+    zh: 阿里开源 Qwen3-Omni 系列（30B 总参数、3B 激活的 MoE），采用 Thinker–Talker 原生端到端架构，可处理文本、图像、音频与视频输入并实时流式输出文本与自然语音，官方称在 36 项音频/音视频基准中的 22 项取得 SOTA，模型以 Apache 2.0 许可发布并在上线后登上 Hugging Face 趋势榜第一。
+    en: Alibaba open-sourced the Qwen3-Omni family (30B total/3B active MoE) with a native end-to-end Thinker–Talker architecture that processes text, images, audio and video and streams both text and natural speech in real time. Alibaba said it set state of the art on 22 of 36 audio and audio-visual benchmarks; it shipped under Apache 2.0 and reached No. 1 on Hugging Face Trending after launch.
+  sources:
+    - type: official
+      title: Qwen3-Omni (Qwen)
+      url: https://qwen.ai/blog?id=qwen3-omni
+    - type: repo
+      title: QwenLM/Qwen3-Omni (GitHub)
+      url: https://github.com/QwenLM/Qwen3-Omni
+    - type: paper
+      title: Qwen3-Omni Technical Report (arXiv)
+      url: https://arxiv.org/abs/2509.17765
 - id: 2025-09-23-stargate-five-sites-oracle
   date: 2025-09-23
   category: compute
@@ -2494,6 +2731,30 @@
     - type: repo
       title: GitHub facebookresearch/cwm
       url: https://github.com/facebookresearch/cwm
+- id: 2025-09-24-alibaba-qwen3-max
+  date: 2025-09-24
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba Cloud, Qwen Team
+  tags:
+    - Qwen3-Max
+    - 旗舰模型
+    - Agent
+    - 编程
+  title:
+    zh: 阿里发布 Qwen3-Max：总参数超万亿、36T Token 预训练
+    en: Alibaba launches Qwen3-Max with over 1T parameters trained on 36T tokens
+  summary:
+    zh: 阿里在 2025 云栖大会发布通义旗舰模型 Qwen3-Max，包含指令（Instruct）与推理（Thinking）版本，总参数超过 1 万亿、预训练数据达 36T Token，强化 Coding 编程和 Agent 工具调用能力；预览版此前在 Chatbot Arena 排名第三，即日起可在 Qwen Chat 免费体验并通过阿里云百炼平台调用 API，模型为闭源。
+    en: Alibaba launched Qwen3-Max, its Tongyi flagship, at the 2025 Apsara Conference in Instruct and Thinking versions with over 1 trillion parameters and 36T pretraining tokens, emphasizing coding and agentic tool calling. Its preview had ranked third on Chatbot Arena; it was available free on Qwen Chat and via Alibaba Cloud's Bailian API as a proprietary model.
+  sources:
+    - type: official
+      title: Qwen3-Max (Qwen)
+      url: https://qwen.ai/blog?id=qwen3-max
+    - type: news
+      title: 阿里通义发布 Qwen3-Max 旗舰模型（新华网）
+      url: https://www.news.cn/tech/20250924/5bb4f5dfaf024fc7940a4170c42adbde/c.html
 - id: 2025-09-25-anthropic-copyright-settlement-preliminary
   date: 2025-09-25
   category: policy
@@ -2560,6 +2821,33 @@
     - type: official
       title: "Introducing Vibes: A New Way to Discover and Create AI Videos（Meta Newsroom）"
       url: https://about.fb.com/news/2025/09/introducing-vibes-ai-videos/
+- id: 2025-09-28-tencent-hunyuanimage-3-0
+  date: 2025-09-28
+  category: opensource
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - HunyuanImage 3.0
+    - 图像生成
+    - 开源模型
+    - MoE
+  title:
+    zh: 腾讯开源 HunyuanImage 3.0：80B-A13B 原生多模态图像模型
+    en: Tencent open-sources HunyuanImage 3.0, an 80B-A13B native multimodal image model
+  summary:
+    zh: 腾讯混元开源 HunyuanImage 3.0，采用 80B 总参数、13B 激活参数的 MoE 架构（64 个专家），为原生多模态自回归图像生成模型，官方称是当时规模最大的开源图像生成模型；支持知识推理、解析超 1000 字符指令及在图像中渲染长文本，权重与代码以 Tencent Hunyuan 社区许可发布（不含欧盟、英国、韩国）。
+    en: Tencent open-sourced HunyuanImage 3.0, an 80B-total/13B-active MoE (64 experts) native multimodal autoregressive image generation model that Tencent called the largest open image generation model at release. It supports knowledge reasoning, prompts over 1,000 characters and long text rendering inside images; weights and code are under the Tencent Hunyuan Community License, which excludes the EU, UK and South Korea.
+  sources:
+    - type: repo
+      title: Tencent-Hunyuan/HunyuanImage-3.0 (GitHub)
+      url: https://github.com/Tencent-Hunyuan/HunyuanImage-3.0
+    - type: paper
+      title: HunyuanImage 3.0 Technical Report (arXiv)
+      url: https://arxiv.org/abs/2509.23951
+    - type: repo
+      title: tencent/HunyuanImage-3.0 (Hugging Face)
+      url: https://huggingface.co/tencent/HunyuanImage-3.0
 - id: 2025-09-29-california-sb-53
   date: 2025-09-29
   category: policy
@@ -3126,6 +3414,30 @@
     - type: repo
       title: GitHub facebookresearch/omnilingual-asr
       url: https://github.com/facebookresearch/omnilingual-asr
+- id: 2025-11-11-baidu-ernie-4-5-vl-thinking
+  date: 2025-11-11
+  category: opensource
+  importance: 3
+  region: cn
+  org: Baidu
+  tags:
+    - ERNIE-4.5-VL
+    - 视觉推理
+    - 开源模型
+    - Apache 2.0
+  title:
+    zh: 百度开源 ERNIE-4.5-VL-28B-A3B-Thinking
+    en: Baidu open-sources ERNIE-4.5-VL-28B-A3B-Thinking multimodal reasoning model
+  summary:
+    zh: 百度开源多模态推理模型 ERNIE-4.5-VL-28B-A3B-Thinking：28B 总参数、3B 激活的 MoE，Apache 2.0 许可，在 ERNIE-4.5-VL-28B-A3B 基础上增加中期训练与强化学习，支持“带图思考”——可放大图像局部区域并调用图像搜索，强化视觉定位、视频时序感知与事件定位；支持 Transformers、vLLM 与 FastDeploy 部署。
+    en: Baidu open-sourced ERNIE-4.5-VL-28B-A3B-Thinking, a 28B-total/3B-active MoE multimodal reasoning model under Apache 2.0. Built from ERNIE-4.5-VL-28B-A3B with extra mid-training and RL, it supports thinking with images—zooming into regions and calling image search—and strengthens visual grounding, video temporal awareness and event localization; it runs with Transformers, vLLM and FastDeploy.
+  sources:
+    - type: official
+      title: "ERNIE-4.5-VL-28B-A3B-Thinking: A Breakthrough in Multimodal AI (ERNIE)"
+      url: https://ernie.baidu.com/research/posts/ernie-4.5-vl-28b-a3b-thinking/
+    - type: repo
+      title: baidu/ERNIE-4.5-VL-28B-A3B-Thinking (Hugging Face)
+      url: https://huggingface.co/baidu/ERNIE-4.5-VL-28B-A3B-Thinking
 - id: 2025-11-12-openai-gpt-5-1
   date: 2025-11-12
   category: model
@@ -3217,6 +3529,30 @@
     - type: official
       title: "xAI: Grok 4.1"
       url: https://spacexsi.com/news/grok-4-1
+- id: 2025-11-17-alibaba-qwen-app
+  date: 2025-11-17
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba, Qwen Team
+  tags:
+    - 千问 App
+    - Qwen App
+    - AI 助手
+    - 消费级应用
+  title:
+    zh: 阿里上线千问 App 公测：基于 Qwen3 的个人 AI 助手
+    en: Alibaba launches the Qwen app in public beta, its Qwen3-powered personal AI assistant
+  summary:
+    zh: 阿里将通义 App 升级更名为千问 App（Qwen App）并开启公测，基于 Qwen3 模型，整合淘宝、高德、支付宝等阿里生态服务，定位覆盖生活、工作与学习的个人 AI 助手；官方称公测一周下载量突破 1000 万并进入中国区 App Store 免费榜前三，12 月 10 日宣布上线 23 天月活（含 App、Web、PC）突破 3000 万。
+    en: Alibaba renamed and upgraded its Tongyi app into the Qwen app (千问) and opened public beta on November 17, built on Qwen3 and integrated with Taobao, Amap, Alipay and other Alibaba services as a personal assistant for life, work and learning. Alibaba said downloads topped 10 million in the first week and reached the top three of China's App Store free chart, and on December 10 reported over 30 million monthly users across app, web and PC within 23 days.
+  sources:
+    - type: official
+      title: Alibaba's Qwen App Surpasses 10 Million Downloads within the First Week of Public Beta Launch
+      url: https://home.alibabagroup.com/en-US/document-1928528945544691712
+    - type: news
+      title: 23天月活破3000万，千问成为全球增长最快AI应用（观察者网）
+      url: https://www.guancha.cn/economy/2025_12_10_800048.shtml
 - id: 2025-11-18-google-gemini-3
   date: 2025-11-18
   category: model
@@ -3384,6 +3720,33 @@
     - type: official
       title: "Google DeepMind: Build with Nano Banana Pro, our Gemini 3 Pro Image model"
       url: https://deepmind.google/blog/build-with-nano-banana-pro-our-gemini-3-pro-image-model/
+- id: 2025-11-20-tencent-hunyuanvideo-1-5
+  date: 2025-11-20
+  category: opensource
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - HunyuanVideo 1.5
+    - 视频生成
+    - 开源模型
+    - 消费级 GPU
+  title:
+    zh: 腾讯开源 HunyuanVideo 1.5：8.3B 参数，14GB 显存可运行
+    en: Tencent open-sources HunyuanVideo 1.5 with 8.3B parameters for consumer GPUs
+  summary:
+    zh: 腾讯混元开源轻量视频生成模型 HunyuanVideo 1.5：采用 8.3B 参数 Diffusion Transformer 与 3D 因果 VAE，结合选择性滑动块注意力（SSTA）、字形感知文本编码与视频超分网络，原生生成 5–10 秒 480p/720p 视频并可超分至 1080p，官方称仅需 14GB 显存即可在消费级 GPU 运行；12 月 5 日补充 480p 图生视频步数蒸馏模型，单张 RTX 4090 生成耗时缩短 75% 至约 75 秒。
+    en: Tencent open-sourced HunyuanVideo 1.5, an 8.3B-parameter Diffusion Transformer with a 3D causal VAE, selective sliding-tile attention (SSTA), glyph-aware text encoding and a video super-resolution network. It natively generates 5–10 second 480p/720p clips and upscales to 1080p, and Tencent said it runs on consumer GPUs with only 14GB of VRAM; a December 5 step-distilled 480p image-to-video model cut end-to-end generation time by 75% to about 75 seconds on one RTX 4090.
+  sources:
+    - type: repo
+      title: Tencent-Hunyuan/HunyuanVideo-1.5 (GitHub)
+      url: https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5
+    - type: paper
+      title: HunyuanVideo 1.5 Technical Report (arXiv)
+      url: https://arxiv.org/abs/2511.18870
+    - type: repo
+      title: tencent/HunyuanVideo-1.5 (Hugging Face)
+      url: https://huggingface.co/tencent/HunyuanVideo-1.5
 - id: 2025-11-21-xiaomi-mimo-embodied-7b
   date: 2025-11-21
   category: opensource
