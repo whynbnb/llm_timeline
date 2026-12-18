@@ -53,6 +53,9 @@ const catCount = (k: string) => stats.byCategory[k] ?? 0;
 const regionCount = (k: string) => stats.byRegion[k] ?? 0;
 const yearCount = (y: string) => events.filter((e) => e.date.startsWith(y)).length;
 const visibleRegions = REGION_KEYS.filter((k) => regionCount(k) > 0);
+const sourceTypeKeys = Object.keys(SOURCE_TYPES) as Array<keyof typeof SOURCE_TYPES>;
+const sourceTypeCount = (k: string) => events.filter((e) => e.sources.some((s) => s.type === k)).length;
+const primaryEventCount = events.filter((e) => e.sources.some((s) => s.type !== 'news')).length;
 const yearsAsc = stats.years;
 const yearsDesc = [...stats.years].reverse();
 
@@ -222,6 +225,23 @@ const clientI18n = {
               <button class="chip is-active" type="button" data-imp="all">{t.importanceAll}</button>
               <button class="chip" type="button" data-imp="major">{t.importanceMajor}</button>
               <button class="chip" type="button" data-imp="milestone">{t.importanceMilestone}</button>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">{t.sourcesLabel}</span>
+            <div class="chips" data-axis-group="source">
+              <button class="chip is-active" type="button" data-source="all">{t.all}</button>
+              <button class="chip" type="button" data-source="primary">
+                {t.sourcePrimary}
+                <span class="chip-count">{primaryEventCount}</span>
+              </button>
+              {sourceTypeKeys.map((k) => (
+                <button class="chip" type="button" data-source={k}>
+                  {t.sourceTypes[k]}
+                  <span class="chip-count">{sourceTypeCount(k)}</span>
+                </button>
+              ))}
             </div>
           </div>
 
@@ -402,6 +422,7 @@ const clientI18n = {
         regions: new Set(),
         years: new Set(),
         imp: 'all',
+        source: 'all',
         query: '',
         asOf: '',
       };
@@ -438,6 +459,13 @@ const clientI18n = {
         }
         if (state.imp === 'major' && e.importance < 4) return false;
         if (state.imp === 'milestone' && e.importance < 5) return false;
+        if (state.source !== 'all') {
+          if (state.source === 'primary') {
+            if (!e.sources.some((s) => s.type !== 'news')) return false;
+          } else if (!e.sources.some((s) => s.type === state.source)) {
+            return false;
+          }
+        }
         if (state.query) {
           for (const token of state.query.split(/\s+/)) {
             if (token && !e.search.includes(token)) return false;
@@ -1403,13 +1431,16 @@ const clientI18n = {
       const regionGroup = document.querySelector('[data-axis-group="region"]');
       const yearGroup = document.querySelector('[data-axis-group="year"]');
       const impGroup = document.querySelector('[data-axis-group="importance"]');
+      const sourceGroup = document.querySelector('[data-axis-group="source"]');
 
       // ---------- global "today" cut-off (hide future event dots) ----------
       function syncAxisChipCounts() {
         const cat = {};
         const reg = {};
         const yr = {};
+        const src = {};
         let other = 0;
+        let primary = 0;
         for (const e of events) {
           if (state.asOf && e.date > state.asOf) continue;
           cat[e.category] = (cat[e.category] || 0) + 1;
@@ -1417,6 +1448,10 @@ const clientI18n = {
           const y = e.date.slice(0, 4);
           if (y >= I18N.recentFrom) yr[y] = (yr[y] || 0) + 1;
           else other++;
+          if (e.sources.some((s) => s.type !== 'news')) primary++;
+          for (const st of new Set(e.sources.map((s) => s.type))) {
+            src[st] = (src[st] || 0) + 1;
+          }
         }
         catGroup.querySelectorAll('.chip[data-cat]').forEach((chip) => {
           const cnt = chip.querySelector('.chip-count');
@@ -1434,6 +1469,13 @@ const clientI18n = {
           const v = chip.dataset.yfilter;
           if (v === 'all') return;
           cnt.textContent = String(v === I18N.otherYear ? other : yr[v] || 0);
+        });
+        sourceGroup.querySelectorAll('.chip[data-source]').forEach((chip) => {
+          const cnt = chip.querySelector('.chip-count');
+          if (!cnt) return;
+          const v = chip.dataset.source;
+          if (v === 'all') return;
+          cnt.textContent = String(v === 'primary' ? primary : src[v] || 0);
         });
       }
 
@@ -1518,6 +1560,17 @@ const clientI18n = {
         });
         refresh();
       });
+      sourceGroup.addEventListener('click', (ev) => {
+        const chip = ev.target.closest('.chip');
+        if (!chip) return;
+        state.source = chip.dataset.source;
+        Array.from(sourceGroup.querySelectorAll('.chip')).forEach((c) => {
+          const on = c.dataset.source === state.source;
+          c.classList.toggle('is-active', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        refresh();
+      });
 
       const quickTopics = document.querySelector('[data-quick-topics]');
       function syncQuickChips() {
@@ -1554,12 +1607,18 @@ const clientI18n = {
         state.years.clear();
         state.hiddenCats.clear();
         state.imp = 'all';
+        state.source = 'all';
         syncQuickChips();
         syncCatChips();
         syncSetChips(regionGroup, state.regions, 'region');
         syncSetChips(yearGroup, state.years, 'yfilter');
         Array.from(impGroup.querySelectorAll('.chip')).forEach((c) => {
           const on = c.dataset.imp === 'all';
+          c.classList.toggle('is-active', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        Array.from(sourceGroup.querySelectorAll('.chip')).forEach((c) => {
+          const on = c.dataset.source === 'all';
           c.classList.toggle('is-active', on);
           c.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
@@ -1662,6 +1721,9 @@ const clientI18n = {
       syncCatChips();
       syncSetChips(regionGroup, state.regions, 'region');
       syncSetChips(yearGroup, state.years, 'yfilter');
+      sourceGroup.querySelectorAll('.chip').forEach((c) => {
+        c.setAttribute('aria-pressed', c.classList.contains('is-active') ? 'true' : 'false');
+      });
       syncQuickChips();
       focusCutoffIfNeeded();
       syncAxisChipCounts();

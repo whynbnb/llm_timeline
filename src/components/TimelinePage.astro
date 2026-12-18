@@ -44,6 +44,9 @@ const yearFilterChips = [
 
 const visibleCategories = CATEGORY_KEYS.filter((k) => catCount(k) > 0);
 const visibleRegions = REGION_KEYS.filter((k) => regionCount(k) > 0);
+const sourceTypeKeys = Object.keys(SOURCE_TYPES) as Array<keyof typeof SOURCE_TYPES>;
+const sourceTypeCount = (k: string) => events.filter((e) => e.sources.some((s) => s.type === k)).length;
+const primaryEventCount = events.filter((e) => e.sources.some((s) => s.type !== 'news')).length;
 
 const levelLabels: Record<number, string> = {
   5: t.levelMilestone,
@@ -261,6 +264,23 @@ function sourceTypeSummary(e: TimelineEvent) {
           </div>
 
           <div class="filter-row">
+            <span class="filter-label">{t.sourcesLabel}</span>
+            <div class="chips" data-filter="source">
+              <button class="chip chip-all is-active" type="button" data-value="all">{t.all}</button>
+              <button class="chip" type="button" data-value="primary">
+                {t.sourcePrimary}
+                <span class="chip-count">{primaryEventCount}</span>
+              </button>
+              {sourceTypeKeys.map((k) => (
+                <button class="chip" type="button" data-value={k}>
+                  {t.sourceTypes[k]}
+                  <span class="chip-count">{sourceTypeCount(k)}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div class="filter-row">
             <span class="filter-label">{t.quickLabel}</span>
             <div class="chips" data-quick-topics>
               {t.quickTopics.map((topic) => (
@@ -302,6 +322,8 @@ function sourceTypeSummary(e: TimelineEvent) {
                         data-year={e.date.slice(0, 4)}
                         data-date={e.date}
                         data-importance={e.importance}
+                        data-sources={[...new Set(e.sources.map((s) => s.type))].join(',')}
+                        data-primary={e.sources.some((s) => s.type !== 'news') ? '1' : '0'}
                         data-search={searchBlob(e)}
                         style={`--cat:${catColor[e.category]}`}
                       >
@@ -390,6 +412,8 @@ function sourceTypeSummary(e: TimelineEvent) {
                   data-year={e.date.slice(0, 4)}
                   data-date={e.date}
                   data-importance={e.importance}
+                  data-sources={[...new Set(e.sources.map((s) => s.type))].join(',')}
+                  data-primary={e.sources.some((s) => s.type !== 'news') ? '1' : '0'}
                   data-search={searchBlob(e)}
                   data-i={idx}
                   style={`--cat:${catColor[e.category]}`}
@@ -559,6 +583,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         regions: new Set(),
         years: new Set(),
         imp: 'all',
+        source: 'all',
         order: 'desc',
         view: 'timeline',
         asOf: '',
@@ -604,6 +629,7 @@ function sourceTypeSummary(e: TimelineEvent) {
           put('region', Array.from(state.regions).join(','));
           put('year', Array.from(state.years).join(','));
           put('imp', state.imp === 'all' ? '' : state.imp);
+          put('source', state.source === 'all' ? '' : state.source);
           put('order', state.order === 'desc' ? '' : state.order);
           put('view', state.view === 'cards' ? 'cards' : '');
           if (url.href !== location.href) history.replaceState(null, '', url.href);
@@ -620,6 +646,7 @@ function sourceTypeSummary(e: TimelineEvent) {
             else if (name === 'region') on = v === 'all' ? state.regions.size === 0 : state.regions.has(v);
             else if (name === 'year') on = v === 'all' ? state.years.size === 0 : state.years.has(v);
             else if (name === 'importance') on = v === state.imp;
+            else if (name === 'source') on = state.source === 'all' ? v === 'all' : v === state.source;
             else return;
             chip.classList.toggle('is-active', on);
             chip.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -656,6 +683,8 @@ function sourceTypeSummary(e: TimelineEvent) {
         addValues('year', state.years, chipValues('year'));
         const imp = params.get('imp');
         if (imp === 'major' || imp === 'milestone') state.imp = imp;
+        const source = params.get('source');
+        if (source && chipValues('source').has(source)) state.source = source;
         const order = params.get('order');
         if (order === 'asc' || order === 'desc') state.order = order;
         const view = params.get('view');
@@ -674,6 +703,13 @@ function sourceTypeSummary(e: TimelineEvent) {
         const imp = Number(el.dataset.importance || 0);
         if (state.imp === 'major' && imp < 4) return false;
         if (state.imp === 'milestone' && imp < 5) return false;
+        if (state.source !== 'all') {
+          if (state.source === 'primary') {
+            if (el.dataset.primary !== '1') return false;
+          } else if (!(el.dataset.sources || '').split(',').includes(state.source)) {
+            return false;
+          }
+        }
         if (state.q) {
           const hay = el.dataset.search || '';
           for (const token of state.q.split(/\s+/)) {
@@ -779,6 +815,13 @@ function sourceTypeSummary(e: TimelineEvent) {
             chip.classList.toggle('is-active', on);
             chip.setAttribute('aria-pressed', on ? 'true' : 'false');
           }
+        } else if (name === 'source') {
+          state.source = value;
+          for (const chip of chips) {
+            const on = chip.dataset.value === value;
+            chip.classList.toggle('is-active', on);
+            chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+          }
         }
         apply();
       }
@@ -846,6 +889,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         state.regions.clear();
         state.years.clear();
         state.imp = 'all';
+        state.source = 'all';
         syncAllChips();
         apply();
       });
@@ -1044,7 +1088,9 @@ function sourceTypeSummary(e: TimelineEvent) {
         const cat = {};
         const reg = {};
         const yr = {};
+        const src = {};
         let other = 0;
+        let primary = 0;
         for (const el of events) {
           if (state.asOf && el.dataset.date > state.asOf) continue;
           const c = el.dataset.category;
@@ -1054,10 +1100,14 @@ function sourceTypeSummary(e: TimelineEvent) {
           reg[r] = (reg[r] || 0) + 1;
           if (y >= i18n.recentFrom) yr[y] = (yr[y] || 0) + 1;
           else other++;
+          if (el.dataset.primary === '1') primary++;
+          for (const st of (el.dataset.sources || '').split(',')) {
+            if (st) src[st] = (src[st] || 0) + 1;
+          }
         }
         for (const group of $$('.chips[data-filter]')) {
           const name = group.dataset.filter;
-          if (name !== 'category' && name !== 'region' && name !== 'year') continue;
+          if (name !== 'category' && name !== 'region' && name !== 'year' && name !== 'source') continue;
           for (const chip of group.querySelectorAll('.chip[data-value]')) {
             const countEl = chip.querySelector('.chip-count');
             if (!countEl) continue;
@@ -1065,7 +1115,8 @@ function sourceTypeSummary(e: TimelineEvent) {
             let n = 0;
             if (name === 'category') n = cat[v] || 0;
             else if (name === 'region') n = reg[v] || 0;
-            else n = v === i18n.otherYear ? other : yr[v] || 0;
+            else if (name === 'year') n = v === i18n.otherYear ? other : yr[v] || 0;
+            else n = v === 'primary' ? primary : src[v] || 0;
             countEl.textContent = String(n);
           }
         }
