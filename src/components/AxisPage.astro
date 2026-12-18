@@ -132,7 +132,7 @@ const clientI18n = {
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="axis-hero">
       <div class="container">
         <p class="eyebrow">
@@ -255,7 +255,7 @@ const clientI18n = {
           </div>
 
           <div class="toolbar-foot">
-            <span class="result-count" id="axis-count">
+            <span class="result-count" id="axis-count" aria-live="polite">
               {t.showing} <b>{stats.total}</b> {t.of} {stats.total} {isZh ? '个事件点' : 'event dots'}
             </span>
             <button id="axis-reset" class="reset-btn" type="button">{t.clearFilters}</button>
@@ -315,10 +315,10 @@ const clientI18n = {
         <div class="about-card axis-stats-card">
           <h3>{isZh ? '当前数据' : 'Current data'}</h3>
           <div class="axis-stats-grid">
-            <div><b>{stats.total}</b><span>{t.statEvents}</span></div>
-            <div><b>{stats.sources}</b><span>{t.statSources}</span></div>
-            <div><b>{stats.primaryShare}%</b><span>{t.statPrimary}</span></div>
-            <div><b>{stats.firstDate} → {stats.lastDate}</b><span>{t.axisDateRange}</span></div>
+            <div><b id="axis-stat-events">{stats.total}</b><span>{t.statEvents}</span></div>
+            <div><b id="axis-stat-sources">{stats.sources}</b><span>{t.statSources}</span></div>
+            <div><b id="axis-stat-primary">{stats.primaryShare}%</b><span>{t.statPrimary}</span></div>
+            <div><b id="axis-stat-range">{stats.firstDate} → {stats.lastDate}</b><span>{t.axisDateRange}</span></div>
           </div>
           <p class="about-note">{t.footerNote}</p>
           <div class="export-links">
@@ -331,7 +331,7 @@ const clientI18n = {
     </section>
   </main>
 
-  <aside class="axis-panel" id="axis-panel" aria-hidden="true">
+  <aside class="axis-panel" id="axis-panel" role="dialog" aria-modal="true" aria-labelledby="axis-panel-title" aria-hidden="true" tabindex="-1">
     <div class="axis-panel-inner">
       <button class="detail-share" id="axis-detail-share" type="button" aria-label={t.copyLink} title={t.copyLink}>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -621,8 +621,29 @@ const clientI18n = {
 
       function updateCount() {
         visibleCount = 0;
-        for (const e of events) if (isVisible(e)) visibleCount++;
+        let sources = 0;
+        let primary = 0;
+        let minDate = '';
+        let maxDate = '';
+        for (const e of events) {
+          if (!isVisible(e)) continue;
+          visibleCount++;
+          if (!minDate || e.date < minDate) minDate = e.date;
+          if (!maxDate || e.date > maxDate) maxDate = e.date;
+          for (const s of e.sources) {
+            sources++;
+            if (s.type !== 'news') primary++;
+          }
+        }
         countEl.innerHTML = I18N.text.showing + ' <b>' + visibleCount + '</b> ' + I18N.text.of + ' ' + TOTAL + ' ' + I18N.text.pointsUnit;
+        const statEvents = document.getElementById('axis-stat-events');
+        if (statEvents) statEvents.textContent = String(visibleCount);
+        const statSources = document.getElementById('axis-stat-sources');
+        if (statSources) statSources.textContent = String(sources);
+        const statPrimary = document.getElementById('axis-stat-primary');
+        if (statPrimary) statPrimary.textContent = (sources ? Math.round((primary / sources) * 100) : 0) + '%';
+        const statRange = document.getElementById('axis-stat-range');
+        if (statRange) statRange.textContent = minDate && maxDate ? minDate + ' → ' + maxDate : '—';
       }
 
       // ---------- ticks ----------
@@ -1277,6 +1298,7 @@ const clientI18n = {
       const panelClose = document.getElementById('axis-panel-close');
       const panelShare = document.getElementById('axis-detail-share');
       let toastTimer = null;
+      let lastPanelFocus = null;
 
       function el(tag, cls, text) {
         const n = document.createElement(tag);
@@ -1338,6 +1360,7 @@ const clientI18n = {
 
       function openPanel(e) {
         if (state.asOf && e.date > state.asOf) return;
+        if (!panel.classList.contains('is-open')) lastPanelFocus = document.activeElement;
         selectedId = e.id;
         syncPanelHash(e.id);
         panelBody.replaceChildren();
@@ -1396,6 +1419,9 @@ const clientI18n = {
 
         panel.classList.add('is-open');
         panel.setAttribute('aria-hidden', 'false');
+        try {
+          panelClose.focus();
+        } catch (err) {}
         draw();
       }
 
@@ -1406,6 +1432,10 @@ const clientI18n = {
         selectedId = null;
         syncPanelHash('');
         draw();
+        try {
+          if (lastPanelFocus && typeof lastPanelFocus.focus === 'function') lastPanelFocus.focus();
+        } catch (err) {}
+        lastPanelFocus = null;
       }
       panelClose.addEventListener('click', closePanel);
       if (panelShare) {
@@ -1686,6 +1716,24 @@ const clientI18n = {
           ev.preventDefault();
           searchInput.focus();
           searchInput.select();
+          return;
+        }
+        if (ev.key === 'Tab' && panel.classList.contains('is-open')) {
+          const items = Array.from(
+            panel.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')
+          ).filter((n) => !n.hidden && n.getClientRects().length > 0);
+          if (items.length) {
+            const first = items[0];
+            const last = items[items.length - 1];
+            const inside = panel.contains(document.activeElement);
+            if (ev.shiftKey && (!inside || document.activeElement === first)) {
+              ev.preventDefault();
+              last.focus();
+            } else if (!ev.shiftKey && (!inside || document.activeElement === last)) {
+              ev.preventDefault();
+              first.focus();
+            }
+          }
           return;
         }
         if (ev.target && /input|textarea/i.test(ev.target.tagName || '')) {

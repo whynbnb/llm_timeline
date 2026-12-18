@@ -123,7 +123,7 @@ function sourceTypeSummary(e: TimelineEvent) {
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="container">
         <p class="eyebrow">
@@ -135,20 +135,20 @@ function sourceTypeSummary(e: TimelineEvent) {
 
         <div class="stats">
           <div class="stat-card">
-            <span class="stat-value">{stats.total}</span>
+            <span class="stat-value" id="stat-events">{stats.total}</span>
             <span class="stat-label">{t.statEvents}</span>
           </div>
           <div class="stat-card">
-            <span class="stat-value">{stats.sources}</span>
+            <span class="stat-value" id="stat-sources">{stats.sources}</span>
             <span class="stat-label">{t.statSources}</span>
           </div>
           <div class="stat-card">
-            <span class="stat-value">{stats.primaryShare}%</span>
+            <span class="stat-value" id="stat-primary">{stats.primaryShare}%</span>
             <span class="stat-label">{t.statPrimary}</span>
           </div>
           <div class="stat-card">
-            <span class="stat-value">{stats.years.length}</span>
-            <span class="stat-label">{t.statYears} · {stats.years[0]}–{stats.years[stats.years.length - 1]}</span>
+            <span class="stat-value" id="stat-years">{stats.years.length}</span>
+            <span class="stat-label" id="stat-years-label" data-label={t.statYears}>{t.statYears} · {stats.years[0]}–{stats.years[stats.years.length - 1]}</span>
           </div>
         </div>
 
@@ -157,6 +157,8 @@ function sourceTypeSummary(e: TimelineEvent) {
             {visibleCategories.map((k) => (
               <span
                 class="dist-seg"
+                data-cat={k}
+                data-label={t.categories[k]}
                 style={`width:${((catCount(k) / stats.total) * 100).toFixed(2)}%;background:${catColor[k]}`}
                 title={`${t.categories[k]} ${catCount(k)}`}
               ></span>
@@ -164,7 +166,7 @@ function sourceTypeSummary(e: TimelineEvent) {
           </div>
           <div class="dist-legend">
             {visibleCategories.map((k) => (
-              <span class="dist-item">
+              <span class="dist-item" data-cat={k}>
                 <i style={`background:${catColor[k]}`}></i>
                 {t.categories[k]} <b>{catCount(k)}</b>
               </span>
@@ -290,7 +292,7 @@ function sourceTypeSummary(e: TimelineEvent) {
           </div>
 
           <div class="toolbar-foot">
-            <span id="result-count" class="result-count">
+            <span id="result-count" class="result-count" aria-live="polite">
               {t.showing} <b>{stats.total}</b> {t.of} {stats.total} {t.eventsUnit}
             </span>
             <button id="reset-filters" class="reset-btn" type="button">{t.clearFilters}</button>
@@ -719,12 +721,58 @@ function sourceTypeSummary(e: TimelineEvent) {
         return true;
       }
 
+      function syncStats(visibleEvents) {
+        const statEvents = $('#stat-events');
+        if (!statEvents) return;
+        let sources = 0;
+        let primary = 0;
+        const years = new Set();
+        const cats = {};
+        for (const el of visibleEvents) {
+          const links = el.querySelectorAll('.source-list .source');
+          sources += links.length;
+          for (const a of links) {
+            if (!a.classList.contains('type-news')) primary++;
+          }
+          years.add(el.dataset.year);
+          const c = el.dataset.category;
+          cats[c] = (cats[c] || 0) + 1;
+        }
+        const sortedYears = [...years].sort();
+        const n = visibleEvents.length;
+        statEvents.textContent = String(n);
+        const statSources = $('#stat-sources');
+        if (statSources) statSources.textContent = String(sources);
+        const statPrimary = $('#stat-primary');
+        if (statPrimary) statPrimary.textContent = `${sources ? Math.round((primary / sources) * 100) : 0}%`;
+        const statYears = $('#stat-years');
+        if (statYears) statYears.textContent = String(sortedYears.length);
+        const statYearsLabel = $('#stat-years-label');
+        if (statYearsLabel) {
+          const label = statYearsLabel.dataset.label || '';
+          statYearsLabel.textContent = label + (sortedYears.length ? ` · ${sortedYears[0]}–${sortedYears[sortedYears.length - 1]}` : '');
+        }
+        $$('.dist-seg[data-cat]').forEach((seg) => {
+          const count = cats[seg.dataset.cat] || 0;
+          seg.style.width = n ? `${((count / n) * 100).toFixed(2)}%` : '0%';
+          seg.setAttribute('title', `${seg.dataset.label || ''} ${count}`);
+        });
+        $$('.dist-item[data-cat]').forEach((item) => {
+          const b = item.querySelector('b');
+          if (b) b.textContent = String(cats[item.dataset.cat] || 0);
+        });
+      }
+
       function apply() {
         let visible = 0;
+        const visibleEvents = [];
         for (const el of events) {
           const ok = matches(el);
           el.classList.toggle('is-hidden', !ok);
-          if (ok) visible++;
+          if (ok) {
+            visible++;
+            visibleEvents.push(el);
+          }
         }
         for (const el of ecards) {
           el.classList.toggle('is-hidden', !matches(el));
@@ -748,6 +796,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         $$('.chip-quick').forEach((chip) => {
           chip.classList.toggle('is-active', norm(chip.dataset.quick) === state.q);
         });
+        syncStats(visibleEvents);
         syncUrl();
       }
 
@@ -1148,6 +1197,23 @@ function sourceTypeSummary(e: TimelineEvent) {
         if (ev.key === 'Escape' && overlay && !overlay.hidden) {
           closeDetail();
           return;
+        }
+        if (ev.key === 'Tab' && overlay && !overlay.hidden) {
+          const items = Array.from(
+            overlay.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')
+          ).filter((n) => !n.hidden && n.getClientRects().length > 0);
+          if (items.length) {
+            const first = items[0];
+            const last = items[items.length - 1];
+            const inside = overlay.contains(document.activeElement);
+            if (ev.shiftKey && (!inside || document.activeElement === first)) {
+              ev.preventDefault();
+              last.focus();
+            } else if (!ev.shiftKey && (!inside || document.activeElement === last)) {
+              ev.preventDefault();
+              first.focus();
+            }
+          }
         }
         if (ev.key === '/' && document.activeElement !== input && !/input|textarea/i.test((document.activeElement && document.activeElement.tagName) || '')) {
           ev.preventDefault();

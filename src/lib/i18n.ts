@@ -5,6 +5,7 @@ export const UI = {
     htmlLang: 'zh-CN',
     siteName: 'AI 时间线',
     siteTagline: '1986 → 至今 · 国内外关键事件双语档案',
+    skipToContent: '跳到主要内容',
     heroTitle: 'AI 时间线',
     heroSubtitle:
       '记录 1986 年以来全球与中国 AI 领域的重要事件：从反向传播、GPU 通用计算与深度学习奠基，到 Transformer、GPT 系列与大模型浪潮。涵盖模型发布、开源工具、研究论文、算力硬件、政策监管与商业融资；每条尽量写清版本、金额、参数等具体信息，并附一手来源。',
@@ -137,6 +138,7 @@ export const UI = {
     htmlLang: 'en',
     siteName: 'AI Timeline',
     siteTagline: '1986 → Present · A bilingual record of key AI events',
+    skipToContent: 'Skip to main content',
     heroTitle: 'AI Timeline',
     heroSubtitle:
       'A record of notable AI events around the world since 1986 — from backpropagation, general-purpose GPU computing and the deep learning foundations to the Transformer, GPT series and the LLM era: model releases, open-source tools, research papers, compute and hardware, policy and funding. Entries aim to be specific — versions, amounts, parameters, benchmarks — and to link to primary sources.',
