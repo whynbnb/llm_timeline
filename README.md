@@ -13,13 +13,13 @@ A bilingual (English / Chinese) archive of key AI events from 1986 to today: a *
 
 ## Dataset
 
-**672 events · 1,296 source links · 88% primary sources** (as of 2026-12-17)
+**714 events · 1,404 source links · 88% primary sources** (as of 2026-12-18)
 
-- **Years:** 2023 (93) · 2024 (138) · 2025 (154) · 2026 (215) · historical foundations 1986–2022 (72)
-- **Categories:** `model` 293 · `research` 111 · `opensource` 100 · `business` 63 · `policy` 63 · `compute` 42
-- **Regions:** US 442 · China 167 · UK 31 · EU 19 · Global 7 · Canada 5 · Korea 1
-- **Sources:** official blogs/announcements 717 · papers 178 · media 154 · repos 148 · government 74 · filings 25
-- **Deep coverage:** Google / DeepMind, OpenAI, Anthropic, Meta, DeepSeek, xAI (Grok) — every model release and key event from 2023–2026
+- **Years:** 2023 (93) · 2024 (139) · 2025 (168) · 2026 (242) · historical foundations 1986–2022 (72)
+- **Categories:** `model` 298 · `research` 112 · `opensource` 125 · `business` 74 · `policy` 63 · `compute` 42
+- **Regions:** US 442 · China 209 · UK 31 · EU 19 · Global 7 · Canada 5 · Korea 1
+- **Sources:** official blogs/announcements 760 · papers 187 · media 166 · repos 186 · government 74 · filings 31
+- **Deep coverage:** Google / DeepMind, OpenAI, Anthropic, Meta, DeepSeek, xAI (Grok), Moonshot AI (Kimi), MiniMax, Zhipu AI (GLM), Xiaomi (MiMo) — every model release and key event from 2023–2026
 - **Historical foundations (1986–2022, 72 entries):** backpropagation, LSTM, LeNet, CUDA and general-purpose GPU computing, ImageNet, AlexNet, ResNet, Transformer (Attention Is All You Need), BERT, GPT-1/2/3, Chinchilla, InstructGPT, ChatGPT, Stable Diffusion and more — 57 of their sources are papers
 
 Data principles:
@@ -34,7 +34,7 @@ Full field reference: [`docs/SCHEMA.md`](docs/SCHEMA.md).
 ## Features
 
 - **Timeline & Card views** (`/`, `/en/`): year/month grouping (1986–2026), milestone cards spanning two columns, detail modal with all sources, full-text search, multi-select filters (category, region, year, importance), quick-pick topic and company chips, clickable `#tags`, dark/light theme.
-- **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 672-point timeline opening on the most recent decade (2017–2026), with smooth zoom/pan, adaptive ticks (5-year → hour), minimap, hover tooltips, detail panel, **lanes / mixed** dot layouts, compact filter bar, and ascending 1986 → 2026 jump buttons; **Fit all** shows the full 1986–2026 span.
+- **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 714-point timeline opening on the most recent decade (2017–2026), with smooth zoom/pan, adaptive ticks (5-year → hour), minimap, hover tooltips, detail panel, **lanes / mixed** dot layouts, compact filter bar, and ascending 1986 → 2026 jump buttons; **Fit all** shows the full 1986–2026 span.
 - **Offline ready:** double-click `dist/index.html` after building — CSS is inlined and all links are relative.
 
 ## Tech Stack

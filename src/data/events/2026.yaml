@@ -593,6 +593,33 @@
     - type: official
       title: "OpenAI: Introducing GPT-5.3-Codex-Spark"
       url: https://openai.com/index/introducing-gpt-5-3-codex-spark/
+- id: 2026-02-12-minimax-m2-5
+  date: 2026-02-12
+  category: opensource
+  importance: 4
+  region: cn
+  org: MiniMax
+  tags:
+    - MiniMax-M2.5
+    - 开源模型
+    - 编程
+    - Agent
+  title:
+    zh: MiniMax 发布并开源 M2.5 与 M2.5-Lightning
+    en: MiniMax releases and open-sources M2.5 and M2.5-Lightning
+  summary:
+    zh: MiniMax 发布并开源 MiniMax-M2.5 与 M2.5-Lightning，延续 230B 总参数、10B 激活参数的 MoE 架构与 204.8K 上下文，面向编程、工具调用、搜索与办公任务，经数十万个真实环境强化学习训练；Lightning 版本输出速度稳定在约 100 tokens/秒，官方称编程效率较 M2.1 提升 37%，模型采用 MiniMax Model License。
+    en: MiniMax released and open-sourced MiniMax-M2.5 and M2.5-Lightning, keeping the 230B-total/10B-active MoE architecture and 204.8K context for coding, tool use, search and office work and trained with RL across hundreds of thousands of real-world environments. The Lightning variant sustains about 100 tokens/s, MiniMax reported a 37% coding-efficiency gain over M2.1, and the models ship under the MiniMax Model License.
+  sources:
+    - type: official
+      title: "MiniMax M2.5: Built for Real-World Productivity (MiniMax)"
+      url: https://minimax.io/blog/minimax-m25
+    - type: repo
+      title: MiniMaxAI/MiniMax-M2.5 (Hugging Face)
+      url: https://huggingface.co/MiniMaxAI/MiniMax-M2.5
+    - type: official
+      title: "MiniMax API Docs: Model Release Notes"
+      url: https://platform.minimax.io/docs/release-notes/models
 - id: 2026-02-14-bytedance-doubao-seed-2-0
   date: 2026-02-14
   category: model
@@ -665,6 +692,30 @@
     - type: paper
       title: "Anthropic: Claude Sonnet 4.6 System Card (PDF)"
       url: https://www-cdn.anthropic.com/78073f739564e986ff3e28522761a7a0b4484f84.pdf
+- id: 2026-02-18-moonshot-700m-funding
+  date: 2026-02-18
+  category: business
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - 融资
+    - 估值
+    - 月之暗面
+    - Kimi
+  title:
+    zh: 月之暗面完成逾 7 亿美元融资，估值升至 100 亿美元
+    en: Moonshot AI raises over $700 million at a $10 billion valuation
+  summary:
+    zh: 据彭博社与南华早报报道，月之暗面完成逾 7 亿美元新一轮融资，投后估值由 2025 年底的 43 亿美元升至约 100 亿美元，由阿里巴巴、腾讯、安当资本与 5Y Capital 等老股东联合领投；公司未对报道置评。
+    en: Bloomberg and the South China Morning Post reported that Moonshot AI raised at least $700 million in a new round, lifting its valuation from $4.3 billion at the end of 2025 to about $10 billion, jointly led by existing investors including Alibaba, Tencent, Andon and 5Y Capital; the company did not comment on the reports.
+  sources:
+    - type: news
+      title: Moonshot AI targets US$12 billion valuation as overseas revenue surges for Kimi models (SCMP)
+      url: https://www.scmp.com/tech/tech-trends/article/3343927/moonshot-ai-targets-us12-billion-valuation-overseas-revenue-surges-kimi-models
+    - type: news
+      title: China AI Startup Moonshot Seeks $10 Billion Value in New Funding (Bloomberg)
+      url: https://www.bloomberg.com/news/articles/2026-02-17/china-ai-startup-moonshot-seeks-10-billion-value-in-new-funding
 - id: 2026-02-19-gemini-3-1-pro
   date: 2026-02-19
   category: model
@@ -762,6 +813,30 @@
     - type: official
       title: "Google Cloud: Gemini 3.1 Flash Image (Nano Banana 2) documentation"
       url: https://docs.cloud.google.com/gemini/platform/models/gemini/3-1-flash-image
+- id: 2026-03-02-minimax-fy2025-results
+  date: 2026-03-02
+  category: business
+  importance: 3
+  region: cn
+  org: MiniMax
+  tags:
+    - 财报
+    - 营收
+    - MiniMax
+    - 上市公司
+  title:
+    zh: MiniMax 2025 年营收 7,904 万美元，增长 158.9%
+    en: "MiniMax posts first annual results: 2025 revenue $79.0M, up 158.9%"
+  summary:
+    zh: MiniMax 公布 2025 年年度业绩：全年营收 7,903.8 万美元、同比增长 158.9%，其中 AI 原生产品收入 5,307.5 万美元（占 67.2%），开放平台及其他企业服务 2,596.3 万美元；毛利 2,007.9 万美元、毛利率 25.4%，净亏损 18.72 亿美元（含优先股公允价值变动损失 15.90 亿美元），经调整净亏损 2.509 亿美元。
+    en: MiniMax reported 2025 revenue of $79.038 million, up 158.9% year on year, with AI-native products contributing $53.075 million (67.2%) and the open platform plus enterprise services $25.963 million; gross profit was $20.079 million at a 25.4% margin, the net loss was $1.872 billion including a $1.590 billion fair-value loss on preferred shares, and the adjusted net loss was $250.9 million.
+  sources:
+    - type: filing
+      title: MiniMax Group Inc. Annual Results Announcement for the Year Ended December 31, 2025 (HKEX)
+      url: https://www.hkexnews.hk/listedco/listconews/sehk/2026/0302/2026030202837.pdf
+    - type: official
+      title: MiniMax Global Announces Full Year 2025 Financial Results (MiniMax)
+      url: https://www.minimax.io/news/minimax-global-announces-full-year-2025-financial-results
 - id: 2026-03-03-google-gemini-3-1-flash-lite
   date: 2026-03-03
   category: model
@@ -969,6 +1044,84 @@
     - type: official
       title: "OpenAI: Introducing GPT-5.4 mini and nano"
       url: https://openai.com/index/introducing-gpt-5-4-mini-and-nano/
+- id: 2026-03-18-xiaomi-mimo-v2-pro-omni
+  date: 2026-03-18
+  category: model
+  importance: 4
+  region: cn
+  org: Xiaomi
+  tags:
+    - MiMo-V2-Pro
+    - MiMo-V2-Omni
+    - MiMo-V2-TTS
+    - Agent
+  title:
+    zh: 小米发布 MiMo-V2-Pro、V2-Omni 与 V2-TTS 三款模型
+    en: Xiaomi launches MiMo-V2-Pro, MiMo-V2-Omni and MiMo-V2-TTS
+  summary:
+    zh: 小米发布三款自研模型：旗舰基座 MiMo-V2-Pro 总参数超 1T、激活 42B，采用 1:7 全局/滑动窗口混合注意力与 MTP，支持 100 万 Token 上下文，API 定价 256K 以内每百万输入/输出 1/3 美元、1M 以内 2/6 美元；全模态模型 MiMo-V2-Omni 支持 256K 上下文与文本、图像、视频、音频输入，定价 0.4/2 美元；MiMo-V2-TTS 基于超 1 亿小时数据预训练，支持风格控制、歌声合成与音色克隆。三款模型均为闭源 API 服务，未开放权重。
+    en: "Xiaomi launched three in-house models: the flagship MiMo-V2-Pro with over 1T total and 42B active parameters, 1:7 global-to-sliding-window hybrid attention, MTP and a 1M-token context, priced at $1/$3 per million input/output tokens up to 256K and $2/$6 up to 1M; the omni-modal MiMo-V2-Omni with a 256K context supporting text, image, video and audio input at $0.40/$2; and MiMo-V2-TTS, pretrained on over 100 million hours of data with style control, singing and voice cloning. All three were proprietary API services without open weights."
+  sources:
+    - type: official
+      title: MiMo-V2-Pro (Xiaomi)
+      url: https://mimo.xiaomi.com/mimo-v2-pro/index.html
+    - type: official
+      title: MiMo-V2-Omni (Xiaomi)
+      url: https://mimo.xiaomi.com/mimo-v2-omni/index.html
+    - type: official
+      title: MiMo-V2-TTS (Xiaomi)
+      url: https://mimo.xiaomi.com/mimo-v2-tts/index.html
+- id: 2026-03-18-minimax-m2-7
+  date: 2026-03-18
+  category: opensource
+  importance: 3
+  region: cn
+  org: MiniMax
+  tags:
+    - MiniMax-M2.7
+    - 开源模型
+    - 自进化
+    - Agent
+  title:
+    zh: MiniMax 发布 M2.7：面向软件工程与办公的自进化 Agent 模型
+    en: MiniMax releases M2.7, a self-evolving agent model for software and office work
+  summary:
+    zh: MiniMax 发布 MiniMax-M2.7 与 M2.7-highspeed，官方称其为首个深度参与自身研发的模型，能构建实验中的 Agent 脚手架、技能与记忆，支持 Agent Teams、复杂 Skills 与动态工具搜索；模型面向软件工程与专业办公，延续 M2 系列的 MoE 架构与 204.8K 上下文，API 同步上线，权重于 4 月以非商业许可开放。
+    en: MiniMax released MiniMax-M2.7 and M2.7-highspeed, describing M2.7 as its first model deeply involved in its own development, building the agent scaffolding, skills and memory used in its RL experiments, with Agent Teams, complex skills and dynamic tool search. Aimed at software engineering and professional office work, it keeps the M2 series' MoE architecture and 204.8K context, launched on the API and had its weights released in April under a non-commercial license.
+  sources:
+    - type: official
+      title: "MiniMax M2.7: Early Echoes of Self-Evolution (MiniMax)"
+      url: https://www.minimax.io/news/minimax-m27-en
+    - type: repo
+      title: MiniMaxAI/MiniMax-M2.7 (Hugging Face)
+      url: https://huggingface.co/MiniMaxAI/MiniMax-M2.7
+    - type: official
+      title: "MiniMax API Docs: Model Release Notes"
+      url: https://platform.minimax.io/docs/release-notes/models
+- id: 2026-03-19-xiaomi-60b-ai-investment
+  date: 2026-03-19
+  category: business
+  importance: 4
+  region: cn
+  org: Xiaomi
+  tags:
+    - 小米
+    - AI 投资
+    - 雷军
+    - MiMo
+  title:
+    zh: 小米未来三年拟投入至少 600 亿元用于人工智能
+    en: Xiaomi plans to invest at least RMB 60 billion in AI over three years
+  summary:
+    zh: 在小米新一代 SU7 发布会上，CEO 雷军宣布小米未来三年将在人工智能领域投入至少 600 亿元（约 87 亿美元），覆盖基础模型研发、算力与终端 AI；雷军同时称 2026 年小米在 AI 领域的研发与资本投入将超过 160 亿元，旗下 MiMo-V2-Pro 在 Artificial Analysis 综合智能榜位列全球第八。
+    en: At the launch of Xiaomi's new SU7, CEO Lei Jun said Xiaomi will invest at least RMB 60 billion (about $8.7 billion) in artificial intelligence over the next three years, covering foundation-model research, compute and on-device AI. Lei also said Xiaomi's AI R&D and capital spending would exceed RMB 16 billion in 2026, and that MiMo-V2-Pro ranked eighth globally on Artificial Analysis' intelligence leaderboard.
+  sources:
+    - type: news
+      title: Xiaomi to invest at least $8.7 billion in AI over next three years, CEO says (Reuters)
+      url: https://www.reuters.com/world/asia-pacific/xiaomi-invest-least-87-billion-ai-over-next-three-years-ceo-says-2026-03-19
+    - type: news
+      title: 罗福莉直播小米大模型训练，雷军称今年 AI 研发与资本投入将超 160 亿元 (界面新闻)
+      url: https://www.jiemian.com/article/15107931.html
 - id: 2026-03-20-huawei-ascend-950pr-atlas-350
   date: 2026-03-20
   category: compute
@@ -1161,6 +1314,30 @@
     - type: news
       title: "CNBC: OpenAI closes funding round at an $852 billion valuation"
       url: https://www.cnbc.com/2026/03/31/openai-funding-round-ipo.html
+- id: 2026-03-31-zhipu-fy2025-results
+  date: 2026-03-31
+  category: business
+  importance: 3
+  region: cn
+  org: Zhipu AI (Z.ai)
+  tags:
+    - 财报
+    - 营收
+    - 智谱
+    - 上市公司
+  title:
+    zh: 智谱上市后首份年报：2025 年营收 7.24 亿元，同比增长 131.9%
+    en: "Zhipu posts first annual results: 2025 revenue RMB 724M, up 131.9%"
+  summary:
+    zh: 智谱（02513.HK）公布 2025 年业绩：营收 7.243 亿元人民币、同比增长 131.9%，其中开放平台及 API 收入 1.904 亿元占 26.3%、企业级通用大模型 3.657 亿元占 50.4%、企业级智能体 1.657 亿元占 22.9%；研发开支 31.80 亿元、同比增长 44.9%，年内亏损 47.18 亿元；云端部署毛利率由 3.3% 升至 18.9%。
+    en: "Zhipu (02513.HK) reported 2025 revenue of RMB 724.3 million, up 131.9% year on year: the open platform and API contributed RMB 190.4 million (26.3%), enterprise general-purpose models RMB 365.7 million (50.4%) and enterprise agents RMB 165.7 million (22.9%). R&D spending rose 44.9% to RMB 3.180 billion, the annual loss was RMB 4.718 billion, and cloud-deployment gross margin improved from 3.3% to 18.9%."
+  sources:
+    - type: filing
+      title: Knowledge Atlas Technology (Zhipu) 2025 Annual Results Announcement (HKEX)
+      url: https://www.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033101549.pdf
+    - type: news
+      title: China's Zhipu posts 132% rise in annual revenue on AI boom (Reuters)
+      url: https://www.reuters.com/world/asia-pacific/chinas-zhipu-posts-132-rise-annual-revenue-ai-boom-2026-03-31
 - id: 2026-04-02-gemma-4
   date: 2026-04-02
   category: opensource
@@ -1227,6 +1404,33 @@
     - type: official
       title: "Anthropic: Project Glasswing"
       url: https://www.anthropic.com/glasswing
+- id: 2026-04-07-zhipu-glm-5-1
+  date: 2026-04-07
+  category: opensource
+  importance: 4
+  region: cn
+  org: Zhipu AI (Z.ai), Tsinghua University
+  tags:
+    - GLM-5.1
+    - 开源模型
+    - 编程
+    - 长程任务
+  title:
+    zh: 智谱开源 GLM-5.1：SWE-Bench Pro 58.4%，可运行 8 小时
+    en: Zhipu releases GLM-5.1 under MIT, targeting long-horizon agentic coding
+  summary:
+    zh: 智谱发布并开源 GLM-5.1（MIT 许可），面向长程智能体工程，支持 200K 输入与 128K 输出，可在单次任务中自主规划、执行与迭代最长 8 小时；官方称 SWE-Bench Pro 得 58.4% 超过 GPT-5.4 的 57.7% 与 Claude Opus 4.6 的 57.3%，Terminal-Bench 2.0 得 63.5%、NL2Repo 42.7%、CyberGym 68.7%，Artificial Analysis 智能指数 51 为当时开源最高。
+    en: Zhipu released GLM-5.1 under MIT for long-horizon agentic engineering, supporting 200K input and 128K output tokens and working autonomously through planning, execution and revision for up to eight hours in a single run. Zhipu reported 58.4% on SWE-Bench Pro, ahead of GPT-5.4 at 57.7% and Claude Opus 4.6 at 57.3%, plus 63.5% on Terminal-Bench 2.0, 42.7% on NL2Repo and 68.7 on CyberGym, and its Artificial Analysis Intelligence Index score of 51 was then the highest among open-weights models.
+  sources:
+    - type: official
+      title: "GLM-5.1: Towards Long-Horizon Tasks (Z.ai)"
+      url: https://z.ai/blog/glm-5.1
+    - type: repo
+      title: zai-org/GLM-5.1 (Hugging Face)
+      url: https://huggingface.co/zai-org/GLM-5.1
+    - type: official
+      title: Z.AI Release Notes
+      url: https://docs.z.ai/release-notes/new-released
 - id: 2026-04-08-meta-muse-spark
   date: 2026-04-08
   category: model
@@ -1381,6 +1585,30 @@
     - type: official
       title: "OpenAI: Introducing GPT-Rosalind for life sciences research"
       url: https://openai.com/index/introducing-gpt-rosalind/
+- id: 2026-04-20-moonshot-kimi-k2-6
+  date: 2026-04-20
+  category: opensource
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - Kimi K2.6
+    - 开源模型
+    - Agent Swarm
+    - 多模态
+  title:
+    zh: 月之暗面开源 Kimi K2.6：Agent Swarm 扩至 300 子智能体
+    en: Moonshot open-sources Kimi K2.6 with a 300-sub-agent Agent Swarm
+  summary:
+    zh: 月之暗面发布并开源 Kimi K2.6（修改版 MIT 许可），维持 1 万亿总参数、32B 激活的 MoE 与 256K 上下文，加入 400M 参数 MoonViT 视觉编码器，原生支持文本、图像与视频输入；Agent Swarm 从 100 个子智能体/1500 步扩展至 300 个子智能体/4000 步协同，官方称 SWE-bench Verified 80.2%、SWE-bench Pro 58.6%、Terminal-Bench 2.0 66.7%、HLE-Full（带工具）54.0%，API 定价每百万输入/输出 0.95/4.00 美元。
+    en: Moonshot released and open-sourced Kimi K2.6 under a modified MIT license, keeping the 1T-total/32B-active MoE and 256K context while adding a 400M-parameter MoonViT vision encoder for native text, image and video input. Agent Swarm scales from 100 sub-agents and 1,500 steps to 300 sub-agents and 4,000 coordinated steps; Moonshot reported 80.2% on SWE-bench Verified, 58.6% on SWE-bench Pro, 66.7% on Terminal-Bench 2.0 and 54.0% on HLE-Full with tools, with API pricing of $0.95/$4.00 per million input/output tokens.
+  sources:
+    - type: official
+      title: "Kimi K2.6 Tech Blog: Advancing Open-Source Coding (Moonshot AI)"
+      url: https://www.kimi.ai/blog/kimi-k2-6
+    - type: repo
+      title: moonshotai/Kimi-K2.6 (Hugging Face)
+      url: https://huggingface.co/moonshotai/Kimi-K2.6
 - id: 2026-04-21-openai-gpt-image-2
   date: 2026-04-21
   category: model
@@ -1452,6 +1680,33 @@
     - type: repo
       title: openai/privacy-filter (Hugging Face)
       url: https://huggingface.co/openai/privacy-filter
+- id: 2026-04-22-xiaomi-mimo-v2-5
+  date: 2026-04-22
+  category: opensource
+  importance: 4
+  region: cn
+  org: Xiaomi
+  tags:
+    - MiMo-V2.5
+    - 开源模型
+    - 多模态
+    - 长上下文
+  title:
+    zh: 小米开源 MiMo-V2.5：310B-A15B、原生视觉与音频、1M 上下文
+    en: Xiaomi open-sources MiMo-V2.5, a 310B-A15B omni-modal model with 1M context
+  summary:
+    zh: 小米发布并全面开源 MiMo-V2.5，采用 310B 总参数、15B 激活参数的 Sparse MoE 架构，在 48T Token 上训练，支持文本、图像、视频与音频输入；语言骨干继承 MiMo-V2-Flash 的混合滑动窗口注意力，Base 版支持 256K 上下文、后训练版扩展至 100 万 Token，权重以 FP8（E4M3）混合精度与 MIT 许可发布。
+    en: Xiaomi released and fully open-sourced MiMo-V2.5, a 310B-total/15B-active sparse MoE trained on 48T tokens with native text, image, video and audio input. Its language backbone inherits MiMo-V2-Flash's hybrid sliding-window attention; the Base checkpoint supports 256K context while the post-trained model reaches 1 million tokens, with weights released in FP8 (E4M3) mixed precision under MIT.
+  sources:
+    - type: official
+      title: Xiaomi MiMo-V2.5 (Xiaomi)
+      url: https://mimo.xiaomi.com/mimo-v2-5
+    - type: repo
+      title: XiaomiMiMo/MiMo-V2.5 (Hugging Face)
+      url: https://huggingface.co/XiaomiMiMo/MiMo-V2.5
+    - type: official
+      title: "Xiaomi MiMo API Platform: Model Release Notes"
+      url: https://platform.xiaomimimo.com/docs/en-US/updates/model
 - id: 2026-04-23-openai-gpt-5-5
   date: 2026-04-23
   category: model
@@ -1533,6 +1788,33 @@
     - type: news
       title: DeepSeek V4—almost on the frontier, a fraction of the price (Simon Willison)
       url: https://simonwillison.net/2026/apr/24/deepseek-v4/
+- id: 2026-04-27-xiaomi-mimo-v2-5-pro
+  date: 2026-04-27
+  category: opensource
+  importance: 4
+  region: cn
+  org: Xiaomi
+  tags:
+    - MiMo-V2.5-Pro
+    - 开源模型
+    - 1T 参数
+    - MIT
+  title:
+    zh: 小米开源 MiMo-V2.5-Pro：1.02T 参数、42B 激活
+    en: Xiaomi open-sources MiMo-V2.5-Pro with 1.02T total and 42B active parameters
+  summary:
+    zh: 小米在 4 月 23 日开放 API 公测后，于 4 月 27 日将 MiMo-V2.5-Pro 权重以 MIT 许可全面开源：总参数 1.02T、每 Token 激活 42B，采用 6:1 滑动窗口/全局混合注意力与三个 MTP 模块，支持 100 万 Token 上下文（Base 256K），权重与 Base 检查点以 FP8（E4M3）混合精度发布。
+    en: "After opening an API public beta on April 23, Xiaomi fully open-sourced MiMo-V2.5-Pro weights under MIT on April 27: 1.02T total and 42B active parameters per token, 6:1 sliding-window-to-global hybrid attention with three MTP modules, and a 1M-token context for the post-trained model (256K for Base), released in FP8 (E4M3) mixed precision along with Base checkpoints."
+  sources:
+    - type: official
+      title: MiMo-V2.5-Pro (Xiaomi)
+      url: https://mimo.xiaomi.com/mimo-v2-5-pro/index.html
+    - type: repo
+      title: XiaomiMiMo/MiMo-V2.5-Pro (Hugging Face)
+      url: https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro
+    - type: official
+      title: "Xiaomi MiMo API Platform: Model Release Notes"
+      url: https://platform.xiaomimimo.com/docs/en-US/updates/model
 - id: 2026-05-05-openai-gpt-5-5-instant
   date: 2026-05-05
   category: model
@@ -1678,6 +1960,30 @@
     - type: official
       title: "OpenAI API: GPT-Realtime-2 Model"
       url: https://developers.openai.com/api/docs/models/gpt-realtime-2
+- id: 2026-05-07-moonshot-series-d-funding
+  date: 2026-05-07
+  category: business
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - 融资
+    - 估值
+    - 月之暗面
+    - 美团
+  title:
+    zh: 月之暗面完成约 20 亿美元融资，估值达 200 亿美元
+    en: Moonshot AI raises about $2 billion at a $20 billion valuation
+  summary:
+    zh: 据 TechCrunch 与彭博社报道，月之暗面完成约 20 亿美元新一轮融资，投后估值达 200 亿美元，由美团旗下龙珠资本领投，清华资本、中国移动与 CPE 源峰等参与；华峰资本披露公司过去六个月累计融资 39 亿美元，估值较 2025 年底的 43 亿美元大幅上升。
+    en: TechCrunch and Bloomberg reported that Moonshot AI raised about $2 billion at a $20 billion valuation, led by Meituan's Long-Z Investments with Tsinghua Capital, China Mobile and CPE Yuanfeng among participants. Financial adviser Huafeng Capital said Moonshot had raised $3.9 billion over the previous six months, a sharp jump from its $4.3 billion valuation at the end of 2025.
+  sources:
+    - type: news
+      title: China's Moonshot AI raises $2B at $20B valuation as demand for open source AI skyrockets (TechCrunch)
+      url: https://techcrunch.com/2026/05/07/chinas-moonshot-ai-raises-2b-at-20b-valuation-as-demand-for-open-source-ai-skyrockets
+    - type: news
+      title: Kimi Chatbot Maker Moonshot AI Valued at $20 Billion in Meituan-Led Round (Bloomberg)
+      url: https://www.bloomberg.com/news/articles/2026-05-07/kimi-chatbot-maker-moonshot-ai-valued-at-20-billion-in-meituan-led-round
 - id: 2026-05-11-state-council-legislative-plan-ai
   date: 2026-05-11
   category: policy
@@ -2071,6 +2377,33 @@
     - type: news
       title: "CNBC: Anthropic disables access to Fable 5, Mythos 5 on government directive"
       url: https://www.cnbc.com/2026/06/12/anthropic-disables-access-to-fable-5-and-mythos-5-to-comply-with-government-directive.html
+- id: 2026-06-12-moonshot-kimi-k2-7-code
+  date: 2026-06-12
+  category: opensource
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - Kimi K2.7 Code
+    - 开源模型
+    - 编程
+    - Agent
+  title:
+    zh: 月之暗面开源 Kimi K2.7 Code：专用编程智能体模型
+    en: Moonshot open-sources Kimi K2.7 Code, a dedicated coding agent model
+  summary:
+    zh: 月之暗面发布并开源 Kimi K2.7 Code（修改版 MIT 许可），基于 K2.6 的 1 万亿总参数、32B 激活 MoE 架构，支持 256K 上下文与 400M 参数 MoonViT 视觉编码器，仅以思考模式运行；官方称相较 K2.6 在 Kimi Code Bench v2 提升 21.8%（62.0 对 50.9）、Program Bench 提升 11.0%、MLS Bench Lite 提升 31.5%，思考 Token 用量降低约 30%；API 定价每百万输入/输出 0.95/4.00 美元，Highspeed 版 1.90/8.00 美元。
+    en: Moonshot released and open-sourced Kimi K2.7 Code under a modified MIT license, built on K2.6's 1T-total/32B-active MoE with a 256K context and 400M-parameter MoonViT encoder and operating in thinking-only mode. Moonshot reported gains over K2.6 of 21.8% on Kimi Code Bench v2 (62.0 vs 50.9), 11.0% on Program Bench and 31.5% on MLS Bench Lite with about 30% fewer reasoning tokens; API pricing is $0.95/$4.00 per million input/output tokens, or $1.90/$8.00 for Highspeed.
+  sources:
+    - type: repo
+      title: moonshotai/Kimi-K2.7-Code (Hugging Face)
+      url: https://huggingface.co/moonshotai/Kimi-K2.7-Code
+    - type: official
+      title: "Kimi Code Docs: What's New (Kimi K2.7 Code, June 12, 2026)"
+      url: https://www.kimi.com/code/docs/en/kimi-code/whats-new.html
+    - type: official
+      title: "Kimi K2.7 Code: Open-Source Agentic Coding Model (Kimi)"
+      url: https://www.kimi.ai/resources/kimi-k2-7-code
 - id: 2026-06-16-deepseek-first-funding-round
   date: 2026-06-16
   category: business
@@ -2131,6 +2464,33 @@
     - type: news
       title: "CNBC: SpaceX to acquire the AI coding startup Cursor for $60 billion"
       url: https://www.cnbc.com/2026/06/16/spacex-spcx-cursor-acquisition-ipo.html
+- id: 2026-06-16-zhipu-glm-5-2
+  date: 2026-06-16
+  category: opensource
+  importance: 4
+  region: cn
+  org: Zhipu AI (Z.ai), Tsinghua University
+  tags:
+    - GLM-5.2
+    - 开源模型
+    - 1M 上下文
+    - IndexShare
+  title:
+    zh: 智谱开源 GLM-5.2：1M 上下文、MIT 许可、IndexShare 架构
+    en: Zhipu releases GLM-5.2 under MIT with 1M context and IndexShare architecture
+  summary:
+    zh: 智谱发布并开源 GLM-5.2（MIT 许可），维持 744B 总参数、40B 激活参数的 MoE 架构，首次提供可稳定工作的 100 万 Token 上下文与最高 128K 输出；新架构 IndexShare 每四个稀疏注意力层复用一个索引器，使 1M 上下文每 Token FLOPs 降低 2.9 倍，改进的 MTP 层将投机解码接受长度最多提升 20%。
+    en: Zhipu released GLM-5.2 under MIT, keeping the 744B-total/40B-active MoE while delivering a solid 1M-token context and up to 128K output tokens for the first time. Its IndexShare architecture reuses one indexer across every four sparse-attention layers, cutting per-token FLOPs by 2.9x at a 1M context, and an improved MTP layer raises speculative-decoding acceptance length by up to 20%.
+  sources:
+    - type: official
+      title: "GLM-5.2: Built for Long-Horizon Tasks (Z.ai)"
+      url: https://z.ai/blog/glm-5.2
+    - type: repo
+      title: zai-org/GLM-5.2 (Hugging Face)
+      url: https://huggingface.co/zai-org/GLM-5.2
+    - type: paper
+      title: "IndexShare: Efficient Sparse Attention Indexing (arXiv)"
+      url: https://arxiv.org/abs/2603.12201
 - id: 2026-06-26-deepseek-dspark
   date: 2026-06-26
   category: opensource
@@ -2777,6 +3137,33 @@
     - type: official
       title: "xAI Docs: Models & Pricing"
       url: https://docs.x.ai/developers/models
+- id: 2026-07-31-minimax-h3
+  date: 2026-07-31
+  category: opensource
+  importance: 4
+  region: cn
+  org: MiniMax
+  tags:
+    - MiniMax H3
+    - 视频生成
+    - 开源模型
+    - 全模态
+  title:
+    zh: MiniMax 发布并开源 H3 全模态视频生成模型：原生立体声、最高 2K
+    en: MiniMax launches and open-sources H3, an omni-modal video model with native stereo audio
+  summary:
+    zh: MiniMax 发布新一代全模态视频生成模型 MiniMax H3，并于 8 月 3 日开源 H3-Base FL2VA 与 Ref2VA 权重：模型统一理解文本、图像、视频与音频，输出 4–15 秒、24fps、最高 2K 且带 32kHz 原生立体声音频的视频，支持 11 种对话语言；Hugging Face 权重采用 MiniMax H3 社区许可，对美国、英国、欧盟、韩国等地区本地商用设额外申请限制，API 768p/2K 定价每秒 0.08/0.13 美元。
+    en: MiniMax launched MiniMax H3, its next-generation omni-modal video model, and open-sourced the H3-Base FL2VA and Ref2VA weights on August 3. H3 understands text, images, video and audio in one context and generates 4–15 second, 24fps videos up to 2K with 32kHz native stereo audio and dialogue in 11 languages; Hugging Face weights use the MiniMax H3 Community License, which requires an extra application for local commercial use in the US, UK, EU and South Korea, and API pricing is $0.08/$0.13 per second at 768p/2K.
+  sources:
+    - type: official
+      title: MiniMax H3 (MiniMax)
+      url: https://minimax.io/blog/minimax-h3
+    - type: official
+      title: "Open General Intelligence: MiniMax H3 Is Now Open Source (MiniMax)"
+      url: https://www.minimax.io/news/minimax-h3-open-source
+    - type: repo
+      title: MiniMaxAI/MiniMax-H3 (Hugging Face)
+      url: https://huggingface.co/MiniMaxAI/MiniMax-H3
 - id: 2026-08-01-openai-ten-advances-mathematics
   date: 2026-08-01
   category: research
@@ -3023,6 +3410,33 @@
     - type: official
       title: "Google DeepMind: Gemini 3.7 Flash Model Card"
       url: https://deepmind.google/models/model-cards/gemini-3-7-flash/
+- id: 2026-08-14-zhipu-glm-5-3
+  date: 2026-08-14
+  category: model
+  importance: 4
+  region: cn
+  org: Zhipu AI (Z.ai), Tsinghua University
+  tags:
+    - GLM-5.3
+    - 编程
+    - 网络安全
+    - Z.ai
+  title:
+    zh: 智谱发布 GLM-5.3：同基座纯后训练，编程提升 50% 并现网络安全能力
+    en: Zhipu launches GLM-5.3, a post-training-only upgrade with emergent cyber capabilities
+  summary:
+    zh: 智谱发布 GLM-5.3，与 GLM-5.2 使用同一 744B 总参数、40B 激活基座，能力提升全部来自后训练：官方称在 Z.ai Code Bench 上较 GLM-5.2 提升 50%，在 Terminal Bench 3.0、Agents' Last Exam 等公开基准取得开源 SOTA，并展现白盒代码审查与漏洞发现能力，联合安全团队累计发现 2,436 个漏洞（其中 1,097 个中高危）；模型发布时权重暂缓，经安全评估后于 8 月 25 日以 GLM-5.3 License 开源。
+    en: "Zhipu released GLM-5.3 on the same 744B-total/40B-active base model as GLM-5.2, with all gains coming from post-training: Zhipu reported a 50% improvement over GLM-5.2 on its Z.ai Code Bench, open-source state of the art on Terminal Bench 3.0 and Agents' Last Exam, and emergent white-box code-review and vulnerability-discovery abilities, with security teams finding 2,436 vulnerabilities including 1,097 medium- and high-severity ones. Weights were held at launch and released on August 25 under the GLM-5.3 License after safety evaluation."
+  sources:
+    - type: official
+      title: "GLM-5.3: Frontier Coding with Emergent Cyber Capabilities (Z.ai)"
+      url: https://z.ai/blog/glm-5.3
+    - type: repo
+      title: zai-org/GLM-5.3 (Hugging Face)
+      url: https://huggingface.co/zai-org/GLM-5.3
+    - type: official
+      title: Z.AI Release Notes
+      url: https://docs.z.ai/release-notes/new-released
 - id: 2026-08-17-openai-ports-pike-8gw
   date: 2026-08-17
   category: compute
@@ -3171,6 +3585,57 @@
     - type: official
       title: Gemini API Release notes (August 26, 2026)
       url: https://ai.google.dev/gemini-api/docs/changelog
+- id: 2026-08-26-zhipu-glm-5-3-flash
+  date: 2026-08-26
+  category: opensource
+  importance: 4
+  region: cn
+  org: Zhipu AI (Z.ai), Tsinghua University
+  tags:
+    - GLM-5.3-Flash
+    - 开源模型
+    - 多模态
+    - MIT
+  title:
+    zh: 智谱开源 GLM-5.3-Flash：320B-A18B 原生多模态
+    en: Zhipu open-sources GLM-5.3-Flash, a 320B-A18B native multimodal model with 1M context
+  summary:
+    zh: 智谱发布并开源 GLM-5.3-Flash（MIT 许可），为 GLM-5 系列首个原生多模态模型：320B 总参数、18B 激活参数、45 层，采用稀疏注意力与线性注意力混合架构及 IndexPool、mHC，在 30T Token 多模态语料上预训练，支持 100 万 Token 上下文；官方称注意力计算与 KV Cache 较 GLM-5.3 分别降低 3.01 倍与 4.44 倍，DeepSWE v1.1 得 63.4、AutomationBench 48.8、GDPval-AA v2 1773，API 输入/输出每百万 0.15/0.50 美元。
+    en: "Zhipu released and open-sourced GLM-5.3-Flash under MIT, the first natively multimodal model in the GLM-5 series: 320B total and 18B active parameters across 45 layers, a hybrid sparse-plus-linear attention architecture with IndexPool and mHC, pretrained on a 30T-token multimodal corpus and supporting a 1M-token context. Zhipu reported 3.01x lower attention compute and 4.44x smaller KV cache than GLM-5.3, 63.4 on DeepSWE v1.1, 48.8 on AutomationBench and 1773 on GDPval-AA v2, with API pricing of $0.15/$0.50 per million input/output tokens."
+  sources:
+    - type: official
+      title: "GLM-5.3-Flash: Frontier Intelligence, Flash Cost (Z.ai)"
+      url: https://z.ai/blog/glm-5.3-flash
+    - type: repo
+      title: zai-org/GLM-5.3-Flash (Hugging Face)
+      url: https://huggingface.co/zai-org/GLM-5.3-Flash
+    - type: official
+      title: "Z.AI Developer Docs: GLM-5.3-Flash/FlashX"
+      url: https://docs.z.ai/guides/vlm/glm-5.3-flash
+- id: 2026-08-26-minimax-h1-2026-results
+  date: 2026-08-26
+  category: business
+  importance: 4
+  region: cn
+  org: MiniMax
+  tags:
+    - 财报
+    - 营收
+    - MiniMax
+    - 上市公司
+  title:
+    zh: MiniMax 上半年营收 1.166 亿美元，同比增长 283%
+    en: MiniMax H1 2026 revenue rises 283% to $116.6 million
+  summary:
+    zh: MiniMax 公布 2026 年上半年业绩：营收 1.166 亿美元、同比增长 283.1%，超过 2025 年全年；开放平台及其他企业服务收入 7,390 万美元、同比增长 703.1% 并占 63.4%，AI 原生产品收入 4,260 万美元、同比增长 100.9%；毛利 2,080 万美元、毛利率 17.9%，净亏损 3.58 亿美元（上年同期 4.02 亿美元），经调整净亏损 2.93 亿美元；CEO 闫俊杰称 8 月 ARR 超过 8 亿美元。
+    en: MiniMax reported first-half 2026 revenue of $116.573 million, up 283.1% year on year and above all of 2025, with the open platform and enterprise services contributing $73.929 million (+703.1%, 63.4% of revenue) and AI-native products $42.644 million (+100.9%). Gross profit was $20.813 million at a 17.9% margin, the net loss was $358.0 million versus $402.2 million a year earlier, and adjusted net loss was $293.0 million; CEO Yan Junjie said annual recurring revenue exceeded $800 million in August.
+  sources:
+    - type: filing
+      title: MiniMax Group Inc. Interim Results Announcement for the Six Months Ended June 30, 2026 (HKEX)
+      url: https://www.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf
+    - type: official
+      title: MiniMax Announces First Half 2026 Financial Results (MiniMax)
+      url: https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160
 - id: 2026-08-27-google-gemini-omni-1-1-flash
   date: 2026-08-27
   category: model
@@ -3197,6 +3662,30 @@
     - type: official
       title: Gemini API Release notes (August 27, 2026)
       url: https://ai.google.dev/gemini-api/docs/changelog
+- id: 2026-08-31-zhipu-h1-2026-results
+  date: 2026-08-31
+  category: business
+  importance: 4
+  region: cn
+  org: Zhipu AI (Z.ai)
+  tags:
+    - 财报
+    - 营收
+    - 智谱
+    - API
+  title:
+    zh: 智谱上半年营收 9.54 亿元，同比增长近 400%
+    en: Zhipu H1 2026 revenue jumps nearly 400% to RMB 954 million
+  summary:
+    zh: 智谱公布 2026 年上半年业绩：营收 9.539 亿元人民币、同比增长 399.7%，其中开放平台及 API 收入 8.252 亿元（占 86.5%，同比增长 2,735.7%），企业级智能体 0.556 亿元（+304.4%），企业级通用大模型 0.670 亿元（-54.6%）；毛利 2.516 亿元，期内亏损 20.72 亿元、同比收窄 12.1%，研发开支 21.31 亿元；GLM MaaS 平台企业及开发者用户超 580 万，公司称 8 月底 MaaS 平台年化收入达 16 亿美元（月度口径）。
+    en: "Zhipu reported first-half 2026 revenue of RMB 953.9 million, up 399.7% year on year: the open platform and API brought in RMB 825.2 million (86.5% of revenue, up 2,735.7%), enterprise agents RMB 55.6 million (+304.4%) and enterprise general-purpose models RMB 67.0 million (-54.6%). Gross profit was RMB 251.6 million, the loss narrowed 12.1% to RMB 2.072 billion and R&D spending was RMB 2.131 billion; the GLM MaaS platform had over 5.8 million enterprise and developer users, and Zhipu said its MaaS platform's annualised revenue reached $1.6 billion on a monthly basis at the end of August."
+  sources:
+    - type: filing
+      title: Z.AI Co., Ltd. Interim Results Announcement for the Six Months Ended June 30, 2026 (HKEX)
+      url: https://www.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101539.pdf
+    - type: news
+      title: China's Zhipu AI revenue quintuples in first half, loss narrows (Reuters)
+      url: https://www.reuters.com/business/retail-consumer/zhipu-ai-first-half-revenue-grows-400-2026-08-31
 - id: 2026-09-01-claude-fable-5-1-mythos-5-1
   date: 2026-09-01
   category: model
@@ -3335,6 +3824,27 @@
     - type: official
       title: NVIDIA to Acquire Hugging Face（NVIDIA Newsroom）
       url: https://nvidianews.nvidia.com/news/nvidia-to-acquire-hugging-face
+- id: 2026-09-03-moonshot-hk-ipo-filing
+  date: 2026-09-03
+  category: business
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - IPO
+    - 港交所
+    - 月之暗面
+    - Kimi
+  title:
+    zh: 月之暗面据报以保密方式提交港股 IPO 申请
+    en: Moonshot AI reportedly files confidentially for a Hong Kong IPO
+  summary:
+    zh: 路透社援引知情人士报道，月之暗面已以保密方式向港交所提交 IPO 申请，计划募资最高约 30 亿美元；报道称公司当前一轮融资估值约 500 亿美元，并已聘请投行筹备上市，Kimi K3 于 7 月发布后企业需求快速增长。
+    en: Reuters, citing sources, reported that Moonshot AI had confidentially filed for a Hong Kong IPO targeting a raise of up to about $3 billion. The report said Moonshot was being valued at about $50 billion in its current funding round and had hired banks for the listing as enterprise demand grew rapidly after the July release of Kimi K3.
+  sources:
+    - type: news
+      title: Chinese AI firm Moonshot files confidentially for Hong Kong IPO, sources say (Reuters)
+      url: https://www.reuters.com/world/asia-pacific/chinese-ai-firm-moonshot-files-confidentially-hong-kong-ipo-sources-say-2026-09-03
 - id: 2026-09-04-claude-fermat-last-theorem-lean
   date: 2026-09-04
   category: research
@@ -3566,6 +4076,33 @@
     - type: official
       title: "OpenAI API: GPT-6 Luna Model"
       url: https://developers.openai.com/api/docs/models/gpt-6-luna
+- id: 2026-09-22-xiaomi-mimo-v2-6
+  date: 2026-09-22
+  category: opensource
+  importance: 4
+  region: cn
+  org: Xiaomi
+  tags:
+    - MiMo-V2.6
+    - 开源模型
+    - 强化学习
+    - 多模态
+  title:
+    zh: 小米开源 MiMo-V2.6 系列：Pro 1.02T，登顶开源智能指数
+    en: Xiaomi open-sources MiMo-V2.6 with Pro at 1.02T, topping open-weights intelligence
+  summary:
+    zh: 小米发布并开源 MiMo-V2.6 系列全模态模型：Pro 为 1.02T 总参数、42B 激活，Flash 为 309B、15B 激活，均支持 1M Token 上下文与文本、图像、视频、音频输入，采用 MIT 许可并同步开源技术报告、7,000 多个 RL 任务环境与训练代码；官方称 Pro 在 Artificial Analysis 智能指数得 46.32，超越 Kimi K3 与 Qwen3.8 Max 成为当时最强开源模型；两模型在不到 6 天内完成 30 步 RL、约 75 万条轨迹，成本约 262 万/85 万美元，Pro-UltraSpeed 输出最高快 20 倍。
+    en: "Xiaomi released and open-sourced the omni-modal MiMo-V2.6 series: Pro with 1.02T total and 42B active parameters and Flash with 309B and 15B, both supporting a 1M-token context and text, image, video and audio input under MIT, released alongside a technical report, more than 7,000 RL task environments and training code. Xiaomi said Pro scored 46.32 on the Artificial Analysis Intelligence Index, surpassing Kimi K3 and Qwen3.8 Max as the strongest open-weights model at the time; both completed 30 RL steps over about 750k trajectories in under six days at reported costs of about $2.62 million for Pro and $850,000 for Flash, with a Pro-UltraSpeed mode up to 20x faster."
+  sources:
+    - type: official
+      title: Introducing MiMo-V2.6 series (Xiaomi)
+      url: https://mimo.xiaomi.com/mimo-v2-6/article
+    - type: repo
+      title: XiaomiMiMo/MiMo-V2.6-Pro-RL (Hugging Face)
+      url: https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL
+    - type: paper
+      title: "MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement (arXiv)"
+      url: https://arxiv.org/abs/2610.11959
 - id: 2026-09-23-google-gemini-3-8-tts
   date: 2026-09-23
   category: model
@@ -3782,6 +4319,30 @@
     - type: official
       title: "Google Cloud: Gemini platform pricing"
       url: https://cloud.google.com/model-garden/pricing
+- id: 2026-10-06-moonshot-pre-ipo-50b
+  date: 2026-10-06
+  category: business
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - 融资
+    - 估值
+    - IPO
+    - 月之暗面
+  title:
+    zh: 月之暗面完成 Pre-IPO 轮融资，估值约 500 亿美元
+    en: Moonshot AI closes pre-IPO round at about $50 billion valuation
+  summary:
+    zh: 彭博社援引知情人士报道，月之暗面已完成上市前最后一轮私募融资，估值约 500 亿美元，并计划于 2027 年第一季度在香港上市；此前 7 月 F 轮融资超 35 亿美元后估值 350 亿美元，9 月已保密递交港股 IPO 申请，路透社称其目标募资最高约 30 亿美元。
+    en: Bloomberg, citing people familiar with the matter, reported that Moonshot AI had closed its final private funding round at a valuation of about $50 billion and was heading toward a Hong Kong IPO in the first quarter of 2027. It had raised over $3.5 billion at a $35 billion valuation in July, confidentially filed for the Hong Kong listing in September, and Reuters reported it was targeting a raise of up to about $3 billion.
+  sources:
+    - type: news
+      title: Moonshot Said to Eye Early 2027 IPO After Value Hits $50 Billion (Bloomberg)
+      url: https://www.bloomberg.com/news/articles/2026-10-06/moonshot-said-to-eye-early-2027-ipo-after-value-hits-50-billion
+    - type: news
+      title: Chinese AI firm Moonshot files confidentially for Hong Kong IPO, sources say (Reuters)
+      url: https://www.reuters.com/world/asia-pacific/chinese-ai-firm-moonshot-files-confidentially-hong-kong-ipo-sources-say-2026-09-03
 - id: 2026-10-07-claude-haiku-5-5
   date: 2026-10-07
   category: model
@@ -4008,6 +4569,33 @@
     - type: official
       title: "Models & Pricing: Search & Fetch API Pricing (DeepSeek API Docs)"
       url: https://api-docs.deepseek.com/quick_start/pricing
+- id: 2026-10-19-minimax-m3-1-flash
+  date: 2026-10-19
+  category: opensource
+  importance: 4
+  region: cn
+  org: MiniMax
+  tags:
+    - MiniMax-M3.1-Flash
+    - 开源模型
+    - 多模态
+    - 低成本
+  title:
+    zh: MiniMax 开源 M3.1 Flash：428B-A23B、1M 上下文
+    en: "MiniMax open-sources M3.1 Flash: 428B-A23B, 1M context and low-cost agents"
+  summary:
+    zh: MiniMax 发布并开源 MiniMax-M3.1-Flash（MiniMax Community License），采用约 428B 总参数、23B 激活参数的原生多模态 MoE 架构，支持文本、图像、视频输入与 100 万 Token 上下文；在 M3 基础上引入全模型稀疏注意力、量化感知训练与 DSpark 投机解码，API 每百万输入/输出 0.15/0.60 美元（缓存输入 0.015 美元），输出速度中位超 170 tokens/秒；官方称 DeepSWE v1.1 73.7%、OSWorld V2 61.7、CyberGym 82%，权重于 10 月 22–23 日公开。
+    en: MiniMax released and open-sourced MiniMax-M3.1-Flash under the MiniMax Community License, a natively multimodal MoE with about 428B total and 23B active parameters supporting text, image and video input and a 1M-token context. Building on M3, it adds sparse attention throughout, quantization-aware training and a DSpark speculative-decoding head; API pricing is $0.15/$0.60 per million input/output tokens ($0.015 cached) with median output speed above 170 tokens/s. MiniMax reported 73.7% on DeepSWE v1.1, 61.7 on OSWorld V2 and 82% on CyberGym, with weights published on October 22–23.
+  sources:
+    - type: official
+      title: "MiniMax M3.1 Flash: Redefining Agent Performance and Cost (MiniMax)"
+      url: https://minimax.io/blog/minimax-m31f
+    - type: repo
+      title: MiniMaxAI/MiniMax-M3.1-Flash (Hugging Face)
+      url: https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash
+    - type: official
+      title: "MiniMax API Docs: Model Release Notes"
+      url: https://platform.minimax.io/docs/release-notes/models
 - id: 2026-10-20-deepseek-deepinfer-open-source
   date: 2026-10-20
   category: opensource
@@ -4056,6 +4644,33 @@
     - type: news
       title: DeepSeek Reportedly Valued at Up to RMB607.8B in Latest Funding Round (AASTOCKS)
       url: https://www.aaastocks.com/en/mobile/News.aspx?NewsID=NOW.1556160&NewsSource=HK6&NewsType=
+- id: 2026-10-23-moonshot-kimi-k3-1-pro
+  date: 2026-10-23
+  category: model
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - Kimi K3.1 Pro
+    - 智能体
+    - 编程
+    - 1M 上下文
+  title:
+    zh: 月之暗面发布 Kimi K3.1 Pro：智能指数 55，API 降价三分之一
+    en: Moonshot releases Kimi K3.1 Pro with 55 on the Intelligence Index and 33% lower API prices
+  summary:
+    zh: 月之暗面发布 Kimi K3.1 Pro，为 K3 的后训练升级版，维持 2.8T 总参数、104B 激活的 MoE 架构、1M 上下文与文本/图像输入；Artificial Analysis 智能指数得 55、较 K3 的 44 提升 11 分，GDPval-AA 得 1846 Elo 位列第三，Terminal-Bench 4.0 得 65.7%，API 价格每百万输入/输出 2/10 美元（缓存输入 0.20 美元），较 K3 低 33%，Highspeed 版速度提升 2–3 倍、价格 4/20 美元；完整权重于 11 月 4 日以 Kimi K3.1 Pro License 发布。
+    en: Moonshot released Kimi K3.1 Pro, a post-trained upgrade to K3 keeping the 2.8T-total/104B-active MoE, 1M-token context and text/image input. Artificial Analysis scored it 55 on its Intelligence Index, 11 points above K3's 44, with 1846 Elo on GDPval-AA for third place and 65.7% on Terminal-Bench 4.0; API pricing is $2/$10 per million input/output tokens ($0.20 cached), 33% below K3, while Highspeed runs 2–3x faster at $4/$20. Full weights followed on November 4 under the Kimi K3.1 Pro License.
+  sources:
+    - type: official
+      title: Introducing Kimi K3.1 Pro (Kimi)
+      url: https://www.kimi.com/blog/kimi-k3-1-pro
+    - type: repo
+      title: moonshotai/Kimi-K3.1-Pro (Hugging Face)
+      url: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+    - type: news
+      title: Kimi K3.1 Pro launches at 4th on the Intelligence Index (Artificial Analysis)
+      url: https://artificialanalysis.ai/articles/kimi-k3-1-pro-launch-benchmarks
 - id: 2026-10-26-anthropic-s1-compute-commitments
   date: 2026-10-26
   category: compute
@@ -4711,6 +5326,51 @@
     - type: paper
       title: Remark on the Riemann Hypothesis（Levent Alpöge 证明公告）
       url: https://alpo.ge/remark.pdf
+- id: 2026-11-23-zhipu-glm-5-4
+  date: 2026-11-23
+  category: model
+  importance: 4
+  region: cn
+  org: Zhipu AI (Z.ai), Tsinghua University
+  tags:
+    - GLM-5.4
+    - Loop Transformer
+    - 泛 Coding
+    - 1M 上下文
+  title:
+    zh: 智谱发布 GLM-5.4：首款 Loop Transformer 旗舰
+    en: Zhipu launches GLM-5.4, its first Loop Transformer flagship on a 750B base
+  summary:
+    zh: 智谱发布 GLM-5.4，为首款采用 Loop Transformer 架构的旗舰模型：基于约 750B 参数的 GLM-5 基座，将其中 28 层改为共享权重并循环执行两轮，配合逐 Token 门控、跨轮共享 KV Cache 与复用稀疏注意力索引，官方称以 750B 规模达到 2–3T 级模型智能水平；模型支持 1M 上下文与最高 128K 输出，新增图像、视频、文件等多模态输入并面向视频制作、3D 建模、游戏与 CAD 等“泛 Coding”场景，即日向 GLM Coding Plan 用户开放，API 待安全评估后上线，权重计划开源。
+    en: 'Zhipu launched GLM-5.4, its first flagship built on a Loop Transformer: on a roughly 750B-parameter GLM-5 base, 28 layers share weights and run twice with per-token gates, cross-pass KV-cache sharing and reused sparse-attention indices, which Zhipu says gives 2–3T-class intelligence at 750B scale. It supports a 1M-token context and up to 128K output, adds image, video and file inputs for video production, 3D modelling, games and CAD under its "generalized coding" push, and was available to GLM Coding Plan users immediately; API access was pending safety review and weights were planned for open release.'
+  sources:
+    - type: official
+      title: "GLM-5.4: Generalized Coding with Our First Loop Transformer (Z.ai)"
+      url: https://z.ai/blog/glm-5.4
+    - type: official
+      title: 智谱AI开放文档：GLM-5.4 概览
+      url: https://docs.bigmodel.cn/cn/guide/models/glm-5.4
+- id: 2026-11-24-xiaomi-q3-2026-results
+  date: 2026-11-24
+  category: business
+  importance: 3
+  region: cn
+  org: Xiaomi
+  tags:
+    - 财报
+    - 研发投入
+    - MiMo-V3
+    - 小米
+  title:
+    zh: 小米 Q3 研发支出 92 亿元，披露 MiMo-V3 架构
+    en: Xiaomi spends RMB 9.2B on R&D in Q3 and unveils HySparse2 for MiMo-V3
+  summary:
+    zh: 小米 2026 年第三季度业绩显示，Q3 研发开支 92 亿元人民币（同比 +2.0%），前三季度累计 274 亿元、同比增长 16.5%；业绩公告称 9 月开源 MiMo-V2.6 系列，Pro 版每任务成本仅为同等智能海外模型的约 1/20–1/60，并披露下一代 MiMo-V3 的核心架构 HySparse2，面向多轮 Agent 任务与长上下文优化；同时展示集成自研玄戒 O3/O100/D100 的 AI Cube 原型，可在本地运行 120B 与 3B 大模型。
+    en: Xiaomi's Q3 2026 results showed R&D expenses of RMB 9.2 billion in the quarter (up 2.0% year on year) and RMB 27.4 billion for the first nine months (up 16.5%). The announcement noted the September open-sourcing of MiMo-V2.6, whose Pro version costs about 1/20 to 1/60 per task of overseas models at comparable intelligence, and disclosed HySparse2, the core architecture of the next-generation MiMo-V3 for multi-turn agentic tasks and long contexts. It also showed an AI Cube prototype integrating Xiaomi's XRING O3, O100 and D100 chips that runs 120B and 3B models locally.
+  sources:
+    - type: filing
+      title: Xiaomi Corporation Results Announcement for the Three and Nine Months Ended September 30, 2026 (HKEX)
+      url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf
 - id: 2026-11-25-tencent-oridtp-nature
   date: 2026-11-25
   category: research
@@ -4853,6 +5513,33 @@
     - type: repo
       title: MedGemma 2 collection (Hugging Face)
       url: https://huggingface.co/collections/google/medgemma-2
+- id: 2026-12-03-minimax-m4
+  date: 2026-12-03
+  category: model
+  importance: 4
+  region: cn
+  org: MiniMax
+  tags:
+    - MiniMax M4
+    - 2.74T
+    - 多模态
+    - 开源计划
+  title:
+    zh: MiniMax 发布 M4：2.74T 参数、66B 激活、1M 上下文
+    en: "MiniMax launches M4: 2.74T total and 66B active parameters with 1M context"
+  summary:
+    zh: MiniMax 发布旗舰模型 MiniMax M4：原生多模态 MoE 架构，总参数 2.74T、每 Token 激活 66B，支持文本、图像、视频输入与 100 万 Token 上下文，采用 28 个领域专用 RL 专家并行训练再以多教师同策略蒸馏（MOPD）合并；API 定价每百万输入/输出 0.80/3.10 美元（缓存输入 0.05 美元），输出速度约 100 tokens/秒。官方称其在 30 项自报基准中 27 项领先开源模型，Artificial Analysis 智能指数 47；模型权重将在完成内外部安全评估后开源，技术报告与代码仓库已上线。
+    en: MiniMax launched its flagship MiniMax M4, a natively multimodal MoE with 2.74T total and 66B active parameters per token, a 1M-token context and text, image and video input, trained with 28 domain-specialised RL experts in parallel and merged via multi-teacher on-policy distillation (MOPD). API pricing is $0.80/$3.10 per million input/output tokens ($0.05 cached) at about 100 tokens/s; MiniMax said it led open models on 27 of 30 self-reported benchmarks and Artificial Analysis scored it 47 on its Intelligence Index. Weights are to be open-sourced after internal and third-party safety evaluation, with the technical report and repository already published.
+  sources:
+    - type: official
+      title: "MiniMax M4: The Intelligence Frontier Under Compute Constraints (MiniMax)"
+      url: https://www.minimax.io/blog/m4
+    - type: repo
+      title: MiniMax-AI/MiniMax-M4 (GitHub)
+      url: https://github.com/MiniMax-AI/MiniMax-M4
+    - type: official
+      title: "MiniMax API Docs: Model Release Notes"
+      url: https://platform.minimax.io/docs/release-notes/models
 - id: 2026-12-08-google-magenta-realtime-3
   date: 2026-12-08
   category: opensource

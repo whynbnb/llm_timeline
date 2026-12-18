@@ -311,6 +311,29 @@
     - type: gov
       title: 政府工作报告（2024年3月5日，中国政府网）
       url: https://www.gov.cn/yaowen/liebiao/202403/content_6939153.htm
+- id: 2024-03-05-minimax-alibaba-600m-funding
+  date: 2024-03-05
+  category: business
+  importance: 4
+  region: cn
+  org: MiniMax, Alibaba
+  tags:
+    - 融资
+    - 阿里巴巴
+    - MiniMax
+  title:
+    zh: MiniMax 获阿里领投 6 亿美元融资，估值超 25 亿美元
+    en: MiniMax raises $600 million led by Alibaba at a $2.5 billion valuation
+  summary:
+    zh: 彭博社报道阿里巴巴领投至少 6 亿美元融资，MiniMax 投后估值超过 25 亿美元，红杉中国等参与；据其港股招股书，2024 年 Pre-B 系列合计募资 6.54 亿美元、隐含投后估值 25.54 亿美元，上市前阿里持股超 13%，为最大外部股东。
+    en: Bloomberg reported Alibaba was leading a round of at least $600 million for MiniMax at a post-money valuation above $2.5 billion, with HongShan and others participating; MiniMax's Hong Kong prospectus shows the 2024 Pre-B series raised $654 million at an implied post-money valuation of $2.554 billion, and Alibaba held over 13% before the IPO as its largest external shareholder.
+  sources:
+    - type: news
+      title: Alibaba Backs $2.5 Billion AI Firm in Second Big 2024 Deal (Bloomberg)
+      url: https://www.bloomberg.com/news/articles/2024-03-05/alibaba-backs-2-5-billion-ai-startup-in-second-major-2024-deal
+    - type: filing
+      title: MiniMax Group Inc. Global Offering Prospectus (HKEX)
+      url: https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf
 - id: 2024-03-11-deepseek-vl
   date: 2024-03-11
   category: opensource

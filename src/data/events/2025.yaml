@@ -24,6 +24,33 @@
     - type: gov
       title: Federal Register：Framework for Artificial Intelligence Diffusion（90 FR 4544，2025-01-15 刊发）
       url: https://www.federalregister.gov/documents/2025/01/15/2025-00636/framework-for-artificial-intelligence-diffusion
+- id: 2025-01-15-minimax-01-open-source
+  date: 2025-01-15
+  category: opensource
+  importance: 4
+  region: cn
+  org: MiniMax
+  tags:
+    - MiniMax-01
+    - 开源模型
+    - 线性注意力
+    - 长上下文
+  title:
+    zh: MiniMax 开源 MiniMax-01：456B 参数、4M 上下文
+    en: MiniMax open-sources MiniMax-01 with 456B parameters and 4M-token context
+  summary:
+    zh: MiniMax 开源 MiniMax-Text-01 与 MiniMax-VL-01：Text-01 采用 456B 总参数、45.9B 激活参数的 MoE 与 7:1 的 Lightning Attention/Softmax 混合注意力架构，训练上下文 100 万 Token、推理可外推至 400 万 Token；VL-01 使用 5120 亿视觉语言 Token 继续训练。官方称 400 万 Token NIAH 准确率 100%，多项基准接近 GPT-4o 与 Claude 3.5 Sonnet。
+    en: "MiniMax open-sourced MiniMax-Text-01 and MiniMax-VL-01: Text-01 uses an MoE with 456B total and 45.9B activated parameters plus a 7:1 hybrid of Lightning Attention and Softmax attention, trained at a 1-million-token context and extrapolating to 4 million tokens at inference, while VL-01 was further trained on 512 billion vision-language tokens. MiniMax reported 100% accuracy on the 4-million-token NIAH test and performance close to GPT-4o and Claude 3.5 Sonnet on many benchmarks."
+  sources:
+    - type: official
+      title: "MiniMax-01 is Now Open-Source: Scaling Lightning Attention for the AI Agent Era (MiniMax)"
+      url: https://www.minimax.io/news/minimax-01-series-2
+    - type: repo
+      title: MiniMax-AI/MiniMax-01 (GitHub)
+      url: https://github.com/MiniMax-AI/MiniMax-01
+    - type: paper
+      title: "MiniMax-01: Scaling Foundation Models with Lightning Attention (arXiv)"
+      url: https://arxiv.org/abs/2501.08313
 - id: 2025-01-20-deepseek-r1
   date: 2025-01-20
   category: model
@@ -53,6 +80,30 @@
     - type: repo
       title: deepseek-ai/DeepSeek-R1 (Hugging Face)
       url: https://huggingface.co/deepseek-ai/DeepSeek-R1
+- id: 2025-01-20-moonshot-kimi-k1-5
+  date: 2025-01-20
+  category: research
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - Kimi k1.5
+    - 推理模型
+    - 强化学习
+    - 技术报告
+  title:
+    zh: 月之暗面发布 Kimi k1.5 多模态推理模型与技术报告
+    en: Moonshot AI releases Kimi k1.5 multimodal reasoning model and technical report
+  summary:
+    zh: 月之暗面发布 Kimi k1.5 技术报告：模型经文本与视觉联合训练，将强化学习上下文扩展至 128K 并采用 partial rollouts 与在线镜像下降优化，不依赖蒙特卡洛树搜索、价值函数或过程奖励模型；长思维链版本在数学、代码与多模态推理上对标 OpenAI o1，短思维链版本在 AIME、MATH-500、LiveCodeBench 等基准上大幅超过 GPT-4o 与 Claude 3.5 Sonnet，官方称部分指标领先最高 550%。模型未开源权重。
+    en: "Moonshot AI published the Kimi k1.5 technical report: the model was jointly trained on text and vision, scaled its reinforcement-learning context to 128K with partial rollouts and an online mirror-descent optimizer, and avoided Monte Carlo tree search, value functions or process reward models. Moonshot said the long-CoT version matches OpenAI o1 across math, code and multimodal reasoning, while the short-CoT version beats GPT-4o and Claude 3.5 Sonnet by wide margins on AIME, MATH-500 and LiveCodeBench, with gains of up to 550% on some metrics. Weights were not released."
+  sources:
+    - type: repo
+      title: MoonshotAI/Kimi-k1.5 (GitHub)
+      url: https://github.com/MoonshotAI/Kimi-k1.5
+    - type: paper
+      title: "Kimi k1.5: Scaling Reinforcement Learning with LLMs (arXiv)"
+      url: https://arxiv.org/abs/2501.12599
 - id: 2025-01-21-stargate-project
   date: 2025-01-21
   category: compute
@@ -756,6 +807,33 @@
     - type: official
       title: "OpenAI: Introducing GPT-4.1 in the API"
       url: https://openai.com/index/gpt-4-1/
+- id: 2025-04-14-zhipu-glm-4-32b-z1-open-source
+  date: 2025-04-14
+  category: opensource
+  importance: 4
+  region: cn
+  org: Zhipu AI (Z.ai), Tsinghua University
+  tags:
+    - GLM-4-32B
+    - GLM-Z1
+    - 开源模型
+    - MIT
+  title:
+    zh: 智谱开源 GLM-4-32B-0414 与 GLM-Z1 推理系列
+    en: Zhipu open-sources GLM-4-32B-0414 and GLM-Z1 reasoning models
+  summary:
+    zh: 智谱开源 32B 与 9B 的 GLM-4-0414 系列，包括在 15T Token 上预训练的基座模型 GLM-4-32B-0414、推理模型 GLM-Z1-32B-0414、可结合搜索工具的 GLM-Z1-Rumination-32B-0414 及 9B 版本，全部采用 MIT 许可；官方称其工程代码、函数调用、搜索问答与报告生成等能力可对标 GPT-4o、DeepSeek-V3-0324 等更大模型。
+    en: Zhipu open-sourced its 32B and 9B GLM-4-0414 family, including the GLM-4-32B-0414 base pretrained on 15T tokens, the GLM-Z1-32B-0414 reasoning model, the search-augmented GLM-Z1-Rumination-32B-0414 and 9B variants, all under the MIT license. Zhipu said their engineering coding, function calling, search-based Q&A and report generation capabilities are comparable to larger models such as GPT-4o and DeepSeek-V3-0324.
+  sources:
+    - type: repo
+      title: zai-org/GLM-4 (GitHub)
+      url: https://github.com/zai-org/GLM-4
+    - type: repo
+      title: zai-org/GLM-4-32B-0414 (Hugging Face)
+      url: https://huggingface.co/zai-org/GLM-4-32B-0414
+    - type: official
+      title: Z.ai Unveils New GLM Open-Source Models with World-Class Reasoning Performance (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/zai-unveils-new-glm-open-source-models-with-world-class-reasoning-performance-302429306.html
 - id: 2025-04-15-deepseek-app-mau-194m
   date: 2025-04-15
   category: business
@@ -952,6 +1030,33 @@
     - type: repo
       title: deepseek-ai/DeepSeek-Prover-V2 (GitHub)
       url: https://github.com/deepseek-ai/DeepSeek-Prover-V2
+- id: 2025-04-30-xiaomi-mimo-7b
+  date: 2025-04-30
+  category: opensource
+  importance: 4
+  region: cn
+  org: Xiaomi
+  tags:
+    - MiMo-7B
+    - 推理模型
+    - 开源模型
+    - 小米
+  title:
+    zh: 小米开源 MiMo-7B：7B 推理模型，强化学习对标 o1-mini
+    en: Xiaomi open-sources MiMo-7B reasoning model, matching o1-mini
+  summary:
+    zh: 小米 MiMo 团队开源首个大语言模型系列 MiMo-7B，包含 Base、SFT、RL-Zero 与 RL 版本：7B 稠密架构预训练约 25T Token 并加入多 Token 预测（MTP）目标，强化学习使用约 13 万道可自动判分的数学与代码题；MiMo-7B-RL 在 MATH-500 得 95.8%、AIME 2024 得 68.2%、AIME 2025 得 55.4%，官方称达到 OpenAI o1-mini 水平，权重以 MIT 许可开源。
+    en: "Xiaomi's MiMo team open-sourced MiMo-7B, its first LLM series, with Base, SFT, RL-Zero and RL checkpoints: a 7B dense model pretrained on about 25T tokens with a multi-token-prediction objective and RL trained on roughly 130,000 auto-gradable math and coding problems. MiMo-7B-RL scored 95.8% on MATH-500, 68.2% on AIME 2024 and 55.4% on AIME 2025, which Xiaomi said matches OpenAI o1-mini, with weights released under the MIT license."
+  sources:
+    - type: repo
+      title: XiaomiMiMo/MiMo (GitHub)
+      url: https://github.com/XiaomiMiMo/MiMo
+    - type: repo
+      title: XiaomiMiMo/MiMo-7B-RL (Hugging Face)
+      url: https://huggingface.co/XiaomiMiMo/MiMo-7B-RL
+    - type: paper
+      title: "MiMo: Unlocking the Reasoning Potential of Language Model (arXiv)"
+      url: https://arxiv.org/abs/2505.07608
 - id: 2025-05-13-rescind-ai-diffusion-rule
   date: 2025-05-13
   category: policy
@@ -1161,6 +1266,30 @@
     - type: official
       title: "Change Log: 2025-05-28 deepseek-reasoner (DeepSeek API Docs)"
       url: https://api-docs.deepseek.com/updates
+- id: 2025-05-30-xiaomi-mimo-vl-7b
+  date: 2025-05-30
+  category: opensource
+  importance: 3
+  region: cn
+  org: Xiaomi
+  tags:
+    - MiMo-VL
+    - 视觉语言模型
+    - 开源模型
+    - 小米
+  title:
+    zh: 小米开源 MiMo-VL-7B 视觉语言模型，支持图像与视频理解
+    en: Xiaomi open-sources MiMo-VL-7B vision-language model
+  summary:
+    zh: 小米开源 MiMo-VL-7B（SFT 与 RL 版本），以 MiMo-7B 为语言基座，支持文本、图像与视频输入、OCR、GUI 定位及视觉推理；预训练历经四阶段并在末段进行长上下文监督微调，RL 阶段采用混合同策略强化学习统一感知、定位、推理与偏好奖励，权重以 MIT 许可发布。
+    en: Xiaomi open-sourced MiMo-VL-7B in SFT and RL versions, built on the MiMo-7B language backbone and supporting text, image and video input, OCR, GUI grounding and visual reasoning. Pretraining spanned four stages ending in long-context supervised fine-tuning, while the RL stage used mixed on-policy reinforcement learning to unify perception, grounding, reasoning and preference rewards; weights are released under the MIT license.
+  sources:
+    - type: repo
+      title: XiaomiMiMo/MiMo-VL (GitHub)
+      url: https://github.com/XiaomiMiMo/MiMo-VL
+    - type: repo
+      title: XiaomiMiMo/MiMo-VL-7B-RL (Hugging Face)
+      url: https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-RL
 - id: 2025-06-10-openai-o3-pro
   date: 2025-06-10
   category: model
@@ -1871,6 +2000,33 @@
     - type: official
       title: "OpenAI: Introducing GPT-5"
       url: https://openai.com/index/introducing-gpt-5/
+- id: 2025-08-11-zhipu-glm-4-5v
+  date: 2025-08-11
+  category: opensource
+  importance: 3
+  region: cn
+  org: Zhipu AI (Z.ai), Tsinghua University
+  tags:
+    - GLM-4.5V
+    - 视觉推理
+    - 开源模型
+    - MIT
+  title:
+    zh: 智谱开源 GLM-4.5V 视觉推理模型：106B 总参数、12B 激活
+    en: Zhipu open-sources GLM-4.5V vision reasoning model at 106B-A12B
+  summary:
+    zh: 智谱开源 GLM-4.5V（GLM-4.5-Air 的视觉版本），采用 106B 总参数、12B 激活参数的 MoE 架构，新增思考模式开关，覆盖视频理解、前端复刻、视觉定位、复杂文档解析与 GUI Agent 等任务；官方称在 42 个公开视觉语言基准中取得同规模开源模型 SOTA，部分任务可与 Gemini 2.5 Flash 竞争。
+    en: Zhipu open-sourced GLM-4.5V, a vision version of GLM-4.5-Air with 106B total and 12B activated parameters, a new thinking-mode toggle and coverage of video understanding, front-end replication, visual grounding, complex document parsing and GUI agents. Zhipu said it achieves state-of-the-art results among open models of similar size across 42 public vision-language benchmarks and is competitive with Gemini 2.5 Flash on some tasks.
+  sources:
+    - type: repo
+      title: zai-org/GLM-V (GitHub)
+      url: https://github.com/zai-org/GLM-V
+    - type: paper
+      title: "GLM-4.5V and GLM-4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable RL (arXiv)"
+      url: https://arxiv.org/abs/2507.01006
+    - type: official
+      title: 智谱AI开放文档：新品发布（2025-08-11 GLM-4.5V）
+      url: https://docs.bigmodel.cn/cn/update/new-releases
 - id: 2025-08-14-dinov3
   date: 2025-08-14
   category: opensource
@@ -2238,6 +2394,33 @@
     - type: official
       title: "xAI: Grok 4 Fast"
       url: https://spacexsi.com/news/grok-4-fast
+- id: 2025-09-19-xiaomi-mimo-audio-7b
+  date: 2025-09-19
+  category: opensource
+  importance: 3
+  region: cn
+  org: Xiaomi
+  tags:
+    - MiMo-Audio
+    - 语音模型
+    - 开源模型
+    - 小米
+  title:
+    zh: 小米开源 MiMo-Audio-7B：端到端语音大模型
+    en: Xiaomi open-sources MiMo-Audio-7B speech language model and tokenizer
+  summary:
+    zh: 小米开源原生端到端音频语言模型 MiMo-Audio-7B（Base 与 Instruct）及 1.2B 参数音频 Tokenizer，预训练使用超过 1 亿小时音频，首次在语音领域实现基于上下文学习的少样本泛化；官方称 Instruct 版在 MMSU、MMAU、MMAR 等音频理解与语音对话基准取得开源 SOTA，MMAU 总体得 66.0 分，Big Bench Audio S2T 超过 GPT-4o-Audio-Preview。
+    en: Xiaomi open-sourced MiMo-Audio-7B in Base and Instruct versions plus a 1.2B-parameter audio tokenizer, pretrained on more than 100 million hours of audio and showing few-shot in-context learning for speech tasks. Xiaomi said the Instruct model sets open-source state of the art on audio understanding and spoken-dialogue benchmarks including MMSU, MMAU and MMAR, scoring 66.0 overall on MMAU and beating GPT-4o-Audio-Preview on Big Bench Audio S2T.
+  sources:
+    - type: repo
+      title: XiaomiMiMo/MiMo-Audio (GitHub)
+      url: https://github.com/XiaomiMiMo/MiMo-Audio
+    - type: paper
+      title: "MiMo-Audio: Audio Language Models are Few-Shot Learners (Xiaomi)"
+      url: https://mimo.xiaomi.com/paper/mimo-audio
+    - type: repo
+      title: XiaomiMiMo/MiMo-Audio-7B-Instruct (Hugging Face)
+      url: https://huggingface.co/XiaomiMiMo/MiMo-Audio-7B-Instruct
 - id: 2025-09-22-deepseek-v3-1-terminus
   date: 2025-09-22
   category: model
@@ -2845,6 +3028,60 @@
     - type: news
       title: "NBC News: Nvidia becomes the first company worth $5 trillion, powered by the AI frenzy"
       url: https://www.nbcnews.com/business/markets/nvidia-record-five-trillion-ai-bubble-rcna240447
+- id: 2025-10-30-moonshot-kimi-linear
+  date: 2025-10-30
+  category: opensource
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - Kimi Linear
+    - 线性注意力
+    - KDA
+    - 开源模型
+  title:
+    zh: 月之暗面开源 Kimi Linear：48B-A3B 混合线性注意力架构
+    en: Moonshot open-sources Kimi Linear, a 48B-A3B hybrid linear-attention architecture
+  summary:
+    zh: 月之暗面开源 Kimi Linear 混合线性注意力架构及 48B 总参数、3B 激活参数的 Base 与 Instruct 权重（MIT 许可，训练 5.7T Token），核心为 Kimi Delta Attention（KDA）与 MLA 按 3:1 分层混合；官方称在 1.4T Token 公平对照训练中优于全注意力，KV Cache 最多减少 75%，1M 上下文解码吞吐最高提升 6 倍，MMLU-Pro 得 51.0，RULER 128K 得 84.3 且加速 3.98 倍。
+    en: Moonshot open-sourced Kimi Linear, a hybrid linear-attention architecture with 48B-total/3B-active Base and Instruct checkpoints trained on 5.7T tokens under MIT, built on a 3:1 layerwise mix of Kimi Delta Attention (KDA) and MLA. Moonshot said it beats full attention in a fair 1.4T-token comparison, cutting KV-cache use by up to 75% and raising decoding throughput up to 6x at a 1M context, with 51.0 on MMLU-Pro and 84.3 on RULER at 128K with a 3.98x speedup.
+  sources:
+    - type: repo
+      title: MoonshotAI/Kimi-Linear (GitHub)
+      url: https://github.com/MoonshotAI/Kimi-Linear
+    - type: paper
+      title: "Kimi Linear: An Expressive, Efficient Attention Architecture (arXiv)"
+      url: https://arxiv.org/abs/2510.26692
+    - type: repo
+      title: moonshotai/Kimi-Linear-48B-A3B-Instruct (Hugging Face)
+      url: https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct
+- id: 2025-11-06-moonshot-kimi-k2-thinking
+  date: 2025-11-06
+  category: opensource
+  importance: 4
+  region: cn
+  org: Moonshot AI
+  tags:
+    - Kimi K2 Thinking
+    - 开源模型
+    - 推理模型
+    - Agent
+  title:
+    zh: 月之暗面开源 Kimi K2 Thinking 思考型 Agent 模型
+    en: Moonshot open-sources Kimi K2 Thinking, a 1T-parameter thinking agent
+  summary:
+    zh: 月之暗面发布并开源 Kimi K2 Thinking：1 万亿总参数、32B 激活，原生 INT4 量化，256K 上下文，支持边思考边调用工具并可连续执行 200–300 次工具调用；官方称 HLE（带工具）44.9%、BrowseComp 60.2%、SWE-bench Verified 71.3%，第三方 Artificial Analysis 测得 τ²-Bench Telecom 93%、智能指数 67，为当时开源模型最高。
+    en: Moonshot released and open-sourced Kimi K2 Thinking, a 1T-total/32B-active model natively quantized to INT4 with a 256K context, capable of thinking while calling tools and running 200–300 sequential tool calls without intervention. Moonshot reported 44.9% on HLE with tools, 60.2% on BrowseComp and 71.3% on SWE-bench Verified, while Artificial Analysis measured 93% on τ²-Bench Telecom and an Intelligence Index score of 67, then the highest for an open-weights model.
+  sources:
+    - type: official
+      title: Kimi K2 Thinking 模型发布并开源，全面提升 Agent 和推理能力 (Kimi)
+      url: https://platform.kimi.com/blog/posts/k2-think
+    - type: official
+      title: Introducing Kimi K2 Thinking (Moonshot AI)
+      url: https://moonshotai.github.io/Kimi-K2/thinking.html
+    - type: repo
+      title: moonshotai/Kimi-K2-Thinking (Hugging Face)
+      url: https://huggingface.co/moonshotai/Kimi-K2-Thinking
 - id: 2025-11-07-openai-gpt-5-codex-mini
   date: 2025-11-07
   category: model
@@ -3147,6 +3384,33 @@
     - type: official
       title: "Google DeepMind: Build with Nano Banana Pro, our Gemini 3 Pro Image model"
       url: https://deepmind.google/blog/build-with-nano-banana-pro-our-gemini-3-pro-image-model/
+- id: 2025-11-21-xiaomi-mimo-embodied-7b
+  date: 2025-11-21
+  category: opensource
+  importance: 3
+  region: cn
+  org: Xiaomi
+  tags:
+    - MiMo-Embodied
+    - 具身智能
+    - 自动驾驶
+    - 开源模型
+  title:
+    zh: 小米开源 MiMo-Embodied-7B，打通具身智能与自动驾驶
+    en: Xiaomi open-sources MiMo-Embodied-7B spanning embodied AI and autonomous driving
+  summary:
+    zh: 小米发布并全面开源跨域具身基座模型 MiMo-Embodied-7B（MIT 许可），基于 MiMo-VL 架构并以思维链与强化学习做四阶段训练，统一支持可供性推理、任务规划、空间理解与自动驾驶的环境感知、状态预测、驾驶规划；官方称在 17 项具身智能与 12 项自动驾驶基准共 29 项评测中均优于现有开源、闭源及专用模型。
+    en: Xiaomi released and fully open-sourced MiMo-Embodied-7B under MIT, a cross-domain embodied foundation model built on MiMo-VL and trained in four stages with chain-of-thought and RL. It unifies affordance reasoning, task planning and spatial understanding with driving perception, state prediction and planning; Xiaomi said it outperforms existing open, closed and specialised models across all 29 benchmarks covering 17 embodied-AI and 12 autonomous-driving tasks.
+  sources:
+    - type: repo
+      title: XiaomiMiMo/MiMo-Embodied-7B (Hugging Face)
+      url: https://huggingface.co/XiaomiMiMo/MiMo-Embodied-7B
+    - type: repo
+      title: XiaomiMiMo/MiMo-Embodied (GitHub)
+      url: https://github.com/XiaomiMiMo/MiMo-Embodied
+    - type: paper
+      title: "MiMo-Embodied: X-Embodied Foundation Model (arXiv)"
+      url: https://arxiv.org/abs/2511.16518
 - id: 2025-11-24-claude-opus-4-5
   date: 2025-11-24
   category: model
@@ -3244,6 +3508,33 @@
     - type: official
       title: "Google: Gemini 3 Deep Think is now available"
       url: https://blog.google/products-and-platforms/products/gemini/gemini-3-deep-think/
+- id: 2025-12-08-zhipu-glm-4-6v-open-source
+  date: 2025-12-08
+  category: opensource
+  importance: 3
+  region: cn
+  org: Zhipu AI (Z.ai), Tsinghua University
+  tags:
+    - GLM-4.6V
+    - 多模态
+    - 工具调用
+    - 开源模型
+  title:
+    zh: 智谱开源 GLM-4.6V 与 GLM-4.6V-Flash，原生支持工具调用
+    en: Zhipu open-sources GLM-4.6V and GLM-4.6V-Flash with native tool calling
+  summary:
+    zh: 智谱发布并开源 GLM-4.6V（106B-A12B）与 GLM-4.6V-Flash（9B），训练上下文扩展至 128K Token，首次原生集成 Function Calling 能力，可单次处理约 150 页复杂文档、200 页 PPT 或 1 小时视频；官方称在 20 多个主流多模态评测基准取得 SOTA，支持 vLLM 与 SGLang 部署。
+    en: Zhipu released and open-sourced GLM-4.6V (106B-A12B) and GLM-4.6V-Flash (9B), expanding the training context to 128K tokens and adding native function calling for the first time; it can process roughly 150 pages of complex documents, 200 slides or an hour of video in one pass. Zhipu claimed state-of-the-art results on more than 20 popular multimodal benchmarks and supports vLLM and SGLang deployment.
+  sources:
+    - type: official
+      title: "GLM-4.6V: Open Source Multimodal Models with Native Tool Use (Z.ai)"
+      url: https://z.ai/blog/glm-4.6v
+    - type: repo
+      title: zai-org/GLM-V (GitHub)
+      url: https://github.com/zai-org/GLM-V
+    - type: repo
+      title: zai-org/GLM-4.6V (Hugging Face)
+      url: https://huggingface.co/zai-org/GLM-4.6V
 - id: 2025-12-09-agentic-ai-foundation-mcp
   date: 2025-12-09
   category: opensource
@@ -3400,6 +3691,33 @@
     - type: repo
       title: GitHub facebookresearch/sam-audio
       url: https://github.com/facebookresearch/sam-audio
+- id: 2025-12-16-xiaomi-mimo-v2-flash
+  date: 2025-12-16
+  category: opensource
+  importance: 4
+  region: cn
+  org: Xiaomi
+  tags:
+    - MiMo-V2-Flash
+    - 开源模型
+    - MoE
+    - 小米
+  title:
+    zh: 小米开源 MiMo-V2-Flash：309B-A15B MoE
+    en: Xiaomi open-sources MiMo-V2-Flash, a 309B-A15B MoE for coding and agents
+  summary:
+    zh: 小米发布并开源 MiMo-V2-Flash，采用 309B 总参数、15B 激活参数的 MoE 架构，结合 128 Token 滑动窗口、5:1 交错的混合注意力与三层 MTP 模块，支持 256K 上下文，在约 27T Token 上训练；权重与推理代码以 MIT 许可发布并 Day-0 合入 SGLang。官方称 SWE-bench Verified 73.4%、SWE-bench Multilingual 71.7%、AIME 2025 94.1%，推理成本仅为 Claude 4.5 Sonnet 的 2.5%，生成速度翻倍。
+    en: Xiaomi released and open-sourced MiMo-V2-Flash, a 309B-total/15B-active MoE using hybrid attention that interleaves a 128-token sliding window with full attention at a 5:1 ratio plus three multi-token-prediction modules, with a 256K context and training on about 27T tokens. Weights and inference code are MIT-licensed and landed in SGLang on day zero; Xiaomi reported 73.4% on SWE-bench Verified, 71.7% on SWE-bench Multilingual and 94.1% on AIME 2025, with inference cost only 2.5% of Claude 4.5 Sonnet and double the generation speed.
+  sources:
+    - type: official
+      title: Introducing MiMo-V2-Flash (Xiaomi)
+      url: https://mimo.xiaomi.com/mimo-v2-flash
+    - type: repo
+      title: XiaomiMiMo/MiMo-V2-Flash (GitHub)
+      url: https://github.com/XiaomiMiMo/MiMo-V2-Flash
+    - type: repo
+      title: XiaomiMiMo/MiMo-V2-Flash (Hugging Face)
+      url: https://huggingface.co/XiaomiMiMo/MiMo-V2-Flash
 - id: 2025-12-17-chinese-gpu-ipos
   date: 2025-12-17
   category: compute
@@ -3499,6 +3817,60 @@
     - type: news
       title: 智谱、MiniMax陆续通过港交所聆讯 国产AI大模型公司角逐“大模型第一股” (证券时报)
       url: https://www.stcn.com/article/detail/3554740.html
+- id: 2025-12-22-zhipu-glm-4-7
+  date: 2025-12-22
+  category: opensource
+  importance: 4
+  region: cn
+  org: Zhipu AI (Z.ai), Tsinghua University
+  tags:
+    - GLM-4.7
+    - 开源模型
+    - 编程
+    - MIT
+  title:
+    zh: 智谱发布并开源 GLM-4.7：200K 上下文，SWE-bench 73.8%
+    en: Zhipu releases GLM-4.7 under MIT with 200K context and 73.8% SWE-bench
+  summary:
+    zh: 智谱发布并开源 GLM-4.7（355B 总参数、32B 激活，200K 上下文，MIT 许可），重点提升多语言编程、终端任务与工具调用，支持“先思考后行动”与跨轮保留推理；官方称 SWE-bench Verified 73.8%（+5.8）、SWE-bench Multilingual 66.7%（+12.9）、Terminal Bench 2.0 41.0%（+16.5），API 与 Hugging Face、ModelScope 同步上线。
+    en: Zhipu released GLM-4.7 under MIT (355B total/32B active, 200K context), improving multilingual agentic coding, terminal tasks and tool use with think-before-acting and retained reasoning across turns. Zhipu reported 73.8% on SWE-bench Verified (+5.8), 66.7% on SWE-bench Multilingual (+12.9) and 41.0% on Terminal Bench 2.0 (+16.5), available via API, Hugging Face and ModelScope.
+  sources:
+    - type: official
+      title: "GLM-4.7: Advancing the Coding Capability (Z.ai)"
+      url: https://z.ai/blog/glm-4.7
+    - type: repo
+      title: zai-org/GLM-4.7 (Hugging Face)
+      url: https://huggingface.co/zai-org/GLM-4.7
+    - type: official
+      title: Z.AI 开发者文档：GLM-4.7 概览
+      url: https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7
+- id: 2025-12-23-minimax-m2-1
+  date: 2025-12-23
+  category: opensource
+  importance: 3
+  region: cn
+  org: MiniMax
+  tags:
+    - MiniMax-M2.1
+    - 开源模型
+    - 编程
+    - Agent
+  title:
+    zh: MiniMax 开源 M2.1：230B-A10B，强化多语言编程与 Agent
+    en: MiniMax open-sources M2.1 for multilingual coding and agents
+  summary:
+    zh: MiniMax 发布并开源 MiniMax-M2.1（230B 总参数、10B 激活参数的 MoE，204.8K 上下文，修改版 MIT 许可），重点提升 Rust、Java、Go、C++、TypeScript 等多语言编程、代码重构与真实复杂任务表现，并同步上线基于该模型的 MiniMax Code；API 提供 M2.1 与 M2.1-highspeed 两档。
+    en: MiniMax released and open-sourced MiniMax-M2.1 (230B-total/10B-active MoE, 204.8K context, modified MIT), improving multilingual programming in Rust, Java, Go, C++, TypeScript and others, code refactoring and complex real-world tasks, alongside the MiniMax Code product built on it; the API offers M2.1 and M2.1-highspeed tiers.
+  sources:
+    - type: official
+      title: "MiniMax M2.1: Significantly Enhanced Multi-Language Programming (MiniMax)"
+      url: https://minimax.io/news/minimax-m21
+    - type: repo
+      title: MiniMax-AI/MiniMax-M2.1 (GitHub)
+      url: https://github.com/MiniMax-AI/MiniMax-M2.1
+    - type: repo
+      title: MiniMaxAI/MiniMax-M2.1 (Hugging Face)
+      url: https://huggingface.co/MiniMaxAI/MiniMax-M2.1
 - id: 2025-12-29-meta-acquires-manus
   date: 2025-12-29
   category: business
