@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { getUI } from '../lib/i18n';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -10,6 +11,36 @@ interface Props {
 
 const { locale, title, description } = Astro.props;
 const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
+const t = getUI(locale);
+const siteRoot = (Astro.site?.href ?? 'https://whynbnb.github.io/llm_timeline/').replace(/\/?$/, '/');
+const basePath = new URL(siteRoot).pathname;
+let relPath = Astro.url.pathname;
+if (relPath.startsWith(basePath)) relPath = relPath.slice(basePath.length);
+relPath = relPath.replace(/^\/+/, '').replace(/index\.html$/i, '');
+if (relPath && !relPath.endsWith('/')) relPath += '/';
+const zhRel = relPath.startsWith('en/') ? relPath.slice(3) : relPath;
+const enRel = relPath.startsWith('en/') ? relPath : `en/${relPath}`;
+const zhUrl = `${siteRoot}${zhRel}`;
+const enUrl = `${siteRoot}${enRel}`;
+const canonical = locale === 'zh' ? zhUrl : enUrl;
+const feedHref = locale === 'zh' ? `${siteRoot}feed.xml` : `${siteRoot}en/feed.xml`;
+const ogImage = `${siteRoot}og.png`;
+const faviconSvg =
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#f7f5f0"/><circle cx="32" cy="32" r="19" fill="none" stroke="#22252a" stroke-width="4"/><path d="M32 20v13l9 6" fill="none" stroke="#22252a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const faviconHref = `data:image/svg+xml,${encodeURIComponent(faviconSvg)}`;
+const jsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: t.siteName,
+  url: canonical,
+  description,
+  inLanguage: htmlLang,
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: `${siteRoot}?q={search_term_string}`,
+    'query-input': 'required name=search_term_string',
+  },
+}).replace(/</g, '\\u003c');
 ---
 
 <!doctype html>
@@ -21,7 +52,26 @@ const htmlLang = locale === 'zh' ? 'zh-CN' : 'en';
     <meta name="description" content={description} />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#f7f5f0" />
+    <link rel="icon" type="image/svg+xml" href={faviconHref} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="zh-CN" href={zhUrl} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="x-default" href={zhUrl} />
+    <link rel="alternate" type="application/rss+xml" title={t.siteName} href={feedHref} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={t.siteName} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={locale === 'zh' ? 'zh_CN' : 'en_US'} />
+    <meta property="og:locale:alternate" content={locale === 'zh' ? 'en_US' : 'zh_CN'} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
     <title>{title}</title>
+    <script type="application/ld+json" set:html={jsonLd}></script>
     <script is:inline>
       (function () {
         var KEY = 'llm-timeline-theme';

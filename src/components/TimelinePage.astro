@@ -17,6 +17,7 @@ const stats = computeStats(events);
 const grouped = groupByYearMonth(events);
 const yearsDesc = [...stats.years].reverse();
 const buildDate = new Date().toISOString().slice(0, 10);
+const exportBase = locale === 'zh' ? './' : '../';
 
 const catColor: Record<string, string> = {
   model: '#5f86bd',
@@ -503,6 +504,11 @@ function sourceTypeSummary(e: TimelineEvent) {
       title: ...
       url: https://...`}</code></pre>
           <p class="about-note">{t.footerNote}</p>
+          <div class="export-links">
+            <a href={`${exportBase}data/events.json`}>JSON</a>
+            <a href={`${exportBase}data/events.csv`}>CSV</a>
+            <a href="./feed.xml">RSS</a>
+          </div>
         </div>
       </div>
     </section>

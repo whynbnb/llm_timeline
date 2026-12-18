@@ -40,6 +40,7 @@ const isZh = locale === 'zh';
 const homeHref = '../index.html';
 const cardsHref = `${homeHref}?view=cards`;
 const langHref = isZh ? '../en/axis/index.html' : '../../axis/index.html';
+const exportBase = isZh ? '../' : '../../';
 
 const catCount = (k: string) => stats.byCategory[k] ?? 0;
 const regionCount = (k: string) => stats.byRegion[k] ?? 0;
@@ -293,6 +294,11 @@ const clientI18n = {
             <div><b>{stats.firstDate} → {stats.lastDate}</b><span>{t.axisDateRange}</span></div>
           </div>
           <p class="about-note">{t.footerNote}</p>
+          <div class="export-links">
+            <a href={`${exportBase}data/events.json`}>JSON</a>
+            <a href={`${exportBase}data/events.csv`}>CSV</a>
+            <a href="../feed.xml">RSS</a>
+          </div>
         </div>
       </div>
     </section>
