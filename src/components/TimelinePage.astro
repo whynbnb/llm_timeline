@@ -71,6 +71,7 @@ function searchBlob(e: TimelineEvent) {
     e.title.en,
     e.summary.zh,
     e.summary.en,
+    e.sources.map((s) => `${s.title} ${s.url}`).join(' '),
     t.categories[e.category],
     t.regions[e.region],
   ]
@@ -326,7 +327,7 @@ function sourceTypeSummary(e: TimelineEvent) {
                           <p class="event-summary">{e.summary[locale]}</p>
 
                           <div class="event-meta">
-                            <span class="org">{e.org}</span>
+                            <button class="org" type="button" data-org={e.org} title={locale === 'zh' ? `筛选 ${e.org}` : `Filter by ${e.org}`}>{e.org}</button>
                             {e.tags.length > 0 && (
                               <span class="tags">
                                 {e.tags.map((tag) => (
@@ -428,7 +429,7 @@ function sourceTypeSummary(e: TimelineEvent) {
                   <p class="ecard-summary">{e.summary[locale]}</p>
 
                   <div class="ecard-meta">
-                    <span class="org">{e.org}</span>
+                    <button class="org" type="button" data-org={e.org} title={locale === 'zh' ? `筛选 ${e.org}` : `Filter by ${e.org}`}>{e.org}</button>
                     {e.tags.length > 0 && (
                       <span class="tags">
                         {e.tags.map((tag) => (
@@ -815,11 +816,13 @@ function sourceTypeSummary(e: TimelineEvent) {
         });
       }
 
-      // click a tag (in either view or detail modal) to filter by it
+      // click a tag or org (in either view or detail modal) to filter by it
       document.addEventListener('click', (ev) => {
         const tag = ev.target.closest('.tag');
-        if (!tag) return;
-        input.value = tag.dataset.tag || '';
+        const org = ev.target.closest('button.org');
+        if (!tag && !org) return;
+        if (tag) input.value = tag.dataset.tag || '';
+        else input.value = org.dataset.org || org.textContent || '';
         state.q = norm(input.value);
         closeDetail();
         apply();
@@ -1083,8 +1086,14 @@ function sourceTypeSummary(e: TimelineEvent) {
         window.__setTheme(window.__getTheme() === 'light' ? 'dark' : 'light');
       });
 
-      // "/" focuses search, Escape closes modal / blurs search
+      // "/" or Cmd/Ctrl+K focuses search, Escape closes modal / blurs search
       document.addEventListener('keydown', (ev) => {
+        if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === 'k') {
+          ev.preventDefault();
+          input.focus();
+          input.select();
+          return;
+        }
         if (ev.key === 'Escape' && overlay && !overlay.hidden) {
           closeDetail();
           return;

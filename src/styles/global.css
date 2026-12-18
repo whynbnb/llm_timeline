@@ -3844,3 +3844,21 @@ html[data-theme='dark'] .today-input {
   border-color: var(--text-dim);
   background: var(--chip-bg);
 }
+
+/* Clickable organization name in timeline/card views */
+button.org {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+button.org:hover {
+  color: var(--text);
+  text-decoration: underline;
+}

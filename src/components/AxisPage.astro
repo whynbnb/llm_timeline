@@ -32,6 +32,13 @@ const axisData = events.map((e) => ({
   tags: e.tags,
   title: e.title[locale],
   summary: e.summary[locale],
+  searchText: [
+    e.title.zh,
+    e.title.en,
+    e.summary.zh,
+    e.summary.en,
+    ...e.sources.flatMap((s) => [s.title, s.url]),
+  ].join(' '),
   sources: e.sources,
 }));
 const dataJson = JSON.stringify(axisData).replace(/</g, '\\u003c');
@@ -353,7 +360,7 @@ const clientI18n = {
         .map((e) => {
           const t = Date.UTC(+e.date.slice(0, 4), +e.date.slice(5, 7) - 1, +e.date.slice(8, 10));
           const search = [
-            e.id, e.date, e.org, e.tags.join(' '), e.title, e.summary,
+            e.id, e.date, e.org, e.tags.join(' '), e.title, e.summary, e.searchText || '',
             I18N.catLabels[catIdx[e.category]] || '', I18N.regionLabels[e.region] || '',
           ].join(' ').toLowerCase();
           return Object.assign({}, e, {
@@ -1616,6 +1623,12 @@ const clientI18n = {
 
       // keyboard
       document.addEventListener('keydown', (ev) => {
+        if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === 'k') {
+          ev.preventDefault();
+          searchInput.focus();
+          searchInput.select();
+          return;
+        }
         if (ev.target && /input|textarea/i.test(ev.target.tagName || '')) {
           if (ev.key === 'Escape' && ev.target === searchInput) searchInput.blur();
           return;
