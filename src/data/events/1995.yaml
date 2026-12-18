@@ -1,0 +1,24 @@
+# AI 时间线 · 1995 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+
+- id: 1995-09-01-cortes-vapnik-svm
+  date: 1995-09-01
+  category: research
+  importance: 4
+  region: us
+  org: AT&T Bell Laboratories
+  tags:
+    - 论文
+    - SVM
+    - 支持向量机
+    - 统计学习
+  title:
+    zh: Cortes 与 Vapnik 发表 SVM 论文：支持向量网络
+    en: Cortes and Vapnik publish Support-vector networks, defining the SVM
+  summary:
+    zh: Corinna Cortes 与 Vladimir Vapnik 在《Machine Learning》第 20 卷第 3 期（1995 年 9 月，273–297 页）发表《Support-vector networks》，提出软间隔支持向量机：通过核技巧把样本映射到高维特征空间并构造最大间隔线性决策面，以松弛变量处理不可分数据，在手写数字识别等任务上展示泛化优势，成为统计学习与核方法的奠基论文。
+    en: 'Corinna Cortes and Vladimir Vapnik published "Support-vector networks" in Machine Learning 20(3), September 1995, pp. 273–297, introducing the soft-margin support vector machine: inputs are mapped into a high-dimensional feature space where a maximum-margin linear decision surface is constructed, with slack variables handling non-separable data. It showed strong generalization on tasks such as handwritten digit recognition and became a foundational paper for statistical learning and kernel methods.'
+  sources:
+    - type: paper
+      title: Support-vector networks (Machine Learning 20:273–297)
+      url: https://link.springer.com/article/10.1007/BF00994018

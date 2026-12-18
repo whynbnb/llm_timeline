@@ -84,3 +84,27 @@
     - type: official
       title: Google supercharges machine learning tasks with TPU custom chip (Google Cloud Blog)
       url: https://cloud.google.com/blog/products/ai-machine-learning/google-supercharges-machine-learning-tasks-with-custom-chip
+- id: 2016-09-12-deepmind-wavenet
+  date: 2016-09-12
+  category: research
+  importance: 4
+  region: uk
+  org: DeepMind, Google
+  tags:
+    - 论文
+    - WaveNet
+    - 语音合成
+    - 生成模型
+  title:
+    zh: DeepMind 发表 WaveNet：原始音频波形生成模型
+    en: DeepMind posts WaveNet, a generative model for raw audio
+  summary:
+    zh: DeepMind 在 arXiv 发表 WaveNet，用空洞因果卷积直接对 16kHz 原始音频波形逐样本建模，在英语与普通话 TTS 主观自然度评测中把与人类语音的差距缩小 50% 以上，并展示钢琴音乐生成与语音识别能力；DeepMind 同步发布博客与音频样例，WaveNet 后来用于 Google 助手语音。
+    en: DeepMind posted WaveNet on arXiv, using dilated causal convolutions to model raw 16kHz audio waveforms sample by sample. In English and Mandarin text-to-speech listening tests it reduced the gap to human speech by more than 50%, and it also generated piano music and performed phoneme recognition; DeepMind released a companion blog with samples, and WaveNet technology later powered Google Assistant voices.
+  sources:
+    - type: paper
+      title: "WaveNet: A Generative Model for Raw Audio (arXiv:1609.03499)"
+      url: https://arxiv.org/abs/1609.03499
+    - type: official
+      title: "WaveNet: A generative model for raw audio (Google DeepMind)"
+      url: https://deepmind.google/blog/wavenet-a-generative-model-for-raw-audio

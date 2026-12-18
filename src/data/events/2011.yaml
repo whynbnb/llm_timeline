@@ -1,5 +1,47 @@
 # AI 时间线 · 2011 年事件
 # 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2011-02-16-ibm-watson-jeopardy
+  date: 2011-02-16
+  category: research
+  importance: 4
+  region: us
+  org: IBM
+  tags:
+    - Watson
+    - 问答系统
+    - 自然语言处理
+    - IBM
+  title:
+    zh: IBM Watson 赢得《Jeopardy!》人机问答对决
+    en: IBM's Watson wins the Jeopardy! match against human champions
+  summary:
+    zh: IBM 的 DeepQA 问答系统 Watson 在电视问答节目《Jeopardy!》两场比赛中击败 Ken Jennings 与 Brad Rutter，最终奖金 77,147 美元（对手分别为 24,000 与 21,600 美元）；系统由 10 个机柜、90 台服务器与 2,880 个处理器核心组成，可在约 3 秒内分析线索并给出高置信度答案。
+    en: IBM's DeepQA question-answering system Watson defeated Ken Jennings and Brad Rutter in a two-match Jeopardy! contest, finishing with $77,147 versus $24,000 and $21,600. Built from 10 racks, 90 servers and 2,880 processor cores, Watson analyzed clues and produced high-confidence answers in about three seconds, showcasing natural-language question answering to a mass television audience.
+  sources:
+    - type: official
+      title: Watson, Jeopardy! champion (IBM History)
+      url: https://www.ibm.com/history/watson-jeopardy
+- id: 2011-10-04-apple-siri-iphone-4s
+  date: 2011-10-04
+  category: model
+  importance: 4
+  region: us
+  org: Apple
+  tags:
+    - Siri
+    - 语音助手
+    - iPhone
+    - Apple
+  title:
+    zh: 苹果发布 iPhone 4S，首次引入语音助手 Siri
+    en: Apple introduces Siri with the iPhone 4S
+  summary:
+    zh: 苹果在 Cupertino 发布 iPhone 4S，首次引入语音助手 Siri：用户可用自然语言询问天气、日程与路线等，Siri 以英语（美国、英国、澳大利亚）、法语与德语测试版随 iPhone 4S 于 10 月 14 日上市；这是语音助手进入主流消费电子的标志性节点，也开启了手机端自然语言交互的新阶段。
+    en: Apple unveiled the iPhone 4S in Cupertino and introduced Siri, an intelligent assistant that lets users ask natural-language questions about weather, messages, reminders and directions. Siri launched in beta in English (US, UK, Australia), French and German with the iPhone 4S on October 14, marking a landmark for voice assistants entering mainstream consumer electronics.
+  sources:
+    - type: official
+      title: Apple Launches iPhone 4S, iOS 5 & iCloud (Apple Newsroom)
+      url: https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/
 - id: 2011-12-29-google-brain-large-scale-unsupervised
   date: 2011-12-29
   category: research

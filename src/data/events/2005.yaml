@@ -1,0 +1,24 @@
+# AI 时间线 · 2005 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+
+- id: 2005-10-08-darpa-grand-challenge-stanley
+  date: 2005-10-08
+  category: research
+  importance: 4
+  region: us
+  org: DARPA, Stanford University
+  tags:
+    - 自动驾驶
+    - DARPA
+    - 机器人
+    - 斯坦福
+  title:
+    zh: 斯坦福 Stanley 赢得 DARPA 无人车挑战赛
+    en: Stanford's Stanley wins the 2005 DARPA Grand Challenge
+  summary:
+    zh: 斯坦福大学无人驾驶车 Stanley 在 DARPA Grand Challenge 2005 中完成 132 英里沙漠赛道，用时 6 小时 53 分、平均时速 19.1 英里，赢得 200 万美元奖金；5 支车队完赛，这是自动驾驶车辆首次在长距离越野赛中稳定跑完全程，直接推动了自动驾驶研究热潮。
+    en: Stanford University's autonomous vehicle Stanley completed the 132-mile desert course of the 2005 DARPA Grand Challenge in 6 hours 53 minutes at an average speed of 19.1 mph, winning the $2 million prize. Five teams finished the course, marking the first time autonomous vehicles reliably completed a long-distance off-road race and helping catalyze modern self-driving research.
+  sources:
+    - type: gov
+      title: Grand Challenge (DARPA Innovation Timeline)
+      url: https://www.darpa.mil/about/innovation-timeline/grand-challenge

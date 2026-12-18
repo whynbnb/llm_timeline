@@ -1,0 +1,27 @@
+# AI 时间线 · 1989 年事件
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+
+- id: 1989-12-01-lecun-convnet-zip-code
+  date: 1989-12-01
+  category: research
+  importance: 4
+  region: us
+  org: AT&T Bell Laboratories
+  tags:
+    - 论文
+    - 卷积网络
+    - CNN
+    - 手写识别
+  title:
+    zh: LeCun 等发表卷积网络论文：手写邮政编码识别
+    en: LeCun et al. publish the convolutional network paper on handwritten zip codes
+  summary:
+    zh: Yann LeCun 等人在《Neural Computation》1989 年第 1 卷第 4 期（12 月，541–551 页）发表《Backpropagation Applied to Handwritten Zip Code Recognition》，将误差反向传播与局部感受野、权值共享结合为卷积网络，直接以 16×16 归一化像素识别美国邮政手写邮政编码，在约 7,291 个训练样本上演示端到端字符识别，被视为现代卷积神经网络（CNN）的开端。
+    en: Yann LeCun and colleagues published "Backpropagation Applied to Handwritten Zip Code Recognition" in Neural Computation 1(4), December 1989, pp. 541–551, combining backpropagation with local receptive fields and weight sharing in a convolutional network that recognized U.S. Postal Service handwritten zip-code digits from 16×16 normalized pixels. Trained on about 7,291 examples, it demonstrated end-to-end character recognition and is widely regarded as the beginning of modern convolutional neural networks (CNNs).
+  sources:
+    - type: paper
+      title: Backpropagation Applied to Handwritten Zip Code Recognition (Neural Computation 1(4):541–551)
+      url: https://direct.mit.edu/neco/article/1/4/541/5515/Backpropagation-Applied-to-Handwritten-Zip-Code
+    - type: paper
+      title: Backpropagation Applied to Handwritten Zip Code Recognition (author PDF)
+      url: http://yann.lecun.com/exdb/publis/pdf/lecun-89e.pdf

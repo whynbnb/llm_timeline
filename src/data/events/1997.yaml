@@ -1,5 +1,26 @@
 # AI 时间线 · 1997 年事件
 # 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 1997-05-11-deep-blue-kasparov
+  date: 1997-05-11
+  category: research
+  importance: 5
+  region: us
+  org: IBM
+  tags:
+    - Deep Blue
+    - 国际象棋
+    - 博弈
+    - IBM
+  title:
+    zh: IBM 深蓝击败卡斯帕罗夫，首胜国际象棋世界冠军
+    en: IBM's Deep Blue defeats Garry Kasparov in a six-game chess rematch
+  summary:
+    zh: IBM 深蓝（Deep Blue）在纽约六番棋复赛第六局击败国际象棋世界冠军加里·卡斯帕罗夫，以 3.5–2.5 赢下整场比赛，成为首个在标准比赛时限下战胜在位世界冠军的计算机系统；深蓝使用 32 个处理器，每秒可评估约 2 亿个局面，运算速度达 113.8 亿次浮点运算，被视为专用硬件与搜索算法结合的重大里程碑。
+    en: IBM's Deep Blue defeated reigning world chess champion Garry Kasparov in Game 6 of their six-game rematch in New York, winning the match 3.5–2.5 and becoming the first computer system to beat a reigning world champion under standard tournament time controls. Deep Blue used 32 processors, evaluated about 200 million chess positions per second and reached 11.38 billion floating-point operations per second, marking a landmark for specialized hardware combined with search.
+  sources:
+    - type: official
+      title: Deep Blue (IBM History)
+      url: https://www.ibm.com/history/deep-blue
 - id: 1997-11-01-lstm-paper
   date: 1997-11-01
   category: research

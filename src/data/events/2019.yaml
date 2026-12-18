@@ -111,3 +111,27 @@
     - type: paper
       title: "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (arXiv:1910.10683)"
       url: https://arxiv.org/abs/1910.10683
+- id: 2019-10-30-alphastar-nature
+  date: 2019-10-30
+  category: research
+  importance: 4
+  region: uk
+  org: DeepMind
+  tags:
+    - AlphaStar
+    - 星际争霸
+    - 强化学习
+    - 论文
+  title:
+    zh: DeepMind AlphaStar 登《Nature》：星际争霸大师级
+    en: DeepMind's AlphaStar reaches Grandmaster level in StarCraft II
+  summary:
+    zh: DeepMind 在《Nature》发表 AlphaStar 论文，其智能体在《星际争霸 II》三个种族均达到 Grandmaster 水平，排名高于 Battle.net 上 99.8% 的活跃玩家；训练结合监督学习、自我对弈与多智能体联盟强化学习，并按职业选手标准限制视角与操作频率，是当时最复杂的实时策略游戏 AI 里程碑之一。
+    en: "DeepMind published its AlphaStar paper in Nature: agents reached Grandmaster level in StarCraft II with all three races, ranking above 99.8% of active Battle.net players. Training combined supervised learning, self-play and multi-agent league reinforcement learning under human-like camera and action-rate restrictions, making it one of the most complex real-time strategy game AI milestones of its time."
+  sources:
+    - type: paper
+      title: Grandmaster level in StarCraft II using multi-agent reinforcement learning (Nature)
+      url: https://www.nature.com/articles/s41586-019-1724-z
+    - type: official
+      title: "AlphaStar: Grandmaster level in StarCraft II (Google DeepMind)"
+      url: https://deepmind.google/blog/alphastar-grandmaster-level-in-starcraft-ii-using-multi-agent-reinforcement-learning

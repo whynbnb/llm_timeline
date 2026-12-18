@@ -21,6 +21,27 @@
     - type: paper
       title: "Efficient Estimation of Word Representations in Vector Space (arXiv:1301.3781)"
       url: https://arxiv.org/abs/1301.3781
+- id: 2013-12-19-deepmind-dqn-atari
+  date: 2013-12-19
+  category: research
+  importance: 4
+  region: uk
+  org: DeepMind
+  tags:
+    - 论文
+    - 强化学习
+    - DQN
+    - Atari
+  title:
+    zh: DeepMind 发表 DQN 论文：从像素直学 Atari 游戏
+    en: DeepMind posts the DQN paper on learning Atari games from pixels
+  summary:
+    zh: DeepMind 在 arXiv 发表《Playing Atari with Deep Reinforcement Learning》，提出结合卷积网络与 Q 学习的 DQN，以经验回放从原始像素直接学习控制策略；同一架构与超参数在 7 款 Atari 2600 游戏中，6 款优于此前方法、3 款超过人类专家，开启深度强化学习浪潮。
+    en: DeepMind posted "Playing Atari with Deep Reinforcement Learning" on arXiv, introducing DQN, which combines a convolutional network with Q-learning and experience replay to learn control policies directly from raw pixels. With one architecture and hyperparameter set across seven Atari 2600 games, it beat prior methods on six and surpassed human experts on three, launching the deep reinforcement learning wave.
+  sources:
+    - type: paper
+      title: Playing Atari with Deep Reinforcement Learning (arXiv:1312.5602)
+      url: https://arxiv.org/abs/1312.5602
 - id: 2013-12-20-vae-paper
   date: 2013-12-20
   category: research
