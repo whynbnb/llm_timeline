@@ -21,6 +21,7 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const errors = [];
 const warnings = [];
 const seenIds = new Map();
+const seenZhTitles = new Map();
 let total = 0;
 const catCount = {};
 const regionCount = {};
@@ -128,6 +129,20 @@ for (const file of files) {
         if (typeof v[lang] !== 'string' || v[lang].trim().length < (key === 'title' ? 4 : 10)) {
           err(file, id, `${key}.${lang} is missing or too short`);
         }
+      }
+      if (key === 'title' && typeof v.zh === 'string') {
+        const titleLength = [...v.zh].length;
+        if (titleLength > 40) {
+          err(file, id, `title.zh must be 40 characters or fewer (got ${titleLength})`);
+        }
+        if (seenZhTitles.has(v.zh)) {
+          warn(file, id, `duplicate title.zh (also used by ${seenZhTitles.get(v.zh)})`);
+        } else {
+          seenZhTitles.set(v.zh, id || `${file}#${i + 1}`);
+        }
+      }
+      if (key === 'summary' && typeof v.zh === 'string' && !/\d/.test(v.zh)) {
+        warn(file, id, 'summary.zh has no numeric detail (add parameters, amounts, dates or benchmark scores where possible)');
       }
     }
     // sources

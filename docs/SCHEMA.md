@@ -51,6 +51,8 @@
 ## 校验
 
 ```bash
-npm run validate     # 字段完整性、枚举、id 唯一、日期升序与格式
+npm run validate     # 字段完整性、枚举、id 唯一、日期升序与格式、中文标题 ≤40 字
 npm run check-links  # 检查所有 source URL 可访问（需网络，可用代理）
 ```
+
+校验器还会对重复中文标题、仅媒体来源、摘要缺少数字信息给出警告；git push 触发的 CI 会完整输出这些警告。
