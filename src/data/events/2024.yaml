@@ -2907,6 +2907,33 @@
     - type: news
       title: Waymo's latest funding round boosts it to a $45B valuation (TechCrunch)
       url: https://techcrunch.com/2024/11/05/waymos-latest-funding-round-boosts-it-to-45b-valuation/
+- id: 2024-10-25-zhipu-autoglm-launch
+  date: 2024-10-25
+  category: model
+  importance: 4
+  region: cn
+  org: 智谱 AI (Zhipu AI)
+  tags:
+    - AutoGLM
+    - 智谱
+    - Phone Use
+    - Agent
+  title:
+    zh: 智谱发布 AutoGLM：全球首个手机智能体
+    en: Zhipu launches AutoGLM, the first productized Phone Use agent
+  summary:
+    zh: 2024 年 10 月 25 日，智谱发布首个产品化智能体 AutoGLM，被业内视为全球首个具备 Phone Use 能力的 AI Agent：用户通过文字或语音指令，它即可在安卓手机上模拟人类完成朋友圈点赞评论、复购历史订单、买火车票、点外卖等操作；同期推出可自动操作网页的 AutoGLM-Web 浏览器插件，首批仅向部分清言安卓用户开放内测，并于 2024 年 11 月完成首个由 AI 发出的手机红包。
+    en: "On October 25, 2024, Zhipu released AutoGLM, its first productized agent and what the company and industry called the world's first AI agent with Phone Use capability: from text or voice instructions it could operate an Android phone like a human to like and comment on Moments, reorder past purchases, buy train tickets and order takeout; Zhipu also launched the AutoGLM-Web browser extension and limited the initial Android beta to selected Qingyan users, and in November 2024 AutoGLM sent the first red packet completed end-to-end by AI."
+  sources:
+    - type: official
+      title: AutoGLM 开源：每台手机，都可以成为 AI 手机（智谱）
+      url: https://www.zhipuai.cn/zh/research/145
+    - type: official
+      title: AutoGLM 项目主页
+      url: https://xiao9905.github.io/AutoGLM
+    - type: news
+      title: 智谱AI推出GLM首个产品化智能体AutoGLM（启明创投）
+      url: https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E6%98%9F-%E6%99%BA%E8%B0%B1ai%E6%8E%A8%E5%87%BAglm%E9%A6%96%E4%B8%AA%E4%BA%A7%E5%93%81%E5%8C%96%E6%99%BA%E8%83%BD%E4%BD%93autoglm%EF%BC%8C%E8%BF%8E%E6%8E%A5ai%E7%9A%84%E2%80%9Cphone-use%E2%80%9D%E6%97%B6%E5%88%BB
 - id: 2024-10-31-openai-chatgpt-search
   date: 2024-10-31
   category: model

@@ -1277,6 +1277,33 @@
     - type: repo
       title: openai/codex (GitHub)
       url: https://github.com/openai/codex
+- id: 2025-04-18-bytedance-coze-space-beta
+  date: 2025-04-18
+  category: model
+  importance: 3
+  region: cn
+  org: ByteDance (Coze)
+  tags:
+    - Coze Space
+    - 扣子空间
+    - 字节跳动
+    - Agent
+  title:
+    zh: 字节跳动扣子空间开启内测：通用 Agent
+    en: ByteDance opens Coze Space beta for general-purpose agents
+  summary:
+    zh: 2025 年 4 月 18 日晚，字节跳动旗下扣子（Coze）团队的通用 Agent 产品“扣子空间（Coze Space）”开启内测，数小时内因用户涌入挤爆服务器，邀请码在二手平台被高价交易；产品提供“通用实习生”与“领域专家”两类角色，内置“华泰 A 股观察助手”和“用户研究专家”两个专家 Agent，支持探索/规划双模式，并首批接入飞书多维表格、高德地图、墨迹天气、语音合成等 MCP 工具，可输出网页、PPT 与飞书文档。
+    en: On the evening of April 18, 2025, ByteDance's Coze team opened the invite-only beta of Coze Space, a general-purpose agent product whose servers were overwhelmed within hours and whose invite codes were resold on secondary markets; it offered a general 'intern' plus domain experts (a Huatai A-share assistant and a user-research expert), two modes (Explore and Plan), and MCP integrations including Feishu Bitable, Amap, Moji Weather and speech synthesis, delivering web pages, slide decks and Feishu docs.
+  sources:
+    - type: official
+      title: 扣子空间，开启内测！（火山引擎开发者社区）
+      url: https://developer.volcengine.com/articles/7496711762570379276
+    - type: news
+      title: 字节跳动版“Manus”实测来了（每日经济新闻）
+      url: https://www.nbd.com.cn/articles/2025-04-22/3843168.html
+    - type: news
+      title: 复盘字节扣子空间开发历程：瞄准工作场景，做一个 Agent 系统（晚点LatePost）
+      url: https://news.qq.com/rain/a/20250421A08DRY00
 - id: 2025-04-29-llama-guard-4-prompt-guard-2
   date: 2025-04-29
   category: opensource
@@ -2423,6 +2450,33 @@
     - type: official
       title: "Google Developers Blog: Gemini 2.5 Flash-Lite is now stable and generally available"
       url: https://developers.googleblog.com/en/gemini-25-flash-lite-is-now-stable-and-generally-available/
+- id: 2025-07-22-tencent-codebuddy-ide-beta
+  date: 2025-07-22
+  category: model
+  importance: 4
+  region: cn
+  org: 腾讯云 (Tencent Cloud)
+  tags:
+    - CodeBuddy
+    - 腾讯云
+    - AI IDE
+    - Agent
+  title:
+    zh: 腾讯云 CodeBuddy IDE 内测：产设研一体
+    en: Tencent Cloud opens CodeBuddy IDE beta for full-stack AI development
+  summary:
+    zh: 2025 年 7 月 22 日，腾讯云宣布 CodeBuddy IDE 开启内测，称为首个贯通“产品—设计—研发部署”全流程的 AI 一体化开发工作台，由 Plan、Design、Coding、Deploy 四大智能体协作，支持自然语言生成 PRD 与高保真 UI、Figma 设计稿一键转代码、自动配置数据库并一键部署；国际版整合 Claude、GPT、Gemini，国内版支持混元与 DeepSeek，官方称腾讯内部约 90% 开发岗使用 CodeBuddy，电商活动页开发可由 2 天缩短至 2 小时以内。
+    en: On July 22, 2025, Tencent Cloud opened the beta of CodeBuddy IDE, billed as the first AI development workbench covering product, design and development-deployment end to end through four agents (Plan, Design, Coding and Deploy), natural-language PRDs and hi-fi UI, Figma-to-code, automatic database setup and one-click deployment; the international edition integrated Claude, GPT and Gemini while the China edition used Hunyuan and DeepSeek, and Tencent said about 90% of its developers used CodeBuddy and that an e-commerce campaign page could go from two days to under two hours.
+  sources:
+    - type: official
+      title: 全球首位产设研一体AI全栈工程师，在腾讯「出道」！（腾讯云）
+      url: https://www.wallstreetcn.com/articles/3751652
+    - type: official
+      title: CodeBuddy 官网
+      url: https://codebuddy.ai/
+    - type: news
+      title: 腾讯云内测“产设研一体”IDE 国产AI编程工具加速进化（证券日报网）
+      url: http://www.zqrb.cn/gscy/qiyexinxi/2025-07-22/A1753168303481.html
 - id: 2025-07-23-us-ai-action-plan
   date: 2025-07-23
   category: policy
@@ -2942,6 +2996,33 @@
     - type: official
       title: "Google Cloud: Imagen 4 model documentation (Gemini API / Vertex AI)"
       url: https://cloud.google.com/vertex-ai/generative-ai/docs/models/imagen/4-0-generate
+- id: 2025-08-20-zhipu-autoglm-2
+  date: 2025-08-20
+  category: model
+  importance: 4
+  region: cn
+  org: 智谱 (Z.ai)
+  tags:
+    - AutoGLM
+    - 智谱
+    - 云手机
+    - Agent
+  title:
+    zh: 智谱发布 AutoGLM 2.0：云手机执行助手
+    en: Zhipu launches AutoGLM 2.0 with cloud phones and cloud PCs
+  summary:
+    zh: 2025 年 8 月 20 日，智谱发布并面向公众开放 AutoGLM 2.0，由 GLM-4.5 与 GLM-4.5V 驱动，取消邀请码并在 iOS、安卓与网页端上线；它为 Agent 配备专属云手机与云电脑，可异步跨应用操作美团、京东、抖音、小红书等 40 多款应用，完成点外卖、订票、查房与办公内容发布，且不占用用户本机屏幕与算力；智谱同时开放移动端 API 与开发者生态，计划接入 AI 眼镜、手表与家电，并称单任务成本约 0.2 美元，支付环节仍需用户接管。
+    en: On August 20, 2025, Zhipu released AutoGLM 2.0 to the public without invite codes on iOS, Android and web, powered by GLM-4.5 and GLM-4.5V; the agent runs on a dedicated cloud phone and cloud computer so it can operate 40+ apps such as Meituan, JD, Douyin and Xiaohongshu asynchronously without taking over the user's screen, handling takeout, tickets, hotels and publishing work; Zhipu opened mobile APIs and a developer ecosystem for AI glasses, watches and appliances, cited about $0.2 per task, and still requires the user to approve payment.
+  sources:
+    - type: official
+      title: AutoGLM正式上线：当AI有了自己的手机（GLM大模型）
+      url: https://developer.volcengine.com/articles/7540557887958057002
+    - type: official
+      title: AutoGLM 开源：每台手机，都可以成为 AI 手机（智谱）
+      url: https://www.zhipuai.cn/zh/research/145
+    - type: news
+      title: 智谱发布手机智能体AutoGLM 2.0（科技日报）
+      url: https://www.stdaily.com/web/gdxw/2025-08/20/content_388086.html
 - id: 2025-08-21-deepseek-v3-1
   date: 2025-08-21
   category: model
@@ -3658,6 +3739,33 @@
     - type: official
       title: GitHub Copilot CLI is now in public preview (GitHub Changelog)
       url: https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview
+- id: 2025-09-25-moonshot-kimi-ok-computer
+  date: 2025-09-25
+  category: model
+  importance: 4
+  region: cn
+  org: 月之暗面 (Moonshot AI)
+  tags:
+    - Kimi
+    - OK Computer
+    - 月之暗面
+    - Agent
+  title:
+    zh: Kimi 发布 Agent 模式 OK Computer
+    en: Moonshot launches Kimi agent mode OK Computer
+  summary:
+    zh: 2025 年 9 月 25 日，月之暗面 Kimi 发布 Agent 模式“OK Computer”并开启灰度测试，延续“模型即 Agent”理念，以端到端强化学习将 Kimi K2 训练为原生 Agent；Kimi 可操作自己的虚拟电脑并连续工作数十分钟，掌握文件系统、浏览器、终端、编程、图像与音频生成等 20 多种工具，能交付多页面网站、移动端 Web 应用、可编辑 PPTX，并把最多 100 万行 Excel 数据转成可交互仪表板；官方称 Agent 模式单任务 token 消耗可达常规对话的数十倍，首批开放给曾打赏 Kimi 的用户。
+    en: On September 25, 2025, Moonshot AI launched the Kimi agent mode 'OK Computer' in gray release, training Kimi K2 end-to-end with reinforcement learning into a native agent; Kimi uses its own virtual computer for tens of minutes at a time with 20+ tools spanning the file system, browser, terminal, coding, image and audio generation, delivering multi-page sites, mobile-web apps, editable PPTX and interactive dashboards from up to 1 million rows of Excel data; Moonshot said a single agent task can consume tens of times the tokens of normal chat and first opened access to users who had tipped Kimi.
+  sources:
+    - type: official
+      title: "Kimi.ai on X: Say hi to OK Computer, Kimi's agent mode"
+      url: https://x.com/Kimi_Moonshot/status/1971078467560276160
+    - type: official
+      title: What Is Kimi Agent? Features and Entry Points (Kimi Help Center)
+      url: https://www.kimi.com/en/help/agent/agent-overview
+    - type: news
+      title: Kimi 全新 Agent 模式 OK Computer 启动测试：能开发网站、分析数据（IT之家）
+      url: https://www.ithome.com/0/885/750.htm
 - id: 2025-09-28-tencent-hunyuanimage-3-0
   date: 2025-09-28
   category: opensource
@@ -5107,6 +5215,30 @@
     - type: repo
       title: zai-org/GLM-4.6V (Hugging Face)
       url: https://huggingface.co/zai-org/GLM-4.6V
+- id: 2025-12-08-zhipu-autoglm-open-source
+  date: 2025-12-08
+  category: opensource
+  importance: 3
+  region: cn
+  org: 智谱 (Z.ai)
+  tags:
+    - AutoGLM
+    - 开源
+    - 智谱
+    - Agent
+  title:
+    zh: 智谱开源 AutoGLM：模型 MIT、代码 Apache-2.0
+    en: Zhipu open-sources AutoGLM with MIT models and Apache-2.0 code
+  summary:
+    zh: 2025 年 12 月 8 日，智谱宣布开源 AutoGLM，将训练好的核心模型以 MIT 许可证开放，Phone Use 能力框架、工具链、Android 适配层与示例工程以 Apache-2.0 托管在 GitHub（zai-org/Open-AutoGLM）；开源包包含可直接运行的 Demo，覆盖点外卖、订票、查房等 50 多款高频中文 App，企业也可私有化部署以保留数据和权限控制，官方称希望让每台手机都能拥有自己的手机 Agent。
+    en: On December 8, 2025, Zhipu open-sourced AutoGLM, releasing its trained core models under MIT and its Phone Use framework, toolchain, Android adaptation layer and sample projects under Apache-2.0 on GitHub at zai-org/Open-AutoGLM; the release includes runnable demos covering 50+ high-frequency Chinese apps for tasks such as takeout, tickets and hotel search, and supports private deployment so enterprises keep data and control, with Zhipu framing it as giving every phone its own agent.
+  sources:
+    - type: official
+      title: AutoGLM开源：每台手机，都可以成为AI手机（智谱）
+      url: https://www.zhipuai.cn/zh/research/145
+    - type: repo
+      title: zai-org/Open-AutoGLM (GitHub)
+      url: https://github.com/zai-org/Open-AutoGLM
 - id: 2025-12-09-agentic-ai-foundation-mcp
   date: 2025-12-09
   category: opensource

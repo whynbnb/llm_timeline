@@ -13,14 +13,15 @@ A bilingual (English / Chinese) archive of key AI events from 1986 to today: a *
 
 ## Dataset
 
-**888 events · 1,777 source links · 89% primary sources** (as of 2026-12-21)
+**912 events · 1,853 source links · 87% primary sources** (as of 2026-12-21)
 
-- **Years:** 2023 (104) · 2024 (161) · 2025 (234) · 2026 (304) · historical foundations 1986–2022 (85)
-- **Categories:** `model` 370 · `research` 124 · `opensource` 184 · `business` 102 · `policy` 66 · `compute` 42
-- **Regions:** US 526 · China 281 · UK 37 · EU 23 · Canada 8 · Global 10 · Japan 1 · India 1 · Korea 1
-- **Sources:** official blogs/announcements 981 · papers 209 · media 198 · repos 277 · government 75 · filings 37
+- **Years:** 2023 (104) · 2024 (162) · 2025 (239) · 2026 (322) · historical foundations 1986–2022 (85)
+- **Categories:** `model` 389 · `research` 124 · `opensource` 185 · `business` 106 · `policy` 66 · `compute` 42
+- **Regions:** US 527 · China 304 · UK 37 · EU 23 · Global 10 · Canada 8 · Japan 1 · India 1 · Korea 1
+- **Sources:** official blogs/announcements 1,015 · papers 209 · repos 278 · media 238 · government 76 · filings 37
 - **Deep coverage:** Google / DeepMind, OpenAI, Anthropic, Meta, DeepSeek, xAI (Grok), Moonshot AI (Kimi), MiniMax, Zhipu AI (GLM), Xiaomi (MiMo), Alibaba / Qwen, Tencent (Hunyuan / Hy), Baidu (ERNIE), plus Cohere, Perplexity, Thinking Machines Lab, Sakana AI, Sarvam AI, Scale AI and video & image generation (Sora, Veo, Midjourney, FLUX, Runway, Seedance, Seedream, Kling, Wan, Vidu) — every model release and key event from 2023–2026
 - **Coding agents & IDEs:** official milestones from OpenAI, Anthropic, Google, GitHub, AWS, JetBrains and Replit (Operator, deep research, ChatGPT agent, Agents SDK, MCP, Claude Code / web / agent teams, Codex CLI, Symphony, GitHub Copilot CLI / coding agent / Agent HQ, Cursor 2.0 / 3 / CLI, Kiro, Junie, Replit Agent 3, Antigravity 2.0 / CLI, A2A) alongside widely used third-party tools — Aider, LangChain, AutoGPT, Cline, OpenHands, Goose, Devin 2.0, Windsurf, Warp, Roo Code, Kilo Code, Continue, Conductor, Dify, Coze, OpenCode, Orca, T3 Code, Pi, Amp, Crush, Mistral Vibe, Herdr, Trae 2.0 / SOLO, Qoder, Kimi CLI / Kimi Code, Factory Droid — plus the ACP protocol/registry, coding-agent security incidents (Claude Code npm source leak, Cline CLI and Tensorlake npm attacks) and chat clients including ChatGPT/Claude desktop apps, Open WebUI, LobeChat, Cherry Studio and Chatbox
+- **Personal & office agents:** Tencent WorkBuddy (launch, global expansion, Enterprise, Buddy One / 9B tasks), QClaw (public beta and shutdown), Marvis (OS-level assistant and four AI butlers), Alibaba QoderWork, QwenWork 2.0 and Qwen Personal Agent, ByteDance Doubao Work (launch, 8M DAU / RMB 2B ARR, 12M DAU / RMB 6.5B Feishu ARR), Baidu Dumate, Zhipu AutoGLM 1.0 / 2.0 / open source, Kimi OK Computer and Kimi Work, plus Coze Space and OpenClaw's move to a foundation with Peter Steinberger joining OpenAI
 - **Historical foundations (1986–2022, 85 entries):** backpropagation, LSTM, LeNet, CUDA and general-purpose GPU computing, ImageNet, AlexNet, ResNet, Transformer (Attention Is All You Need), BERT, GPT-1/2/3, Chinchilla, InstructGPT, ChatGPT, Stable Diffusion, LangChain and more — 66 of their sources are papers
 
 Data principles:
@@ -36,7 +37,7 @@ Full field reference: [`docs/SCHEMA.md`](docs/SCHEMA.md).
 
 - **Timeline & Card views** (`/`, `/en/`): year/month grouping (1986–2026), milestone cards spanning two columns, detail modal with all sources, full-text search across titles, companies, tags and source links (`/` or `⌘/Ctrl+K`), multi-select filters (category, region, year, importance, source type and “primary only”), quick-pick topic and company chips, clickable `#tags` and organization names, live statistics, dark/light theme.
 - **Sharing & export:** `#event-<id>` deep links and copy-link in details; timeline search, filters, view and order sync to the URL; JSON/CSV export (`/data/events.json`, `/data/events.csv`) and Chinese/English RSS (`/feed.xml`, `/en/feed.xml`), plus favicon, Open Graph, sitemap and robots.txt.
-- **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 888-point timeline opening on the most recent decade (2017–2026), with smooth zoom/pan, adaptive ticks (5-year → hour), minimap, hover tooltips, deep-linkable detail panel with copy-link, **lanes / mixed** dot layouts, compact filter bar, and ascending 1986 → 2026 jump buttons; **Fit all** shows the full 1986–2026 span.
+- **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 912-point timeline opening on the most recent decade (2017–2026), with smooth zoom/pan, adaptive ticks (5-year → hour), minimap, hover tooltips, deep-linkable detail panel with copy-link, **lanes / mixed** dot layouts, compact filter bar, and ascending 1986 → 2026 jump buttons; **Fit all** shows the full 1986–2026 span.
 - **Global “Today”:** set what “today” is from the header and the whole site hides every event and dot after that date; the axis draws a boundary line and refocuses, and counts update with the filters. The setting is remembered across pages and languages (or open a snapshot with `?asof=YYYY-MM-DD`).
 - **Offline ready:** double-click `dist/index.html` after building — CSS is inlined and all links are relative.
 

@@ -767,6 +767,36 @@
     - type: paper
       title: "Seedance 2.0: Advancing Video Generation for World Complexity (arXiv)"
       url: https://arxiv.org/abs/2604.14148
+- id: 2026-02-12-alibaba-qoderwork-beta
+  date: 2026-02-12
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba (Qoder)
+  tags:
+    - QoderWork
+    - 阿里
+    - 桌面 Agent
+    - Agent
+  title:
+    zh: 阿里 QoderWork 开启公测：本地桌面 Agent
+    en: Alibaba opens QoderWork beta, a local desktop agent
+  summary:
+    zh: 2026 年 2 月 12 日，阿里巴巴 Qoder 团队宣布桌面 Agent 工具 QoderWork 开放公测（1 月 30 日首次发布并开启邀测，3 月 3 日全面开放 Mac 与 Windows）；任务在本地虚拟机中执行，可直接读取授权文件夹、调用本地应用，支持 Word、Excel、PPT、PDF 等专业文档生成，并内置主流 MCP 工具与自定义 Skills，遇到不确定操作会主动向用户确认，官方称其目标是从聊天时代进入桌面智能体时代。
+    en: On February 12, 2026, Alibaba's Qoder team opened public beta for its desktop agent QoderWork, first announced with invite-only testing on January 30 and opened to all Mac and Windows users on March 3; tasks run in a local virtual machine with direct access to authorized folders and local apps, generating Word, Excel, PPT and PDF documents, with built-in MCP tools and custom Skills and confirmations before uncertain actions, as Qoder pitched a shift from chat to desktop agents.
+  sources:
+    - type: official
+      title: QoderWork：不只是聊天，帮你把事情做完的 AI 工作助手（Qoder Blog）
+      url: http://blog.qoder.com/zh/qoder-work
+    - type: official
+      title: QoderWork 官网
+      url: https://qoder.com/qoderwork
+    - type: news
+      title: 阿里发布 QoderWork，人人都能拥有能办事的桌面 AI 助理（极客公园）
+      url: https://www.geekpark.net/news/359739
+    - type: news
+      title: 阿里 QoderWorker 桌面 Agent 全面开放：提供 Mac / Windows 版（IT之家）
+      url: https://www.ithome.com/0/925/437.htm
 - id: 2026-02-13-bytedance-seedream-5-0-lite
   date: 2026-02-13
   category: model
@@ -818,6 +848,33 @@
     - type: official
       title: 豆包大模型 2.0 正式发布，API 同步上线（火山引擎开发者社区）
       url: https://developer.volcengine.com/articles/7610285824933445675
+- id: 2026-02-15-openclaw-founder-joins-openai
+  date: 2026-02-15
+  category: business
+  importance: 4
+  region: us
+  org: OpenAI, OpenClaw
+  tags:
+    - OpenClaw
+    - OpenAI
+    - Peter Steinberger
+    - Agent
+  title:
+    zh: OpenClaw 创始人加入 OpenAI，项目转基金会
+    en: OpenClaw creator joins OpenAI as the project moves to a foundation
+  summary:
+    zh: 2026 年 2 月 15 日，OpenAI CEO Sam Altman 宣布 OpenClaw 创始人 Peter Steinberger 加入 OpenAI，负责推动下一代个人 Agent；Altman 称未来将是“极度多智能体”的，OpenClaw 将转入独立基金会并保持开源，由 OpenAI 继续赞助支持。Steinberger 在博客中表示，他希望打造连自己母亲也能使用的 Agent，因此选择加入 OpenAI 而非将 OpenClaw 做成大公司；OpenClaw 在 2026 年 1 月更名时已获逾 10 万 GitHub Stars。
+    en: On February 15, 2026, OpenAI CEO Sam Altman said OpenClaw creator Peter Steinberger was joining OpenAI to drive the next generation of personal agents; Altman called the future 'extremely multi-agent' and said OpenClaw would move to an independent foundation as an open-source project that OpenAI continues to support. In a blog post Steinberger said he wanted to build an agent even his mother could use rather than turn OpenClaw into a large company; OpenClaw had surpassed 100,000 GitHub stars when it was renamed in January 2026.
+  sources:
+    - type: official
+      title: OpenClaw, OpenAI and the future (Peter Steinberger)
+      url: https://steipete.me/posts/2026/openclaw
+    - type: news
+      title: OpenClaw founder Steinberger joins OpenAI, open-source bot becomes foundation (Reuters)
+      url: https://www.reuters.com/business/openclaw-founder-steinberger-joins-openai-open-source-bot-becomes-foundation-2026-02-15
+    - type: news
+      title: OpenClaw creator Peter Steinberger joins OpenAI (TechCrunch)
+      url: https://techcrunch.com/2026/02/15/openclaw-creator-peter-steinberger-joins-openai
 - id: 2026-02-16-alibaba-qwen-3-5-open-source
   date: 2026-02-16
   category: opensource
@@ -1206,6 +1263,33 @@
     - type: official
       title: "Theo on X: T3 Code is now available for everyone to use"
       url: https://x.com/theo/status/2030071716530245800
+- id: 2026-03-09-tencent-workbuddy-launch
+  date: 2026-03-09
+  category: model
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - WorkBuddy
+    - 腾讯
+    - 桌面 Agent
+    - Agent
+  title:
+    zh: 腾讯上线 WorkBuddy：桌面办公智能体
+    en: Tencent launches WorkBuddy, a desktop AI agent for office work
+  summary:
+    zh: 2026 年 3 月 9 日，腾讯上线桌面 AI Agent 产品 WorkBuddy，支持本地安装而无需云端部署，兼容 OpenClaw 的技能生态，内置 20 多个技能包与 MCP 工具，可在混元、DeepSeek、GLM、Kimi、MiniMax 等模型间切换；用户可通过自然语言让其完成信息检索、报告生成与内容起草，还能用企业微信扫码远程控制电脑（约 1 分钟完成连接），并已打通 QQ、飞书、钉钉等办公与通信工具。
+    en: On March 9, 2026, Tencent launched WorkBuddy, a desktop AI agent for workplace tasks that installs locally without cloud deployment, is compatible with OpenClaw skills, ships with 20+ skill packages and MCP tools, and switches among Hunyuan, DeepSeek, GLM, Kimi and MiniMax; users can ask it in natural language to research, generate reports and draft content and can remotely control their computer via WeCom in about one minute, with QQ, Feishu and DingTalk also supported.
+  sources:
+    - type: official
+      title: WorkBuddy 官网
+      url: https://workbuddy.ai/
+    - type: news
+      title: Tencent launches OpenClaw-like workplace AI agent WorkBuddy (TechNode)
+      url: https://technode.com/2026/03/09/tencent-launches-openclaw-like-workplace-ai-agent-workbuddy
+    - type: gov
+      title: Tencent launches OpenClaw-compatible AI agent WorkBuddy (Shenzhen Daily / szns.gov.cn)
+      url: https://www.szns.gov.cn/english/news/content/post_12680969.html
 - id: 2026-03-10-google-gemini-embedding-2
   date: 2026-03-10
   category: model
@@ -1494,6 +1578,60 @@
     - type: news
       title: 华为重磅发布新一代算力芯片（央广网/上海证券报）
       url: https://tech.cnr.cn/gstj/20260322/t20260322_527559080.shtml
+- id: 2026-03-20-tencent-qclaw-public-beta
+  date: 2026-03-20
+  category: model
+  importance: 4
+  region: cn
+  org: Tencent (QClaw)
+  tags:
+    - QClaw
+    - 腾讯
+    - OpenClaw
+    - Agent
+  title:
+    zh: 腾讯 QClaw 开启全量公测：本地个人 Agent
+    en: Tencent QClaw opens public beta as a local personal agent
+  summary:
+    zh: 2026 年 3 月 20 日，腾讯电脑管家基于 OpenClaw 打造的本地个人 Agent QClaw（俗称“小龙虾”）开启全量公测，无需邀请码，官网下载后约 20 秒即可安装；新版打通微信、企业微信、QQ、飞书、钉钉远控通道，支持扫码绑定微信远程操控电脑，并新增像素工作室与定时任务；据 TechNode 报道，QClaw 上线前 10 天用户即超过 100 万，4 月 21 日又开放了 2 万个名额的国际测试版。
+    en: On March 20, 2026, Tencent PC Manager's OpenClaw-based local personal agent QClaw opened its public beta without invite codes, installable from the official site in about 20 seconds; the release connected remote control through WeChat, WeCom, QQ, Feishu and DingTalk, added a pixel-art studio and scheduled tasks, drew more than 1 million users in its first 10 days according to TechNode, and opened an international beta with 20,000 spots on April 21.
+  sources:
+    - type: official
+      title: 腾讯 QClaw 全面开放，无需邀请码（QClaw）
+      url: https://qclaw.qq.com/news/205659474533548032
+    - type: news
+      title: 腾讯张军：QClaw正式开启全量公测（每日经济新闻）
+      url: https://www.nbd.com.cn/articles/2026-03-20/4300944.html
+    - type: news
+      title: Tencent's QClaw opens international beta (TechNode)
+      url: https://technode.com/2026/04/21/tencents-qclaw-opens-international-beta
+- id: 2026-03-22-baidu-dumate-launch
+  date: 2026-03-22
+  category: model
+  importance: 3
+  region: cn
+  org: Baidu
+  tags:
+    - 百度搭子
+    - 百度
+    - 办公 Agent
+    - Agent
+  title:
+    zh: 百度搭子全量上线：通用办公智能体
+    en: Baidu launches Dumate as a general-purpose office agent
+  summary:
+    zh: 2026 年 3 月 22 日，百度智能云推出的通用办公智能体“百度搭子”全量上线，面向个人与企业提供任务执行、内容创作、PPT 生成、浏览器调用与多端共享记忆等能力，并于 7 月 10 日发布企业版；官方在 8 月 27 日发布会披露，百度搭子 5 个月内完成 150 次迭代，过去一个月用户增长近 9 倍，AI 产品榜月活达 674.30 万、环比增长 1063.79%，位列 AI 办公智能体增速第一。
+    en: On March 22, 2026, Baidu AI Cloud's general office agent Dumate (百度搭子) fully launched with task execution, content creation, PPT generation, browser use and cross-device memory for individuals and enterprises, adding an enterprise edition on July 10; at its August 27 event Baidu said Dumate had shipped 150 iterations in five months, grew users nearly 9x in the previous month, and reached 6.743 million MAU on the AI Product List, up 1,063.79% month over month and first in AI office-agent growth.
+  sources:
+    - type: official
+      title: 百度搭子官网
+      url: https://dumate.cn/
+    - type: news
+      title: 观察｜巨头扎堆布局AI办公智能体，百度搭子用户增长近9倍（澎湃新闻）
+      url: https://www.thepaper.cn/newsDetail_forward_33960798
+    - type: news
+      title: AI办公智能体增速第一，百度搭子宣布专业办公一揽子升级（新华网）
+      url: http://sh.news.cn/20260827/ecce6d6066cc48408ff36bee13340ea8/c.html
 - id: 2026-03-25-ai-scientist-nature
   date: 2026-03-25
   category: research
@@ -2850,6 +2988,30 @@
     - type: official
       title: 阿里云百炼：文本生成与视觉理解模型列表
       url: https://help.aliyun.com/zh/model-studio/text-generation-model
+- id: 2026-05-20-tencent-marvis-launch
+  date: 2026-05-20
+  category: model
+  importance: 4
+  region: cn
+  org: Tencent (Marvis)
+  tags:
+    - Marvis
+    - 腾讯
+    - 个人 Agent
+    - Agent
+  title:
+    zh: 腾讯 Marvis 上线：操作系统级个人 AI 助手
+    en: Tencent launches Marvis, an OS-level personal AI assistant
+  summary:
+    zh: 2026 年 5 月 20 日，腾讯 PCG 应用宝团队宣布操作系统层级个人 AI 助手 Marvis（马维斯）正式上线，官网开放 Windows 与 macOS 下载；它可一句话查询电脑配置与电池健康、调整开机启动项、清理冗余文件，并用本地多模型搜索图片内容与图中文字、按人像或主题生成 AI 图库/文档库；Marvis 提供端云协同的“效率模式”和可断网运行的“隐私模式”，对删除文件、修改系统配置等敏感操作设置 L2 级“硬垂询”，支付等更高敏感动作必须由用户本人完成。
+    en: On May 20, 2026, Tencent PCG's App Store team launched Marvis (马维斯), an OS-level personal AI assistant for Windows and macOS; it can check hardware and battery health, manage startup items and clean files from a single sentence, and uses multiple local models to search image content and text in images and build AI photo and document libraries by person or topic. Marvis offers a cloud-assisted Efficiency mode and an offline Privacy mode, requires explicit confirmation (an L2 'hard inquiry') for sensitive operations such as deleting files or changing system settings, and leaves payments to the user.
+  sources:
+    - type: official
+      title: Marvis 官网
+      url: https://marvis.qq.com/
+    - type: news
+      title: 腾讯上线更便捷易用的操作系统级AI助手Marvis（科技日报）
+      url: https://www.stdaily.com/web/gdxw/2026-05/21/content_520218.html
 - id: 2026-05-22-moonshot-kimi-code-cli
   date: 2026-05-22
   category: opensource
@@ -2919,6 +3081,33 @@
     - type: paper
       title: "Anthropic: Claude Opus 4.8 System Card (PDF)"
       url: https://www-cdn.anthropic.com/0f0c97ad20d8005706296bd92aa1c27c6b2f4f61/Claude-Opus-4.8-System-Card.pdf
+- id: 2026-05-28-workbuddy-global-launch
+  date: 2026-05-28
+  category: model
+  importance: 3
+  region: cn
+  org: Tencent Cloud
+  tags:
+    - WorkBuddy
+    - 腾讯云
+    - 出海
+    - Agent
+  title:
+    zh: WorkBuddy 面向全球上线：100+ 专家角色
+    en: Tencent Cloud launches WorkBuddy globally with 100+ expert roles
+  summary:
+    zh: 2026 年 5 月 28 日，腾讯云在香港首届 Tencent Cloud Day 上宣布 WorkBuddy 面向全球用户上线；WorkBuddy 定位为面向办公人群的 Agentic AI 工作台，内置 100 多个专家角色，支持 Expert Teams 由主 Agent 编排多个子 Agent 并行协作，可通过 Slack、Telegram、Discord、微信远程下发任务并回传 PPT、表格与研究简报，并基于 MCP 连接 GitHub、GitLab、Jira、Confluence、Google Drive、Gmail、Notion、Slack 等服务，默认在沙箱中执行并支持 API Key 接入自选模型。
+    en: On May 28, 2026, at its first Tencent Cloud Day Hong Kong, Tencent Cloud launched WorkBuddy for global users as an agentic AI workspace for office workers, with 100+ built-in expert roles, Expert Teams that let a lead agent orchestrate multiple sub-agents in parallel, remote task assignment through Slack, Telegram, Discord and WeChat that returns PPTs, spreadsheets and research briefs, and MCP connectors for GitHub, GitLab, Jira, Confluence, Google Drive, Gmail, Notion and Slack; tasks run in a sandbox by default and users can bring their own model via API key.
+  sources:
+    - type: official
+      title: Tencent Rolls Out New AI Tools and Enterprise Solutions for Global Markets at Inaugural Tencent Cloud Day Hong Kong (Tencent)
+      url: https://www.tencent.com/en-us/articles/2202341.html
+    - type: news
+      title: Tencent Expands Its Global AI Footprint with the Debut of Its Productivity AI Agent (Pandaily)
+      url: https://pandaily.com/tencent-expands-its-global-ai-footprint-with-the-debut-of-its-productivity-ai-agent
+    - type: news
+      title: Tencent launches WorkBuddy productivity AI agent for global users (TechNode)
+      url: https://technode.com/2026/05/29/tencent-launches-workbuddy-productivity-ai-agent-for-global-users
 - id: 2026-06-01-anthropic-confidential-s1
   date: 2026-06-01
   category: business
@@ -3031,6 +3220,60 @@
     - type: official
       title: "OpenAI: Introducing new capabilities to GPT-Rosalind"
       url: https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind
+- id: 2026-06-03-moonshot-kimi-work-beta
+  date: 2026-06-03
+  category: model
+  importance: 4
+  region: cn
+  org: 月之暗面 (Moonshot AI)
+  tags:
+    - Kimi Work
+    - 月之暗面
+    - 本地 Agent
+    - Agent
+  title:
+    zh: Kimi Work 开启内测：知识工作者的本地 Agent
+    en: Moonshot opens Kimi Work beta, a local agent for knowledge workers
+  summary:
+    zh: 2026 年 6 月 3 日，月之暗面宣布面向知识工作者的通用本地 Agent“Kimi Work”开启 Beta 内测，随 Kimi 最新测试版 Mac 与 Windows 客户端推出；其内核是 Kimi Code，可用自然语言在本地拆解任务、并行执行、调用工具、通过 WebBridge 操作浏览器并整理文件，交付文档、表格与 PPT，并支持最高 300 个子 Agent 的 Agent 集群；官方称 Kimi 工程师用 Kimi Code 等工具在 1 周内完成 Beta 客户端，累计产出超过 5 万行有效代码、其中 92% 由 AI 自主生成。
+    en: On June 3, 2026, Moonshot AI opened beta testing for Kimi Work, a general-purpose local agent for knowledge workers, alongside new beta Mac and Windows Kimi clients; built on Kimi Code, it decomposes tasks in natural language, executes in parallel, calls tools, drives the browser through WebBridge and organizes local files to deliver documents, spreadsheets and slides, with an agent cluster of up to 300 sub-agents. Moonshot said its engineers built the beta clients in one week with Kimi Code and other coding agents, producing more than 50,000 effective lines of code of which 92% were AI-generated.
+  sources:
+    - type: official
+      title: Kimi Work 产品介绍（Kimi 帮助中心）
+      url: https://www.kimi.ai/zh-hans/help/kimi-work/overview
+    - type: official
+      title: Kimi Work 发布日志（Kimi 帮助中心）
+      url: https://www.kimi.com/help/kimi-work/release-notes
+    - type: news
+      title: 月之暗面 Kimi Work Beta 版开启内测：面向知识工作者的通用型本地 Agent（IT之家）
+      url: https://www.ithome.com/0/959/547.htm
+    - type: news
+      title: 月之暗面宣布Kimi Work开启公测（智通财经）
+      url: https://news.qq.com/rain/a/20260604A01Z4C00
+- id: 2026-06-05-tencent-workbuddy-enterprise
+  date: 2026-06-05
+  category: model
+  importance: 4
+  region: cn
+  org: Tencent Cloud
+  tags:
+    - WorkBuddy
+    - 腾讯云
+    - CodeBuddy
+    - Agent
+  title:
+    zh: 腾讯云发布 WorkBuddy 企业版与智能体工具集
+    en: Tencent Cloud launches WorkBuddy Enterprise and a productivity agent suite
+  summary:
+    zh: 2026 年 6 月 5 日，腾讯云在北京 AI 产业应用大会上发布“效率智能体工具集”，推出 WorkBuddy 企业版 AI 工作台，并升级 QClaw、WorkBuddy 个人版、元宝、ima 与腾讯文档等产品；官方称 WorkBuddy 个人版按日活计已是国内最受欢迎的效率智能体，CodeBuddy 覆盖腾讯超过 95% 的工程师、使整体编码时间缩短 40%，混元 Hy3 Preview 接入 WorkBuddy 后首次响应速度提升 54%、任务平均完成时间缩短 47%；同场升级的腾讯云智能体开发平台 ADP 4.0 与 Agent Runtime 可释放 70% 闲置算力，记忆服务使 token 消耗降低 60%、任务成功率提升 30%。
+    en: On June 5, 2026, at its AI Industry Application Conference in Beijing, Tencent Cloud launched a productivity agent suite and the WorkBuddy Enterprise AI workspace, upgrading QClaw, WorkBuddy Personal, Yuanbao, ima and Tencent Docs; it said WorkBuddy Personal was China's most-used productivity agent by DAU, CodeBuddy reached over 95% of Tencent engineers and cut coding time 40%, and Hunyuan Hy3 Preview improved WorkBuddy's first-response speed 54% and cut average task completion time 47%. The upgraded ADP 4.0 agent platform and Agent Runtime were said to free 70% of idle compute, while its memory service cut token use 60% and raised task success 30%.
+  sources:
+    - type: official
+      title: 腾讯云首发效率智能体工具集，构建面向多元人群的AI生产力入口（腾讯）
+      url: https://www.tencent.com/zh-cn/tencent-cloud-debuts-productivity-agent-suite-creating-a-new-gateway-to-ai-for-users-and-enterprises
+    - type: official
+      title: Tencent Cloud Debuts Productivity Agent Suite, Creating a New Gateway to AI for Users and Enterprises (Tencent)
+      url: https://www.tencent.com/tencent-cloud-debuts-productivity-agent-suite-creating-a-new-gateway-to-ai-for-users-and-enterprises
 - id: 2026-06-08-openai-confidential-s1
   date: 2026-06-08
   category: business
@@ -4130,6 +4373,36 @@
     - type: news
       title: Inside Alibaba's Two New Models, Qwen3.8-Max and Qwen3.8-27B (The Batch)
       url: https://www.deeplearning.ai/the-batch/qwen-3-8-max-lands-with-a-bang
+- id: 2026-08-03-alibaba-qwenwork-beta
+  date: 2026-08-03
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba (QwenWork)
+  tags:
+    - 千问办公
+    - 阿里
+    - 办公 Agent
+    - Agent
+  title:
+    zh: 阿里千问办公开启公测：整合三款 Agent 产品
+    en: Alibaba opens QwenWork beta after merging three agent products
+  summary:
+    zh: 2026 年 8 月 3 日，阿里巴巴旗下企业级 Agent 产品“千问办公（QwenWork）”开启公测，个人与企业用户可通过官网体验网页版与独立 PC 客户端；新产品由 QoderWork、MuleRun 与悟空三款 Agent 全面整合而来，官方称是业内首款同时支持桌面端 Agent、云端 Agent 与企业协同 Agent 的产品，已初步打通钉钉 IM，并可在千问办公中体验 Qwen3.8；新用户注册可获 2000 积分，公测首周每日登录可领 500 至 2000 积分，支持将个人经验沉淀为组织级 Skill 并在团队复用。
+    en: On August 3, 2026, Alibaba opened public beta for QwenWork (千问办公), an enterprise agent product formed by merging QoderWork, MuleRun and Wukong, with web and standalone PC clients; Alibaba called it the first product to combine desktop, cloud and enterprise-collaboration agents, said it had initially connected DingTalk IM and offered Qwen3.8 in the app, and gave new users 2,000 credits plus 500-2,000 daily login credits during the first week. Users can save a workflow as an organization-level Skill for team reuse.
+  sources:
+    - type: official
+      title: 千问办公官网
+      url: https://www.qwenwork.cn/
+    - type: news
+      title: 阿里“千问办公”开启公测（新华网）
+      url: http://www.news.cn/tech/20260804/9735997ec1ce4738a74d8ea933b9ec0d/c.html
+    - type: news
+      title: 阿里“千问办公”开启公测（科技日报）
+      url: https://www.stdaily.com/web/gdxw/2026-08/03/content_558592.html
+    - type: news
+      title: 阿里旗下三大Agent产品全面整合，“千问办公”开启公测（每日经济新闻）
+      url: https://www.nbd.com.cn/articles/2026-08-03/4530556.html
 - id: 2026-08-05-muse-code-spark-1-2
   date: 2026-08-05
   category: model
@@ -4556,6 +4829,36 @@
     - type: official
       title: Wan 3.0 Video Generation (Alibaba Cloud Model Studio)
       url: https://bailian.console.aliyun.com/model-releases/wan3.0-video
+- id: 2026-08-25-bytedance-doubao-work-launch
+  date: 2026-08-25
+  category: model
+  importance: 4
+  region: cn
+  org: ByteDance (Doubao Work)
+  tags:
+    - 豆包工作
+    - 字节跳动
+    - 飞书
+    - Agent
+  title:
+    zh: 字节跳动发布豆包工作：办公 Agent 品牌
+    en: ByteDance launches Doubao Work as its productivity agent brand
+  summary:
+    zh: 2026 年 8 月 25 日，字节跳动正式发布面向生产力场景的 Agent 产品与品牌“豆包工作”，电脑版可独立下载或在最新版豆包电脑版中使用；它与飞书深度打通，用飞书账号登录即可在授权范围内继承聊天记录、文档、会议纪要与日程，能生成与局部修改文档、表格、PPT、网页，并可直接操作浏览器与电脑，长任务可交给云电脑在关机后继续执行；产品提供 100 多个工作伙伴并可组队协作，支持手机远程操控电脑，免费领取 30 天订阅权益，标准版、加强版与高级版连续包月定价分别为 68、200 与 500 元/月。
+    en: On August 25, 2026, ByteDance launched Doubao Work (豆包工作), a new agent product and brand for productivity, as a standalone PC app or within the latest Doubao desktop client; through deep Feishu integration, signing in with a Feishu account inherits chats, docs, meeting notes and calendars within existing permissions, while the agent creates and edits documents, spreadsheets, slides and websites and can operate the browser and computer, offloading long tasks to a cloud PC that keeps running after shutdown. It offers 100+ work partners that can form teams, mobile remote control of the PC, a 30-day free trial and standard, plus and premium plans at RMB 68, 200 and 500 per month.
+  sources:
+    - type: official
+      title: 介绍一位新伙伴——豆包工作（字节跳动）
+      url: https://www.bytedance.com/zh/newsroom/introducing-doubao-work
+    - type: news
+      title: 豆包工作正式发布：让AI从生成内容到完成工作（新华网）
+      url: https://www.news.cn/tech/20260825/1c13b806a0a946a9981e95f0c238e98c/c.html
+    - type: news
+      title: AI办公“豆包工作”上线，手机可远程控制电脑、打通飞书（南方都市报）
+      url: https://m.mp.oeeee.com/a/BAAFRD0000202608251650899.html
+    - type: news
+      title: 字节跳动发布“豆包工作”，与飞书深度打通（IT之家）
+      url: https://www.ithome.com/0/993/865.htm
 - id: 2026-08-26-google-gemini-3-5-transcribe
   date: 2026-08-26
   category: model
@@ -5195,6 +5498,36 @@
     - type: paper
       title: "MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement (arXiv)"
       url: https://arxiv.org/abs/2610.11959
+- id: 2026-09-22-alibaba-qwen-personal-agent
+  date: 2026-09-22
+  category: model
+  importance: 3
+  region: cn
+  org: Alibaba (Qwen)
+  tags:
+    - 千问
+    - Personal Agent
+    - 阿里
+    - Agent
+  title:
+    zh: 千问云栖大会宣布加速打造 Personal Agent
+    en: Qwen accelerates its Personal Agent push at the Apsara Conference
+  summary:
+    zh: 2026 年 9 月 22 日，在 2026 云栖大会上，千问宣布加速打造 Personal Agent，千问产品负责人郑嗣寿表示将依托 Qwen3.8 系列的 Agentic 能力，为 3 亿用户提供持续、个性化的智能服务；千问在用户授权下接入健康、运动等个人数据（含动态血糖仪），接入专业理财数据与机构智能体并支持部分用户连接个人持仓；千问开放平台已覆盖 20 多个领域、申请入驻伙伴超过 1000 家。官方披露过去 10 多个月平台复杂任务占比增长 5 倍、单次需求沟通轮次达 5 至 8 轮，动态 Harness 可为每位用户节省 40% 的 Token 消耗。
+    en: On September 22, 2026, at the Apsara Conference, Qwen (千问) said it was accelerating a Personal Agent strategy; product head Zheng Sishou said it would use the agentic capabilities of Qwen 3.8 to serve 300 million users with continuous, personalized assistance. With authorization Qwen connects health and fitness data including continuous glucose monitors, professional wealth data and institution agents, and for some users their holdings; its open platform covers 20+ fields with more than 1,000 applicants. Qwen said complex tasks grew 5x over 10-plus months, users average 5-8 rounds per request, and its dynamic harness cuts token use 40% per user.
+  sources:
+    - type: official
+      title: 2026 云栖大会官网（阿里云）
+      url: https://yunqi.aliyun.com/2026/live
+    - type: news
+      title: 做每个人的专属AI助理，千问加速打造Personal Agent（新华网）
+      url: http://www.news.cn/tech/20260923/b6ca9928f19f42f4ab9133e98cc3164c/c.html
+    - type: news
+      title: 千问打造Personal Agent：接入个人健康、理财数据，开放平台覆盖领域超20个（每日经济新闻）
+      url: https://www.nbd.com.cn/articles/2026-09-22/4588826.html
+    - type: news
+      title: 千问加速打造 Personal Agent，让每个人拥有更懂自己的 AI 助理（封面新闻）
+      url: https://m.thecover.cn/news_details.html?eid=lXwuqpVjVrmH90qSdq8Jkw==
 - id: 2026-09-23-google-gemini-3-8-tts
   date: 2026-09-23
   category: model
@@ -5264,6 +5597,60 @@
     - type: news
       title: DeepSeek doubles its annual revenue to $1 billion on the eve of its IPO (36Kr)
       url: https://eu.36kr.com/en/p/3998096784562053
+- id: 2026-09-24-tencent-qclaw-shutdown
+  date: 2026-09-24
+  category: business
+  importance: 4
+  region: cn
+  org: Tencent (QClaw)
+  tags:
+    - QClaw
+    - 腾讯
+    - OpenClaw
+    - Agent
+  title:
+    zh: 腾讯 QClaw 宣布停运：12 月 24 日停服
+    en: Tencent announces QClaw shutdown, service ends December 24
+  summary:
+    zh: 2026 年 9 月 24 日，腾讯 QClaw 团队发布停运公告，称因业务发展调整，即日起停止新用户注册、订阅购买与续费，并将于 2026 年 12 月 24 日 00:00 正式停止运营；已付费用户可申请退款，或将配置、记忆、Agent 人格与对话记录迁移至 WorkBuddy，完成有效迁移可获 1000 积分补贴，数据备份下载窗口延至 2027 年 3 月 24 日。QClaw 由腾讯电脑管家基于 OpenClaw 打造，2026 年 3 月开启公测，生命周期不足 10 个月。
+    en: On September 24, 2026, Tencent's QClaw team announced that due to business adjustments it had stopped new registrations, subscription purchases and renewals, and would shut down at 00:00 on December 24, 2026; paid users can request refunds or migrate their configuration, memory, agent persona and chats to WorkBuddy, with 1,000 bonus credits for a valid migration and data backups available until March 24, 2027. Built by Tencent PC Manager on OpenClaw and opened to public beta in March 2026, QClaw had a lifespan of under 10 months.
+  sources:
+    - type: official
+      title: 关于 QClaw 停止运营的公告（QClaw 产品文档）
+      url: https://qclaw.qq.com/docs/205521621464268800
+    - type: news
+      title: 腾讯回应QClaw停运：业务发展调整，提供更好Agent服务（21世纪经济报道）
+      url: https://www.21jingji.com/article/20260924/herald/6e19ca6175413d308b6c427e3e22b269.html
+    - type: news
+      title: “养虾”不到一年 腾讯“龙虾”QClaw宣布12月24日停运（封面新闻）
+      url: https://m.thecover.cn/news_details.html?eid=N5ScB3zIEtSH90qSdq8Jkw==
+- id: 2026-09-24-tencent-marvis-ai-butler
+  date: 2026-09-24
+  category: model
+  importance: 4
+  region: cn
+  org: Tencent (Marvis)
+  tags:
+    - Marvis
+    - 腾讯
+    - 个人 Agent
+    - Agent
+  title:
+    zh: 腾讯 Marvis 升级 AI 管家：四大管家能力
+    en: Tencent Marvis becomes an AI butler with four specialist agents
+  summary:
+    zh: 2026 年 9 月 24 日，腾讯 Marvis 发布新版本，产品定位从“AI 助手”升级为“AI 管家”，围绕电脑、文件、浏览器与软件推出四大管家能力：电脑管家提供 100 多项快捷指令、任务完成率约 92%；文件管家用本地模型自动索引并聚类文件、构建可协作的本地知识库；软件管家管理 PC、游戏与安卓应用，适配 50 多款游戏并可一键调优 25 款头部游戏；浏览器管家沿用本地登录态完成搜索、填表与定时任务。官方称其用户规模较 5 月上线增长近 4 倍，人均 Token 消耗从约 100 万升至 590 万，远程控制累计使用超 1800 万次，并将配置门槛从六核 16GB 降至四核 8GB。
+    en: "On September 24, 2026, Tencent's Marvis released a new version repositioned from AI assistant to 'AI butler', with four butlers for PC, files, browser and software: the PC butler offers 100+ quick commands and about 92% task completion; the file butler uses local models to index and cluster files into shareable local knowledge bases; the software butler manages PC, game and Android apps with 50+ games supported and one-click tuning for 25 top titles; and the browser butler reuses existing logins for search, forms and scheduled tasks. Tencent said usage grew nearly 4x since May, per-capita token consumption rose from about 1 million to 5.9 million, remote control passed 18 million uses, and minimum requirements fell from six cores/16GB to four cores/8GB."
+  sources:
+    - type: official
+      title: 70亿台智能终端，都缺一个AI管家 | Marvis马维斯
+      url: https://marvis.qq.com/news/0923-marvis-ai-assistant
+    - type: news
+      title: 腾讯 Marvis做 Agent 的不同选择：把用户的电脑“管理起来”（36氪）
+      url: https://www.36kr.com/p/4004514681016456
+    - type: news
+      title: 腾讯Marvis定位升级“AI管家”，从修电脑到管理个人数字资产（新华网）
+      url: http://www.news.cn/tech/20260924/c27ff70ee875475f8eefac60fc5357ea/c.html
 - id: 2026-09-28-claude-sonnet-5-5
   date: 2026-09-28
   category: model
@@ -5997,6 +6384,33 @@
     - type: repo
       title: mistralai/Mistral-Large-4-1T-A52B（Hugging Face 模型卡）
       url: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B
+- id: 2026-10-29-tencent-workbuddy-platform-buddy-one
+  date: 2026-10-29
+  category: model
+  importance: 4
+  region: cn
+  org: Tencent
+  tags:
+    - WorkBuddy
+    - Buddy One
+    - 腾讯云
+    - Agent
+  title:
+    zh: WorkBuddy 开放平台：Buddy One 与 90 亿次任务
+    en: Tencent opens WorkBuddy platform with Buddy One and 9B tasks handled
+  summary:
+    zh: 2026 年 10 月 29 日，在 2026 腾讯全球数字生态大会上，腾讯宣布全面开放 WorkBuddy 平台能力并发布跨应用 AI 协同体系 Buddy One，后者连接 WorkBuddy、腾讯文档、腾讯会议、腾讯网盘与 ima，免费绑定 Buddy One ID 即可跨产品检索授权资料并共享 WorkBuddy 的 Agent 底座；官方披露 WorkBuddy 自 3 月上线以来迭代 100 多个大版本、累计完成 90 亿次任务请求，企业版落地 50 多个行业、覆盖 50% 中国 500 强与 60% 中国 100 强，生态汇聚超 5 万家伙伴及开发者、上架 Skills 超 20 万个。同场还发布 WorkBuddy 托管智能体（WMA）、可观测中心与企业级安全方案，后者首批通过信通院“可信 AI”评估。
+    en: On October 29, 2026, at the Tencent Global Digital Ecosystem Summit, Tencent opened up the WorkBuddy platform and launched Buddy One, a cross-application AI collaboration system linking WorkBuddy, Tencent Docs, Tencent Meeting, Tencent Netdisk and ima so users who bind a free Buddy One ID can search authorized content across products and share WorkBuddy's agent foundation. Tencent said WorkBuddy had shipped 100+ major versions and handled 9 billion task requests since March, its enterprise edition reached 50+ industries and covered 50% of China's top 500 and 60% of its top 100 companies, and its ecosystem included 50,000+ partners and developers and 200,000+ skills; it also launched hosted agents (WMA), an observability center and enterprise security controls, saying WorkBuddy was among the first to pass CAICT's Trusted AI evaluation.
+  sources:
+    - type: official
+      title: Tencent Cloud Accelerates International Growth, Advances Enterprise AI, and Expands Global Partnerships (Tencent)
+      url: https://www.tencent.com/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships
+    - type: official
+      title: AI生产力：9,000,000,000！（腾讯云）
+      url: https://news.qq.com/rain/a/20261029A090U100
+    - type: news
+      title: 腾讯WorkBuddy完成90亿次任务请求 加速释放企业AI生产力（科技日报）
+      url: https://www.stdaily.com/web/gdxw/2026-10/29/content_604984.html
 - id: 2026-10-30-openai-gpt-6-rosalind-research
   date: 2026-10-30
   category: model
@@ -6269,6 +6683,33 @@
     - type: news
       title: OpenAI gets $11 billion funding at $1.25 trillion valuation, source says（路透社稿件）
       url: https://www.channelnewsasia.com/business/openai-gets-11-billion-funding-125-trillion-valuation-source-says-6532301
+- id: 2026-11-07-alibaba-qwenwork-2
+  date: 2026-11-07
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba Cloud (QwenWork)
+  tags:
+    - 千问办公
+    - Team Agent
+    - 阿里
+    - Agent
+  title:
+    zh: 千问办公 2.0 上线：协作空间与数字员工
+    en: QwenWork 2.0 adds collaboration spaces and a digital employee
+  summary:
+    zh: 2026 年 11 月 7 日，阿里云千问办公 2.0 上线，定位从个人办公 Agent 升级为面向个人与组织的 Team Agent；新版推出“协作”空间并配备可配置姓名、头像、技能与回复规则的专属数字员工“小 Q”，支持在任务中直接框选修改文档、AI 表格与宜搭应用，新增覆盖消息、审批、待办三类事件的自动任务，可在云电脑或本机执行；客户端可发起云端任务并在各端接续，电脑关机后纯云端任务仍可运行，移动端 App 同步上线并支持远程控制本地电脑，语音输入识别也得到升级。
+    en: On November 7, 2026, Alibaba Cloud launched QwenWork 2.0, repositioning it from a personal office agent to a Team Agent for individuals and organizations; it adds a collaboration space with a configurable digital employee 'Xiao Q' (name, avatar, skills, reply rules), lets users select and edit parts of documents, AI spreadsheets and Yida apps in place, and introduces automatic tasks triggered by messages, approvals and to-dos that run on a cloud PC or locally. Clients can start cloud tasks and resume them across devices, pure cloud tasks keep running after the PC is off, a mobile app adds remote control of a local computer, and voice input is improved.
+  sources:
+    - type: official
+      title: 千问办公 - 2.0上线（阿里云产品动态）
+      url: https://www.aliyun.com/product/news/31780
+    - type: official
+      title: 千问办公2.0发布：定位Team Agent，协作、自动任务、人机共创三线升级（阿里云）
+      url: https://daxue.taobao.com/information/detail.jhtml?id=2211
+    - type: official
+      title: 客户端更新日志（千问办公）
+      url: https://docs.qwenwork.cn/release-notes/desktop
 - id: 2026-11-09-claude-fable-5-2-mythos-5-2
   date: 2026-11-09
   category: model
@@ -6661,6 +7102,36 @@
     - type: filing
       title: Tencent Holdings 2026 Third Quarter Results Announcement (HKEX)
       url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf
+- id: 2026-11-18-bytedance-doubao-work-8m-dau
+  date: 2026-11-18
+  category: business
+  importance: 4
+  region: cn
+  org: ByteDance (Doubao Work)
+  tags:
+    - 豆包工作
+    - 字节跳动
+    - ARR
+    - Agent
+  title:
+    zh: 豆包工作日活破 800 万，企业 ARR 超 20 亿
+    en: Doubao Work passes 8M DAU with enterprise ARR above RMB 2B
+  summary:
+    zh: 2026 年 11 月 18 日，字节跳动旗下豆包工作官方披露，产品自 8 月 25 日上线 3 个月后日活跃用户（DAU）突破 800 万，企业客户年度经常性收入（ARR）突破 20 亿元；11 月 12 日豆包工作完成更新，在豆包 2.1 Lite 与 Pro 之外新增接入 Kimi K3.1 Pro、GLM 5.3、DeepSeek V4.1 Flash 等第三方模型，并按实际消耗标注额度倍率；11 月 16 日上线“工作台”功能，首批覆盖金融、医疗、教育、创意设计等 21 个专业场景。
+    en: On November 18, 2026, ByteDance's Doubao Work said that three months after its August 25 launch its daily active users had passed 8 million and enterprise customer annual recurring revenue (ARR) had exceeded RMB 2 billion; on November 12 it added third-party models Kimi K3.1 Pro, GLM 5.3 and DeepSeek V4.1 Flash alongside Doubao 2.1 Lite and Pro with usage multipliers, and on November 16 it launched Workbench with an initial 21 professional scenarios spanning finance, healthcare, education and creative design.
+  sources:
+    - type: official
+      title: 豆包工作官网
+      url: https://www.doubao.com/work
+    - type: news
+      title: 豆包工作上线三个月DAU破800万，企业ARR突破20亿元（每日经济新闻）
+      url: https://m.nbd.com.cn/articles/2026-11-18/4651908.html
+    - type: news
+      title: 豆包工作上线三个月，日活跃用户（DAU）突破 800 万（IT之家）
+      url: https://www.ithome.com/1/029/064.htm
+    - type: news
+      title: 字节、腾讯同时披露核心数据，AI办公进入实战期（第一财经）
+      url: https://www.yicai.com/news/103446257.html
 - id: 2026-11-19-bis-remote-access-chip-rule
   date: 2026-11-19
   category: policy
@@ -7414,3 +7885,33 @@
     - type: official
       title: Cline is joining Replit (Cline)
       url: https://cline.bot/announcement
+- id: 2026-12-16-bytedance-doubao-work-12m-dau
+  date: 2026-12-16
+  category: business
+  importance: 4
+  region: cn
+  org: ByteDance (Doubao Work)
+  tags:
+    - 豆包工作
+    - 飞书
+    - ARR
+    - Agent
+  title:
+    zh: 豆包工作日活破 1200 万，飞书 ARR 超 65 亿
+    en: Doubao Work passes 12M DAU as Feishu and Doubao Work ARR top RMB 6.5B
+  summary:
+    zh: 2026 年 12 月 16 日，在 2026 火山引擎 FORCE 原动力大会上，字节跳动 CEO 梁汝波披露，豆包工作上线 4 个月日活跃用户已突破 1200 万，较 11 月 18 日披露的 800 万增加 400 万；飞书与豆包工作的企业客户 ARR 合计突破 65 亿元。豆包工作同期展示“AI 同事”能力，可为 AI 分配独立飞书账号、工作记忆与汇报关系，进入群聊和线上会议并在授权下操作业务系统，过去 3 个月已有 2000 多家企业启用 AI 同事。
+    en: On December 16, 2026, at the Volcano Engine FORCE conference, ByteDance CEO Liang Rubo said Doubao Work had passed 12 million daily active users four months after launch, up 4 million from the 8 million disclosed on November 18, and that Feishu plus Doubao Work enterprise customer ARR had together exceeded RMB 6.5 billion. Doubao Work also showed 'AI colleagues' with their own Feishu accounts, work memory and reporting lines that join group chats and meetings and operate business systems when authorized, with more than 2,000 enterprises adopting them in the past three months.
+  sources:
+    - type: official
+      title: 豆包工作官网
+      url: https://www.doubao.com/work
+    - type: news
+      title: 豆包工作日活用户突破1200万 正成为企业AI办公首选（央广网）
+      url: https://www.cnr.cn/mspd/jrhm/20261216/t20261216_527906177.shtml
+    - type: news
+      title: 火山引擎Force原动力大会在上海举办，Seedance 2.6等全新模型发布（新华网）
+      url: http://www.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html
+    - type: news
+      title: 字节跳动大模型业务ARR超500亿元 豆包工作日活1200万（财新）
+      url: https://www.caixin.com/2026-12-16/102516060.html
