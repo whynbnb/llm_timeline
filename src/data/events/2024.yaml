@@ -1,5 +1,26 @@
 # AI 时间线 · 2024 年事件
 # 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2024-01-10-openai-gpt-store
+  date: 2024-01-10
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - GPT Store
+    - ChatGPT Team
+    - OpenAI
+    - ChatGPT
+  title:
+    zh: OpenAI 上线 GPT Store 与 ChatGPT Team
+    en: OpenAI launches the GPT Store and ChatGPT Team
+  summary:
+    zh: 2024 年 1 月 10 日，OpenAI 正式上线 GPT Store，ChatGPT Plus、Team 与 Enterprise 用户可在商店发现并使用自定义 GPT；OpenAI 称社区已创建超过 300 万个 GPT。同日推出 ChatGPT Team 团队版，按年付 25 美元/人/月（月付 30 美元），提供 32K 上下文与更高速 GPT-4，并承诺业务数据不用于训练。
+    en: On January 10, 2024, OpenAI launched the GPT Store for Plus, Team and Enterprise users to discover and use custom GPTs, saying more than 3 million had already been built. It also launched ChatGPT Team at $25 per user per month annually ($30 monthly) with 32K context, faster GPT-4 and a commitment not to train on business data.
+  sources:
+    - type: official
+      title: Introducing the GPT Store (OpenAI)
+      url: https://openai.com/index/introducing-the-gpt-store/
 - id: 2024-01-11-deepseekmoe-16b
   date: 2024-01-11
   category: research
@@ -51,6 +72,30 @@
     - type: news
       title: 智谱AI发布新一代基座大模型GLM-4（新华网）
       url: https://www.news.cn/tech/20240116/19d92dc316544dfba1cdc8bbba6b566f/c.html
+- id: 2024-01-17-alphageometry-nature
+  date: 2024-01-17
+  category: research
+  importance: 4
+  region: uk
+  org: Google DeepMind
+  tags:
+    - AlphaGeometry
+    - 数学推理
+    - 几何
+    - 神经符号
+  title:
+    zh: DeepMind AlphaGeometry 解 25/30 道奥数几何题
+    en: DeepMind AlphaGeometry solves 25 of 30 Olympiad geometry problems
+  summary:
+    zh: 2024 年 1 月 17 日，Google DeepMind 在《自然》发表 AlphaGeometry：在 2000–2022 年 IMO 的 30 道几何题中，于竞赛时限内解出 25 道，此前最先进方法仅解出 10 道，人类金牌选手平均为 25.9 道；系统将语言模型与符号推理引擎结合，用 1 亿个合成样本训练，并开源代码与模型。
+    en: "On January 17, 2024, Google DeepMind published AlphaGeometry in Nature: it solved 25 of 30 IMO geometry problems from 2000–2022 within competition time limits versus 10 for the previous state of the art and an average of 25.9 for human gold medalists. The neuro-symbolic system paired a language model with a deduction engine, trained on 100 million synthetic examples, and its code and model were open-sourced."
+  sources:
+    - type: official
+      title: "AlphaGeometry: An Olympiad-level AI system for geometry (Google DeepMind)"
+      url: https://deepmind.google/discover/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/
+    - type: paper
+      title: Solving olympiad geometry without human demonstrations (Nature)
+      url: https://www.nature.com/articles/s41586-023-06747-5
 - id: 2024-01-25-openai-embedding-v3-api-updates
   date: 2024-01-25
   category: model
@@ -567,6 +612,33 @@
     - type: news
       title: Microsoft agreed to pay Inflection $650 mln while hiring its staff (Reuters)
       url: https://www.reuters.com/technology/microsoft-agreed-pay-inflection-650-mln-while-hiring-its-staff-information-2024-03-21/
+- id: 2024-03-21-un-general-assembly-ai-resolution
+  date: 2024-03-21
+  category: policy
+  importance: 4
+  region: global
+  org: United Nations General Assembly
+  tags:
+    - 联合国
+    - AI 治理
+    - 可持续发展
+    - 国际共识
+  title:
+    zh: 联合国大会通过首份 AI 决议
+    en: UN General Assembly adopts first resolution on artificial intelligence
+  summary:
+    zh: 2024 年 3 月 21 日，联合国大会未经表决一致通过首份 AI 独立决议《抓住安全、可靠和值得信赖的人工智能系统带来的机遇，促进可持续发展》（A/RES/78/265），由美国提出、中国等 120 多个国家联署；决议呼吁弥合 AI 与数字鸿沟，确保 AI 全生命周期尊重人权、保护隐私与数据、开展部署前测试、识别 AI 生成内容并支持发展中国家能力建设，但不具法律约束力。
+    en: On March 21, 2024, the UN General Assembly adopted by consensus its first standalone AI resolution, “Seizing the opportunities of safe, secure and trustworthy artificial intelligence systems for sustainable development” (A/RES/78/265), proposed by the US and co-sponsored by more than 120 countries including China. The non-binding text urges bridging AI and digital divides, respecting human rights and privacy across the AI lifecycle, pre-deployment testing, AI-content provenance tools and capacity building for developing countries.
+  sources:
+    - type: gov
+      title: General Assembly Adopts Landmark Resolution on Steering AI towards Global Good (UN Meetings Coverage)
+      url: https://press.un.org/en/2024/ga12588.doc.htm
+    - type: gov
+      title: A/RES/78/265 Seizing the opportunities of safe, secure and trustworthy AI systems for sustainable development (UN Digital Library)
+      url: https://digitallibrary.un.org/record/4043244/files/A_RES_78_265-EN.pdf
+    - type: gov
+      title: Consensus Adoption of U.S.-Led Resolution on Artificial Intelligence by the UN General Assembly (U.S. Department of State)
+      url: https://2021-2025.state.gov/consensus-adoption-of-u-s-led-resolution-on-artificial-intelligence-by-the-united-nations-general-assembly
 - id: 2024-03-21-china-mobile-compute-capex
   date: 2024-03-21
   category: compute
@@ -1108,6 +1180,54 @@
     - type: official
       title: New generative media models and tools, built with and for creators
       url: https://blog.google/innovation-and-ai/products/google-generative-ai-veo-imagen-3/
+- id: 2024-05-14-google-ai-overviews
+  date: 2024-05-14
+  category: model
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - AI Overviews
+    - AI 搜索
+    - Google Search
+    - Gemini
+  title:
+    zh: Google 搜索向全美推出 AI Overviews
+    en: Google rolls out AI Overviews in US Search
+  summary:
+    zh: 2024 年 5 月 14 日，Google 在 I/O 宣布向美国所有用户推出 AI Overviews：由 Gemini 驱动的生成式摘要出现在搜索结果顶部，附带来源链接，并支持多步推理与规划类查询；Google 表示该功能先覆盖美国，随后扩展到更多国家和语言，被视为搜索入口向生成式 AI 转型的关键一步。
+    en: On May 14, 2024, Google announced at I/O that AI Overviews, Gemini-powered generative summaries with source links at the top of results, were rolling out to all US users, initially handling complex multi-step and planning queries before expanding to more countries and languages—a key shift of the search entry point toward generative AI.
+  sources:
+    - type: official
+      title: "Generative AI in Search: Let Google do the searching for you (Google)"
+      url: https://blog.google/products/search/generative-ai-google-search-may-2024/
+    - type: official
+      title: Gemini breaks new ground with a faster model, longer context, AI agents and more (Google)
+      url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
+- id: 2024-05-14-google-project-astra
+  date: 2024-05-14
+  category: model
+  importance: 4
+  region: us
+  org: Google DeepMind
+  tags:
+    - Project Astra
+    - 多模态助手
+    - Gemini
+    - Agent
+  title:
+    zh: Google 发布 Project Astra 通用 AI 助手
+    en: Google unveils Project Astra, a universal AI assistant prototype
+  summary:
+    zh: 2024 年 5 月 14 日，Google DeepMind 在 I/O 展示 Project Astra：基于 Gemini 多模态模型的原型通用 AI 助手，能通过手机摄像头与麦克风实时理解所见所闻、记住上下文并以接近对话的延迟回答问题；演示在 Pixel 手机与原型智能眼镜上单镜到底完成，目标是打造手机与眼镜上的全天候个人助手。
+    en: "On May 14, 2024, Google DeepMind showed Project Astra at I/O: a Gemini-powered universal AI assistant prototype that understands live camera and audio input, remembers context and answers questions at near-conversational latency, demonstrated in single takes on a Pixel phone and prototype glasses as a step toward an always-available assistant."
+  sources:
+    - type: official
+      title: Gemini breaks new ground with a faster model, longer context, AI agents and more (Google)
+      url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
+    - type: official
+      title: Project Astra (Google DeepMind)
+      url: https://deepmind.google/models/project-astra/
 - id: 2024-05-15-doubao-price-war
   date: 2024-05-15
   category: model
@@ -1200,6 +1320,33 @@
     - type: official
       title: "Scale's Series F: Expanding the Data Foundry for AI (Scale Blog)"
       url: https://scale.com/blog/scale-ai-series-f
+- id: 2024-05-21-ai-seoul-summit
+  date: 2024-05-21
+  category: policy
+  importance: 4
+  region: kr
+  org: UK Government, Government of South Korea
+  tags:
+    - AI 首尔峰会
+    - Frontier AI Safety
+    - AI 安全
+    - 国际合作
+  title:
+    zh: AI 首尔峰会：16 家公司签署前沿安全承诺
+    en: "AI Seoul Summit: 16 companies sign Frontier AI Safety Commitments"
+  summary:
+    zh: 2024 年 5 月 21–22 日，英国与韩国联合主办 AI 首尔峰会：OpenAI、Anthropic、Google、Meta、Microsoft、xAI、Amazon、Mistral、智谱 AI、三星、Naver、G42 等 16 家公司签署 Frontier AI Safety Commitments，承诺发布安全框架、设定严重风险阈值，并在无法缓解风险时不开发或部署模型；27 国与欧盟通过部长级声明，10 国与欧盟同意建立国际 AI 安全研究所网络。
+    en: "On May 21–22, 2024, the UK and South Korea co-hosted the AI Seoul Summit: 16 companies including OpenAI, Anthropic, Google, Meta, Microsoft, xAI, Amazon, Mistral, Zhipu AI, Samsung, Naver and G42 signed Frontier AI Safety Commitments to publish safety frameworks, set severe-risk thresholds and refrain from developing or deploying models if risks cannot be mitigated; 27 countries and the EU adopted a ministerial statement and 10 countries plus the EU agreed to launch an international network of AI Safety Institutes."
+  sources:
+    - type: gov
+      title: Frontier AI Safety Commitments, AI Seoul Summit 2024 (GOV.UK)
+      url: https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024
+    - type: gov
+      title: Seoul Ministerial Statement for advancing AI safety, innovation and inclusivity (GOV.UK)
+      url: https://www.gov.uk/government/publications/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024
+    - type: gov
+      title: Historic first as companies agree safety commitments on development of AI (GOV.UK)
+      url: https://www.gov.uk/government/news/historic-first-as-companies-spanning-north-america-asia-europe-and-middle-east-agree-safety-commitments-on-development-of-ai
 - id: 2024-05-23-deepseek-prover
   date: 2024-05-23
   category: research
@@ -1903,6 +2050,27 @@
     - type: official
       title: DeepSeek API Upgrade（DeepSeek 官网）
       url: https://www.deepseek.com/en/news/api-upgrade/
+- id: 2024-07-25-openai-searchgpt
+  date: 2024-07-25
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - SearchGPT
+    - AI 搜索
+    - OpenAI
+    - ChatGPT
+  title:
+    zh: OpenAI 发布 SearchGPT 搜索原型
+    en: OpenAI announces the SearchGPT search prototype
+  summary:
+    zh: 2024 年 7 月 25 日，OpenAI 公布 SearchGPT 原型：把大模型与实时网络信息结合，在对话中直接给出带清晰来源链接的答案，并允许用户追问；OpenAI 以小范围候补名单测试并与出版商合作，随后于 2024 年 10 月 31 日将其整合为 ChatGPT search，正式进入 AI 搜索竞争。
+    en: On July 25, 2024, OpenAI unveiled the SearchGPT prototype, combining an LLM with real-time web information to give conversational answers with clear source links and follow-up questions. Tested with a small waitlist and publisher partners, it was folded into ChatGPT search on October 31, 2024, marking OpenAI’s entry into AI search.
+  sources:
+    - type: official
+      title: SearchGPT Prototype (OpenAI)
+      url: https://openai.com/index/searchgpt-prototype/
 - id: 2024-07-29-meta-sam-2
   date: 2024-07-29
   category: opensource
@@ -2290,6 +2458,30 @@
     - type: repo
       title: deepseek-ai/DeepSeek-V2.5（Hugging Face 模型卡）
       url: https://huggingface.co/deepseek-ai/DeepSeek-V2.5
+- id: 2024-09-05-council-of-europe-ai-convention
+  date: 2024-09-05
+  category: policy
+  importance: 5
+  region: eu
+  org: Council of Europe
+  tags:
+    - AI 公约
+    - 国际条约
+    - 欧洲委员会
+    - 人权
+  title:
+    zh: 欧洲委员会开放首部具约束力 AI 国际公约
+    en: Council of Europe opens first binding international AI treaty for signature
+  summary:
+    zh: 2024 年 9 月 5 日，欧洲委员会在维尔纽斯开放《人工智能与人权、民主和法治框架公约》（CETS No. 225）签署，这是首个具法律约束力的国际 AI 条约；公约于 2024 年 5 月 17 日由部长委员会通过，首批由安道尔、格鲁吉亚、冰岛、挪威、摩尔多瓦、圣马力诺、英国、以色列、美国及欧盟签署，要求缔约方确保 AI 全生命周期符合人权、民主与法治。
+    en: On September 5, 2024, the Council of Europe opened the Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (CETS No. 225) for signature in Vilnius—the first legally binding international AI treaty. Adopted by the Committee of Ministers on May 17, 2024, it was signed initially by Andorra, Georgia, Iceland, Norway, Moldova, San Marino, the UK, Israel, the US and the EU, obliging parties to ensure AI lifecycle activities comply with human rights, democracy and the rule of law.
+  sources:
+    - type: gov
+      title: Council of Europe opens first ever global treaty on AI for signature (Council of Europe)
+      url: https://www.coe.int/en/web/portal/-/council-of-europe-opens-first-ever-global-treaty-on-ai-for-signature
+    - type: gov
+      title: Framework Convention on Artificial Intelligence, CETS No. 225 (Council of Europe)
+      url: https://rm.coe.int/1680afae3c
 - id: 2024-09-09-ai-safety-governance-framework
   date: 2024-09-09
   category: policy
@@ -2393,6 +2585,30 @@
     - type: official
       title: o1-mini model page (OpenAI API docs)
       url: https://developers.openai.com/api/docs/models/o1-mini
+- id: 2024-09-12-salesforce-agentforce
+  date: 2024-09-12
+  category: model
+  importance: 4
+  region: us
+  org: Salesforce
+  tags:
+    - Agentforce
+    - 企业 Agent
+    - Salesforce
+    - Agent
+  title:
+    zh: Salesforce 发布 Agentforce 企业 Agent 平台
+    en: Salesforce launches Agentforce enterprise agent platform
+  summary:
+    zh: 2024 年 9 月 12 日，Salesforce 发布 Agentforce：面向销售、服务、营销与电商的低代码自主 AI Agent 平台，由 Atlas 推理引擎、Data Cloud 与 Salesforce 工作流驱动，可按对话计费（起价 2 美元/次对话）；服务与销售版于 10 月 25 日正式可用，部分 Atlas 组件在 2025 年 2 月推出，是企业软件公司大举进入 Agent 平台的标志性发布。
+    en: On September 12, 2024, Salesforce unveiled Agentforce, a low-code autonomous AI agent platform for sales, service, marketing and commerce powered by its Atlas Reasoning Engine, Data Cloud and workflows, priced from $2 per conversation. Service and Sales became generally available on October 25, 2024 with some Atlas components following in February 2025, marking a major enterprise-software push into agent platforms.
+  sources:
+    - type: official
+      title: Salesforce Announces Agentforce (Salesforce)
+      url: https://www.salesforce.com/news/press-releases/2024/09/12/agentforce-announcement/
+    - type: news
+      title: Salesforce AI chatbot Agentforce hits general availability (TechCrunch)
+      url: https://techcrunch.com/2024/10/29/salesforce-ai-chatbot-agentforce-hits-general-availability/
 - id: 2024-09-14-ai-content-labeling-draft
   date: 2024-09-14
   category: policy
@@ -2934,6 +3150,27 @@
     - type: news
       title: 智谱AI推出GLM首个产品化智能体AutoGLM（启明创投）
       url: https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E6%98%9F-%E6%99%BA%E8%B0%B1ai%E6%8E%A8%E5%87%BAglm%E9%A6%96%E4%B8%AA%E4%BA%A7%E5%93%81%E5%8C%96%E6%99%BA%E8%83%BD%E4%BD%93autoglm%EF%BC%8C%E8%BF%8E%E6%8E%A5ai%E7%9A%84%E2%80%9Cphone-use%E2%80%9D%E6%97%B6%E5%88%BB
+- id: 2024-10-28-apple-intelligence-launch
+  date: 2024-10-28
+  category: model
+  importance: 4
+  region: us
+  org: Apple
+  tags:
+    - Apple Intelligence
+    - Siri
+    - iOS 18.1
+    - 端侧 AI
+  title:
+    zh: 苹果正式上线 Apple Intelligence
+    en: Apple ships Apple Intelligence with iOS 18.1
+  summary:
+    zh: 2024 年 10 月 28 日，苹果随 iOS 18.1、iPadOS 18.1 与 macOS Sequoia 15.1 正式上线 Apple Intelligence，首批仅美国英语：提供写作工具、照片“清理”、回忆影片、通知摘要与优先通知，以及更自然的 Siri 理解和打字输入；支持 iPhone 15 Pro/16 系列及 M 系列 iPad/Mac，部分请求通过 Private Cloud Compute 在苹果芯片服务器上私密处理。
+    en: "On October 28, 2024, Apple shipped Apple Intelligence with iOS 18.1, iPadOS 18.1 and macOS Sequoia 15.1, initially in US English: Writing Tools, Clean Up in Photos, Memory Movies, notification summaries and priority notifications, plus more natural Siri understanding and typed input on iPhone 15 Pro/16 and M-series iPad/Mac, with some requests handled privately by Private Cloud Compute."
+  sources:
+    - type: official
+      title: Apple Intelligence is available today on iPhone, iPad, and Mac (Apple Newsroom)
+      url: https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/
 - id: 2024-10-31-openai-chatgpt-search
   date: 2024-10-31
   category: model
@@ -2979,6 +3216,30 @@
     - type: news
       title: Claude gets desktop apps and dictation support (TechCrunch)
       url: https://techcrunch.com/2024/10/31/claude-gets-desktop-apps-and-dictation-support/
+- id: 2024-10-31-physical-intelligence-pi0
+  date: 2024-10-31
+  category: research
+  importance: 4
+  region: us
+  org: Physical Intelligence
+  tags:
+    - π0
+    - VLA
+    - 机器人
+    - 具身智能
+  title:
+    zh: Physical Intelligence 发布 π0 机器人基础模型
+    en: Physical Intelligence releases π0 robot foundation model
+  summary:
+    zh: 2024 年 10 月 31 日，Physical Intelligence 发布通用机器人策略 π0：总参数约 33 亿，由 30 亿参数的 PaliGemma 视觉语言骨干与约 3 亿参数的流匹配动作专家组成，一次生成最多 50 步连续动作块并以最高 50Hz 控制；预训练使用约 1 万小时数据，覆盖 7 种机器人构型与 68 项任务，可完成叠衣服、收拾餐桌、组装纸箱等灵巧操作。
+    en: "On October 31, 2024, Physical Intelligence released π0, a generalist robot policy with about 3.3 billion parameters: a 3B PaliGemma vision-language backbone plus a roughly 300M-parameter flow-matching action expert that generates 50-step action chunks at up to 50Hz. Pretrained on about 10,000 hours of data across 7 robot configurations and 68 tasks, it performs dexterous jobs such as laundry folding, table bussing and box assembly."
+  sources:
+    - type: official
+      title: "π0 and π0-FAST: Vision-Language-Action Models for General Robot Control (Physical Intelligence)"
+      url: https://www.physicalintelligence.company/blog/pi0
+    - type: paper
+      title: "π0: A Vision-Language-Action Flow Model for General Robot Control (arXiv)"
+      url: https://arxiv.org/abs/2410.24164
 - id: 2024-11-04-anthropic-claude-3-5-haiku-ga
   date: 2024-11-04
   category: model

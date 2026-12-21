@@ -45,3 +45,30 @@
     - type: paper
       title: "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (arXiv:1810.04805)"
       url: https://arxiv.org/abs/1810.04805
+- id: 2018-12-02-alphafold1-casp13
+  date: 2018-12-02
+  category: research
+  importance: 4
+  region: uk
+  org: DeepMind
+  tags:
+    - AlphaFold
+    - 蛋白质折叠
+    - CASP13
+    - DeepMind
+  title:
+    zh: AlphaFold 赢得 CASP13 蛋白质折叠竞赛
+    en: DeepMind AlphaFold wins CASP13 protein-folding challenge
+  summary:
+    zh: 2018 年 12 月 2 日，DeepMind 首次参加 CASP13 即获第一：在 98 支参赛团队中，AlphaFold 在 43 个目标蛋白中有 25 个给出最佳结构预测，第二名仅 3 个；该系统以神经网络从氨基酸序列预测蛋白质三维结构，相关工作随后于 2020 年在《自然》发表，并为 2020 年 AlphaFold 2 的突破奠定基础。
+    en: "On December 2, 2018, DeepMind won its first CASP13 protein-folding competition: among 98 entrants, AlphaFold produced the most accurate structure for 25 of 43 target proteins versus 3 for the runner-up, predicting 3D structures from amino-acid sequences with neural networks. The work was published in Nature in 2020 and laid the groundwork for AlphaFold 2 later that year."
+  sources:
+    - type: official
+      title: "AlphaFold: a solution to a 50-year-old grand challenge in biology (Google DeepMind)"
+      url: https://deepmind.google/science/alphafold
+    - type: official
+      title: CASP13 final assessment results (Prediction Center)
+      url: https://predictioncenter.org/casp13/zscores_final.cgi
+    - type: paper
+      title: Improved protein structure prediction using potentials from deep learning (Nature)
+      url: https://www.nature.com/articles/s41586-019-1923-7

@@ -41,6 +41,51 @@
     - type: official
       title: Microsoft and OpenAI extend partnership
       url: https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/
+- id: 2023-01-26-nist-ai-rmf-1
+  date: 2023-01-26
+  category: policy
+  importance: 4
+  region: us
+  org: NIST
+  tags:
+    - NIST
+    - AI RMF
+    - 风险管理
+    - 标准
+  title:
+    zh: NIST 发布 AI 风险管理框架 1.0
+    en: NIST releases AI Risk Management Framework 1.0
+  summary:
+    zh: 2023 年 1 月 26 日，美国国家标准与技术研究院（NIST）发布自愿性《AI 风险管理框架》1.0（NIST AI 100-1），围绕 Govern（治理）、Map（映射）、Measure（测量）、Manage（管理）四个核心功能，帮助机构在设计、开发、部署与使用 AI 系统时识别和缓解风险，依据 2020 年《国家 AI 倡议法案》制定，随后成为全球广泛引用的 AI 治理基线。
+    en: On January 26, 2023, NIST released the voluntary AI Risk Management Framework 1.0 (NIST AI 100-1), organized around four core functions—Govern, Map, Measure and Manage—to help organizations identify and mitigate AI risks across design, development, deployment and use. Mandated by the National AI Initiative Act of 2020, it became a widely cited global governance baseline.
+  sources:
+    - type: gov
+      title: AI Risk Management Framework (NIST)
+      url: https://www.nist.gov/itl/ai-risk-management-framework
+    - type: gov
+      title: Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1 (PDF)
+      url: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+- id: 2023-02-01-chatgpt-plus-launch
+  date: 2023-02-01
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - ChatGPT Plus
+    - 订阅
+    - OpenAI
+    - ChatGPT
+  title:
+    zh: OpenAI 推出 ChatGPT Plus：20 美元/月
+    en: OpenAI launches ChatGPT Plus at $20 per month
+  summary:
+    zh: 2023 年 2 月 1 日，OpenAI 推出付费订阅 ChatGPT Plus，月费 20 美元，首批面向美国用户开放：高峰期仍可用、响应更快、优先体验新功能与工具，免费版继续保留；这一订阅模式后来成为消费级 AI 助手最主要的收入来源之一。
+    en: "On February 1, 2023, OpenAI launched ChatGPT Plus at $20 per month, initially in the US: subscribers get access at peak times, faster responses and priority access to new features and tools while the free tier remains. The subscription became one of the main revenue models for consumer AI assistants."
+  sources:
+    - type: official
+      title: Introducing ChatGPT Plus (OpenAI)
+      url: https://openai.com/index/chatgpt-plus/
 - id: 2023-02-06-google-bard
   date: 2023-02-06
   category: model
@@ -62,6 +107,30 @@
     - type: official
       title: "Google AI updates: Bard and new AI features in Search"
       url: https://blog.google/innovation-and-ai/technology/ai/bard-google-ai-search-updates/
+- id: 2023-02-07-microsoft-new-bing
+  date: 2023-02-07
+  category: model
+  importance: 5
+  region: us
+  org: Microsoft, OpenAI
+  tags:
+    - Bing Chat
+    - New Bing
+    - AI 搜索
+    - 微软
+  title:
+    zh: 微软发布新 Bing：OpenAI 驱动的 AI 搜索
+    en: Microsoft launches the new AI-powered Bing and Edge
+  summary:
+    zh: 2023 年 2 月 7 日，微软发布由 OpenAI 新一代大模型驱动的新版 Bing 与 Edge 浏览器，并推出自研 Prometheus 模型把 Bing 索引、排序与答案结果同 GPT 的推理生成结合，提供聊天式搜索、摘要答案与内容生成，首批为桌面端限量预览；发布一周内预览覆盖 169 个国家和地区，被视为生成式 AI 搜索竞争的开端。
+    en: On February 7, 2023, Microsoft launched a new AI-powered Bing and Edge browser built on a next-generation OpenAI model plus its Prometheus system, which combined Bing’s index, ranking and answers with GPT reasoning to deliver chat-based search, summarized answers and content generation in a limited desktop preview. Within a week the preview reached 169 countries and territories, opening the generative AI search race.
+  sources:
+    - type: official
+      title: Reinventing search with a new AI-powered Microsoft Bing and Edge, your copilot for the web (Microsoft)
+      url: https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/
+    - type: official
+      title: The new Bing & Edge – Learning from our first week (Bing Blogs)
+      url: https://blogs.bing.com/search/2023/2/The-new-Bing-Edge-Learning-from-our-first-week
 - id: 2023-02-27-meta-llama-paper
   date: 2023-02-27
   category: research
@@ -397,6 +466,30 @@
     - type: repo
       title: "Hugging Face: facebook/dinov2-giant"
       url: https://huggingface.co/facebook/dinov2-giant
+- id: 2023-04-20-google-deepmind-merger
+  date: 2023-04-20
+  category: research
+  importance: 4
+  region: us
+  org: Google, DeepMind
+  tags:
+    - Google DeepMind
+    - Google Brain
+    - DeepMind
+    - 组织重组
+  title:
+    zh: Google 合并 Brain 与 DeepMind 团队
+    en: Google merges Brain and DeepMind into Google DeepMind
+  summary:
+    zh: 2023 年 4 月 20 日，Alphabet CEO Sundar Pichai 宣布将 Google Research 的 Brain 团队与 DeepMind 合并为单一部门 Google DeepMind，由 DeepMind CEO Demis Hassabis 领导，并成立由 Koray Kavukcuoglu 主持的科学委员会；此举旨在集中算力与人才加速 Gemini 等大模型研发，以应对 OpenAI 与微软的竞争。
+    en: On April 20, 2023, Alphabet CEO Sundar Pichai announced that Google Research’s Brain team and DeepMind would merge into a single unit, Google DeepMind, led by Demis Hassabis with a Scientific Board under Koray Kavukcuoglu. The consolidation pooled talent and compute to accelerate Gemini and other frontier models amid competition from OpenAI and Microsoft.
+  sources:
+    - type: official
+      title: Announcing Google DeepMind (Google DeepMind)
+      url: https://deepmind.google/blog/announcing-google-deepmind
+    - type: official
+      title: "Google’s AI updates: Google DeepMind (Google)"
+      url: https://blog.google/technology/ai/april-ai-update/
 - id: 2023-05-06-iflytek-spark-v1
   date: 2023-05-06
   category: model
@@ -567,6 +660,27 @@
     - type: paper
       title: "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models (arXiv:2305.08322)"
       url: https://arxiv.org/abs/2305.08322
+- id: 2023-05-18-chatgpt-ios-app
+  date: 2023-05-18
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - ChatGPT
+    - iOS
+    - 移动应用
+    - OpenAI
+  title:
+    zh: OpenAI 上线 ChatGPT iOS 应用
+    en: OpenAI launches the ChatGPT app for iOS
+  summary:
+    zh: 2023 年 5 月 18 日，OpenAI 在美国 App Store 上线免费 ChatGPT iOS 应用：支持语音输入（由 Whisper 驱动）、跨设备同步对话历史，ChatGPT Plus 订阅者可选用 GPT-4，首批仅限美国，随后扩展至更多国家，Android 版于 2023 年 7 月推出；ChatGPT 由此从网页走向移动端原生入口。
+    en: On May 18, 2023, OpenAI released the free ChatGPT app on the US App Store with voice input powered by Whisper, synced history across devices and GPT-4 access for Plus subscribers, initially in the US before expanding to more countries; the Android version followed in July 2023, taking ChatGPT from the web to a native mobile entry point.
+  sources:
+    - type: official
+      title: Introducing the ChatGPT app for iOS (OpenAI)
+      url: https://openai.com/index/introducing-the-chatgpt-app-for-ios/
 - id: 2023-05-21-lobechat-open-source
   date: 2023-05-21
   category: opensource
@@ -661,6 +775,27 @@
     - type: news
       title: Nvidia crosses into $1 trillion market cap before giving back gains (CNBC)
       url: https://www.cnbc.com/2023/05/30/nvidia-on-track-to-hit-1-trillion-market-cap-when-market-opens.html
+- id: 2023-05-30-statement-on-ai-risk
+  date: 2023-05-30
+  category: policy
+  importance: 4
+  region: us
+  org: Center for AI Safety (CAIS)
+  tags:
+    - AI 风险
+    - AI 安全
+    - 公开信
+    - 灭绝风险
+  title:
+    zh: AI 科学家与 CEO 联署 AI 灭绝风险声明
+    en: AI leaders sign statement warning of extinction risk from AI
+  summary:
+    zh: 2023 年 5 月 30 日，非营利组织 Center for AI Safety 发布一句话声明：“减轻 AI 带来的灭绝风险，应与其他社会级风险（如大流行病和核战争）一样成为全球优先事项”；包括 OpenAI、Anthropic、Google DeepMind 等机构负责人与众多 AI 学者联署，引发全球对前沿 AI 生存性风险的公开讨论。
+    en: "On May 30, 2023, the Center for AI Safety published a one-sentence statement: “Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.” Leaders at OpenAI, Anthropic, Google DeepMind and many AI scientists signed it, sparking public debate over existential risk from frontier AI."
+  sources:
+    - type: official
+      title: Statement on AI Risk (Center for AI Safety)
+      url: https://www.safe.ai/work/statement-on-ai-risk
 - id: 2023-06-08-cohere-series-c
   date: 2023-06-08
   category: business
@@ -1014,6 +1149,54 @@
     - type: official
       title: Announcing SDXL 1.0 (Stability AI)
       url: https://stability.ai/news/stable-diffusion-sdxl-1-announcement
+- id: 2023-07-26-frontier-model-forum
+  date: 2023-07-26
+  category: policy
+  importance: 3
+  region: us
+  org: Anthropic, Google, Microsoft, OpenAI
+  tags:
+    - Frontier Model Forum
+    - AI 治理
+    - 行业组织
+    - AI 安全
+  title:
+    zh: 四家 AI 公司成立 Frontier Model Forum
+    en: Anthropic, Google, Microsoft and OpenAI launch Frontier Model Forum
+  summary:
+    zh: 2023 年 7 月 26 日，Anthropic、Google、Microsoft 与 OpenAI 宣布成立 Frontier Model Forum，作为前沿模型安全领域的行业组织，重点推进前沿 AI 安全研究、制定最佳实践与标准、支持政策制定者并资助独立安全研究；论坛后来扩展成员并发布前沿 AI 安全框架相关报告。
+    en: "On July 26, 2023, Anthropic, Google, Microsoft and OpenAI launched the Frontier Model Forum, an industry body focused on frontier AI safety: advancing safety research, developing best practices and standards, informing policymakers and supporting independent safety research; it later expanded membership and published work on frontier safety frameworks."
+  sources:
+    - type: official
+      title: Announcing the Frontier Model Forum (Frontier Model Forum)
+      url: https://www.frontiermodelforum.org/
+    - type: official
+      title: Frontier Model Forum (OpenAI)
+      url: https://openai.com/index/frontier-model-forum/
+- id: 2023-07-28-rt2-vision-language-action
+  date: 2023-07-28
+  category: research
+  importance: 4
+  region: us
+  org: Google DeepMind
+  tags:
+    - RT-2
+    - VLA
+    - 机器人
+    - 具身智能
+  title:
+    zh: DeepMind 发布 RT-2：视觉语言动作模型
+    en: DeepMind introduces RT-2, a vision-language-action model for robots
+  summary:
+    zh: 2023 年 7 月 28 日，Google DeepMind 发布 RT-2（Robotic Transformer 2），将基于 PaLI-X 与 PaLM-E 的视觉语言模型与机器人数据联合微调，把动作表示为文本 token 直接输出；在 6000 多次机器人试验中，未见场景成功率从 RT-1 的 32% 提升到 62%，并在符号理解、推理等涌现技能上较基线提升 3 倍以上。
+    en: On July 28, 2023, Google DeepMind introduced RT-2 (Robotic Transformer 2), co-fine-tuning PaLI-X and PaLM-E vision-language models on web and robot data and representing robot actions as text tokens. Across more than 6,000 robotic trials, success on unseen scenarios rose from 32% for RT-1 to 62%, with more than 3x gains on emergent skills such as symbol understanding and reasoning.
+  sources:
+    - type: official
+      title: "RT-2: New model translates vision and language into action (Google DeepMind)"
+      url: https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/
+    - type: paper
+      title: "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control (arXiv)"
+      url: https://arxiv.org/abs/2307.15818
 - id: 2023-08-02-meta-audiocraft
   date: 2023-08-02
   category: opensource
@@ -1199,6 +1382,27 @@
     - type: repo
       title: "GitHub: meta-llama/codellama"
       url: https://github.com/meta-llama/codellama
+- id: 2023-08-28-chatgpt-enterprise
+  date: 2023-08-28
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - ChatGPT Enterprise
+    - 企业版
+    - OpenAI
+    - 数据隐私
+  title:
+    zh: OpenAI 推出 ChatGPT Enterprise 企业版
+    en: OpenAI launches ChatGPT Enterprise
+  summary:
+    zh: 2023 年 8 月 28 日，OpenAI 推出面向企业的 ChatGPT Enterprise：承诺企业数据不用于训练、传输与静态加密并通过 SOC 2 合规，提供无限量更高速 GPT-4、32K 上下文、高级数据分析、管理控制台、SSO 与批量用户管理，且不设使用上限，标志 ChatGPT 正式进入企业采购市场。
+    en: On August 28, 2023, OpenAI launched ChatGPT Enterprise, with business data excluded from training, encryption in transit and at rest, SOC 2 compliance, unlimited higher-speed GPT-4 with 32K context, advanced data analysis, an admin console, SSO and bulk user management, and no usage caps—marking ChatGPT’s push into enterprise procurement.
+  sources:
+    - type: official
+      title: Introducing ChatGPT Enterprise (OpenAI)
+      url: https://openai.com/index/introducing-chatgpt-enterprise/
 - id: 2023-08-29-huawei-mate-60-pro
   date: 2023-08-29
   category: compute
@@ -2063,6 +2267,30 @@
     - type: repo
       title: deepseek-ai/deepseek-llm-67b-chat（Hugging Face 模型卡）
       url: https://huggingface.co/deepseek-ai/deepseek-llm-67b-chat
+- id: 2023-11-29-gnome-materials
+  date: 2023-11-29
+  category: research
+  importance: 4
+  region: uk
+  org: Google DeepMind
+  tags:
+    - GNoME
+    - 材料科学
+    - 图神经网络
+    - AI for Science
+  title:
+    zh: DeepMind GNoME 预测 220 万种新晶体
+    en: DeepMind GNoME predicts 2.2 million new crystals
+  summary:
+    zh: 2023 年 11 月 29 日，Google DeepMind 在《自然》发表 GNoME（Graph Networks for Materials Exploration），以图神经网络结合主动学习预测 220 万种新晶体，其中 38 万种被判定为稳定材料，使人类已知稳定材料总数从约 4.8 万增至 42.1 万；外部实验室已独立合成其中 736 种，并发现 5.2 万种层状化合物与 528 种潜在锂离子导体。
+    en: "On November 29, 2023, Google DeepMind published GNoME (Graph Networks for Materials Exploration) in Nature: a graph neural network with active learning predicted 2.2 million new crystals, including 380,000 stable materials, expanding the known stable materials from about 48,000 to 421,000. External labs synthesized 736 of the predictions, and the work identified 52,000 layered compounds and 528 potential lithium-ion conductors."
+  sources:
+    - type: official
+      title: Millions of new materials discovered with deep learning (Google DeepMind)
+      url: https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/
+    - type: paper
+      title: Scaling deep learning for materials discovery (Nature)
+      url: https://www.nature.com/articles/s41586-023-06735-9
 - id: 2023-11-30-meta-audiobox-seamless
   date: 2023-11-30
   category: opensource
@@ -2318,6 +2546,30 @@
     - type: official
       title: Imagen 2 on Vertex AI is now generally available
       url: https://cloud.google.com/blog/products/ai-machine-learning/imagen-2-on-vertex-ai-is-now-generally-available
+- id: 2023-12-14-funsearch-math-discoveries
+  date: 2023-12-14
+  category: research
+  importance: 4
+  region: uk
+  org: Google DeepMind
+  tags:
+    - FunSearch
+    - 数学发现
+    - LLM
+    - AI for Science
+  title:
+    zh: DeepMind FunSearch：LLM 作出数学新发现
+    en: DeepMind FunSearch makes new mathematical discoveries with LLMs
+  summary:
+    zh: 2023 年 12 月 14 日，Google DeepMind 在《自然》发表 FunSearch，把大模型（PaLM 2）的代码生成与自动评估器组成进化搜索：在 cap set 难题上找到 20 年来最大增幅的新构造，并为在线 bin-packing 发现优于启发式规则的算法；这是首次用大模型在开放数学问题上作出可验证的新发现，且输出为可解释程序。
+    en: "On December 14, 2023, Google DeepMind published FunSearch in Nature, pairing an LLM (PaLM 2) with an automated evaluator in an evolutionary loop: it found new cap-set constructions representing the largest increase in 20 years and discovered bin-packing heuristics that beat established rules—the first verifiable new discovery on open math problems made with LLMs, output as interpretable programs."
+  sources:
+    - type: official
+      title: "FunSearch: Making new discoveries in mathematical sciences using Large Language Models (Google DeepMind)"
+      url: https://deepmind.google/discover/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/
+    - type: paper
+      title: Mathematical discoveries from program search with large language models (Nature)
+      url: https://www.nature.com/articles/s41586-023-06924-6
 - id: 2023-12-20-midjourney-v6
   date: 2023-12-20
   category: model

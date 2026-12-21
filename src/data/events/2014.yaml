@@ -1,5 +1,31 @@
 # AI 时间线 · 2014 年事件
 # 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2014-01-26-google-acquires-deepmind
+  date: 2014-01-26
+  category: business
+  importance: 4
+  region: uk
+  org: Google, DeepMind
+  tags:
+    - DeepMind
+    - 收购
+    - Google
+  title:
+    zh: Google 收购 DeepMind：报道价约 4 亿美元
+    en: Google acquires London AI lab DeepMind
+  summary:
+    zh: 2014 年 1 月 26 日，Google 确认收购伦敦 AI 初创公司 DeepMind，交易金额未披露，Re/code 报道约 4 亿美元，The Information 称超过 5 亿美元；DeepMind 由 Demis Hassabis、Shane Legg 与 Mustafa Suleyman 于 2010 年创立，当时约 75 名员工，专注通用学习算法与深度强化学习，是 Google 当时在欧洲最大收购之一，此后成为 AlphaGo、AlphaFold 与 Gemini 的核心团队。
+    en: On January 26, 2014, Google confirmed it would acquire London AI startup DeepMind; terms were not disclosed, with Re/code reporting about $400 million and The Information citing more than $500 million. Founded in 2010 by Demis Hassabis, Shane Legg and Mustafa Suleyman with roughly 75 employees, DeepMind focused on general-purpose learning algorithms and deep reinforcement learning and became the team behind AlphaGo, AlphaFold and later Gemini.
+  sources:
+    - type: news
+      title: Google to buy artificial intelligence company DeepMind (Reuters)
+      url: https://www.reuters.com/article/technology/google-to-buy-artificial-intelligence-company-deepmind-idUSL2N0L102A
+    - type: news
+      title: Google buys UK artificial intelligence start-up DeepMind (BBC News)
+      url: https://www.bbc.co.uk/news/technology-25908379
+    - type: news
+      title: Google Acquires Artificial Intelligence Startup DeepMind For More Than $500M (TechCrunch)
+      url: https://techcrunch.com/2014/01/26/google-deepmind/
 - id: 2014-06-10-gan-paper
   date: 2014-06-10
   category: research

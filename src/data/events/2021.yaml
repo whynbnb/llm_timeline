@@ -87,6 +87,30 @@
     - type: paper
       title: "GLM: General Language Model Pretraining with Autoregressive Blank Infilling (arXiv:2103.10360)"
       url: https://arxiv.org/abs/2103.10360
+- id: 2021-04-21-eu-ai-act-proposal
+  date: 2021-04-21
+  category: policy
+  importance: 5
+  region: eu
+  org: European Commission
+  tags:
+    - 欧盟
+    - AI Act
+    - 人工智能法案
+    - 监管
+  title:
+    zh: 欧盟委员会提出《人工智能法案》草案
+    en: European Commission proposes the AI Act
+  summary:
+    zh: 2021 年 4 月 21 日，欧盟委员会提出全球首部横向综合性 AI 立法《人工智能法案》草案，采用四级风险分级：禁止社会评分、公共场域实时远程生物识别等不可接受风险应用（例外受限），对高风险系统规定合规评估与数据治理义务，对聊天机器人等设透明度要求；禁止类违规最高罚款 3000 万欧元或全球营业额 6%。
+    en: "On April 21, 2021, the European Commission proposed the AI Act, the first comprehensive horizontal AI law, with a four-tier risk framework: unacceptable-risk practices such as social scoring and real-time remote biometric identification in public spaces (with limited exceptions) are banned, high-risk systems face conformity assessment and data-governance duties, and limited-risk systems such as chatbots face transparency rules; fines for banned practices reach up to EUR 30 million or 6% of global turnover."
+  sources:
+    - type: gov
+      title: "Europe fit for the digital age: Commission proposes new rules and actions for excellence and trust in Artificial Intelligence (European Commission)"
+      url: https://ec.europa.eu/commission/presscorner/detail/en/ip_21_1682
+    - type: gov
+      title: Proposal for a Regulation laying down harmonised rules on artificial intelligence (EUR-Lex)
+      url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021PC0206
 - id: 2021-04-26-pangu-alpha-paper
   date: 2021-04-26
   category: research
@@ -108,6 +132,75 @@
     - type: paper
       title: "PanGu-α: Large-scale Autoregressive Pretrained Chinese Language Models with Auto-parallel Computation (arXiv:2104.12369)"
       url: https://arxiv.org/abs/2104.12369
+- id: 2021-05-18-google-lamda
+  date: 2021-05-18
+  category: model
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - LaMDA
+    - 对话模型
+    - Google
+    - 语言模型
+  title:
+    zh: Google 发布 LaMDA 对话模型：1370 亿参数
+    en: Google unveils LaMDA, a 137B-parameter conversational model
+  summary:
+    zh: 2021 年 5 月 18 日，Google 在 I/O 发布 LaMDA（Language Model for Dialogue Applications），参数量 1370 亿，基于 1.56 万亿词的公开对话与网页文本训练，专为自然对话优化，强调事实性与安全过滤；LaMDA 后来成为 2023 年 Bard 聊天机器人的底层模型之一。
+    en: "On May 18, 2021, Google unveiled LaMDA (Language Model for Dialogue Applications) at I/O: a 137-billion-parameter model trained on 1.56 trillion words of public dialogue and web text, optimized for natural conversation with safety and factuality filters. LaMDA later became one of the models behind Google Bard in 2023."
+  sources:
+    - type: official
+      title: "LaMDA: our breakthrough conversation technology (Google)"
+      url: https://blog.google/technology/ai/lamda/
+- id: 2021-05-28-anthropic-launches-124m
+  date: 2021-05-28
+  category: business
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Anthropic
+    - Claude
+    - 公司成立
+    - 融资
+  title:
+    zh: Anthropic 成立并完成 1.24 亿美元 A 轮
+    en: Anthropic launches with a $124 million Series A
+  summary:
+    zh: 2021 年 5 月 28 日，Anthropic 公开亮相并宣布完成 1.24 亿美元 A 轮融资，由 Jaan Tallinn 领投，Dustin Moskovitz、Eric Schmidt 等参投；公司由前 OpenAI 研究副总裁 Dario Amodei 与 Daniela Amodei 等前 OpenAI 同事创立，2021 年 1 月在特拉华州注册为公益公司（PBC），定位 AI 安全与研究实验室，聚焦可解释、可引导、可靠的 AI 系统。
+    en: On May 28, 2021, Anthropic emerged publicly with a $124 million Series A led by Jaan Tallinn with Dustin Moskovitz, Eric Schmidt and others. Founded by former OpenAI research VP Dario Amodei, Daniela Amodei and other former OpenAI colleagues, it was incorporated in January 2021 as a Delaware public benefit corporation and positioned itself as an AI safety and research lab building steerable, interpretable and robust systems.
+  sources:
+    - type: official
+      title: Anthropic raises $124 million to build more reliable, general AI systems (Anthropic)
+      url: https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems
+    - type: news
+      title: Anthropic is the new AI research outfit from OpenAI’s Dario Amodei (TechCrunch)
+      url: https://techcrunch.com/2021/05/28/anthropic-is-the-new-ai-research-outfit-from-openais-dario-amodei-and-it-has-124m-to-burn/
+- id: 2021-06-01-wu-dao-2-1-75t
+  date: 2021-06-01
+  category: research
+  importance: 5
+  region: cn
+  org: 北京智源人工智能研究院 (BAAI)
+  tags:
+    - 悟道 2.0
+    - 大模型
+    - 中文
+    - BAAI
+  title:
+    zh: 智源发布悟道 2.0：1.75 万亿参数
+    en: BAAI releases Wu Dao 2.0 with 1.75 trillion parameters
+  summary:
+    zh: 2021 年 6 月 1 日，北京智源人工智能研究院在 2021 北京智源大会发布悟道 2.0：参数规模 1.75 万亿（约为 GPT-3 的 10 倍，超过 Google Switch Transformer 的 1.6 万亿），在 4.9T token 的中英双语数据上训练，并用自研 FastMoE 在国产神威超算上完成训练，在 9 项基准上排名第一，同时开放免费 API 申请。
+    en: "On June 1, 2021, the Beijing Academy of Artificial Intelligence (BAAI) released Wu Dao 2.0 at its annual conference: 1.75 trillion parameters (about 10x GPT-3 and above Google Switch Transformer’s 1.6 trillion), trained on 4.9 trillion tokens of Chinese-English text and image-text data using its FastMoE framework on a domestic Sunway supercomputer, ranking first on nine benchmarks and offering free API access."
+  sources:
+    - type: gov
+      title: 全球最大智能模型“悟道2.0”在京发布（北京市科委、中关村管委会）
+      url: https://kw.beijing.gov.cn/xwdt/kcyx/xwdtkjqy/202106/t20210602_3819346.html
+    - type: news
+      title: 1.75万亿参数、在国产超算上训练，智源发布全球最大预训练模型“悟道2.0”（量子位）
+      url: https://www.qbitai.com/2021/06/24572.html
 - id: 2021-06-17-lora-paper
   date: 2021-06-17
   category: research

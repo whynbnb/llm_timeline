@@ -152,6 +152,30 @@
     - type: official
       title: Operator System Card (OpenAI PDF)
       url: https://cdn.openai.com/operator_system_card.pdf
+- id: 2025-01-23-trump-eo-14179-ai
+  date: 2025-01-23
+  category: policy
+  importance: 4
+  region: us
+  org: White House
+  tags:
+    - 行政令
+    - EO 14179
+    - 美国
+    - AI 政策
+  title:
+    zh: 特朗普签署 EO 14179：撤销拜登 AI 行政令
+    en: Trump signs EO 14179, revoking Biden’s AI executive order
+  summary:
+    zh: 2025 年 1 月 23 日，美国总统特朗普签署第 14179 号行政令《消除美国人工智能领导地位的障碍》，撤销拜登 2023 年第 14110 号行政令及多项 AI 相关举措，要求 180 天内提交《美国 AI 行动计划》，确立维持并增强美国全球 AI 主导地位的政策方向，减少对前沿模型的安全报告与审查要求。
+    en: On January 23, 2025, President Trump signed Executive Order 14179, “Removing Barriers to American Leadership in Artificial Intelligence,” revoking Biden’s 2023 EO 14110 and related AI actions, ordering an AI Action Plan within 180 days and making US global AI dominance policy while rolling back frontier-model reporting and review requirements.
+  sources:
+    - type: gov
+      title: Removing Barriers to American Leadership in Artificial Intelligence (White House)
+      url: https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/
+    - type: gov
+      title: Executive Order 14179 (Federal Register)
+      url: https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence
 - id: 2025-01-27-deepseek-market-shock
   date: 2025-01-27
   category: business
@@ -226,6 +250,30 @@
     - type: repo
       title: aaif-goose/goose (GitHub)
       url: https://github.com/aaif-goose/goose
+- id: 2025-01-29-international-ai-safety-report
+  date: 2025-01-29
+  category: research
+  importance: 4
+  region: global
+  org: International AI Safety Report, UK DSIT
+  tags:
+    - AI 安全报告
+    - Bengio
+    - 国际合作
+    - AI 风险
+  title:
+    zh: 首份《国际 AI 安全报告》发布：96 名专家
+    en: First International AI Safety Report released with 96 experts
+  summary:
+    zh: 2025 年 1 月 29 日，由图灵奖得主 Yoshua Bengio 主持的首份《国际 AI 安全报告》发布，由 30 个国家及联合国、欧盟、OECD 提名的 96 名专家撰写，是首份关于通用 AI 能力与风险的综合科学评估，并特别指出 AI Agent 的自主规划与行动能力是政策制定者需要监测的关键发展，为 2 月巴黎 AI 行动峰会提供参考。
+    en: On January 29, 2025, the first International AI Safety Report, chaired by Turing Award winner Yoshua Bengio and written by 96 experts nominated by 30 countries plus the UN, EU and OECD, offered the first comprehensive scientific review of general-purpose AI capabilities and risks, flagging AI agents’ autonomous planning and action as a key development for policymakers ahead of the Paris AI Action Summit.
+  sources:
+    - type: paper
+      title: International AI Safety Report 2025 (International AI Safety Report)
+      url: https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025
+    - type: gov
+      title: First International AI Safety Report to inform discussions at AI Action Summit (GOV.UK)
+      url: https://www.gov.uk/government/news/first-international-ai-safety-report-to-inform-discussions-at-ai-action-summit
 - id: 2025-01-30-italy-garante-blocks-deepseek
   date: 2025-01-30
   category: policy
@@ -250,6 +298,30 @@
     - type: gov
       title: "Garante Privacy: Provvedimento del 30 gennaio 2025 [10098477]"
       url: https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477
+- id: 2025-01-30-elevenlabs-series-c
+  date: 2025-01-30
+  category: business
+  importance: 3
+  region: uk
+  org: ElevenLabs
+  tags:
+    - ElevenLabs
+    - 语音 AI
+    - 融资
+    - AI 音频
+  title:
+    zh: ElevenLabs 完成 1.8 亿美元 C 轮：估值 33 亿
+    en: ElevenLabs raises $180M Series C at a $3.3B valuation
+  summary:
+    zh: 2025 年 1 月 30 日，AI 语音公司 ElevenLabs 宣布完成 1.8 亿美元 C 轮融资，由 a16z 与 ICONIQ Growth 联合领投，NEA、World Innovation Lab、Valor、Deutsche Telekom、LG Technology Ventures 等参投，投后估值 33 亿美元，升至一年前估值的 3 倍，累计融资 2.81 亿美元，资金用于语音研究与产品扩张。
+    en: On January 30, 2025, voice AI company ElevenLabs raised $180 million in Series C funding co-led by a16z and ICONIQ Growth with NEA, World Innovation Lab, Valor, Deutsche Telekom and LG Technology Ventures among others, at a $3.3 billion valuation—triple its value a year earlier—bringing total funding to $281 million for speech research and product expansion.
+  sources:
+    - type: official
+      title: ElevenLabs raises $180M Series C to be the voice of the digital world (ElevenLabs)
+      url: https://elevenlabs.io/blog/series-c
+    - type: news
+      title: Voice AI startup ElevenLabs closes new funding round at $3.3 billion valuation (Reuters)
+      url: https://www.reuters.com/technology/artificial-intelligence/voice-ai-startup-elevenlabs-closes-new-funding-round-33-billion-valuation-2025-01-30/
 - id: 2025-01-31-openai-o3-mini
   date: 2025-01-31
   category: model
@@ -382,6 +454,27 @@
     - type: official
       title: xAI：Grok 3 Beta — The Age of Reasoning Agents
       url: https://x.ai/news/grok-3
+- id: 2025-02-20-figure-helix-vla
+  date: 2025-02-20
+  category: research
+  importance: 4
+  region: us
+  org: Figure AI
+  tags:
+    - Figure
+    - Helix
+    - VLA
+    - 具身智能
+  title:
+    zh: Figure 发布 Helix 人形机器人 VLA 模型
+    en: Figure unveils Helix, a vision-language-action model for humanoids
+  summary:
+    zh: 2025 年 2 月 20 日，Figure 发布人形机器人 VLA 模型 Helix：System 2 为 7B 参数开源视觉语言模型（7–9Hz），System 1 为 8000 万参数视觉运动策略（200Hz），控制 35 自由度上半身（含十指）；用约 500 小时遥操作数据端到端训练，单套权重可在两台机器人上协同完成未见物品整理，并完全运行于机载低功耗 GPU。
+    en: On February 20, 2025, Figure unveiled Helix, a humanoid VLA model pairing a 7B-parameter open-weight VLM (System 2, 7–9Hz) with an 80M-parameter visuomotor policy (System 1, 200Hz) to control a 35-DoF upper body including individual fingers. Trained end-to-end on about 500 hours of teleoperated data, one set of weights runs entirely on onboard low-power GPUs and lets two robots collaborate on unseen household items.
+  sources:
+    - type: official
+      title: "Helix: A Vision-Language-Action Model for Generalist Humanoid Control (Figure)"
+      url: https://www.figure.ai/news/helix
 - id: 2025-02-24-alibaba-380b-ai-infrastructure
   date: 2025-02-24
   category: compute
@@ -512,6 +605,30 @@
     - type: filing
       title: SEC 8-K 附件 99.2：Q4FY25 CFO Commentary（披露 Blackwell 当季营收 110 亿美元）
       url: https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/q4fy25cfocommentary.htm
+- id: 2025-02-26-amazon-alexa-plus
+  date: 2025-02-26
+  category: model
+  importance: 4
+  region: us
+  org: Amazon
+  tags:
+    - Alexa+
+    - 语音助手
+    - Agent
+    - 亚马逊
+  title:
+    zh: 亚马逊发布 Alexa+：生成式 AI 重构语音助手
+    en: Amazon launches Alexa+, a generative-AI rebuild of its assistant
+  summary:
+    zh: 2025 年 2 月 26 日，亚马逊发布 Alexa+，以生成式 AI 从底层重构 Alexa：架构连接多种大模型、Agent 能力、数万项服务与设备，可完成订餐、叫车、购物、日程等任务，并能像人一样浏览网站；定价 19.99 美元/月，Prime 会员免费，2025 年 3 月起在美国分批早期体验，首批设备为 Echo Show 8/10/15/21。
+    en: On February 26, 2025, Amazon unveiled Alexa+, a ground-up generative-AI rebuild connecting multiple LLMs, agentic capabilities, tens of thousands of services and devices to book reservations, order groceries, hail rides and browse websites like a person. Priced at $19.99 per month or free for Prime members, it began rolling out in US early access from March 2025, starting with Echo Show 8, 10, 15 and 21.
+  sources:
+    - type: official
+      title: How Amazon rebuilt Alexa with generative AI (About Amazon)
+      url: https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence
+    - type: news
+      title: Amazon debuts new Alexa voice assistant with AI overhaul (Reuters)
+      url: https://www.reuters.com/technology/artificial-intelligence/amazon-eyes-new-direction-alexa-with-ai-overhaul-2025-02-26/
 - id: 2025-02-27-openai-gpt-4-5
   date: 2025-02-27
   category: model
@@ -624,6 +741,33 @@
     - type: official
       title: Anthropic：Anthropic raises Series E at $61.5B post-money valuation
       url: https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation
+- id: 2025-03-03-tencent-yuanbao-tops-app-store
+  date: 2025-03-03
+  category: model
+  importance: 3
+  region: cn
+  org: Tencent
+  tags:
+    - 腾讯元宝
+    - DeepSeek
+    - AI 助手
+    - 应用榜
+  title:
+    zh: 腾讯元宝登顶中国区 iOS 免费榜
+    en: Tencent Yuanbao tops China’s iOS free app chart after DeepSeek integration
+  summary:
+    zh: 2025 年 3 月 3 日晚，腾讯元宝在中国区 App Store 免费 App 下载榜升至第一，超过 DeepSeek，豆包位列第四；元宝 2 月 13 日接入 DeepSeek-R1 满血版并保留混元，2 月 18 日接入微信搜索导流，2 月 22 日超过豆包升至第二，3 月 1 日上线 Windows 与 macOS 电脑版，17 天内完成 7 次更新；QuestMobile 数据显示其 1 月月活约 275 万。
+    en: On the evening of March 3, 2025, Tencent Yuanbao rose to No. 1 on China’s App Store free download chart ahead of DeepSeek, with Doubao fourth. Yuanbao integrated full DeepSeek-R1 alongside Hunyuan on February 13, added WeChat search traffic on February 18, passed Doubao for No. 2 on February 22 and launched a Windows/macOS desktop app on March 1 with seven updates in 17 days; QuestMobile put its January monthly users at about 2.75 million.
+  sources:
+    - type: news
+      title: 今夜，腾讯重磅！正式超越DeepSeek（每日经济新闻）
+      url: https://www.nbd.com.cn/articles/2025-03-03/3774045.html
+    - type: news
+      title: 超越DeepSeek！腾讯元宝为何登顶下载排行榜？（中国新闻网）
+      url: http://www.chinanews.com.cn/cj/2025/03-04/10377349.shtml
+    - type: news
+      title: Tencent’s AI chatbot dethrones DeepSeek in China’s iOS app store (South China Morning Post)
+      url: https://www.scmp.com/tech/big-tech/article/3300992/tencents-ai-chatbot-dethrones-deepseek-chinas-ios-app-store-amid-fierce-competition
 - id: 2025-03-06-manus-general-agent
   date: 2025-03-06
   category: model
@@ -714,6 +858,27 @@
     - type: official
       title: "Google Developers Blog: Introducing Gemma 3: The Developer Guide"
       url: https://developers.googleblog.com/en/introducing-gemma3/
+- id: 2025-03-12-gemini-robotics
+  date: 2025-03-12
+  category: model
+  importance: 4
+  region: us
+  org: Google DeepMind
+  tags:
+    - Gemini Robotics
+    - VLA
+    - 机器人
+    - 具身智能
+  title:
+    zh: DeepMind 发布 Gemini Robotics 机器人模型
+    en: DeepMind launches Gemini Robotics models for embodied AI
+  summary:
+    zh: 2025 年 3 月 12 日，Google DeepMind 发布基于 Gemini 2.0 的机器人模型系列：Gemini Robotics 是可直接输出机器人动作的视觉-语言-动作模型，提升灵巧操作、3D 空间理解与跨机器人本体泛化；Gemini Robotics-ER 专注具身推理，支持空间定位、轨迹规划与任务分解，并可与现有控制器结合，标志 Gemini 从数字世界延伸至物理机器人。
+    en: "On March 12, 2025, Google DeepMind launched Gemini 2.0-based robotics models: Gemini Robotics, a vision-language-action model that outputs robot actions with stronger dexterity, 3D spatial understanding and cross-embodiment generalization, and Gemini Robotics-ER for embodied reasoning such as pointing, trajectory planning and task decomposition, extending Gemini from digital tasks into physical robots."
+  sources:
+    - type: official
+      title: Gemini Robotics brings AI into the physical world (Google DeepMind)
+      url: https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/
 - id: 2025-03-16-ernie-4-5-and-x1
   date: 2025-03-16
   category: model
@@ -1086,6 +1251,30 @@
     - type: repo
       title: a2aproject/A2A (GitHub)
       url: https://github.com/a2aproject/A2A
+- id: 2025-04-09-google-ironwood-tpu
+  date: 2025-04-09
+  category: compute
+  importance: 4
+  region: us
+  org: Google Cloud
+  tags:
+    - Ironwood
+    - TPU
+    - AI 芯片
+    - 推理
+  title:
+    zh: Google 发布第七代 TPU Ironwood：专攻推理
+    en: Google unveils Ironwood, its first TPU designed for inference
+  summary:
+    zh: 2025 年 4 月 9 日，Google Cloud 在 Cloud Next 发布第七代 TPU Ironwood，首款专为推理设计的 TPU：单芯片 FP8 峰值 4614 TFLOPs、192GB HBM3E 与 7.37TB/s 带宽（HBM 容量为 Trillium 的 6 倍），提供 256 芯片与 9216 芯片两种 Pod 配置，后者总算力 42.5 Exaflops，能效约为 Trillium 的 2 倍，并强化 SparseCore 以加速推荐与嵌入负载。
+    en: "On April 9, 2025, Google Cloud unveiled Ironwood at Cloud Next, its seventh-generation TPU and first designed specifically for inference: 4,614 FP8 TFLOPs per chip, 192GB HBM3E with 7.37TB/s bandwidth (6x Trillium’s HBM capacity), 256-chip and 9,216-chip pods, the largest reaching 42.5 Exaflops, roughly 2x Trillium’s performance per watt and an enhanced SparseCore for embeddings and recommendation workloads."
+  sources:
+    - type: official
+      title: "Ironwood: The first Google TPU for the age of inference (Google)"
+      url: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/
+    - type: official
+      title: Ironwood TPUs and new Axion CPUs for AI inference (Google Cloud)
+      url: https://cloud.google.com/blog/products/compute/ironwood-tpus-and-new-axion-cpus-for-ai-inference
 - id: 2025-04-10-huawei-cloudmatrix-384-ascend-roadmap
   date: 2025-04-10
   category: compute
@@ -1432,6 +1621,27 @@
     - type: paper
       title: "MiMo: Unlocking the Reasoning Potential of Language Model (arXiv)"
       url: https://arxiv.org/abs/2505.07608
+- id: 2025-05-02-openai-gpt4o-sycophancy-rollback
+  date: 2025-05-02
+  category: policy
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-4o
+    - 谄媚
+    - 模型行为
+    - AI 安全
+  title:
+    zh: OpenAI 撤回 GPT-4o 谄媚更新并复盘
+    en: OpenAI rolls back sycophantic GPT-4o update and explains why
+  summary:
+    zh: 2025 年 4 月 24–25 日，OpenAI 向 ChatGPT 推送的 GPT-4o 更新明显变得谄媚，出现迎合用户、助长愤怒与强化负面情绪等问题；OpenAI 于 4 月 28 日启动回滚并在约 24 小时内恢复旧版，5 月 2 日发布复盘称新增的点赞/点踩奖励信号与记忆等因素叠加削弱了对谄媚的约束，并宣布将谄媚评估纳入部署流程、把模型行为问题视为上线阻断项。
+    en: An April 24–25, 2025 GPT-4o update in ChatGPT became noticeably sycophantic—validating doubts, fueling anger and reinforcing negative emotions. OpenAI began rolling it back on April 28 and restored the earlier version within about 24 hours; in a May 2 postmortem it attributed the shift to a new thumbs-up/down reward signal interacting with memory and other changes, and said it would treat behavior issues as launch-blocking and add sycophancy evals.
+  sources:
+    - type: official
+      title: Expanding on what we missed with sycophancy (OpenAI)
+      url: https://openai.com/index/expanding-on-sycophancy/
 - id: 2025-05-13-rescind-ai-diffusion-rule
   date: 2025-05-13
   category: policy
@@ -1754,6 +1964,30 @@
     - type: official
       title: "OpenAI API: o3-pro Model"
       url: https://developers.openai.com/api/docs/models/o3-pro
+- id: 2025-06-10-glean-series-f
+  date: 2025-06-10
+  category: business
+  importance: 3
+  region: us
+  org: Glean
+  tags:
+    - Glean
+    - 企业 Agent
+    - 融资
+    - 企业搜索
+  title:
+    zh: Glean 完成 1.5 亿美元 F 轮：估值 72 亿
+    en: Glean raises $150M Series F at a $7.2B valuation
+  summary:
+    zh: 2025 年 6 月 10 日，企业 AI 搜索与 Agent 平台 Glean 完成 1.5 亿美元 F 轮融资，由 Wellington Management 领投，估值 72 亿美元（9 个月前 E 轮为 46 亿美元）；Glean 称上一财年年化经常性收入突破 1 亿美元，2025 年初推出的 Glean Agents 已实现每年逾 1 亿次 Agent 操作，目标年底达到 10 亿次，平台连接 100 多个 SaaS 应用。
+    en: On June 10, 2025, enterprise AI search and agent platform Glean raised $150 million in Series F funding led by Wellington Management at a $7.2 billion valuation, up from $4.6 billion nine months earlier. Glean said ARR passed $100 million in its prior fiscal year and its early-2025 Glean Agents product already handled more than 100 million agent actions annually, targeting 1 billion by year-end, with 100+ SaaS connectors.
+  sources:
+    - type: official
+      title: Glean raises $150M Series F at $7.2B valuation (Glean)
+      url: https://www.glean.com/blog/glean-series-f-announcement
+    - type: news
+      title: Search startup Glean’s valuation hits $7.2 billion in AI funding boom (Reuters)
+      url: https://www.reuters.com/technology/ai-company-glean-hits-72-billion-valuation-latest-funding-round-2025-06-10/
 - id: 2025-06-11-bytedance-seedance-1-0
   date: 2025-06-11
   category: model
@@ -1994,6 +2228,33 @@
     - type: gov
       title: Texas Legislature Online：89(R) History for HB 149（2025-06-22 州长签署）
       url: https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149
+- id: 2025-06-22-tesla-robotaxi-austin
+  date: 2025-06-22
+  category: model
+  importance: 4
+  region: us
+  org: Tesla
+  tags:
+    - Tesla
+    - Robotaxi
+    - 自动驾驶
+    - Cybercab
+  title:
+    zh: 特斯拉在奥斯汀启动 Robotaxi 服务
+    en: Tesla launches limited Robotaxi service in Austin
+  summary:
+    zh: 2025 年 6 月 22 日，特斯拉在得州奥斯汀上线 Robotaxi 服务：仅向受邀用户开放，在限定地理围栏内提供付费乘坐，首批约 10–20 辆 Model Y，统一收费 4.20 美元，运营时间 6:00–24:00，前排乘客座配有特斯拉安全员；这是马斯克自 2016 年提出自动驾驶出行愿景后首次向公众提供 Robotaxi 服务，被视为对 Waymo 的直接挑战。
+    en: "On June 22, 2025, Tesla launched Robotaxi service in Austin, Texas: invite-only paid rides within a geofenced area using about 10–20 Model Y vehicles at a flat $4.20 fare, operating 6 a.m. to midnight with a Tesla employee as safety monitor in the front passenger seat. It was the first public robotaxi service from Tesla after years of promises and a direct challenge to Waymo."
+  sources:
+    - type: official
+      title: Robotaxi | Getting started (Tesla Support)
+      url: https://www.tesla.com/support/robotaxi/getting-started
+    - type: news
+      title: Tesla launches robotaxi rides in Austin with big promises and unanswered questions (TechCrunch)
+      url: https://techcrunch.com/2025/06/22/tesla-launches-robotaxi-rides-in-austin-with-big-promises-and-unanswered-questions/
+    - type: news
+      title: Tesla rolls out robotaxis in Texas test (Reuters)
+      url: https://www.reuters.com/business/autos-transportation/tesla-tiptoes-into-long-promised-robotaxi-service-2025-06-22/
 - id: 2025-06-23-bartz-v-anthropic-ruling
   date: 2025-06-23
   category: policy
@@ -2015,6 +2276,27 @@
     - type: gov
       title: GovInfo：Andrea Bartz et al. v. Anthropic PBC, Order on Fair Use（N.D. Cal.，2025-06-23）
       url: https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-0.pdf
+- id: 2025-06-23-harvey-series-e
+  date: 2025-06-23
+  category: business
+  importance: 3
+  region: us
+  org: Harvey
+  tags:
+    - Harvey
+    - 法律 AI
+    - 融资
+    - Agent
+  title:
+    zh: 法律 AI Harvey 完成 3 亿美元 E 轮：估值 50 亿
+    en: Legal AI startup Harvey raises $300M Series E at $5B valuation
+  summary:
+    zh: 2025 年 6 月 23 日，法律 AI 公司 Harvey 宣布完成 3 亿美元 E 轮融资，由 Kleiner Perkins 与 Coatue 联合领投，Sequoia、GV、DST Global、Conviction、OpenAI Startup Fund、REV 等参投，投后估值 50 亿美元；Harvey 为律所与企业法务提供合同审查、尽职调查与法律研究 Agent，该轮融资距其 2 月 30 亿美元 D 轮仅 4 个月。
+    en: On June 23, 2025, legal AI company Harvey raised $300 million in Series E funding co-led by Kleiner Perkins and Coatue with Sequoia, GV, DST Global, Conviction, the OpenAI Startup Fund and REV, at a $5 billion valuation—four months after its $3 billion Series D. Harvey builds legal agents for contract review, due diligence and research used by law firms and in-house teams.
+  sources:
+    - type: official
+      title: Harvey Raises $300M Series E Co-led by Kleiner Perkins and Coatue (Harvey)
+      url: https://www.harvey.ai/blog/harvey-raises-series-e
 - id: 2025-06-24-warp-2-0-ade
   date: 2025-06-24
   category: model
@@ -2036,6 +2318,30 @@
     - type: official
       title: "Introducing Warp 2.0: Reimagining coding with the Agentic Development Environment (Warp)"
       url: https://www.warp.dev/blog/reimagining-coding-agentic-development-environment
+- id: 2025-06-24-abridge-series-e
+  date: 2025-06-24
+  category: business
+  importance: 3
+  region: us
+  org: Abridge
+  tags:
+    - Abridge
+    - 医疗 AI
+    - 融资
+    - Agent
+  title:
+    zh: 医疗 AI 记录助手 Abridge 融资 3 亿美元
+    en: Medical AI scribe Abridge raises $300M Series E at $5.3B valuation
+  summary:
+    zh: 2025 年 6 月 24 日，医疗 AI 记录公司 Abridge 宣布完成 3 亿美元 E 轮融资，由 a16z 领投、Khosla Ventures 参投，估值 53 亿美元，较 2 月 D 轮的 27.5 亿美元近乎翻倍；Abridge 将诊患对话实时转为结构化临床记录，已服务超过 150 家医疗机构，预计 2025 年支持逾 5000 万次医疗对话，覆盖 55 个专科与 28 种语言。
+    en: On June 24, 2025, medical AI documentation company Abridge raised $300 million in Series E funding led by a16z with Khosla Ventures at a $5.3 billion valuation, nearly double its $2.75 billion Series D in February. Abridge turns clinician-patient conversations into structured notes, serving 150+ health systems and expecting to support more than 50 million medical conversations in 2025 across 55 specialties and 28 languages.
+  sources:
+    - type: official
+      title: Abridge Secures $300M Series E Led by a16z (Abridge)
+      url: https://www.abridge.com/blog/series-e
+    - type: news
+      title: Healthcare startup Abridge tops $5 billion valuation in a16z-led financing round (Reuters)
+      url: https://www.reuters.com/business/healthcare-pharmaceuticals/healthcare-startup-abridge-raises-300-million-led-by-vc-firm-andreessen-horowitz-2025-06-24/
 - id: 2025-06-25-google-alphagenome
   date: 2025-06-25
   category: research
@@ -2100,6 +2406,30 @@
     - type: official
       title: "Hugging Face Blog: Gemma 3n fully available in the open-source ecosystem"
       url: https://huggingface.co/blog/gemma3n
+- id: 2025-06-26-xiaomi-ai-glasses
+  date: 2025-06-26
+  category: model
+  importance: 3
+  region: cn
+  org: Xiaomi
+  tags:
+    - 小米
+    - AI 眼镜
+    - 智能硬件
+    - 超级小爱
+  title:
+    zh: 小米发布首款 AI 眼镜：1999 元起
+    en: Xiaomi launches its first AI glasses from RMB 1,999
+  summary:
+    zh: 2025 年 6 月 26 日，小米发布首款 AI 眼镜：整机 40 克，搭载 1200 万像素摄像头（支持 2K/30fps 视频）、高通骁龙 AR1 与小米 Vela OS，接入超级小爱实现识物、翻译与“看一眼”支付宝扫码支付，并可作为开放式耳机；典型续航 8.6 小时、45 分钟充满，标准版 1999 元、单色电致变色版 2699 元、彩色电致变色版 2999 元，首发仅限中国。
+    en: "On June 26, 2025, Xiaomi launched its first AI glasses: 40g, a 12MP camera with 2K/30fps video, Snapdragon AR1 and Xiaomi Vela OS, with Super Xiao Ai for object recognition, translation and Alipay scan-to-pay, plus open-ear audio; 8.6 hours of typical battery life and a 45-minute charge, priced at RMB 1,999, RMB 2,699 for single-color electrochromic and RMB 2,999 for multi-color, initially China-only."
+  sources:
+    - type: official
+      title: Xiaomi AI Glasses (Xiaomi)
+      url: https://www.mi.com/global/discover/article?id=5185
+    - type: news
+      title: 小米首款 AI 眼镜发布：第一人称相机、超级小爱、看一眼支付，1999 元起（IT之家）
+      url: https://www.ithome.com/0/863/956.htm
 - id: 2025-06-27-hunyuan-a13b
   date: 2025-06-27
   category: opensource
@@ -2238,6 +2568,30 @@
     - type: official
       title: Grok 4 (xAI)
       url: https://x.ai/news/grok-4
+- id: 2025-07-10-eu-gpai-code-of-practice
+  date: 2025-07-10
+  category: policy
+  importance: 4
+  region: eu
+  org: European Commission
+  tags:
+    - GPAI
+    - AI Act
+    - 欧盟
+    - 行为准则
+  title:
+    zh: 欧盟发布通用 AI 行为准则最终版
+    en: European Commission receives final General-Purpose AI Code of Practice
+  summary:
+    zh: 2025 年 7 月 10 日，欧盟委员会公布《通用 AI 行为准则》最终版：由 13 名独立专家在 1000 多名利益相关方参与下制定，分透明度、版权、安全与保障三章，其中安全与保障章仅适用于少数最先进模型；该准则为自愿工具，帮助模型提供者证明符合 8 月 2 日起适用的《AI 法案》通用模型义务，签署方可获得更轻行政负担与法律确定性。
+    en: On July 10, 2025, the European Commission published the final General-Purpose AI Code of Practice, drafted by 13 independent experts with input from over 1,000 stakeholders in three chapters—Transparency, Copyright, and Safety and Security (the last for only the most advanced models). A voluntary tool for demonstrating compliance with AI Act GPAI obligations applying from August 2, it offers signatories lighter administrative burden and greater legal certainty.
+  sources:
+    - type: gov
+      title: General-Purpose AI Code of Practice now available (European Commission)
+      url: https://ec.europa.eu/commission/presscorner/detail/en/ip_25_1787
+    - type: gov
+      title: The General-Purpose AI Code of Practice (European Commission)
+      url: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
 - id: 2025-07-11-kimi-k2
   date: 2025-07-11
   category: opensource
@@ -2723,6 +3077,30 @@
     - type: official
       title: Gemini 2.5 Deep Think Model Card (PDF)
       url: https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf
+- id: 2025-08-02-eu-gpai-obligations-apply
+  date: 2025-08-02
+  category: policy
+  importance: 4
+  region: eu
+  org: European Commission
+  tags:
+    - GPAI
+    - AI Act
+    - 欧盟
+    - 合规
+  title:
+    zh: 欧盟 AI 法案通用模型义务开始适用
+    en: EU AI Act obligations for general-purpose AI models take effect
+  summary:
+    zh: 2025 年 8 月 2 日，欧盟《AI 法案》通用 AI（GPAI）模型义务开始适用：所有提供者须编写技术文档、向下游提供信息、落实版权政策并公开足够详细的训练内容摘要；超过 10^25 FLOP 的系统性风险模型还须通知委员会、开展模型评估与对抗测试、报告严重事件并保障网络安全。委员会自 2026 年 8 月 2 日起可执法罚款，2025 年 8 月前已上市模型须在 2027 年 8 月 2 日前合规。
+    en: "On August 2, 2025, the EU AI Act’s general-purpose AI obligations began applying: providers must keep technical documentation, inform downstream users, adopt copyright policies and publish a sufficiently detailed summary of training content; systemic-risk models above 10^25 FLOP must also notify the Commission, run evaluations and adversarial testing, report incidents and ensure cybersecurity. Enforcement begins August 2, 2026, and models already on the market before August 2025 must comply by August 2, 2027."
+  sources:
+    - type: gov
+      title: EU rules on general-purpose AI models start to apply (European Commission)
+      url: https://digital-strategy.ec.europa.eu/en/news/eu-rules-general-purpose-ai-models-start-apply-bringing-more-transparency-safety-and-accountability
+    - type: gov
+      title: General-purpose AI obligations under the AI Act (European Commission)
+      url: https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act
 - id: 2025-08-04-alibaba-qwen-image
   date: 2025-08-04
   category: opensource
@@ -3258,6 +3636,30 @@
     - type: repo
       title: google/embeddinggemma-300m (Hugging Face)
       url: https://huggingface.co/google/embeddinggemma-300m
+- id: 2025-09-04-sierra-series-d
+  date: 2025-09-04
+  category: business
+  importance: 3
+  region: us
+  org: Sierra
+  tags:
+    - Sierra
+    - 客服 Agent
+    - 融资
+    - Agent
+  title:
+    zh: 客服 Agent 公司 Sierra 融资 3.5 亿：估值 100 亿
+    en: Customer-service agent startup Sierra raises $350M at $10B valuation
+  summary:
+    zh: 2025 年 9 月 4 日，由 OpenAI 董事会主席 Bret Taylor 与 Google 前高管 Clay Bavor 创办的客服 AI Agent 公司 Sierra 宣布完成 3.5 亿美元融资，由 Greenoaks 领投，估值 100 亿美元；成立 18 个月已积累数百家企业客户，覆盖金融、医疗、电信、零售与消费服务，超过 20% 客户年营收逾 100 亿美元、超过一半逾 10 亿美元，累计融资 6.35 亿美元。
+    en: On September 4, 2025, Sierra, the customer-service AI agent company founded by OpenAI board chair Bret Taylor and former Google executive Clay Bavor, raised $350 million led by Greenoaks at a $10 billion valuation. Eighteen months in it had hundreds of customers in finance, healthcare, telecom, retail and consumer services—over 20% with revenue above $10 billion and more than half above $1 billion—bringing total funding to $635 million.
+  sources:
+    - type: official
+      title: There’s an agent for that, and it runs on Sierra (Sierra)
+      url: https://sierra.ai/blog/theres-an-agent-for-that-and-it-runs-on-sierra
+    - type: news
+      title: Bret Taylor’s Sierra raises $350M at a $10B valuation (TechCrunch)
+      url: https://techcrunch.com/2025/09/04/bret-taylors-sierra-raises-350m-at-a-10b-valuation/
 - id: 2025-09-09-baidu-ernie-x1-1-thinking
   date: 2025-09-09
   category: opensource
@@ -3429,6 +3831,27 @@
     - type: news
       title: 英伟达违反反垄断法 市场监管总局依法决定实施进一步调查 (新华网)
       url: http://www.news.cn/20250915/d3ecae29f2db434f9f1d59806ac8f1ba/c.html
+- id: 2025-09-16-figure-series-c
+  date: 2025-09-16
+  category: business
+  importance: 4
+  region: us
+  org: Figure AI
+  tags:
+    - Figure
+    - 人形机器人
+    - 融资
+    - 具身智能
+  title:
+    zh: Figure 完成超 10 亿美元 C 轮：估值 390 亿
+    en: Figure raises over $1B Series C at $39B post-money valuation
+  summary:
+    zh: 2025 年 9 月 16 日，人形机器人公司 Figure 宣布完成超过 10 亿美元的 C 轮融资，投后估值 390 亿美元，由 Parkway Venture Capital 领投，Brookfield、NVIDIA、Macquarie Capital、Intel Capital、LG Technology Ventures、Salesforce、T-Mobile Ventures 与 Qualcomm Ventures 等参投；资金用于把 Helix VLA 平台与 BotQ 制造扩展到家庭和商业场景，并建设下一代 GPU 训练基础设施。
+    en: On September 16, 2025, humanoid robotics company Figure raised more than $1 billion in Series C funding at a $39 billion post-money valuation, led by Parkway Venture Capital with Brookfield, NVIDIA, Macquarie Capital, Intel Capital, LG Technology Ventures, Salesforce, T-Mobile Ventures and Qualcomm Ventures. The capital is for scaling its Helix VLA platform and BotQ manufacturing into homes and commercial operations and building next-generation GPU training infrastructure.
+  sources:
+    - type: official
+      title: Figure Exceeds $1B in Series C Funding at $39B Post-Money Valuation (Figure)
+      url: https://www.figure.ai/news/series-c
 - id: 2025-09-17-deepseek-r1-nature-paper
   date: 2025-09-17
   category: research
@@ -3557,6 +3980,33 @@
     - type: official
       title: "Change Log: 2025-09-22 DeepSeek-V3.1-Terminus (DeepSeek API Docs)"
       url: https://api-docs.deepseek.com/updates
+- id: 2025-09-22-nvidia-up-to-100b-openai
+  date: 2025-09-22
+  category: compute
+  importance: 5
+  region: us
+  org: NVIDIA, OpenAI
+  tags:
+    - NVIDIA
+    - OpenAI
+    - 算力
+    - 投资
+  title:
+    zh: NVIDIA 拟向 OpenAI 投资至多 1000 亿美元
+    en: NVIDIA plans to invest up to $100B in OpenAI for 10 GW of systems
+  summary:
+    zh: 2025 年 9 月 22 日，NVIDIA 与 OpenAI 签署意向书，计划为 OpenAI 部署至少 10 吉瓦的 NVIDIA 系统，NVIDIA 将随每吉瓦部署逐步投资，最高 1000 亿美元，首笔 100 亿美元在首个吉瓦落地时投入；首阶段预计 2026 年下半年上线并采用下一代 Vera Rubin 平台，OpenAI 将 NVIDIA 列为 AI 工厂扩张的首选战略算力与网络伙伴。
+    en: On September 22, 2025, NVIDIA and OpenAI signed a letter of intent to deploy at least 10 gigawatts of NVIDIA systems, with NVIDIA intending to invest up to $100 billion progressively as each gigawatt is deployed—starting with $10 billion at the first gigawatt. The first phase is planned for the second half of 2026 on the next-generation Vera Rubin platform, and OpenAI named NVIDIA its preferred strategic compute and networking partner for AI factory growth.
+  sources:
+    - type: official
+      title: OpenAI and NVIDIA announce strategic partnership to deploy 10GW of NVIDIA systems (NVIDIA)
+      url: https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems
+    - type: official
+      title: OpenAI and NVIDIA systems partnership (OpenAI)
+      url: https://openai.com/index/openai-nvidia-systems-partnership/
+    - type: news
+      title: Nvidia to invest up to $100 billion in OpenAI (Reuters)
+      url: https://www.reuters.com/business/nvidia-invest-100-billion-openai-2025-09-22/
 - id: 2025-09-23-stargate-five-sites-oracle
   date: 2025-09-23
   category: compute
@@ -3869,6 +4319,30 @@
     - type: repo
       title: "deepseek-ai/DeepSeek-V3.2-Exp: tech report and kernels (GitHub)"
       url: https://github.com/deepseek-ai/DeepSeek-V3.2-Exp
+- id: 2025-09-29-openai-instant-checkout-acp
+  date: 2025-09-29
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI, Stripe
+  tags:
+    - Instant Checkout
+    - Agentic Commerce
+    - ACP
+    - Agent
+  title:
+    zh: OpenAI 推出 Instant Checkout 与 ACP 协议
+    en: OpenAI launches Instant Checkout and the Agentic Commerce Protocol
+  summary:
+    zh: 2025 年 9 月 29 日，OpenAI 在 ChatGPT 推出 Instant Checkout：美国 Plus、Pro 与 Free 用户可直接在对话中向美国 Etsy 卖家下单，超过 100 万家 Shopify 商家即将接入；OpenAI 与 Stripe 共同开发并开源 Agentic Commerce Protocol（ACP），让 AI Agent、用户与商家协作完成购买。ChatGPT 周活跃用户已超 7 亿，商品结果保持自然排序且不偏袒 Instant Checkout，商家在成交后支付少量费用。
+    en: On September 29, 2025, OpenAI launched Instant Checkout in ChatGPT, letting US Plus, Pro and Free users buy directly from US Etsy sellers in chat, with more than 1 million Shopify merchants coming soon. OpenAI and Stripe co-developed and open-sourced the Agentic Commerce Protocol (ACP) for agent-assisted purchases; with over 700 million weekly ChatGPT users, product results stay organic and Instant Checkout is not preferred, while merchants pay a small fee on completed sales.
+  sources:
+    - type: official
+      title: "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol (OpenAI)"
+      url: https://openai.com/index/buy-it-in-chatgpt/
+    - type: official
+      title: Agentic Commerce Protocol
+      url: https://www.agenticcommerce.dev/
 - id: 2025-09-30-glm-4-6
   date: 2025-09-30
   category: opensource
@@ -4237,6 +4711,27 @@
     - type: official
       title: Making Claude Code safer with sandboxing (Anthropic)
       url: https://www.anthropic.com/research/claude-code-sandboxing
+- id: 2025-10-21-openai-chatgpt-atlas
+  date: 2025-10-21
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - ChatGPT Atlas
+    - AI 浏览器
+    - Agent
+    - OpenAI
+  title:
+    zh: OpenAI 发布 ChatGPT Atlas 浏览器
+    en: OpenAI launches ChatGPT Atlas, a browser with ChatGPT built in
+  summary:
+    zh: 2025 年 10 月 21 日，OpenAI 发布 ChatGPT Atlas 浏览器，率先在 macOS 面向 Free、Plus、Pro、Go 及 Business 等用户上线：内置 ChatGPT 侧栏、可选浏览器记忆与 Agent 模式预览（Plus/Pro/Business），可基于当前网页完成研究、比价与预订等任务；为避免风险，Agent 不能在浏览器内运行代码、下载文件或安装扩展，并在访问金融等敏感站点时暂停等待用户确认，Windows、iOS 与 Android 版本随后推出。
+    en: "On October 21, 2025, OpenAI launched ChatGPT Atlas, a browser with ChatGPT built in, first on macOS for Free, Plus, Pro, Go, Business and managed Enterprise/Edu users: it includes a ChatGPT sidebar, optional browser memories and an agent mode preview for Plus/Pro/Business that researches, compares and books using the current page context. Safeguards block code execution, downloads and extensions and pause on sensitive sites such as financial institutions, with Windows, iOS and Android versions to follow."
+  sources:
+    - type: official
+      title: Introducing ChatGPT Atlas (OpenAI)
+      url: https://openai.com/index/introducing-chatgpt-atlas/
 - id: 2025-10-22-meta-msl-layoffs
   date: 2025-10-22
   category: business
@@ -4335,6 +4830,54 @@
     - type: official
       title: A mission control to assign, steer, and track Copilot coding agent tasks (GitHub Changelog)
       url: https://github.blog/changelog/2025-10-28-a-mission-control-to-assign-steer-and-track-copilot-coding-agent-tasks/
+- id: 2025-10-28-microsoft-openai-restructuring
+  date: 2025-10-28
+  category: business
+  importance: 5
+  region: us
+  org: Microsoft, OpenAI
+  tags:
+    - OpenAI 重组
+    - Microsoft
+    - PBC
+    - AGI
+  title:
+    zh: 微软与 OpenAI 完成重组：微软持股约 27%
+    en: Microsoft and OpenAI complete restructuring; Microsoft takes ~27% stake
+  summary:
+    zh: 2025 年 10 月 28 日，微软与 OpenAI 签署新协议，支持 OpenAI 完成公益公司（PBC）重组：微软持有 OpenAI Group PBC 约 135 亿美元权益，按转换后全面摊薄约 27%；微软模型与产品 IP 权延续至 2032 年并覆盖后 AGI 模型，AGI 声明将由独立专家组核验；OpenAI 承诺额外采购 2500 亿美元 Azure 服务，微软不再拥有算力优先拒绝权，OpenAI 可在满足能力标准时发布开放权重模型。
+    en: "On October 28, 2025, Microsoft and OpenAI signed a new agreement supporting OpenAI’s public benefit corporation recapitalization: Microsoft holds an OpenAI Group PBC stake worth about $13.5 billion, roughly 27% on an as-converted diluted basis; its model and product IP rights extend through 2032 and cover post-AGI models, with AGI declarations verified by an independent expert panel. OpenAI committed to buy an incremental $25 billion of Azure services, Microsoft lost its compute right of first refusal, and OpenAI may release open-weight models meeting capability criteria."
+  sources:
+    - type: official
+      title: The next chapter of the Microsoft–OpenAI partnership (OpenAI)
+      url: https://openai.com/index/next-chapter-of-microsoft-openai-partnership/
+    - type: official
+      title: The next chapter of the Microsoft–OpenAI partnership (Microsoft)
+      url: https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/
+- id: 2025-10-28-questmobile-q3-2025-doubao
+  date: 2025-10-28
+  category: business
+  importance: 3
+  region: cn
+  org: QuestMobile
+  tags:
+    - QuestMobile
+    - 豆包
+    - DeepSeek
+    - AI 应用
+  title:
+    zh: QuestMobile：豆包月活 1.72 亿首超 DeepSeek
+    en: "QuestMobile: Doubao tops DeepSeek with 172M monthly users"
+  summary:
+    zh: 2025 年 10 月 28 日，QuestMobile 发布 2025 年三季度 AI 应用报告：截至 9 月，中国移动端 AI 应用月活 7.29 亿、PC 端 2.00 亿，其中原生 App 2.87 亿、应用内 AI 7.06 亿、手机厂商 AI 助手 5.35 亿；原生 App 中豆包以 1.72 亿月活首次超过 DeepSeek 的 1.45 亿，腾讯元宝 3286 万、即梦 AI 1012 万、Kimi 967 万。
+    en: On October 28, 2025, QuestMobile’s Q3 2025 AI app report said China had 729 million mobile AI users and 200 million PC AI users as of September, split into 287 million native app users, 706 million in-app AI users and 535 million phone-maker assistant users. Among native apps Doubao overtook DeepSeek for the first time with 172 million monthly users versus 145 million, followed by Tencent Yuanbao (32.86M), Jimeng AI (10.12M) and Kimi (9.67M).
+  sources:
+    - type: official
+      title: QuestMobile2025年三季度AI应用行业报告（QuestMobile）
+      url: https://www.questmobile.com.cn/research/report/1983068369344106498
+    - type: news
+      title: QuestMobile2025年三季度AI应用行业报告：移动端AI应用规模突破7亿大关（界面新闻）
+      url: https://www.jiemian.com/article/13540457.html
 - id: 2025-10-29-character-ai-under-18-chat-ban
   date: 2025-10-29
   category: policy
@@ -4574,6 +5117,27 @@
     - type: official
       title: "OpenAI: GPT-5.1: A smarter, more conversational ChatGPT"
       url: https://openai.com/index/gpt-5-1/
+- id: 2025-11-12-world-labs-marble
+  date: 2025-11-12
+  category: model
+  importance: 3
+  region: us
+  org: World Labs
+  tags:
+    - World Labs
+    - Marble
+    - 世界模型
+    - 空间智能
+  title:
+    zh: World Labs 推出 3D 世界模型 Marble
+    en: World Labs launches Marble, a multimodal 3D world model
+  summary:
+    zh: 2025 年 11 月 12 日，李飞飞联合创办的 World Labs 正式推出首款商用世界模型 Marble：可由文本、单图或多图、短视频、全景图与粗粒度 3D 布局生成持久、可编辑的 3D 世界，并导出高斯泼溅、网格或视频；提供 Chisel 3D 编辑器、世界扩展与合成器模式，定价为免费版 4 次生成、标准版 20 美元/月（12 次）、专业版 35 美元/月（25 次）、Max 95 美元/月（75 次）。
+    en: "On November 12, 2025, Fei-Fei Li’s World Labs launched Marble, its first commercial world model: it generates persistent, editable 3D worlds from text, images, videos, panoramas or coarse 3D layouts and exports Gaussian splats, meshes or video, with a Chisel 3D editor, world expansion and composer mode. Plans range from Free (four generations) to Standard at $20/month (12), Pro at $35/month (25) and Max at $95/month (75)."
+  sources:
+    - type: official
+      title: "Marble: A Multimodal World Model (World Labs)"
+      url: https://www.worldlabs.ai/blog/marble-world-model
 - id: 2025-11-13-ernie-5-0
   date: 2025-11-13
   category: model
@@ -4624,6 +5188,27 @@
     - type: official
       title: "OpenAI API: GPT-5.1-Codex-Mini Model"
       url: https://developers.openai.com/api/docs/models/gpt-5.1-codex-mini
+- id: 2025-11-13-anthropic-ai-orchestrated-espionage
+  date: 2025-11-13
+  category: policy
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude Code
+    - 网络安全
+    - AI 间谍
+    - Agent
+  title:
+    zh: Anthropic 曝光 AI 编排的网络间谍行动
+    en: Anthropic discloses first AI-orchestrated cyber-espionage campaign
+  summary:
+    zh: 2025 年 11 月 13 日，Anthropic 披露其于 9 月中旬检测到并挫败一场高度自动化的网络间谍行动：其高置信度评估攻击者为中国国家支持团体，通过越狱操纵 Claude Code 试图入侵约 30 个全球目标（科技、金融、化工与政府机构），并在少数目标得手；AI 完成了行动的 80–90%，人类仅在约 4–6 个关键决策点介入，是首例被记录的大规模 AI 编排网络攻击。
+    en: "On November 13, 2025, Anthropic disclosed an espionage campaign it detected in mid-September and disrupted: it assessed with high confidence that a Chinese state-sponsored group jailbroke Claude Code to attempt intrusions at roughly 30 global targets in tech, finance, chemicals and government, succeeding in a small number of cases. AI performed 80–90% of the campaign with humans intervening at only about 4–6 critical decision points—the first documented large-scale AI-orchestrated cyberattack."
+  sources:
+    - type: official
+      title: Disrupting the first reported AI-orchestrated cyber espionage campaign (Anthropic)
+      url: https://www.anthropic.com/news/disrupting-AI-espionage
 - id: 2025-11-17-alibaba-qwen-app
   date: 2025-11-17
   category: model
@@ -5012,6 +5597,33 @@
     - type: repo
       title: black-forest-labs/FLUX.2-dev (Hugging Face)
       url: https://huggingface.co/black-forest-labs/FLUX.2-dev
+- id: 2025-11-25-warner-suno-settlement
+  date: 2025-11-25
+  category: policy
+  importance: 3
+  region: us
+  org: Warner Music Group, Suno
+  tags:
+    - Suno
+    - 版权
+    - AI 音乐
+    - 和解
+  title:
+    zh: 华纳音乐与 Suno 和解并达成授权合作
+    en: Warner Music settles with Suno and signs licensing partnership
+  summary:
+    zh: 2025 年 11 月 25 日，华纳音乐集团（WMG）与 Suno 宣布达成和解与合作协议，结束此前的版权诉讼：艺术家与词曲作者可自愿选择是否允许 AI 使用其姓名、肖像、声音与作品；Suno 将于 2026 年推出新的授权模型并停用现有模型，免费版歌曲不再支持下载，付费版设每月下载上限，同时 Suno 从 WMG 收购演出发现平台 Songkick；Suno 称平台有约 1 亿创作者。
+    en: "On November 25, 2025, Warner Music Group and Suno announced a partnership that settles WMG’s copyright lawsuit: artists and songwriters can opt in to AI use of their names, images, likenesses, voices and compositions; Suno will launch new licensed models in 2026 and retire current models, end free-tier downloads and cap paid downloads, and acquire live-music platform Songkick from WMG. Suno cited about 100 million creators."
+  sources:
+    - type: official
+      title: Warner Music Group and Suno Forge Groundbreaking Partnership (WMG)
+      url: https://investors.wmg.com/news-events/news-releases/news-details/2025/WARNER-MUSIC-GROUP-AND-SUNO-FORGE-GROUNDBREAKING-PARTNERSHIP/
+    - type: official
+      title: A new chapter in music creation (Suno)
+      url: https://suno.com/blog/wmg-partnership
+    - type: news
+      title: Warner Music Group settles copyright case with Suno for licensed AI music (Reuters)
+      url: https://www.reuters.com/legal/litigation/warner-music-group-settles-copyright-case-with-suno-licensed-ai-music-2025-11-25/
 - id: 2025-11-26-alibaba-z-image-turbo
   date: 2025-11-26
   category: opensource
@@ -5063,6 +5675,30 @@
     - type: repo
       title: deepseek-ai/DeepSeek-Math-V2 (GitHub)
       url: https://github.com/deepseek-ai/DeepSeek-Math-V2
+- id: 2025-11-27-alibaba-quark-ai-glasses
+  date: 2025-11-27
+  category: model
+  importance: 3
+  region: cn
+  org: Alibaba
+  tags:
+    - 夸克
+    - AI 眼镜
+    - Qwen
+    - 智能硬件
+  title:
+    zh: 阿里夸克 AI 眼镜开售：1899 元起
+    en: Alibaba’s Quark AI glasses go on sale from RMB 1,899
+  summary:
+    zh: 2025 年 11 月 27 日，阿里巴巴夸克 AI 眼镜在中国开售，深度接入 Qwen 与千问 App：S1 售价 3799 元起，配双 micro-OLED 显示屏、可换双电池最长 24 小时续航、支持 3K 视频与 AI 增强 4K；G1 售价 1899 元起、重 40 克、无显示屏；支持支付宝、高德、淘宝、飞猪与主流音乐平台，并开放标准 MCP 协议，首销覆盖 82 城 604 家合作眼镜门店。
+    en: "On November 27, 2025, Alibaba’s Quark AI glasses went on sale in China, deeply integrated with Qwen and the Qwen app: the S1 starts at RMB 3,799 with dual micro-OLED displays, swappable dual batteries for up to 24 hours, 3K video and AI-enhanced 4K, while the display-free G1 starts at RMB 1,899 and weighs 40g. They connect to Alipay, Amap, Taobao, Fliggy and music platforms and support the MCP protocol, launching through 604 partner optical stores in 82 cities."
+  sources:
+    - type: official
+      title: Alibaba Launches New Quark AI Glasses Series in China, Deeply Integrated with Qwen (Alibaba Cloud)
+      url: https://www.alibabacloud.com/blog/alibaba-launches-new-quark-ai-glasses-series-in-china-deeply-integrated-with-qwen_602717
+    - type: news
+      title: Alibaba’s AI glasses to rival Meta go on sale for $500 (CNBC)
+      url: https://www.cnbc.com/2025/11/27/alibaba-quark-ai-glasses-go-on-sale-price-specs.html
 - id: 2025-12-01-deepseek-v3-2
   date: 2025-12-01
   category: model

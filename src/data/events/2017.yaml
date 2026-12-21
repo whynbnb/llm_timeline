@@ -108,6 +108,30 @@
     - type: paper
       title: Proximal Policy Optimization Algorithms (arXiv:1707.06347)
       url: https://arxiv.org/abs/1707.06347
+- id: 2017-10-19-alphago-zero-nature
+  date: 2017-10-19
+  category: research
+  importance: 5
+  region: uk
+  org: DeepMind
+  tags:
+    - AlphaGo Zero
+    - 强化学习
+    - 围棋
+    - DeepMind
+  title:
+    zh: AlphaGo Zero 论文发表：无需人类棋谱
+    en: DeepMind publishes AlphaGo Zero, learning Go without human data
+  summary:
+    zh: 2017 年 10 月 19 日，DeepMind 在《自然》发表 AlphaGo Zero：仅凭围棋规则从随机落子开始自我对弈，不使用任何人类棋谱；训练 3 天、约 490 万局后以 100:0 击败曾战胜李世石的 AlphaGo Lee，训练 40 天后又以 89:11 击败 AlphaGo Master，且仅用单一神经网络与蒙特卡洛树搜索。
+    en: "On October 19, 2017, DeepMind published AlphaGo Zero in Nature: it learned Go purely by self-play from random moves and the rules, with no human game records. After three days and about 4.9 million games it beat the Lee Sedol-beating AlphaGo 100-0, and after 40 days it beat AlphaGo Master 89-11, using a single neural network with Monte Carlo tree search."
+  sources:
+    - type: paper
+      title: Mastering the game of Go without human knowledge (Nature)
+      url: https://www.nature.com/articles/nature24270
+    - type: official
+      title: "AlphaGo Zero: Starting from scratch (DeepMind)"
+      url: https://deepmind.google/discover/blog/alphago-zero-starting-from-scratch/
 - id: 2017-12-05-alphazero-paper
   date: 2017-12-05
   category: research

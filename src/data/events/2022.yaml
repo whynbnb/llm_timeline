@@ -270,6 +270,27 @@
     - type: paper
       title: "Make-A-Video: Text-to-Video Generation without Text-Video Data (arXiv)"
       url: https://arxiv.org/abs/2209.14792
+- id: 2022-10-04-white-house-ai-bill-of-rights
+  date: 2022-10-04
+  category: policy
+  importance: 4
+  region: us
+  org: White House OSTP
+  tags:
+    - AI 权利法案
+    - 美国
+    - 政策
+    - AI 治理
+  title:
+    zh: 白宫发布《AI 权利法案》蓝图
+    en: White House releases Blueprint for an AI Bill of Rights
+  summary:
+    zh: 2022 年 10 月 4 日，美国白宫科技政策办公室（OSTP）发布不具约束力的《AI 权利法案》蓝图，提出五项原则：安全有效的系统、防止算法歧视与滥用、数据隐私保护、知情与解释权、以及人类替代方案与退出机制，要求自动化系统在部署前经过测试并让公众可选择人类协助。
+    en: "On October 4, 2022, the White House Office of Science and Technology Policy released the non-binding Blueprint for an AI Bill of Rights with five principles: safe and effective systems, algorithmic discrimination protections, data privacy, notice and explanation, and human alternatives, consideration and fallback, urging testing before deployment and access to human help."
+  sources:
+    - type: gov
+      title: Blueprint for an AI Bill of Rights (White House OSTP)
+      url: https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/
 - id: 2022-10-05-google-imagen-video
   date: 2022-10-05
   category: research

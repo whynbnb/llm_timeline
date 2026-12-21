@@ -139,6 +139,30 @@
     - type: repo
       title: "deepseek-ai/Engram: Official implementation (GitHub)"
       url: https://github.com/deepseek-ai/Engram
+- id: 2026-01-12-apple-google-gemini-foundation-models
+  date: 2026-01-12
+  category: business
+  importance: 5
+  region: us
+  org: Apple, Google
+  tags:
+    - Apple Intelligence
+    - Gemini
+    - Siri
+    - 合作
+  title:
+    zh: 苹果与 Google 达成多年 Gemini 合作
+    en: Apple and Google sign multi-year deal to base Apple Foundation Models on Gemini
+  summary:
+    zh: 2026 年 1 月 12 日，苹果与 Google 发布联合声明，宣布达成多年合作：下一代 Apple Foundation Models 将基于 Google 的 Gemini 模型与云技术构建，用于驱动未来的 Apple Intelligence 功能及“更个性化的 Siri”；Apple Intelligence 继续在苹果设备与 Private Cloud Compute 上运行，维持苹果的隐私标准，交易条款未披露，Siri 升级预计于 2026 年内推出。
+    en: On January 12, 2026, Apple and Google issued a joint statement announcing a multi-year collaboration under which the next generation of Apple Foundation Models will be based on Google’s Gemini models and cloud technology to power future Apple Intelligence features including a more personalized Siri coming in 2026. Apple Intelligence will continue to run on Apple devices and Private Cloud Compute under Apple’s privacy standards; terms were not disclosed.
+  sources:
+    - type: official
+      title: Joint statement from Google and Apple (Google)
+      url: https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple
+    - type: news
+      title: Apple, Google strike Gemini deal for revamped Siri in major win for Alphabet (Reuters)
+      url: https://www.reuters.com/business/google-apple-enter-into-multi-year-ai-deal-gemini-models-2026-01-12
 - id: 2026-01-13-us-h200-export-rule
   date: 2026-01-13
   category: policy
@@ -502,6 +526,30 @@
     - type: news
       title: "CNBC: Musk's xAI, SpaceX combo is the biggest merger of all time, valued at $1.25 trillion"
       url: https://www.cnbc.com/2026/02/03/musk-xai-spacex-biggest-merger-ever.html
+- id: 2026-02-02-waymo-16b-126b
+  date: 2026-02-02
+  category: business
+  importance: 5
+  region: us
+  org: Waymo
+  tags:
+    - Waymo
+    - Robotaxi
+    - 自动驾驶
+    - 融资
+  title:
+    zh: Waymo 融资 160 亿美元：估值 1260 亿
+    en: Waymo raises $16B at a $126B valuation to expand robotaxis globally
+  summary:
+    zh: 2026 年 2 月 2 日，Alphabet 旗下 Waymo 宣布完成 160 亿美元融资，投后估值 1260 亿美元，不到两年估值接近三倍；本轮由 Dragoneer、DST Global 与 Sequoia Capital 领投，Alphabet 继续作为多数股东跟投，a16z、Mubadala、Bessemer、Silver Lake、Tiger Global、T. Rowe Price 等参投；Waymo 2025 年全年出行量增至 1500 万次，每周付费出行超过 40 万次，计划 2026 年新增约 20 座城市，包括伦敦与东京。
+    en: On February 2, 2026, Alphabet’s Waymo raised $16 billion at a $126 billion post-money valuation—nearly triple its valuation in under two years—led by Dragoneer, DST Global and Sequoia Capital with Alphabet remaining majority investor and a16z, Mubadala, Bessemer, Silver Lake, Tiger Global and T. Rowe Price participating. Waymo tripled annual rides to 15 million in 2025, was serving over 400,000 paid rides a week, and planned to add about 20 cities in 2026 including London and Tokyo.
+  sources:
+    - type: official
+      title: Waymo raises USD 16 billion investment round (Waymo)
+      url: https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round
+    - type: news
+      title: Waymo valued at $126 billion in latest financing as robotaxis gather steam (Reuters)
+      url: https://www.reuters.com/business/waymo-valued-126-billion-latest-financing-2026-02-02/
 - id: 2026-02-05-claude-opus-4-6
   date: 2026-02-05
   category: model
@@ -625,6 +673,33 @@
     - type: paper
       title: ERNIE 5.0 Technical Report (arXiv)
       url: https://arxiv.org/abs/2602.04705
+- id: 2026-02-09-chatgpt-ads-us-test
+  date: 2026-02-09
+  category: business
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - ChatGPT 广告
+    - 商业化
+    - OpenAI
+    - 广告
+  title:
+    zh: OpenAI 在美国测试 ChatGPT 广告
+    en: OpenAI begins testing ads in ChatGPT in the US
+  summary:
+    zh: 2026 年 2 月 9 日，OpenAI 在美国启动 ChatGPT 广告测试，此前于 1 月 16 日公布广告原则：广告仅面向 18 岁以上已登录的 Free 与 Go（8 美元/月）用户，以标注“赞助”的卡片展示在回答下方，Plus、Pro、Business、Enterprise 与 Edu 保持无广告；健康、心理健康与政治等类别被排除，广告可结合当前对话、历史聊天与广告互动进行匹配。
+    en: "On February 9, 2026, OpenAI began testing ads in ChatGPT in the US after announcing its ad principles on January 16: sponsored, labeled cards appear below answers for logged-in adults on the Free and Go ($8/month) tiers, while Plus, Pro, Business, Enterprise and Edu stay ad-free. Health, mental health and political categories are excluded, and ads may be matched using the current conversation, past chats and ad interactions."
+  sources:
+    - type: official
+      title: Testing ads in ChatGPT (OpenAI)
+      url: https://openai.com/index/testing-ads-in-chatgpt/
+    - type: official
+      title: Our approach to advertising and expanding access (OpenAI)
+      url: https://openai.com/index/our-approach-to-advertising-and-expanding-access/
+    - type: official
+      title: Ads in ChatGPT (OpenAI Help Center)
+      url: https://help.openai.com/en/articles/20001047-ads-in-chatgpt
 - id: 2026-02-11-zhipu-glm-5-open-source
   date: 2026-02-11
   category: opensource
@@ -1725,6 +1800,33 @@
     - type: official
       title: "Google DeepMind: Gemini 3.1 Flash Audio (Flash Live, TTS) Model Card"
       url: https://deepmind.google/models/model-cards/gemini-3-1-flash-audio/
+- id: 2026-03-26-waymo-500k-weekly-rides
+  date: 2026-03-26
+  category: model
+  importance: 4
+  region: us
+  org: Waymo
+  tags:
+    - Waymo
+    - Robotaxi
+    - 自动驾驶
+    - Waymo One
+  title:
+    zh: Waymo 每周付费出行突破 50 万次
+    en: Waymo reaches 500,000 paid robotaxi rides per week across 10 US cities
+  summary:
+    zh: 2026 年 3 月 26 日，Waymo 宣布在 10 座美国城市每周提供 50 万次付费 Robotaxi 出行，较 2024 年 5 月的每周 5 万次增长 10 倍，较 2025 年 4 月的 25 万次在不到一年内翻倍；运营城市包括凤凰城、旧金山、洛杉矶、奥斯汀、亚特兰大、迈阿密、达拉斯、休斯敦、圣安东尼奥与奥兰多，公司目标是在 2026 年底达到每周 100 万次。
+    en: On March 26, 2026, Waymo said it was providing 500,000 paid robotaxi rides per week across 10 US cities—10x the 50,000 weekly rides of May 2024 and double the 250,000 of April 2025. The markets were Phoenix, San Francisco, Los Angeles, Austin, Atlanta, Miami, Dallas, Houston, San Antonio and Orlando, with a target of 1 million paid rides per week by the end of 2026.
+  sources:
+    - type: official
+      title: We’ve officially doubled our paid rides per week in less than a year (Waymo on X)
+      url: https://x.com/Waymo/status/2037213042966983000
+    - type: official
+      title: From the road — March 31, 2026 (Waymo)
+      url: https://waymo.com/blog/shorts/waymo-recently-hosted-an-event-in-tokyo-to-share-more-about-our-autonomous
+    - type: news
+      title: Waymo’s skyrocketing ridership in one chart (TechCrunch)
+      url: https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/
 - id: 2026-03-27-sam-3-1
   date: 2026-03-27
   category: research
@@ -1799,6 +1901,33 @@
     - type: news
       title: 实测拿215项SOTA的Qwen3.5-Omni（量子位）
       url: https://www.qbitai.com/2026/03/393941.html
+- id: 2026-03-30-apollo-go-dubai-driverless
+  date: 2026-03-30
+  category: model
+  importance: 4
+  region: cn
+  org: Baidu (Apollo Go), Dubai RTA, DTC
+  tags:
+    - 萝卜快跑
+    - Apollo Go
+    - Robotaxi
+    - 出海
+  title:
+    zh: 百度萝卜快跑在迪拜启动全无人商业化
+    en: Baidu’s Apollo Go launches fully driverless commercial rides in Dubai
+  summary:
+    zh: 2026 年 3 月 30 日，百度萝卜快跑（Apollo Go）在迪拜道路交通管理局（RTA）指导下启动全无人驾驶商业化运营，公众可通过 Apollo Go App 叫车，这是其首个海外 App 落地；公司同日与迪拜国营出租车公司 DTC 签署独家协议，并与 Uber 达成合作，首批投放 50 辆车、未来计划扩至 1000 辆以上，服务迪拜到 2030 年 25% 出行由自动驾驶完成的目标；截至 3 月底萝卜快跑已在全球 26 城完成超 2000 万次出行。
+    en: On March 30, 2026, Baidu’s Apollo Go began fully driverless commercial ride-hailing in Dubai under the RTA, bookable through the Apollo Go app in its first international app deployment. It signed an exclusive deal with state-owned Dubai Taxi Company and a partnership with Uber, starting with 50 vehicles and planning more than 1,000, supporting Dubai’s goal of 25% of trips autonomous by 2030; Apollo Go had served over 20 million rides across 26 cities globally.
+  sources:
+    - type: official
+      title: 在迪拜，手机一键打萝卜！最大规模无人车队已就位（百度）
+      url: https://home.baidu.com/home/index/news_detail/id/18046
+    - type: official
+      title: Baidu’s Apollo Go Commences Fully Driverless Commercial Ride-Hailing in Dubai, Partners with Dubai Taxi Company (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/baidus-apollo-go-commences-fully-driverless-commercial-ride-hailing-in-dubai-partners-with-dubai-taxi-company-302731365.html
+    - type: news
+      title: Dubai rolls out driverless taxis; residents can now book rides with no human driver (Khaleej Times)
+      url: https://www.khaleejtimes.com/uae/transport/dubai-rolls-out-driverless-taxis-residents-can-now-book-rides
 - id: 2026-03-31-google-veo-3-1-lite
   date: 2026-03-31
   category: model
@@ -3250,6 +3379,30 @@
     - type: news
       title: 月之暗面宣布Kimi Work开启公测（智通财经）
       url: https://news.qq.com/rain/a/20260604A01Z4C00
+- id: 2026-06-03-suno-series-d
+  date: 2026-06-03
+  category: business
+  importance: 3
+  region: us
+  org: Suno
+  tags:
+    - Suno
+    - AI 音乐
+    - 融资
+    - 音乐生成
+  title:
+    zh: Suno 完成逾 4 亿美元 D 轮：估值 54 亿
+    en: Suno raises over $400M Series D at a $5.4B valuation
+  summary:
+    zh: 2026 年 6 月 3 日，AI 音乐生成公司 Suno 宣布完成超过 4 亿美元 D 轮融资，投后估值 54 亿美元，由 Bond Capital 领投，IVP、Forerunner、Union Square Ventures、Alkeon 与 Quiet 参投，Matrix、Lightspeed、Menlo Ventures 与 Schroders Capital 等老股东继续跟投；Suno 称其应用已在数十个国家的 App Store 音乐分类登顶，此前于 2025 年 11 月与华纳音乐达成授权合作。
+    en: On June 3, 2026, AI music company Suno raised over $400 million in Series D funding at a $5.4 billion post-money valuation, led by Bond Capital with IVP, Forerunner, Union Square Ventures, Alkeon and Quiet, plus existing investors Matrix, Lightspeed, Menlo Ventures and Schroders Capital. Suno said it had reached No. 1 in the App Store’s Music category in dozens of countries, following its November 2025 licensing deal with Warner Music.
+  sources:
+    - type: official
+      title: The Next Chapter for Suno (Suno)
+      url: https://suno.com/blog/series-d-announcement
+    - type: news
+      title: AI music startup Suno raises funding at $5.4 billion valuation (Reuters)
+      url: https://www.reuters.com/legal/transactional/ai-music-startup-suno-raises-funding-54-billion-valuation-2026-06-03/
 - id: 2026-06-04-wechat-a2a-phone-assistants
   date: 2026-06-04
   category: model
@@ -3328,6 +3481,27 @@
     - type: news
       title: "CNBC: OpenAI confidentially files for IPO, prepping Wall Street for AI debut"
       url: https://www.cnbc.com/2026/06/08/openai-confidentially-files-for-ipo-prepping-wall-street-for-ai-debut.html
+- id: 2026-06-08-apple-siri-ai-announce
+  date: 2026-06-08
+  category: model
+  importance: 4
+  region: us
+  org: Apple
+  tags:
+    - Siri AI
+    - Apple Intelligence
+    - WWDC
+    - Agent
+  title:
+    zh: 苹果 WWDC 发布新一代 Siri AI
+    en: Apple introduces Siri AI at WWDC 2026
+  summary:
+    zh: 2026 年 6 月 8 日，苹果在 WWDC 发布全新 Siri AI：由下一代 Apple Intelligence 驱动，具备个人上下文理解（可检索信息、邮件、照片等）、广泛世界知识、屏幕内容感知与跨应用操作能力，并推出独立 Siri 应用、扩展 Visual Intelligence 与写作工具；当天起面向开发者测试，年内晚些时候向用户开放测试版，采用以隐私为核心的新架构。
+    en: "On June 8, 2026, Apple introduced Siri AI at WWDC: powered by the next generation of Apple Intelligence, it adds personal-context understanding across messages, emails and photos, broad world knowledge, on-screen awareness and systemwide actions, plus a dedicated Siri app, expanded Visual Intelligence and writing tools. Developer testing began the same day with a public beta later in 2026 under a privacy-focused new architecture."
+  sources:
+    - type: official
+      title: Apple introduces Siri AI, a profoundly more capable and personal assistant (Apple Newsroom)
+      url: https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/
 - id: 2026-06-09-claude-fable-5-mythos-5
   date: 2026-06-09
   category: model
@@ -3658,6 +3832,27 @@
     - type: official
       title: Gemini API Release notes (June 30, 2026)
       url: https://ai.google.dev/gemini-api/docs/changelog
+- id: 2026-06-30-figure03-bmw-logistics
+  date: 2026-06-30
+  category: model
+  importance: 4
+  region: us
+  org: Figure AI, BMW Group
+  tags:
+    - Figure
+    - 人形机器人
+    - BMW
+    - 具身智能
+  title:
+    zh: Figure 03 进驻宝马工厂执行物流分拣
+    en: Figure 03 starts logistics work at BMW’s Spartanburg plant
+  summary:
+    zh: 2026 年 6 月 30 日，Figure 宣布其第三代人形机器人 Figure 03 进驻宝马美国南卡罗来纳州斯帕坦堡工厂 Hall 52，承担零部件排序上架的物流任务，由 Helix 02 视觉-语言-动作模型驱动机器人全身协调，完成从容器中抓取、调整站位并拉动重型料车的复合操作；此前 Figure 02 在宝马工厂参与装配了 3 万辆汽车，Figure 03 是其在宝马的首次物流场景部署。
+    en: On June 30, 2026, Figure said its third-generation humanoid Figure 03 began work in Hall 52 at BMW’s Spartanburg, South Carolina plant, sequencing parts for assembly lines using Helix 02, a pixels-to-actions VLA that coordinates hands, arms, torso and feet to pick parts, reposition and pull heavy carts. Figure 02 had contributed to the assembly of 30,000 cars at BMW, and Figure 03 marks its first logistics deployment there.
+  sources:
+    - type: official
+      title: F.03 Arrives at BMW (Figure)
+      url: https://www.figure.ai/news/f-03-at-bmw
 - id: 2026-07-06-openai-gpt-realtime-2-1
   date: 2026-07-06
   category: model
@@ -5406,6 +5601,27 @@
     - type: news
       title: 豆包手机助手消费者版发布：GUI 合作协议同步推出，三方 App 可允许 / 拒绝 AI 自动化操作（IT之家）
       url: https://www.ithome.com/1/001/971.htm
+- id: 2026-09-14-apple-siri-ai-beta
+  date: 2026-09-14
+  category: model
+  importance: 4
+  region: us
+  org: Apple
+  tags:
+    - Siri AI
+    - Apple Intelligence
+    - Gemini
+    - 语音助手
+  title:
+    zh: 苹果 Siri AI 随新一代系统开启测试
+    en: Apple releases Siri AI beta with its 2027 software releases
+  summary:
+    zh: 2026 年 9 月 14 日，苹果发布下一代 Apple Intelligence 并随新一代系统（2027 软件版本）推出 Siri AI 测试版：Siri AI 以全新对话式界面提供更详细回答与个人上下文理解，首先以英语测试，计划下月扩展至法语、日语、韩语、葡萄牙语与西班牙语；新一代 Apple Foundation Models 由苹果与 Google 基于 Gemini 合作定制，在设备端与 Private Cloud Compute 上运行。
+    en: "On September 14, 2026, Apple released the next generation of Apple Intelligence with Siri AI in beta alongside its 2027 software releases: the reimagined Siri offers richer natural conversations and personal context, starting in English and expanding to French, Japanese, Korean, Portuguese and Spanish next month. The new Apple Foundation Models were custom-built in collaboration with Google and its Gemini models, running on-device and on Private Cloud Compute."
+  sources:
+    - type: official
+      title: Siri AI, a profoundly more capable and personal assistant, is here (Apple Newsroom)
+      url: https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/
 - id: 2026-09-15-google-gemini-3-8-live
   date: 2026-09-15
   category: model
@@ -6378,6 +6594,54 @@
     - type: repo
       title: "deepseek-ai/DeepInfer: High-performance, large-scale inference framework for DeepSeek models (GitHub)"
       url: https://github.com/deepseek-ai/DeepInfer
+- id: 2026-10-20-questmobile-q3-2026
+  date: 2026-10-20
+  category: business
+  importance: 3
+  region: cn
+  org: QuestMobile
+  tags:
+    - QuestMobile
+    - 豆包
+    - AI 应用
+    - 月活
+  title:
+    zh: QuestMobile：豆包月活 4.19 亿，AI 原生 App 5.46 亿
+    en: "QuestMobile: Doubao reaches 419M monthly users as AI apps hit 546M"
+  summary:
+    zh: 2026 年 10 月 20 日，QuestMobile 发布 2026 年三季度报告：截至 9 月中国 AI 原生 App 月活规模 5.46 亿，同比增长 82.1%；豆包、千问、DeepSeek 月活分别为 4.19 亿、1.58 亿、1.23 亿，豆包同比增 143.6%、环比增 9.6%，截至 9 月 30 日日活达 1.81 亿；手机厂商 AI 应用月活 7.83 亿，AI 办公 1.42 亿（同比 +50.6%），AI 生活助手 3.47 亿（同比 +55%）。
+    en: "On October 20, 2026, QuestMobile’s Q3 2026 report put China’s AI-native app users at 546 million in September, up 82.1% year over year: Doubao reached 419 million monthly users (+143.6% YoY, +9.6% QoQ) ahead of Qwen at 158 million and DeepSeek at 123 million, with Doubao at 181 million daily users on September 30. Phone-maker AI apps reached 783 million, AI office apps 142 million (+50.6%) and AI life assistants 347 million (+55%)."
+  sources:
+    - type: official
+      title: QuestMobile 2026年三季度AI应用市场发展报告（QuestMobile）
+      url: https://www.questmobile.com.cn/research/report/2112396781593624578
+- id: 2026-10-21-tesla-optimus-production
+  date: 2026-10-21
+  category: model
+  importance: 4
+  region: us
+  org: Tesla
+  tags:
+    - Tesla
+    - Optimus
+    - 人形机器人
+    - 量产
+  title:
+    zh: 特斯拉 Optimus 在弗里蒙特启动量产
+    en: Tesla starts Optimus production on high-volume line in Fremont
+  summary:
+    zh: 2026 年 10 月 21 日，特斯拉在第三季度更新中披露 Optimus 已在弗里蒙特高产能产线开始生产，称下线的机器人为首批“生产质量”机器人，制造流程已适合商业化产品，加州产线状态为“早期爬坡”、得州产线仍在建设，但未披露产量与价格；马斯克在电话会上称这是早期生产，达到每周 2 万台至少还需一年，对外交付预计在 2027 年底前后，首先面向工业客户。
+    en: On October 21, 2026, Tesla’s Q3 update disclosed that Optimus production had begun on its high-volume Fremont lines, calling the robots the first production-quality units and saying the process is suitable for a commercial product; California was listed as Early Ramp and Texas as under construction, with no output or price disclosed. Musk called it early production, said 20,000 units a week is at least a year away and expected outside deliveries around the end of 2027, starting with industrial customers.
+  sources:
+    - type: filing
+      title: Tesla Q3 2026 Update (SEC Exhibit 99.1)
+      url: https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm
+    - type: filing
+      title: Tesla Q3 2026 Update (Tesla IR PDF)
+      url: https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf
+    - type: news
+      title: Tesla starts Optimus robot production in California as profit falls 43% (TechCrunch)
+      url: https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/
 - id: 2026-10-22-deepseek-second-funding
   date: 2026-10-22
   category: business
