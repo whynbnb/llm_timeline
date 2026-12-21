@@ -1404,6 +1404,27 @@
     - type: official
       title: "Google DeepMind：AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms"
       url: https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
+- id: 2025-05-15-sourcegraph-amp-open
+  date: 2025-05-15
+  category: model
+  importance: 3
+  region: us
+  org: Sourcegraph (Amp)
+  tags:
+    - Amp
+    - Sourcegraph
+    - Agent
+    - 编程智能体
+  title:
+    zh: Sourcegraph 开放 Amp：面向前沿的编码 Agent
+    en: Sourcegraph opens Amp, a frontier coding agent, to everyone
+  summary:
+    zh: 2025 年 5 月 15 日，Sourcegraph 宣布其前沿编码 Agent Amp 结束约 10 周的候补测试并向所有开发者开放，不再需要邀请码；Amp 强调不受限的 token 预算与自主搜索、编辑和运行命令，可在 VS Code 与终端中使用，2025 年 12 月从 Sourcegraph 分拆为独立公司。
+    en: On May 15, 2025, Sourcegraph removed the waitlist for Amp, its frontier coding agent, after about 10 weeks of testing and opened it to all developers; Amp emphasized unrestricted token budgets and autonomous searching, editing and command execution from VS Code and the terminal, and in December 2025 it spun out of Sourcegraph as an independent company.
+  sources:
+    - type: official
+      title: Amp is now available. Here is how I use it. (Amp)
+      url: https://ampcode.com/notes/how-i-use-amp
 - id: 2025-05-16-openai-codex
   date: 2025-05-16
   category: opensource
@@ -2127,6 +2148,33 @@
     - type: official
       title: "Kimi K2: Open Agentic Intelligence (Moonshot AI)"
       url: https://moonshotai.github.io/Kimi-K2/
+- id: 2025-07-14-cognition-acquires-windsurf
+  date: 2025-07-14
+  category: business
+  importance: 4
+  region: us
+  org: Cognition, Windsurf
+  tags:
+    - Cognition
+    - Windsurf
+    - 并购
+    - Agent
+  title:
+    zh: Cognition 收购 Windsurf，合并 Devin 与 AI IDE
+    en: Cognition acquires Windsurf, combining Devin with the Windsurf AI IDE
+  summary:
+    zh: AI 编程公司 Cognition（Devin 开发商）于 2025 年 7 月 14 日宣布收购 Windsurf，获得其 AI IDE 产品、知识产权、商标与剩余团队；交易发生在 Google 以约 24 亿美元许可协议挖走 Windsurf CEO Varun Mohan 等核心成员数日之后，Cognition 表示 Windsurf 将保留品牌并获得最新 Claude 模型的完整访问。
+    en: Cognition, maker of Devin, announced on July 14, 2025 that it had acquired Windsurf, gaining the AI IDE product, intellectual property, trademark and remaining team; the deal came days after Google paid about $2.4 billion for a licensing deal and hired Windsurf CEO Varun Mohan and other leaders, with Cognition saying Windsurf would keep its brand and gain full access to the latest Claude models.
+  sources:
+    - type: official
+      title: Cognition's acquisition of Windsurf (Cognition)
+      url: https://cognition.ai/blog/windsurf
+    - type: official
+      title: The Next Chapter (Windsurf)
+      url: https://windsurf.com/blog/windsurfs-next-chapter
+    - type: news
+      title: Cognition to buy AI startup Windsurf days after Google poached CEO in $2.4 billion licensing deal (CNBC)
+      url: https://www.cnbc.com/2025/07/14/cognition-to-buy-ai-startup-windsurf-days-after-google-poached-ceo-in-2.4-billion-licensing-deal.html
 - id: 2025-07-15-thinking-machines-2b-seed
   date: 2025-07-15
   category: business
@@ -2388,6 +2436,30 @@
     - type: official
       title: Z.ai Releases GLM-4.5, Setting New Standards for AI Performance and Accessibility While Improving Affordability (PR Newswire)
       url: https://www.prnewswire.com/news-releases/zai-releases-glm-4-5--setting-new-standards-for-ai-performance-and-accessibility-while-improving-affordability-302514803.html
+- id: 2025-07-30-charm-crush
+  date: 2025-07-30
+  category: opensource
+  importance: 3
+  region: us
+  org: Charm
+  tags:
+    - Crush
+    - Charm
+    - Agent
+    - 终端
+  title:
+    zh: Charm 发布 Crush：高颜值终端编码 Agent
+    en: Charm releases Crush, a terminal coding agent with a polished TUI
+  summary:
+    zh: Charm 于 2025 年 7 月 30 日宣布接手开发者 Kujtim Hoxha 的终端编码 Agent 项目并更名为 Crush，基于 Charm 的 Bubble Tea、Lip Gloss 与 Glamour 等 TUI 库以 Go 编写，支持多模型提供商、LSP 感知与 MCP；截至 2026 年 12 月 GitHub Stars 约 3 万。
+    en: On July 30, 2025, Charm announced it had taken over Kujtim Hoxha's terminal coding agent project and renamed it Crush, written in Go on Charm's Bubble Tea, Lip Gloss and Glamour TUI libraries with multi-provider model support, LSP awareness and MCP; by December 2026 it had about 30,000 GitHub stars.
+  sources:
+    - type: official
+      title: Crush, Welcome Home (Charm)
+      url: https://charm.land/blog/crush-comes-home/
+    - type: repo
+      title: charmbracelet/crush (GitHub)
+      url: https://github.com/charmbracelet/crush
 - id: 2025-07-31-cac-summons-nvidia
   date: 2025-07-31
   category: policy
@@ -2439,6 +2511,30 @@
     - type: paper
       title: "Step-3 is Large yet Affordable: Model-system Co-design for Cost-effective Decoding (arXiv)"
       url: https://arxiv.org/abs/2507.19427
+- id: 2025-07-31-cline-32m-funding
+  date: 2025-07-31
+  category: business
+  importance: 3
+  region: us
+  org: Cline
+  tags:
+    - Cline
+    - Agent
+    - 开源
+    - 融资
+  title:
+    zh: Cline 融资 3200 万美元并推出 Cline Teams
+    en: Cline raises $32 million and launches Cline Teams
+  summary:
+    zh: 开源编码 Agent Cline 于 2025 年 7 月 31 日宣布完成合计 3200 万美元的种子轮与 A 轮融资，A 轮 2700 万美元由 Emergence Capital 领投、估值 1.1 亿美元，并推出面向企业的 Cline Teams；Cline 自 2024 年 10 月发布以来累计安装 270 万次，提供 VS Code 扩展、CLI 与 SDK，采用 Apache-2.0 许可。
+    en: Open-source coding agent Cline announced $32 million in combined seed and Series A funding on July 31, 2025, including a $27 million Series A led by Emergence Capital at a $110 million valuation, alongside the launch of Cline Teams for enterprises; Cline had 2.7 million installs since launching in October 2024 and ships as a VS Code extension, CLI and SDK under Apache-2.0.
+  sources:
+    - type: official
+      title: Cline Raises $32M Building the Open-source AI Coding Agent that Enterprises Trust (Cline)
+      url: https://cline.bot/blog/cline-raises-32m-series-a-and-seed-funding-building-the-open-source-ai-coding-agent-that-enterprises-trust
+    - type: news
+      title: AI Coding Tool Cline Has Raised $27 Million To Help Developers Control Their AI Spend (Forbes)
+      url: https://www.forbes.com/sites/rashishrivastava/2025/07/31/cline-has-raised-27-million-to-help-developers-control-their-ai-spend/
 - id: 2025-08-01-google-gemini-2-5-deep-think
   date: 2025-08-01
   category: model
@@ -2999,6 +3095,30 @@
     - type: news
       title: "Business Insider: French AI startup Mistral raises $1.5 billion from chip giant ASML"
       url: https://www.businessinsider.com/mistral-funding-asml-chips-ai-europe-2025-9
+- id: 2025-09-10-replit-agent-3
+  date: 2025-09-10
+  category: model
+  importance: 4
+  region: us
+  org: Replit
+  tags:
+    - Replit
+    - Agent
+    - 编程智能体
+    - 浏览器测试
+  title:
+    zh: Replit 发布 Agent 3：可自主运行 200 分钟
+    en: Replit launches Agent 3, able to work autonomously for 200 minutes
+  summary:
+    zh: Replit 于 2025 年 9 月 10 日发布 Agent 3，可在极少人工干预下连续自主工作最长 200 分钟，在真实浏览器中自测并修复应用，还能构建其他 Agent 与定时自动化任务；Replit 称其将单次自主运行时长从此前约 20 分钟提升约 10 倍。
+    en: Replit launched Agent 3 on September 10, 2025, able to work autonomously for up to 200 minutes with minimal oversight, test and fix apps in a real browser, and build other agents with scheduled automations; Replit said the autonomous runtime increased about 10x from roughly 20 minutes before.
+  sources:
+    - type: official
+      title: "Introducing Agent 3: Our Most Autonomous Agent Yet (Replit)"
+      url: https://replit.com/blog/introducing-agent-3-our-most-autonomous-agent-yet
+    - type: official
+      title: "2025: Replit in Review (Replit)"
+      url: https://replit.com/blog/2025-replit-in-review
 - id: 2025-09-11-alibaba-qwen3-next
   date: 2025-09-11
   category: opensource
@@ -3361,6 +3481,27 @@
     - type: official
       title: "Introducing Vibes: A New Way to Discover and Create AI Videos（Meta Newsroom）"
       url: https://about.fb.com/news/2025/09/introducing-vibes-ai-videos/
+- id: 2025-09-25-github-copilot-cli-preview
+  date: 2025-09-25
+  category: model
+  importance: 4
+  region: us
+  org: GitHub
+  tags:
+    - GitHub
+    - Copilot CLI
+    - Agent
+    - 终端
+  title:
+    zh: GitHub 开启 Copilot CLI 公测：终端编码 Agent
+    en: GitHub opens public preview of Copilot CLI, a terminal coding agent
+  summary:
+    zh: GitHub 于 2025 年 9 月 25 日宣布 GitHub Copilot CLI 进入公开预览，把 Copilot 编码 Agent 带到终端，可回答问题、编写与调试代码、理解 GitHub 上下文并执行本地命令；该工具面向 Copilot 订阅用户开放，并于 2026 年 2 月 25 日转为正式可用。
+    en: GitHub opened the public preview of GitHub Copilot CLI on September 25, 2025, bringing its Copilot coding agent to the terminal to answer questions, write and debug code, understand GitHub context and execute local commands; it was available to Copilot subscribers and became generally available on February 25, 2026.
+  sources:
+    - type: official
+      title: GitHub Copilot CLI is now in public preview (GitHub Changelog)
+      url: https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview
 - id: 2025-09-28-tencent-hunyuanimage-3-0
   date: 2025-09-28
   category: opensource
@@ -3808,6 +3949,30 @@
     - type: news
       title: Open source agentic startup LangChain hits $1.25B valuation (TechCrunch)
       url: https://techcrunch.com/2025/10/21/open-source-agentic-startup-langchain-hits-1-25b-valuation/
+- id: 2025-10-20-claude-code-on-the-web
+  date: 2025-10-20
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude Code
+    - Anthropic
+    - Agent
+    - 云端
+  title:
+    zh: Anthropic 将 Claude Code 带到网页与移动端
+    en: Anthropic brings Claude Code to the web and mobile
+  summary:
+    zh: Anthropic 于 2025 年 10 月 20 日以研究预览形式推出 Claude Code on the web（claude.com/code），Pro 与 Max 用户可将多个异步编码任务分配给运行在 Anthropic 托管沙箱中的 Agent，并直接生成 GitHub 拉取请求；同日发布沙箱技术说明，强化网络与文件系统隔离。
+    en: Anthropic launched Claude Code on the web in research preview on October 20, 2025 at claude.com/code, letting Pro and Max users assign multiple asynchronous coding tasks to agents running in Anthropic-managed sandboxes that can open GitHub pull requests; it also published sandboxing details covering network and filesystem isolation.
+  sources:
+    - type: official
+      title: Claude Code on the web (Anthropic)
+      url: https://www.anthropic.com/news/claude-code-on-the-web
+    - type: official
+      title: Making Claude Code safer with sandboxing (Anthropic)
+      url: https://www.anthropic.com/research/claude-code-sandboxing
 - id: 2025-10-22-meta-msl-layoffs
   date: 2025-10-22
   category: business
@@ -3855,6 +4020,30 @@
     - type: news
       title: 开源全球第一！MiniMax新一代大模型M2到底有多强 (澎湃新闻)
       url: https://www.thepaper.cn/newsDetail_forward_31844583
+- id: 2025-10-28-github-agent-hq
+  date: 2025-10-28
+  category: model
+  importance: 4
+  region: us
+  org: GitHub
+  tags:
+    - GitHub
+    - Agent HQ
+    - Copilot
+    - Agent
+  title:
+    zh: GitHub 发布 Agent HQ：统一调度多厂商 Agent
+    en: GitHub unveils Agent HQ, a unified home for agents from multiple vendors
+  summary:
+    zh: 在 GitHub Universe 2025 上，GitHub 于 2025 年 10 月 28 日发布 Agent HQ，计划将 Anthropic、OpenAI、Google、Cognition 与 xAI 的编码 Agent 接入付费 Copilot 订阅，通过 Mission Control 在 GitHub、VS Code、移动端与 CLI 统一分配、监控与审查任务；GitHub 称平台已有 1.8 亿开发者，80% 新开发者在首周使用 Copilot，并同步推出 VS Code Plan Mode 与 AGENTS.md 自定义 Agent。
+    en: At GitHub Universe 2025 on October 28, GitHub announced Agent HQ, planning to bring coding agents from Anthropic, OpenAI, Google, Cognition and xAI into paid Copilot subscriptions, with Mission Control to assign, monitor and review tasks across GitHub, VS Code, mobile and the CLI; GitHub cited 180 million developers and said 80% of new developers use Copilot in their first week, alongside VS Code Plan Mode and AGENTS.md custom agents.
+  sources:
+    - type: official
+      title: "Introducing Agent HQ: Any agent, any way you work (GitHub)"
+      url: https://github.blog/news-insights/company-news/welcome-home-agents/
+    - type: official
+      title: A mission control to assign, steer, and track Copilot coding agent tasks (GitHub Changelog)
+      url: https://github.blog/changelog/2025-10-28-a-mission-control-to-assign-steer-and-track-copilot-coding-agent-tasks/
 - id: 2025-10-29-character-ai-under-18-chat-ban
   date: 2025-10-29
   category: policy
@@ -3901,6 +4090,30 @@
     - type: news
       title: "NBC News: Nvidia becomes the first company worth $5 trillion, powered by the AI frenzy"
       url: https://www.nbcnews.com/business/markets/nvidia-record-five-trillion-ai-bubble-rcna240447
+- id: 2025-10-29-cursor-2-0-composer
+  date: 2025-10-29
+  category: model
+  importance: 4
+  region: us
+  org: Anysphere (Cursor)
+  tags:
+    - Cursor
+    - Composer
+    - Agent
+    - AI IDE
+  title:
+    zh: Cursor 2.0 发布：自研 Composer 与多 Agent 界面
+    en: Cursor 2.0 launches with its Composer model and a multi-agent interface
+  summary:
+    zh: Cursor 于 2025 年 10 月 29 日发布 2.0 与首个自研编码模型 Composer：官方称 Composer 比同等智能水平模型快 4 倍，多数回合 30 秒内完成，并以代码库级语义搜索等工具训练；新界面以 Agent 为中心，可通过 git worktree 或远程机器并行运行多个 Agent，并内置原生浏览器测试改动。
+    en: "Cursor released 2.0 and its first in-house coding model Composer on October 29, 2025: Cursor said Composer is 4x faster than similarly intelligent models and completes most turns in under 30 seconds, trained with tools such as codebase-wide semantic search; the new agent-centered interface runs multiple agents in parallel through git worktrees or remote machines and adds a native browser tool to test changes."
+  sources:
+    - type: official
+      title: Introducing Cursor 2.0 and Composer (Cursor)
+      url: https://cursor.com/blog/2-0
+    - type: official
+      title: Cursor 2.0 changelog (Cursor)
+      url: https://cursor.com/changelog/2-0
 - id: 2025-10-30-moonshot-kimi-linear
   date: 2025-10-30
   category: opensource
@@ -4165,6 +4378,30 @@
     - type: official
       title: "xAI: Grok 4.1"
       url: https://spacexsi.com/news/grok-4-1
+- id: 2025-11-17-aws-kiro-ga
+  date: 2025-11-17
+  category: model
+  importance: 4
+  region: us
+  org: AWS (Amazon)
+  tags:
+    - Kiro
+    - AWS
+    - Agent
+    - AI IDE
+  title:
+    zh: AWS 宣布 Kiro 正式可用并推出 Kiro CLI
+    en: AWS makes the Kiro agentic IDE generally available with a new Kiro CLI
+  summary:
+    zh: AWS 于 2025 年 11 月 17 日宣布 Agentic IDE Kiro 结束预览正式可用，新增基于属性的测试来校验代码是否符合规格、Agent 操作检查点、Kiro CLI 终端 Agent 与团队集中管理；AWS 称自 2025 年 7 月预览以来已有超过 25 万名开发者使用 Kiro，GA 版的 Kiro CLI 支持 Claude Sonnet 4.5、Claude Haiku 4.5 与 Auto 模型。
+    en: AWS made its agentic IDE Kiro generally available on November 17, 2025, adding property-based testing to check code against specs, agent checkpoints, a Kiro CLI for the terminal and centralized team management; AWS said more than 250,000 developers had used Kiro since its July 2025 preview, and the GA Kiro CLI supports Claude Sonnet 4.5, Claude Haiku 4.5 and Auto models.
+  sources:
+    - type: official
+      title: "Kiro is generally available: Build with your team in the IDE and terminal (Kiro)"
+      url: https://kiro.dev/blog/general-availability/
+    - type: official
+      title: "AWS Weekly Roundup: Kiro GA and lots of launches (AWS News Blog)"
+      url: https://aws.amazon.com/blogs/aws/aws-weekly-roundup-how-to-join-aws-reinvent-2025-plus-kiro-ga-and-lots-of-launches-nov-24-2025/
 - id: 2025-11-18-google-gemini-3
   date: 2025-11-18
   category: model
@@ -4238,6 +4475,30 @@
     - type: official
       title: Build with Google Antigravity, our new agentic development platform (Google Developers Blog)
       url: https://developers.googleblog.com/build-with-google-antigravity-our-new-agentic-development-platform/
+- id: 2025-11-18-openhands-series-a
+  date: 2025-11-18
+  category: business
+  importance: 3
+  region: us
+  org: OpenHands (All Hands AI)
+  tags:
+    - OpenHands
+    - Agent
+    - 开源
+    - 融资
+  title:
+    zh: OpenHands 完成 1880 万美元 A 轮融资
+    en: OpenHands raises $18.8 million Series A for open-source cloud coding agents
+  summary:
+    zh: 开源编码 Agent 平台 OpenHands 于 2025 年 11 月 18 日宣布完成 1880 万美元 A 轮融资，由 Madrona 领投，Menlo Ventures、Pillar VC、Obvious Ventures、Fujitsu Ventures 与 Alumni Ventures 参投；官方称项目已有超过 6.5 万 GitHub Stars、7000 个 forks 与逾 300 万次下载，并宣布与 AMD 合作在 Lemonade Server 上优化本地 Agent。
+    en: Open-source coding agent platform OpenHands announced an $18.8 million Series A on November 18, 2025 led by Madrona with Menlo Ventures, Pillar VC, Obvious Ventures, Fujitsu Ventures and Alumni Ventures; it cited more than 65,000 GitHub stars, 7,000 forks and over 3 million downloads, and announced an AMD collaboration to optimize local agents through Lemonade Server.
+  sources:
+    - type: official
+      title: We have just raised $18.8M to build the open standard for autonomous software development (OpenHands)
+      url: https://www.openhands.dev/blog/weve-just-raised-18-8m-to-build-the-open-standard-for-autonomous-software-development
+    - type: news
+      title: OpenHands Raises $18.8M Series A to Bring Open-Source Cloud Coding Agents to Enterprises (Business Wire)
+      url: https://www.businesswire.com/news/home/20251118768131/en/OpenHands-Raises-%2418.8M-Series-A-to-Bring-Open-Source-Cloud-Coding-Agents-to-Enterprises
 - id: 2025-11-19-eu-digital-omnibus-ai
   date: 2025-11-19
   category: policy
@@ -4565,6 +4826,30 @@
     - type: official
       title: Runway Gen-4.5 launch post (Runway on X)
       url: https://x.com/runwayml/status/1995493447604552001
+- id: 2025-12-02-amp-spinout
+  date: 2025-12-02
+  category: business
+  importance: 3
+  region: us
+  org: Amp, Sourcegraph
+  tags:
+    - Amp
+    - Sourcegraph
+    - Agent
+    - 分拆
+  title:
+    zh: Amp 从 Sourcegraph 分拆为独立公司
+    en: Amp spins out of Sourcegraph as an independent company
+  summary:
+    zh: 2025 年 12 月 2 日，Sourcegraph 宣布将前沿编码 Agent Amp 分拆为独立公司 Amp Frontier Corporation，由联合创始人 Quinn Slack 与 Beyang Liu 领导，Sourcegraph 原业务由 Dan Adler 出任 CEO 专注代码搜索与理解；Amp 官方称其已实现盈利，分拆后可更专注探索前沿 Agent 能力。
+    en: On December 2, 2025, Sourcegraph announced that it was spinning out its frontier coding agent Amp as an independent company, Amp Frontier Corporation, led by co-founders Quinn Slack and Beyang Liu while Dan Adler became CEO of Sourcegraph to focus on code search and understanding; Amp said it was already profitable and could focus more sharply on frontier agents as a standalone company.
+  sources:
+    - type: official
+      title: Why Sourcegraph and Amp are becoming independent companies (Sourcegraph)
+      url: https://sourcegraph.com/blog/why-sourcegraph-and-amp-are-becoming-independent-companies
+    - type: official
+      title: Amp Frontier Corporation (Amp)
+      url: https://ampcode.com/news/amp-frontier-corporation
 - id: 2025-12-03-kuaishou-kling-2-6
   date: 2025-12-03
   category: model
@@ -4662,6 +4947,30 @@
     - type: official
       title: "Anthropic: Donating the Model Context Protocol and establishing the Agentic AI Foundation"
       url: https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation
+- id: 2025-12-09-mistral-vibe-cli
+  date: 2025-12-09
+  category: opensource
+  importance: 3
+  region: eu
+  org: Mistral AI
+  tags:
+    - Mistral
+    - Vibe
+    - Agent
+    - 开源
+  title:
+    zh: Mistral 发布终端编码 Agent Mistral Vibe
+    en: Mistral AI launches Mistral Vibe, an open-source terminal coding agent
+  summary:
+    zh: Mistral AI 于 2025 年 12 月 9 日随 Devstral 2 发布开源终端编码 Agent Mistral Vibe CLI（Apache-2.0，Python 编写），可探索仓库、运行命令、跨文件编辑代码并自动化任务，执行高风险操作前会请求确认；项目开源在 GitHub mistralai/mistral-vibe，截至 2026 年 12 月 Stars 约 5,700。
+    en: Mistral AI launched Mistral Vibe CLI on December 9, 2025 alongside Devstral 2, an Apache-2.0 open-source coding agent written in Python that explores repositories, runs commands, edits code across files and automates tasks while asking before risky actions; the project lives at github.com/mistralai/mistral-vibe and had about 5,700 stars by December 2026.
+  sources:
+    - type: official
+      title: "Introducing: Devstral 2 and Mistral Vibe CLI (Mistral AI)"
+      url: https://mistral.ai/news/devstral-2-vibe-cli
+    - type: repo
+      title: mistralai/mistral-vibe (GitHub)
+      url: https://github.com/mistralai/mistral-vibe
 - id: 2025-12-10-google-gemini-2-5-tts
   date: 2025-12-10
   category: model

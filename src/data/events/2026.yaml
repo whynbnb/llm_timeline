@@ -937,6 +937,30 @@
     - type: paper
       title: "DualPath: Breaking the Storage Bandwidth Bottleneck in Agentic LLM Inference (arXiv:2602.21548)"
       url: https://arxiv.org/abs/2602.21548
+- id: 2026-02-25-github-copilot-cli-ga
+  date: 2026-02-25
+  category: model
+  importance: 4
+  region: us
+  org: GitHub
+  tags:
+    - GitHub
+    - Copilot CLI
+    - Agent
+    - 终端
+  title:
+    zh: GitHub Copilot CLI 正式可用
+    en: GitHub Copilot CLI becomes generally available
+  summary:
+    zh: GitHub 于 2026 年 2 月 25 日宣布自 2025 年 9 月公测的 Copilot CLI 正式面向所有 Copilot 订阅用户可用，新增 Plan 与 Autopilot 模式、Explore/Task/Code Review/Plan 专用子 Agent、以 & 前缀将任务委派给云端编码 Agent、/diff 与 /review 审查、Esc-Esc 回退，以及 95% 上下文自动压缩与会话记忆；支持 Claude Opus 4.6、Sonnet 4.6、GPT-5.3-Codex 与 Gemini 3 Pro 等模型。
+    en: GitHub made Copilot CLI generally available to all Copilot subscribers on February 25, 2026 after its September 2025 public preview, adding Plan and Autopilot modes, specialized Explore/Task/Code Review/Plan subagents, cloud coding-agent delegation with a & prefix, /diff and /review, Esc-Esc rewind, context auto-compaction at 95% and cross-session memory; supported models include Claude Opus 4.6, Sonnet 4.6, GPT-5.3-Codex and Gemini 3 Pro.
+  sources:
+    - type: official
+      title: GitHub Copilot CLI is now generally available (GitHub Changelog)
+      url: https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-generally-available
+    - type: official
+      title: GitHub Copilot CLI is now in public preview (GitHub Changelog)
+      url: https://github.blog/changelog/2025-09-25-github-copilot-cli-is-now-in-public-preview
 - id: 2026-02-26-google-nano-banana-2
   date: 2026-02-26
   category: model
@@ -1538,6 +1562,30 @@
     - type: repo
       title: facebook/sam3.1（Hugging Face 模型卡）
       url: https://huggingface.co/facebook/sam3.1
+- id: 2026-03-27-herdr-open-source
+  date: 2026-03-27
+  category: opensource
+  importance: 3
+  region: us
+  org: Herdr
+  tags:
+    - Herdr
+    - Agent
+    - 开源
+    - 终端
+  title:
+    zh: Herdr 开源：为编码 Agent 设计的终端运行时
+    en: Herdr launches as an open-source terminal runtime for coding agents
+  summary:
+    zh: Herdr 于 2026 年 3 月 27 日在 GitHub 开源 Apache-2.0 许可的终端运行时 herdr-core 与 TUI，让 Claude Code、Codex 等编码 Agent 的终端在关闭或重启应用后继续运行；每个任务拥有独立 space 与 tab，支持远程 SSH 与 Tailscale、移动端查看与回复，并通过状态协议 OSC 7501 汇报工作、完成或等待输入，截至 2026 年 12 月 GitHub Stars 超过 5.6 万。
+    en: Herdr open-sourced its Apache-2.0 herdr-core runtime and TUI on GitHub on March 27, 2026, keeping terminals for coding agents such as Claude Code and Codex alive after the app closes or restarts; each task gets its own space and tab, with remote SSH and Tailscale access, mobile viewing and replies, and the OSC 7501 status protocol for working, done or waiting states, reaching over 56,000 GitHub stars by December 2026.
+  sources:
+    - type: repo
+      title: herdrdev/herdr (GitHub)
+      url: https://github.com/herdrdev/herdr
+    - type: official
+      title: "Herdr: Made for your agents"
+      url: https://herdr.dev/
 - id: 2026-03-30-alibaba-qwen-3-5-omni
   date: 2026-03-30
   category: model
@@ -1638,6 +1686,30 @@
     - type: news
       title: China's Zhipu posts 132% rise in annual revenue on AI boom (Reuters)
       url: https://www.reuters.com/world/asia-pacific/chinas-zhipu-posts-132-rise-annual-revenue-ai-boom-2026-03-31
+- id: 2026-03-31-bytedance-trae-solo
+  date: 2026-03-31
+  category: model
+  importance: 3
+  region: cn
+  org: ByteDance (TRAE)
+  tags:
+    - Trae
+    - SOLO
+    - 字节跳动
+    - Agent
+  title:
+    zh: 字节跳动 TRAE 推出独立 Agent 产品 SOLO
+    en: ByteDance TRAE launches SOLO, a standalone AI agent for product work
+  summary:
+    zh: 字节跳动 TRAE 于 2026 年 3 月 31 日推出全新独立 AI Agent 产品 SOLO，免费早期测试在部分区域上线并需邀请码，分为面向开发者的 Code Mode 与面向产品、数据、设计、营销等角色的 MTC（More Than Coding）Mode；提供桌面端与云端 Web 版，内置 Skills、Commands、Memories、Rules 与可并行执行多任务的统一项目工作区，TRAE 称已有数十万开发者使用其编码工具。
+    en: ByteDance's TRAE launched SOLO on March 31, 2026, a standalone AI agent in free early beta in select regions with invite codes, offering a developer-focused Code Mode and an MTC (More Than Coding) Mode for product, data, design and marketing roles; SOLO ships as desktop and cloud web apps with a unified project workspace, Skills, Commands, Memories, Rules and parallel cloud tasks, and TRAE said hundreds of thousands of developers already used its coding tools.
+  sources:
+    - type: official
+      title: Introducing The New SOLO (TRAE)
+      url: https://www.trae.ai/blog/new_solo_beta_0331
+    - type: official
+      title: TRAE 2025 Unwrapped (TRAE)
+      url: https://www.trae.ai/blog/trae_2025_yearly_review
 - id: 2026-04-01-alibaba-qwen3-6-plus
   date: 2026-04-01
   category: model
@@ -1683,6 +1755,27 @@
     - type: official
       title: "Google Blog: Gemma 4: Byte for byte, the most capable open models"
       url: https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/
+- id: 2026-04-02-cursor-3
+  date: 2026-04-02
+  category: model
+  importance: 4
+  region: us
+  org: Anysphere (Cursor)
+  tags:
+    - Cursor
+    - Agent
+    - AI IDE
+    - Composer
+  title:
+    zh: Cursor 3 发布：以 Agent 为中心的统一工作台
+    en: Cursor 3 launches as an agent-centered unified workspace
+  summary:
+    zh: Cursor 于 2026 年 4 月 2 日发布 Cursor 3，从零重建以 Agent 为中心的界面：支持跨仓库多工作区、在侧栏统一管理本地与云端 Agent，并可在本地与云端间双向迁移会话、用 Composer 2 模型迭代、使用内置浏览器、多仓库 diff 与 GitHub PR 管理以及插件市场；官方称 Cursor 3 可把来自移动端、网页、桌面、Slack、GitHub 与 Linear 的 Agent 汇聚到同一处。
+    en: Cursor released Cursor 3 on April 2, 2026, a from-scratch agent-centered interface with multi-repo workspaces, a sidebar for all local and cloud agents, two-way handoff between local and cloud sessions, the Composer 2 model, an integrated browser, multi-repo diffs with GitHub PR management and a plugin marketplace; Cursor said Cursor 3 brings agents launched from mobile, web, desktop, Slack, GitHub and Linear into one place.
+  sources:
+    - type: official
+      title: Meet the new Cursor (Cursor)
+      url: https://cursor.com/blog/cursor-3
 - id: 2026-04-06-broadcom-google-anthropic-tpu
   date: 2026-04-06
   category: compute
@@ -2607,6 +2700,30 @@
     - type: official
       title: 阿里云百炼：文本生成与视觉理解模型列表
       url: https://help.aliyun.com/zh/model-studio/text-generation-model
+- id: 2026-05-22-moonshot-kimi-code-cli
+  date: 2026-05-22
+  category: opensource
+  importance: 3
+  region: cn
+  org: 月之暗面 (Moonshot AI)
+  tags:
+    - Kimi Code
+    - Agent
+    - 开源
+    - CLI
+  title:
+    zh: 月之暗面开源 Kimi Code CLI 终端 Agent
+    en: Moonshot AI open-sources Kimi Code CLI, a terminal coding agent
+  summary:
+    zh: 月之暗面于 2026 年 5 月 22 日开源新版 Kimi Code CLI（MIT），以单二进制安装、毫秒级启动的终端 TUI 提供编码 Agent，支持视频输入、对话式 MCP 配置、插件与技能市场、coder/explore/plan 子 Agent 与生命周期 hooks，并可通过 kimi acp 接入 Zed、JetBrains 等 ACP 客户端；截至 2026 年 12 月 GitHub Stars 约 8,500。
+    en: Moonshot AI open-sourced a new Kimi Code CLI under MIT on May 22, 2026, a single-binary terminal TUI coding agent that starts in milliseconds and supports video input, conversational MCP configuration, a plugin and skills marketplace, coder/explore/plan subagents, lifecycle hooks and ACP integration with Zed, JetBrains and other clients via kimi acp; by December 2026 it had about 8,500 GitHub stars.
+  sources:
+    - type: repo
+      title: MoonshotAI/kimi-code (GitHub)
+      url: https://github.com/MoonshotAI/kimi-code
+    - type: official
+      title: Kimi Code CLI Documentation
+      url: https://moonshotai.github.io/kimi-code/en/
 - id: 2026-05-28-anthropic-series-h
   date: 2026-05-28
   category: business
@@ -4394,6 +4511,30 @@
     - type: news
       title: China's Zhipu AI revenue quintuples in first half, loss narrows (Reuters)
       url: https://www.reuters.com/business/retail-consumer/zhipu-ai-first-half-revenue-grows-400-2026-08-31
+- id: 2026-08-31-alibaba-qoder-workbench
+  date: 2026-08-31
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba Cloud
+  tags:
+    - Qoder
+    - 阿里云
+    - Agent
+    - 编程智能体
+  title:
+    zh: 阿里云发布全新 Qoder：Agent 桌面工作台
+    en: Alibaba Cloud launches the all-new Qoder agent desktop workbench
+  summary:
+    zh: 阿里云于 2026 年 8 月 31 日发布全新 Qoder，将其从 AI 编程工具升级为以任务为中心的 Agent 桌面工作台：同一 Qoder Agent 横跨终端、IDE 与桌面端，提供 Ultimate、Performance、Efficient、Auto 多模型路由，内置 70 多个专家套件、2 万多项技能与 40 多个连接器，并支持 Browser Use 与 Computer Use。
+    en: "Alibaba Cloud launched the all-new Qoder on August 31, 2026, upgrading it from an AI coding tool into a task-centered agent desktop workbench: the same Qoder agent spans terminal, IDE and desktop, with Ultimate, Performance, Efficient and Auto model routing, more than 70 expert suites, 20,000+ skills, 40+ connectors, and Browser Use and Computer Use."
+  sources:
+    - type: official
+      title: Introducing the All-New Qoder (Alibaba Cloud Community)
+      url: https://www.alibabacloud.com/blog/introducing-the-all-new-qoder_603515
+    - type: official
+      title: Qoder 官网
+      url: https://qoder.com/
 - id: 2026-09-01-claude-fable-5-1-mythos-5-1
   date: 2026-09-01
   category: model
@@ -4679,6 +4820,27 @@
     - type: official
       title: Gemini API Release notes (September 15, 2026)
       url: https://ai.google.dev/gemini-api/docs/changelog
+- id: 2026-09-15-factory-5b-valuation
+  date: 2026-09-15
+  category: business
+  importance: 4
+  region: us
+  org: Factory
+  tags:
+    - Factory
+    - Droid
+    - Agent
+    - 融资
+  title:
+    zh: Factory 融资 2 亿美元，估值 50 亿美元
+    en: Factory raises $200 million at a $5 billion valuation for its Droid agents
+  summary:
+    zh: 企业编码 Agent 公司 Factory 于 2026 年 9 月 15 日宣布完成 2 亿美元融资，估值 50 亿美元，由 Blackstone、Khosla Ventures、Sequoia、Insight Partners 等投资，累计融资超过 4 亿美元；Factory 称数十万名开发者及 NVIDIA、Blackstone、RBC、Palo Alto Networks、Adobe、T-Mobile 等企业使用其 Droid 与软件工厂平台，Factory Router 可降低超过 60% 的 token 支出。
+    en: Enterprise coding-agent company Factory announced a $200 million raise at a $5 billion valuation on September 15, 2026, backed by Blackstone, Khosla Ventures, Sequoia, Insight Partners and others for more than $400 million in total funding; Factory said hundreds of thousands of developers and companies including NVIDIA, Blackstone, RBC, Palo Alto Networks, Adobe and T-Mobile use its Droid and software-factory platform, with Factory Router cutting token spend by over 60%.
+  sources:
+    - type: official
+      title: Factory raises $200M at $5B valuation (Factory)
+      url: https://factory.ai/news/5-billion-valuation
 - id: 2026-09-17-xai-grok-voice-transcribe-2
   date: 2026-09-17
   category: model
@@ -6533,6 +6695,27 @@
     - type: official
       title: "MiniMax API Docs: Model Release Notes"
       url: https://platform.minimax.io/docs/release-notes/models
+- id: 2026-12-03-cognition-78b
+  date: 2026-12-03
+  category: business
+  importance: 4
+  region: us
+  org: Cognition
+  tags:
+    - Cognition
+    - Devin
+    - 融资
+    - Agent
+  title:
+    zh: Cognition 融资逾 30 亿美元，估值 780 亿美元
+    en: Cognition raises over $3 billion at a $78 billion valuation for Devin
+  summary:
+    zh: Devin 母公司 Cognition 于 2026 年 12 月 3 日宣布融资超过 30 亿美元，估值 780 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 与 Avenir 领投；官方称其年化收入运行率从 2026 年 9 月的近 9 亿美元增至超过 14 亿美元，Devin 每日合并的 PR 数量同期增长 95%，公司 2026 年累计融资超过 60 亿美元。
+    en: Cognition, maker of Devin, announced on December 3, 2026 that it had raised over $3 billion at a $78 billion valuation led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir; it said annualized revenue run-rate grew from nearly $900 million in September 2026 to more than $1.4 billion, Devin daily merged PRs rose 95% over the same period, and total 2026 funding exceeded $6 billion.
+  sources:
+    - type: official
+      title: "Cognition at $78B: Building and Securing the World's Software (Cognition)"
+      url: https://cognition.com/blog/cognition-at-78b
 - id: 2026-12-04-alibaba-qwen4-35b-a3b
   date: 2026-12-04
   category: opensource
@@ -6931,3 +7114,27 @@
     - type: official
       title: Tell Your Story With New Muse Image and Video Features（Meta Newsroom）
       url: https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/
+- id: 2026-12-16-replit-acquires-cline
+  date: 2026-12-16
+  category: business
+  importance: 4
+  region: us
+  org: Replit, Cline
+  tags:
+    - Replit
+    - Cline
+    - 收购
+    - Agent
+  title:
+    zh: Replit 收购 Cline，保留开源与本地部署
+    en: Replit acquires Cline, keeping it open source and adding on-premises agents
+  summary:
+    zh: Replit 于 2026 年 12 月 16 日宣布收购开源编码 Agent 公司 Cline，为其历史上规模最大的一笔收购，Cline 全体团队加入 Replit 且项目继续以 Apache-2.0 开源；Replit 称其平台被 86% 的财富 500 强企业团队使用，Cline 拥有超过 1500 万次下载与逾 10 万日活用户，将补足 Replit 的本地与私有化部署能力。
+    en: Replit announced on December 16, 2026 that it had acquired open-source coding agent company Cline, its largest acquisition to date, with the entire Cline team joining Replit and the project staying open source under Apache-2.0; Replit said its platform is used by teams at 86% of the Fortune 500, while Cline had more than 15 million downloads and over 100,000 daily active users and adds on-premises deployment capabilities.
+  sources:
+    - type: official
+      title: Replit Acquires Cline to Accelerate Enterprise AI Software Development (Replit)
+      url: https://replit.com/news/replit-acquires-cline
+    - type: official
+      title: Cline is joining Replit (Cline)
+      url: https://cline.bot/announcement

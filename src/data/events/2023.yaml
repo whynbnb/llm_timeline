@@ -440,6 +440,30 @@
     - type: repo
       title: "GitHub: facebookresearch/ImageBind"
       url: https://github.com/facebookresearch/ImageBind
+- id: 2023-05-09-aider-open-source
+  date: 2023-05-09
+  category: opensource
+  importance: 3
+  region: us
+  org: Aider
+  tags:
+    - Aider
+    - Agent
+    - 开源
+    - 终端
+  title:
+    zh: Aider 开源：终端里的 AI 结对编程工具
+    en: Aider launches as an open-source AI pair programmer in the terminal
+  summary:
+    zh: Paul Gauthier 在 GitHub 开源终端 AI 结对编程工具 Aider（Apache-2.0），可将代码库映射为模型上下文并通过 git 自动提交每次修改，支持多种云端与本地模型；Aider 后续被广泛用于 Aider Polyglot 等代码编辑基准，截至 2026 年 12 月 GitHub Stars 超过 5 万。
+    en: Paul Gauthier open-sourced Aider on GitHub under Apache-2.0, a terminal AI pair-programming tool that maps a codebase into model context and auto-commits every change through git, supporting many cloud and local models; Aider became widely used in code-editing benchmarks such as Aider Polyglot and had over 50,000 GitHub stars by December 2026.
+  sources:
+    - type: repo
+      title: Aider-AI/aider (GitHub)
+      url: https://github.com/Aider-AI/aider
+    - type: official
+      title: Aider 官网
+      url: https://aider.chat/
 - id: 2023-05-10-google-bard-palm2-io
   date: 2023-05-10
   category: model
