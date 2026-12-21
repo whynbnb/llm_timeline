@@ -359,6 +359,33 @@
     - type: official
       title: "xAI Docs: Image & video overview"
       url: https://docs.x.ai/developers/model-capabilities/imagine
+- id: 2026-01-28-acp-registry
+  date: 2026-01-28
+  category: opensource
+  importance: 3
+  region: global
+  org: Zed Industries, JetBrains
+  tags:
+    - ACP
+    - Zed
+    - JetBrains
+    - Agent
+  title:
+    zh: ACP Registry 上线：Agent 一次注册接入所有客户端
+    en: ACP Registry goes live, letting agents register once for all compatible clients
+  summary:
+    zh: 2026 年 1 月 28 日，Zed 与 JetBrains 宣布 ACP Registry 上线，Agent 开发者只需注册一次即可在所有兼容客户端中可用；首批收录 Claude Code、Codex CLI、GitHub Copilot CLI、Gemini CLI、OpenCode、Factory Droid、Mistral Vibe 与 Qwen Code 等，Zed 与 JetBrains IDE 已内置注册表支持。
+    en: Zed and JetBrains launched the ACP Registry, letting agent developers register once and become available to every compatible client; launch listings included Claude Code, Codex CLI, GitHub Copilot CLI, Gemini CLI, OpenCode, Factory Droid, Mistral Vibe and Qwen Code, with built-in registry support in Zed and JetBrains IDEs.
+  sources:
+    - type: official
+      title: The ACP Registry is Live (Zed)
+      url: https://zed.dev/blog/acp-registry
+    - type: official
+      title: "ACP Agent Registry Is Live: Find and Connect AI Coding Agents in Your JetBrains IDE (JetBrains)"
+      url: https://blog.jetbrains.com/ai/2026/01/acp-agent-registry/
+    - type: official
+      title: ACP Registry
+      url: https://agentclientprotocol.com/registry
 - id: 2026-01-29-openclaw
   date: 2026-01-29
   category: opensource
@@ -1080,6 +1107,33 @@
     - type: official
       title: "OpenAI API: GPT-5.4 Model"
       url: https://developers.openai.com/api/docs/models/gpt-5.4
+- id: 2026-03-07-t3code-public-release
+  date: 2026-03-07
+  category: opensource
+  importance: 4
+  region: us
+  org: T3 Tools
+  tags:
+    - T3 Code
+    - Agent
+    - 开源
+    - 编码智能体
+  title:
+    zh: T3 Code 公开发布：开源编码 Agent 控制台
+    en: T3 Code launches as an open-source control plane for coding agents
+  summary:
+    zh: Theo Browne 与 Julius Marminge 的 T3 Tools 将 MIT 许可的 T3 Code 开放给所有用户。它最初基于 Codex CLI 构建，后发展为统一调度 Claude Code、Codex、Antigravity、OpenCode、Grok Build 与 Muse Code 的控制台，每个线程使用独立分支并可一键生成 PR，支持桌面、网页与移动远程访问；截至 2026 年 12 月 GitHub Stars 超过 10.7 万，官方称已有超过 50 万开发者使用。
+    en: Theo Browne and Julius Marminge's T3 Tools opened the MIT-licensed T3 Code to everyone; initially built on Codex CLI, it grew into an open-source control plane orchestrating Claude Code, Codex, Antigravity, OpenCode, Grok Build and Muse Code, with a branch per thread, one-click PRs and remote desktop, web and mobile access; by December 2026 it had over 107,000 GitHub stars, and the official site cited more than 500,000 developers.
+  sources:
+    - type: official
+      title: "T3 Code: The open-source control plane for coding agents"
+      url: https://t3.codes/
+    - type: repo
+      title: pingdotgg/t3code (GitHub)
+      url: https://github.com/pingdotgg/t3code
+    - type: official
+      title: "Theo on X: T3 Code is now available for everyone to use"
+      url: https://x.com/theo/status/2030071716530245800
 - id: 2026-03-10-google-gemini-embedding-2
   date: 2026-03-10
   category: model
@@ -1239,6 +1293,30 @@
     - type: official
       title: V8 Alpha (Midjourney Updates)
       url: https://updates.midjourney.com/v8-alpha
+- id: 2026-03-17-stably-orca-open-source
+  date: 2026-03-17
+  category: opensource
+  importance: 4
+  region: us
+  org: Stably AI
+  tags:
+    - Orca
+    - Agent
+    - 开源
+    - ADE
+  title:
+    zh: Stably AI 开源 Orca：并行调度编码 Agent 的 ADE
+    en: Stably AI open-sources Orca, an agent development environment for parallel coding agents
+  summary:
+    zh: 旧金山 Y Combinator 支持的 Stably AI 在 GitHub 开源 MIT 许可的 Orca，定位 Agent 开发环境（ADE）：每个任务分配独立 git worktree、Agent 终端与浏览器标签，可并行运行 Claude Code、Codex、Gemini CLI、Cursor CLI、Antigravity CLI 等；支持桌面、移动端与远程 SSH/服务器，截至 2026 年 12 月 GitHub Stars 超过 20 万。
+    en: "San Francisco Y Combinator-backed Stably AI open-sourced Orca on GitHub under MIT as an agent development environment (ADE): every task gets its own git worktree, agent terminal and browser tab to run Claude Code, Codex, Gemini CLI, Cursor CLI, Antigravity CLI and other agents in parallel, with desktop, mobile and remote SSH/server access; by December 2026 it had over 200,000 GitHub stars."
+  sources:
+    - type: repo
+      title: stablyai/orca (GitHub)
+      url: https://github.com/stablyai/orca
+    - type: official
+      title: What is Orca? (Orca Docs)
+      url: https://orca.dev/docs
 - id: 2026-03-18-xiaomi-mimo-v2-pro-omni
   date: 2026-03-18
   category: model
@@ -2433,6 +2511,57 @@
     - type: official
       title: "xAI Docs: Grok Build overview"
       url: https://docs.x.ai/build/overview
+- id: 2026-05-19-google-antigravity-2
+  date: 2026-05-19
+  category: model
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - Antigravity
+    - Google
+    - Agent
+    - 桌面应用
+  title:
+    zh: Google 发布 Antigravity 2.0：独立 Agent 桌面应用
+    en: Google launches Antigravity 2.0, a standalone agent desktop app
+  summary:
+    zh: Google 在 I/O 2026 发布独立桌面应用 Antigravity 2.0（macOS、Linux、Windows），移除 IDE 并以 Agent 对话与 Artifacts 为核心；新增动态子 Agent、异步任务管理、JSON hooks、Scheduled Tasks 定时任务、/goal、/grill-me、/schedule、/browser 命令与实时语音转写，并将组织单位从仓库改为项目；官方称自 2025 年 11 月 IDE 发布以来已有数百万开发者使用。
+    en: At Google I/O 2026, Google launched Antigravity 2.0 as a standalone desktop app for macOS, Linux and Windows with no IDE, centered on agent conversations and Artifacts; it adds dynamic subagents, asynchronous task management, JSON hooks, Scheduled Tasks, /goal, /grill-me, /schedule and /browser commands plus live voice transcription, and groups work by project instead of repository; Google said millions of developers had adopted the Antigravity IDE since its November 2025 launch.
+  sources:
+    - type: official
+      title: Introducing Google Antigravity 2.0 (Google)
+      url: https://antigravity.google/blog/introducing-google-antigravity-2/
+    - type: official
+      title: Google Antigravity App
+      url: https://antigravity.google/product/antigravity-2/
+- id: 2026-05-19-google-antigravity-cli
+  date: 2026-05-19
+  category: model
+  importance: 3
+  region: us
+  org: Google
+  tags:
+    - Antigravity
+    - CLI
+    - Google
+    - Agent
+  title:
+    zh: Google 发布 Antigravity CLI 终端智能体
+    en: Google launches Antigravity CLI (agy) as the terminal surface for its agents
+  summary:
+    zh: Google 发布终端界面 Antigravity CLI（命令 agy），与 Antigravity 2.0 共用同一 Agent harness 与设置，支持多子 Agent 并行、通过斜杠命令调用插件/MCP/skills/hooks，并可从 Antigravity 2.0 导入会话；Google 同时启动从 Gemini CLI 向 Antigravity CLI 的迁移，提供 skills、MCP 服务器与自定义配置迁移指南。
+    en: Google launched Antigravity CLI (command agy), a terminal UI sharing the same agent harness and settings as Antigravity 2.0, with parallel subagents, slash commands for plugins, MCP, skills and hooks, and conversation imports into Antigravity 2.0; Google also began transitioning Gemini CLI users to Antigravity CLI with migration guides for skills, MCP servers and custom configurations.
+  sources:
+    - type: official
+      title: Google Antigravity CLI (Google)
+      url: https://antigravity.google/blog/introducing-google-antigravity-cli
+    - type: official
+      title: Antigravity CLI product page (Google)
+      url: https://antigravity.google/product/antigravity-cli/
+    - type: official
+      title: "An important update: transitioning Gemini CLI to Antigravity CLI (Google Developers Blog)"
+      url: https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/
 - id: 2026-05-20-openai-unit-distance-proof
   date: 2026-05-20
   category: research
@@ -4850,6 +4979,33 @@
     - type: repo
       title: deepseek-ai/DeepJIT (GitHub)
       url: https://github.com/deepseek-ai/DeepJIT
+- id: 2026-10-01-earendil-pi-1-0
+  date: 2026-10-01
+  category: opensource
+  importance: 3
+  region: us
+  org: Earendil
+  tags:
+    - Pi
+    - Agent
+    - 开源
+    - Harness
+  title:
+    zh: Earendil 发布 Pi 1.0：极简可扩展 Agent Harness
+    en: Earendil ships Pi 1.0, a minimal and extensible open-source agent harness
+  summary:
+    zh: Earendil 发布 Pi 1.0，保持 MIT 许可与极简设计（默认仅 read、bash、edit、write 4 个工具），新增 Codemode（原生支持 MCP 与非 LLM 模型）、虚拟模型扩展、延迟工具加载、Anthropic 缓存预热与全屏 TUI，并推出实验性 Pi Durable 用于长时 Agent 应用；官方称每周有数十万开发者使用 Pi，截至 2026 年 12 月 GitHub Stars 约 12.8 万。
+    en: "Earendil released Pi 1.0, keeping its MIT-licensed minimal design (four default tools: read, bash, edit and write) while adding Codemode with native MCP and non-LLM model support, virtual-model extensions, deferred tool loading, Anthropic cache warming and a full-screen TUI, plus experimental Pi Durable for long-running agent applications; Earendil said hundreds of thousands of people use Pi weekly, and it had about 128,000 GitHub stars by December 2026."
+  sources:
+    - type: official
+      title: Pi 1.0 (Earendil)
+      url: https://earendil.com/posts/pi-1-0
+    - type: repo
+      title: earendil-works/pi (GitHub)
+      url: https://github.com/earendil-works/pi
+    - type: official
+      title: Pi documentation
+      url: https://pi.dev/
 - id: 2026-10-06-google-embeddinggemma-2
   date: 2026-10-06
   category: opensource
@@ -4997,6 +5153,33 @@
     - type: official
       title: "Introducing Muse Wonder and Muse Wonder Full: Frontier Models for Agents（Meta Newsroom）"
       url: https://about.fb.com/news/2026/10/introducing-muse-wonder-models/
+- id: 2026-10-12-opencode-2-0
+  date: 2026-10-12
+  category: opensource
+  importance: 4
+  region: us
+  org: Anomaly
+  tags:
+    - OpenCode
+    - Agent
+    - 开源
+    - 编程智能体
+  title:
+    zh: OpenCode 2.0 发布：统一后台服务与 Code Mode
+    en: OpenCode 2.0 unifies its apps on one background service and adds Code Mode
+  summary:
+    zh: Anomaly 发布 OpenCode 2.0，将 TUI、Web 与桌面端统一到单个本地后台服务，重写 API 并推出 @opencode/client 与 @opencode/sdk；Code Mode 通过 @opencode/codemode 将 MCP 服务器与 OpenAPI 端点转换为可组合函数，所有 MCP 默认启用，同时加入后台子 Agent、后台 shell 命令与 80 多个内部插件；官方称月活开发者超过 2,200 万、GitHub Stars 超过 22 万。
+    en: Anomaly released OpenCode 2.0, unifying its TUI, web and desktop apps on a single local background service with a rewritten API plus new @opencode/client and @opencode/sdk packages; Code Mode uses @opencode/codemode to turn MCP servers and OpenAPI endpoints into composable functions with all MCP servers opted in by default, alongside background subagents, background shell commands and more than 80 internal plugins; the company cited over 22 million monthly developers and more than 220,000 GitHub stars.
+  sources:
+    - type: official
+      title: OpenCode 2.0 (Anomaly)
+      url: https://anoma.ly/notes/opencode-2-0/
+    - type: official
+      title: OpenCode Press Kit (Anomaly)
+      url: https://opencode.ai/press
+    - type: repo
+      title: anomalyco/opencode (GitHub)
+      url: https://github.com/anomalyco/opencode
 - id: 2026-10-13-gemini-4-argon
   date: 2026-10-13
   category: model

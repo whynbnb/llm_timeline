@@ -13,14 +13,14 @@
 
 ## 数据概览
 
-**832 条事件 · 1662 条来源链接 · 89% 为一手资料**（截至 2026-12-21）
+**843 条事件 · 1691 条来源链接 · 89% 为一手资料**（截至 2026-12-21）
 
-- **年份：** 2023（103）· 2024（158）· 2025（209）· 2026（277）· 1986–2022 历史奠基（85）
-- **分类：** 模型与产品 347 · 研究与论文 124 · 开源与工具 165 · 融资与商业 91 · 政策与安全 63 · 算力与硬件 42
-- **地区：** 美国 480 · 中国 275 · 英国 37 · 欧盟 21 · 加拿大 8 · 全球 8 · 日本 1 · 印度 1 · 韩国 1
-- **来源：** 官方博客/公告 901 · 论文 209 · 媒体报道 186 · 代码仓库 254 · 政府与监管文件 75 · 交易所文件 37
+- **年份：** 2023（103）· 2024（158）· 2025（213）· 2026（284）· 1986–2022 历史奠基（85）
+- **分类：** 模型与产品 350 · 研究与论文 124 · 开源与工具 173 · 融资与商业 91 · 政策与安全 63 · 算力与硬件 42
+- **地区：** 美国 490 · 中国 275 · 英国 37 · 欧盟 21 · 加拿大 8 · 全球 9 · 日本 1 · 印度 1 · 韩国 1
+- **来源：** 官方博客/公告 922 · 论文 209 · 媒体报道 186 · 代码仓库 262 · 政府与监管文件 75 · 交易所文件 37
 - **重点覆盖：** Google / DeepMind、OpenAI、Anthropic、Meta、DeepSeek、xAI（Grok）、月之暗面（Kimi）、MiniMax、智谱（GLM）、小米（MiMo）、阿里（Qwen 通义千问）、腾讯（混元 Hy）、百度（文心 ERNIE），以及 Cohere、Perplexity、Thinking Machines Lab、Sakana AI、Sarvam AI、Scale AI 与视频和图像生成（Sora、Veo、Midjourney、FLUX、Runway、Seedance、Seedream、Kling、Wan、Vidu）—— 2023–2026 全部模型版本与关键事件
-- **Agent 与 Chat 客户端：** 官方 Agent 里程碑（OpenAI Operator、deep research、ChatGPT agent、Agents SDK，Anthropic MCP、Claude Code，Google A2A 等）之外，也收录 LangChain、AutoGPT、Dify、Coze、Cursor 等常用第三方工具，以及 ChatGPT / Claude 桌面端、Open WebUI、LobeChat、Cherry Studio、Chatbox 等 Chat 客户端
+- **Agent 与 Chat 客户端：** 官方 Agent 里程碑（OpenAI Operator、deep research、ChatGPT agent、Agents SDK、Codex CLI，Anthropic MCP、Claude Code，Google A2A、Antigravity 2.0 / CLI 等）之外，也收录 LangChain、AutoGPT、Dify、Coze、Cursor、OpenCode、Orca、T3 Code、Pi 等常用第三方工具，ACP 协议与注册表，以及 ChatGPT / Claude 桌面端、Open WebUI、LobeChat、Cherry Studio、Chatbox 等 Chat 客户端
 - **历史脉络（1986–2022，85 条）：** 反向传播、LSTM、LeNet、CUDA 与 GPU 通用计算、ImageNet、AlexNet、ResNet、Transformer（Attention Is All You Need）、BERT、GPT-1/2/3、Chinchilla、InstructGPT、ChatGPT、Stable Diffusion、LangChain 等，66 条来源为论文
 
 数据原则：
@@ -36,7 +36,7 @@
 
 - **时间线与卡片视图**（`/`、`/en/`）：年/月分组（1986–2026）、里程碑卡片横跨两列、详情弹层展示全部来源、全文搜索（标题、公司、标签与来源链接，支持 `/` 与 `⌘/Ctrl+K`）、多选筛选（分类、地区、年份、重要度、来源类型与“仅一手”）、热门主题与公司快捷筛选、可点击 `#标签` 与机构名、动态统计、深/浅色主题。
 - **分享与导出**：详情支持 `#event-<id>` 深链与复制链接；时间线搜索、筛选、视图与排序状态写入 URL；提供 JSON/CSV 导出（`/data/events.json`、`/data/events.csv`）与中英文 RSS（`/feed.xml`、`/en/feed.xml`），并包含 favicon、Open Graph、sitemap 与 robots。
-- **可缩放时间轴**（`/axis/`、`/en/axis/`）：Canvas 绘制 832 个事件点，默认打开最近十年（2017–2026）视野，支持平滑缩放/平移、自适应刻度（5 年 → 小时）、缩略图、悬停提示、支持深链与复制链接的详情面板、**分类泳道 / 混合**点位模式、简化筛选栏，以及 1986 → 2026 正序「快速定位」；「全览」可查看 1986 年以来的完整跨度。
+- **可缩放时间轴**（`/axis/`、`/en/axis/`）：Canvas 绘制 843 个事件点，默认打开最近十年（2017–2026）视野，支持平滑缩放/平移、自适应刻度（5 年 → 小时）、缩略图、悬停提示、支持深链与复制链接的详情面板、**分类泳道 / 混合**点位模式、简化筛选栏，以及 1986 → 2026 正序「快速定位」；「全览」可查看 1986 年以来的完整跨度。
 - **全局“今天”**：在顶栏设定“今天”是哪一天，全站只显示该日期及之前的事件与事件点，之后的内容全部隐藏；时间轴会画出截止线并自动定位，统计与筛选计数同步更新。设置会记住并跨页面 / 语言保留（也可用 `?asof=YYYY-MM-DD` 打开归档快照）。
 - **离线可用**：构建后直接双击 `dist/index.html` 即可打开 —— CSS 全部内联，站内链接均为相对路径。
 

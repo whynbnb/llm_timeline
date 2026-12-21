@@ -1208,6 +1208,30 @@
     - type: official
       title: OpenAI：Introducing OpenAI o3 and o4-mini
       url: https://openai.com/index/introducing-o3-and-o4-mini/
+- id: 2025-04-16-openai-codex-cli
+  date: 2025-04-16
+  category: opensource
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - Codex CLI
+    - OpenAI
+    - Agent
+    - 开源
+  title:
+    zh: OpenAI 开源 Codex CLI：本地终端编程智能体
+    en: OpenAI open-sources Codex CLI, a local terminal coding agent
+  summary:
+    zh: OpenAI 随 o3/o4-mini 发布开源终端编程 Agent Codex CLI，可直接在本地代码库中读取、修改文件并执行命令，充分调用模型的推理能力；同步推出 100 万美元生态资助计划（每笔 2.5 万美元 API 额度），截至 2026 年 12 月 GitHub Stars 超过 13.9 万。
+    en: OpenAI released Codex CLI alongside o3/o4-mini, an open-source coding agent that runs in the terminal, works directly with local code to read and edit files and run commands, and maximizes the models' reasoning capabilities; it also launched a $1 million initiative with grants in $25,000 API-credit increments, and the repository had over 139,000 GitHub stars by December 2026.
+  sources:
+    - type: official
+      title: Introducing OpenAI o3 and o4-mini (OpenAI)
+      url: https://openai.com/index/introducing-o3-and-o4-mini/
+    - type: repo
+      title: openai/codex (GitHub)
+      url: https://github.com/openai/codex
 - id: 2025-04-29-llama-guard-4-prompt-guard-2
   date: 2025-04-29
   category: opensource
@@ -2763,6 +2787,33 @@
     - type: gov
       title: 国务院印发《关于深入实施“人工智能+”行动的意见》 (中国政府网)
       url: https://www.gov.cn/yaowen/liebiao/202508/content_7037868.htm
+- id: 2025-08-27-zed-agent-client-protocol
+  date: 2025-08-27
+  category: opensource
+  importance: 4
+  region: us
+  org: Zed Industries, Google
+  tags:
+    - ACP
+    - Zed
+    - Google
+    - Agent
+  title:
+    zh: Zed 联合 Google 发布 Agent Client Protocol
+    en: Zed and Google launch the Agent Client Protocol (ACP) for editors and agents
+  summary:
+    zh: Zed 联合 Google 发布开源 Agent Client Protocol（ACP），用 JSON-RPC 标准化编辑器与第三方编码 Agent 的通信，让任意 Agent 接入任意客户端；Gemini CLI 为首个参考实现，Claude Code 于 9 月 3 日接入，协议以 Apache 许可在 GitHub 开源，并获 Neovim CodeCompanion 支持。
+    en: Zed and Google launched the open Agent Client Protocol (ACP), using JSON-RPC to standardize communication between editors and third-party coding agents so any agent can plug into any client; Gemini CLI was the first reference implementation, Claude Code followed on September 3, and the protocol was open-sourced under Apache on GitHub with support from Neovim's CodeCompanion.
+  sources:
+    - type: official
+      title: Bring Your Own Agent to Zed — Featuring Gemini CLI (Zed)
+      url: https://zed.dev/blog/bring-your-own-agent-to-zed
+    - type: official
+      title: Agent Client Protocol
+      url: https://agentclientprotocol.com/
+    - type: repo
+      title: agentclientprotocol/agent-client-protocol (GitHub)
+      url: https://github.com/agentclientprotocol/agent-client-protocol
 - id: 2025-08-28-openai-gpt-realtime-audio
   date: 2025-08-28
   category: model
@@ -3877,6 +3928,33 @@
     - type: repo
       title: moonshotai/Kimi-Linear-48B-A3B-Instruct (Hugging Face)
       url: https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct
+- id: 2025-10-31-opencode-1-0
+  date: 2025-10-31
+  category: opensource
+  importance: 3
+  region: us
+  org: Anomaly
+  tags:
+    - OpenCode
+    - Agent
+    - 开源
+    - 终端
+  title:
+    zh: OpenCode 1.0 发布：重写终端界面并采用 OpenTUI
+    en: OpenCode 1.0 ships with a rewritten terminal UI on OpenTUI
+  summary:
+    zh: Anomaly 发布 OpenCode 1.0，终端界面完全重写并基于自研 OpenTUI（Zig 核心），保留任意模型提供商接入与 MIT 开源许可；官方称 2025 年 10 月下载量超过 100 万次，项目于 2025 年 4 月首次发布。
+    en: Anomaly released OpenCode 1.0, a complete rewrite of its terminal interface built on its in-house OpenTUI framework with a Zig core, keeping provider-agnostic model access and the MIT license; the company said the project passed 1 million downloads in October 2025 after first shipping in April 2025.
+  sources:
+    - type: repo
+      title: OpenCode v1.0.0 Release (GitHub)
+      url: https://github.com/anomalyco/opencode/releases/tag/v1.0.0
+    - type: official
+      title: OpenCode Press Kit (Anomaly)
+      url: https://opencode.ai/press
+    - type: repo
+      title: anomalyco/opencode (GitHub)
+      url: https://github.com/anomalyco/opencode
 - id: 2025-11-06-moonshot-kimi-k2-thinking
   date: 2025-11-06
   category: opensource
@@ -4136,6 +4214,30 @@
     - type: news
       title: "CNBC: Anthropic valued in range of $350 billion following investment deal with Microsoft, Nvidia"
       url: https://www.cnbc.com/2025/11/18/anthropic-ai-azure-microsoft-nvidia.html
+- id: 2025-11-18-google-antigravity
+  date: 2025-11-18
+  category: model
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - Antigravity
+    - Google
+    - Agent
+    - AI IDE
+  title:
+    zh: Google 发布 Antigravity：Agent 优先的开发平台
+    en: Google launches Antigravity, an agent-first development platform
+  summary:
+    zh: Google 随 Gemini 3 发布 Agent 优先的开发平台 Google Antigravity，提供同步的 Editor IDE 视图与异步的 Manager 任务控制界面，Agent 可操作终端与浏览器并产出任务清单、实现计划、截图与浏览器录屏等 Artifacts；公测免费，覆盖 macOS、Linux 与 Windows，接入 Gemini 3 Pro、Claude Sonnet 4.5 与 GPT-OSS。
+    en: Google launched Antigravity alongside Gemini 3, an agent-first development platform with a synchronous Editor IDE surface and an asynchronous Manager mission-control surface where agents use the terminal and browser and produce Artifacts such as task lists, implementation plans, screenshots and browser recordings; the public preview was free on macOS, Linux and Windows with access to Gemini 3 Pro, Claude Sonnet 4.5 and GPT-OSS.
+  sources:
+    - type: official
+      title: Introducing Google Antigravity, a new era in AI-assisted software development (Google)
+      url: https://antigravity.google/blog/introducing-google-antigravity/
+    - type: official
+      title: Build with Google Antigravity, our new agentic development platform (Google Developers Blog)
+      url: https://developers.googleblog.com/build-with-google-antigravity-our-new-agentic-development-platform/
 - id: 2025-11-19-eu-digital-omnibus-ai
   date: 2025-11-19
   category: policy
