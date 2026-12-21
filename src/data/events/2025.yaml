@@ -5117,6 +5117,36 @@
     - type: official
       title: Runway Gen-4.5 launch post (Runway on X)
       url: https://x.com/runwayml/status/1995493447604552001
+- id: 2025-12-01-doubao-phone-assistant-preview
+  date: 2025-12-01
+  category: model
+  importance: 4
+  region: cn
+  org: ByteDance (Doubao), ZTE nubia
+  tags:
+    - 豆包手机
+    - 豆包手机助手
+    - 努比亚
+    - Agent
+  title:
+    zh: 豆包手机助手技术预览版发布：努比亚 M153
+    en: ByteDance launches Doubao phone assistant preview on Nubia M153
+  summary:
+    zh: 2025 年 12 月 1 日，字节跳动豆包团队发布豆包手机助手技术预览版，这是豆包 App 与手机厂商在操作系统层面合作的 AI 助手软件；豆包明确表示没有自研手机计划，正与多家手机厂商洽谈生态合作，现阶段开发者和科技爱好者可在与中兴合作的工程样机努比亚 M153 上体验，16GB+512GB 售价 3499 元、少量发售。用户可通过语音、侧边键或豆包 Ola Friend 耳机唤醒，直接在任意界面向屏幕内容提问，并在原生相册内用语音修图；“AI 操作手机”可跨应用自动跳转完成比价下单、查票订票、批量下载与物流查询，支付等高敏感环节交还用户手动完成，Pro 模式还可调用系统工具并结合记忆。首批约 3 万台于 12 月 2 日售罄，二手价随后被炒高。
+    en: On December 1, 2025, ByteDance's Doubao team released the technical preview of Doubao Phone Assistant, an AI assistant built on the Doubao app in OS-level partnership with phone makers; Doubao said it had no plans to build its own phone and was negotiating ecosystem partnerships with multiple manufacturers. Developers and enthusiasts could try it on the Nubia M153 engineering prototype co-developed with ZTE, a single 16GB+512GB model priced at RMB 3,499 in limited quantities; users could wake it by voice, side button or Doubao Ola Friend earbuds, ask about anything on screen and edit photos by voice in the native gallery. Its AI phone operation could jump across apps for price comparison and ordering, tickets, bulk downloads and logistics queries while leaving payments to the user, and a Pro mode added system tools and memory; the first batch of about 30,000 sold out on December 2 and resale prices rose sharply.
+  sources:
+    - type: official
+      title: 豆包手机助手官网
+      url: https://o.doubao.com/mobile
+    - type: news
+      title: 豆包发布手机助手技术预览版 正与多家手机厂商洽谈合作（央广网）
+      url: https://edu.cnr.cn/gc/20251201/t20251201_527446745.shtml
+    - type: news
+      title: 与中兴合作 豆包手机助手来了（上海证券报）
+      url: https://paper.cnstock.com/html/2025-12/02/content_2152945.htm
+    - type: news
+      title: 豆包手机助手发布技术预览版，可在工程样机努比亚 M153 上体验（IT之家）
+      url: https://www.ithome.com/0/901/471.htm
 - id: 2025-12-02-amp-spinout
   date: 2025-12-02
   category: business
@@ -5188,6 +5218,39 @@
     - type: official
       title: "Google: Gemini 3 Deep Think is now available"
       url: https://blog.google/products-and-platforms/products/gemini/gemini-3-deep-think/
+- id: 2025-12-05-doubao-phone-risk-control-adjustment
+  date: 2025-12-05
+  category: policy
+  importance: 4
+  region: cn
+  org: ByteDance (Doubao)
+  tags:
+    - 豆包手机
+    - 微信
+    - 风控
+    - Agent
+  title:
+    zh: 豆包手机助手遭微信等风控，限制三类操作
+    en: Doubao phone assistant curbs AI operations after WeChat and bank risk controls
+  summary:
+    zh: 2025 年 12 月 2 日晚起，多位努比亚 M153 用户反馈用豆包手机助手操作微信后，微信账号异常退出甚至无法登录；12 月 3 日豆包下线操作微信的能力，并回应 INJECT_EVENTS 系统级权限质疑，称需用户主动授权且已在权限清单披露；淘宝出现人机验证，农行、建行等银行 App 弹窗提示屏幕共享风险。12 月 5 日豆包手机助手公告称对 AI 操作手机能力做规范化调整：限制刷分刷激励场景、进一步限制金融类应用、暂时下线部分游戏的 AI 操作。首批约 3 万台 3499 元的 M153 已售罄，二手最高报价一度达 3.6 万元。
+    en: Starting on the evening of December 2, 2025, multiple Nubia M153 users reported that using Doubao Phone Assistant to operate WeChat caused their WeChat accounts to log out abnormally or fail to log in; on December 3 Doubao took WeChat automation offline and responded to questions about the Android INJECT_EVENTS system permission, saying it required explicit user authorization and was disclosed in its permission list, while Taobao showed CAPTCHAs and bank apps such as Agricultural Bank of China and China Construction Bank warned about screen sharing. On December 5 Doubao Phone Assistant announced a normalization of its AI phone-operation capability, restricting incentive-farming scenarios, further limiting financial apps and temporarily disabling AI operations in some games; the first batch of about 30,000 RMB 3,499 M153 units had sold out and resale listings reached as high as RMB 36,000.
+  sources:
+    - type: official
+      title: 豆包手机助手官方社区
+      url: https://community.doubao-dev.com/
+    - type: news
+      title: “豆包手机”上线5日，有人用AI刷视频、代打《王者荣耀》，最新调整来了（每日经济新闻）
+      url: https://www.nbd.com.cn/articles/2025-12-05/4169712.html
+    - type: news
+      title: 火爆售罄后翻车？用户微信遭封号、银行APP用不了！官方回应（上观新闻）
+      url: https://www.shobserver.com/wx/detail.do?id=1029744
+    - type: news
+      title: 独家｜豆包手机助手触发微信账号强制下线？豆包、微信双方回应（澎湃新闻）
+      url: https://www.thepaper.cn/newsDetail_forward_32094679
+    - type: news
+      title: 限量发售的豆包AI手机被追捧，二手价最高3.6万元（界面新闻）
+      url: https://www.jiemian.com/article/13744358.html
 - id: 2025-12-08-zhipu-glm-4-6v-open-source
   date: 2025-12-08
   category: opensource

@@ -3250,6 +3250,36 @@
     - type: news
       title: 月之暗面宣布Kimi Work开启公测（智通财经）
       url: https://news.qq.com/rain/a/20260604A01Z4C00
+- id: 2026-06-04-wechat-a2a-phone-assistants
+  date: 2026-06-04
+  category: model
+  importance: 4
+  region: cn
+  org: Tencent (WeChat), Honor, Huawei, Xiaomi, OPPO, vivo
+  tags:
+    - 微信
+    - A2A
+    - 荣耀
+    - Agent
+  title:
+    zh: 微信向手机助手开放 A2A：荣耀首批接入
+    en: WeChat opens A2A assistant capability, with Honor first to integrate
+  summary:
+    zh: 2026 年 6 月 4 日，腾讯客服向多家媒体确认，微信正与华为、荣耀、小米、OPPO、vivo 等手机厂商合作推出 A2A（Agent-to-Agent）助手能力：由手机系统 AI 助手向微信发起指令，微信执行并返回结果，用户可通过系统助手直接向指定好友发送消息或发起语音、视频通话，全程采用双重授权机制；荣耀为首批接入品牌，Magic8、500、X70 系列全系支持，约 50% 的荣耀活跃设备已可用（需 YOYO 90.10.30.063 及以上与微信 8.0.72 及以上），其他厂商陆续适配。
+    en: "On June 4, 2026, Tencent customer service confirmed to multiple media outlets that WeChat was working with Huawei, Honor, Xiaomi, OPPO and vivo on an A2A (Agent-to-Agent) assistant capability: a phone's system AI assistant sends an instruction to WeChat, which executes it and returns the result, letting users send messages or start voice and video calls with a specified friend under a dual-authorization mechanism. Honor was first, with its Magic8, 500 and X70 series supported and about 50% of active Honor devices able to use it (requiring YOYO 90.10.30.063+ and WeChat 8.0.72+), while other brands were still adapting."
+  sources:
+    - type: news
+      title: 发微信不用再点开了？手机厂商和微信做了这件事（新京报）
+      url: https://m.bjnews.com.cn/detail/1780583253129878.html
+    - type: news
+      title: 【求证】腾讯客服：微信正与华为、小米等多家手机厂商合作推出A2A助手功能（中证网）
+      url: https://jnzstatic.cs.com.cn/zzb/htmlInfo/124343.html
+    - type: news
+      title: 手机厂商语音助手可直接调动微信？腾讯客服回应（第一财经）
+      url: https://www.yicai.com/news/103215577.html
+    - type: news
+      title: 多家手机厂商与微信合作落地AI智能体 荣耀首批接入（财新）
+      url: https://www.caixin.com/2026-06-04/102450925.html
 - id: 2026-06-05-tencent-workbuddy-enterprise
   date: 2026-06-05
   category: model
@@ -5243,6 +5273,33 @@
     - type: repo
       title: "anthropics/fermats-last-theorem: Fermat's Last Theorem in Lean 4"
       url: https://github.com/anthropics/fermats-last-theorem
+- id: 2026-09-07-huawei-harmonyos-7-agent
+  date: 2026-09-07
+  category: model
+  importance: 4
+  region: cn
+  org: Huawei
+  tags:
+    - 华为
+    - HarmonyOS 7
+    - 小艺
+    - Agent
+  title:
+    zh: 华为发布 HarmonyOS 7：系统智能体小艺
+    en: Huawei launches HarmonyOS 7 with Xiaoyi as a system-level agent
+  summary:
+    zh: 2026 年 9 月 7 日，华为在发布会上正式推出 HarmonyOS 7，搭载 Harmony Intelligence 智能架构并把小艺升级为系统级智能体；小艺可感知 200 余项系统级用户数据、调用 2100 余项系统能力，连接 500 多个伙伴精选 Skills 与 2000 多个鸿蒙智能体，可在用户授权下跨应用、跨设备完成设备管理、日程、出行规划等任务，并把验证过的操作沉淀为可复用 Skill；截至 9 月 7 日 HarmonyOS 6/7 终端设备数突破 8500 万，注册开发者超 1100 万，鸿蒙智能体框架 2.0 通过端云混合规划将复杂任务成功率提升至 90% 以上。
+    en: On September 7, 2026, Huawei officially launched HarmonyOS 7 with its Harmony Intelligence architecture and upgraded Xiaoyi into a system-level agent; Xiaoyi can sense 200+ types of system-level user data, invoke 2,100+ system capabilities and connect to 500+ partner Skills and 2,000+ HarmonyOS agents, executing cross-app and cross-device tasks such as device management, scheduling and trip planning with user authorization and saving verified procedures as reusable Skills. As of September 7, HarmonyOS 6 and 7 devices surpassed 85 million and registered developers exceeded 11 million, while the HarmonyOS Agent Framework 2.0 uses hybrid on-device/cloud planning to lift complex-task success above 90%.
+  sources:
+    - type: official
+      title: 关于HarmonyOS 7 公共问题的答复（华为）
+      url: https://consumer.huawei.com/cn/support/content/zh-cn16103427
+    - type: official
+      title: Agentic时代，鸿蒙以系统级底座与AI开发平台，激活开发者创新盛放（华为）
+      url: https://www.huawei.com/cn/news/2026/9/hc-agentic-era-harmonyos
+    - type: news
+      title: 华为HarmonyOS 7｜HUAWEI Mate XT 2及全场景新品发布会召开，多款新品亮相（新华网）
+      url: http://www.news.cn/tech/20260907/f5f4d24136004cd480aee192f087f8c2/c.html
 - id: 2026-09-08-meta-muse-agent
   date: 2026-09-08
   category: model
@@ -5319,6 +5376,36 @@
     - type: official
       title: Models & Pricing (DeepSeek API Docs)
       url: https://api-docs.deepseek.com/quick_start/pricing
+- id: 2026-09-14-doubao-phone-assistant-consumer-version
+  date: 2026-09-14
+  category: model
+  importance: 4
+  region: cn
+  org: ByteDance (Doubao), ZTE nubia
+  tags:
+    - 豆包手机
+    - 豆包手机助手
+    - SAEP
+    - Agent
+  title:
+    zh: 豆包手机助手消费者版发布：新增 SAEP 协议
+    en: ByteDance ships consumer Doubao phone assistant with SAEP protocol
+  summary:
+    zh: 2026 年 9 月 14 日，豆包手机助手消费者版本发布，相比 2025 年 12 月的技术预览版更强调稳定性与日常可用性，首款搭载机型为中兴努比亚 NaviX Ultra（9 月 16 日发售），并同步向努比亚 M153 老用户推送；新版增加带指纹鉴权的独立 AI 键，支持长按实时问答、双击视频通话与远场语音唤醒，识屏问答可直接基于当前屏幕执行任务，本地数据检索覆盖相册、短信、便签，录音接入飞书妙记；“操作手机”以 Beta 形式开放，同时推出屏幕自动化操作声明协议（SAEP）并启动 30 天公示，第三方应用可声明允许或拒绝 AI 在本应用内进行屏幕自动化操作，官方同时建立分层分级的 Agent 防护体系。
+    en: On September 14, 2026, ByteDance released the consumer version of Doubao Phone Assistant, emphasizing stability and daily usability over the December 2025 technical preview; its first device was ZTE's Nubia NaviX Ultra, on sale September 16, with the update also pushed to existing Nubia M153 users. It added a dedicated AI button with fingerprint authentication, long-press Q&A, double-press video calls and far-field voice wake-up, screen-aware Q&A that can act on current content, local search across photos, texts and notes, and Feishu Miaji recording summaries; "operate phone" opened as a beta alongside SAEP, a screen automation declaration protocol with a 30-day public comment period letting third-party apps allow or refuse GUI automation, plus a tiered Agent protection system.
+  sources:
+    - type: official
+      title: 豆包手机助手官网
+      url: https://o.doubao.com/mobile
+    - type: news
+      title: 豆包手机助手发布消费者版本 首款新机将于9月16日正式开售（科技日报）
+      url: https://www.stdaily.com/web/gdxw/2026-09/14/content_580572.html
+    - type: news
+      title: 豆包手机助手发布消费者版本 首款新机将于9月16日正式开售（新京报）
+      url: https://www.bjnews.com.cn/detail/1789354035129708.html
+    - type: news
+      title: 豆包手机助手消费者版发布：GUI 合作协议同步推出，三方 App 可允许 / 拒绝 AI 自动化操作（IT之家）
+      url: https://www.ithome.com/1/001/971.htm
 - id: 2026-09-15-google-gemini-3-8-live
   date: 2026-09-15
   category: model
@@ -5366,6 +5453,60 @@
     - type: official
       title: Factory raises $200M at $5B valuation (Factory)
       url: https://factory.ai/news/5-billion-valuation
+- id: 2026-09-15-honor-magicos-11-agent-harness
+  date: 2026-09-15
+  category: model
+  importance: 4
+  region: cn
+  org: Honor
+  tags:
+    - 荣耀
+    - MagicOS 11
+    - YOYO
+    - Agent
+  title:
+    zh: 荣耀发布 MagicOS 11：系统级 Agent Harness
+    en: Honor launches MagicOS 11 with a system-level Agent Harness
+  summary:
+    zh: 2026 年 9 月 15 日，荣耀在深圳发布 MagicOS 11，称其为行业首个实现系统级 Agent Harness（智能体调度框架）商用落地的手机操作系统；新一代 YOYO 可处理超过 100 步的长程任务，主动服务覆盖超过 1000 个生活场景，接入超过 10000 家第三方 AI 服务，支持 40 多种条件触发、内置 700 个工具并兼容 500 个以上技能，任务整体执行闭环率 90%；官方披露综合意图理解 91.8%、复杂任务准确率 87%、简单任务准确率 93%，YOYO 智能体月活 1.6 亿、YOYO 建议月服务 1917 亿次，并计划 10 月面向 Magic9 用户开启 Agentic OS 预览版招募。
+    en: On September 15, 2026, Honor launched MagicOS 11 in Shenzhen, calling it the first phone OS to commercially deploy a system-level Agent Harness; the new YOYO can handle long tasks of 100+ steps, covers 1,000+ life scenarios with proactive services and 10,000+ third-party AI services, supports 40+ condition triggers, ships 700 built-in tools and 500+ compatible skills, and reaches a 90% closed-loop task execution rate. Honor cited 91.8% intent understanding, 87% complex-task accuracy and 93% simple-task accuracy, 160 million monthly active YOYO agent users and 191.7 billion monthly YOYO Suggestions services, and said an Agentic OS preview would open to Magic9 users in October.
+  sources:
+    - type: official
+      title: 荣耀MagicOS 11发布 让AI服务生活（荣耀）
+      url: https://www.honor.com/cn/news/magic-os-launch
+    - type: news
+      title: 从“回答问题”到“帮人办事” 荣耀MagicOS 11落地“科技烟火气”（新华网）
+      url: https://www.news.cn/tech/20260915/35d93556e1744ed0bd948b05d6ca958e/c.html
+- id: 2026-09-16-nubia-navix-ultra-doubao-phone
+  date: 2026-09-16
+  category: model
+  importance: 4
+  region: cn
+  org: ZTE nubia, ByteDance (Doubao)
+  tags:
+    - 豆包手机
+    - 努比亚
+    - NaviX Ultra
+    - Agent
+  title:
+    zh: 努比亚 NaviX Ultra 开售：5999 元起
+    en: Nubia NaviX Ultra goes on sale from RMB 5,999 as the second Doubao phone
+  summary:
+    zh: 2026 年 9 月 16 日，由中兴通讯与字节跳动联合打造的努比亚 NaviX Ultra（市场称“二代豆包手机”）正式发布并开售，官方称其为全球首款 AI 智能体手机；提供 12GB+512GB 5999 元、16GB+512GB 6499 元、16GB+1TB 7499 元三档，国补后 5499 元起，搭载第五代骁龙 8 至尊版、2 亿像素主摄+6400 万潜望长焦+5000 万超广角，并首发量产长鑫 10667Mbps LPDDR5X 内存；京东预约量超 37 万台，首销“一秒破亿”（按起售价估算约 1.7 万台），首批备货少于 10 万台、整体备货约 20 万台；跨应用接口仅曹操出行、地图、汽水音乐等三款第三方 App 接入 MCP，其余应用须按 SAEP 声明是否允许 GUI 自动化。
+    en: On September 16, 2026, the Nubia NaviX Ultra, jointly developed by ZTE and ByteDance and marketed as the second-generation Doubao phone, launched as what the companies called the world's first AI agent phone; it comes in 12GB+512GB at RMB 5,999, 16GB+512GB at RMB 6,499 and 16GB+1TB at RMB 7,499 (RMB 5,499 after subsidy), with the fifth-generation Snapdragon 8 Elite, a 200MP main + 64MP periscope + 50MP ultra-wide camera setup, and the first mass-produced CXMT 10,667Mbps LPDDR5X memory. JD reservations exceeded 370,000, first-day sales passed RMB 100 million in one second (about 17,000 units at the starting price), and stocking was under 100,000 for the first batch and about 200,000 overall; only three third-party apps—Cao Cao Mobility, Maps and Soda Music—opened MCP interfaces, while others had to declare GUI automation permissions under SAEP.
+  sources:
+    - type: official
+      title: 豆包手机助手官网
+      url: https://o.doubao.com/mobile
+    - type: news
+      title: 豆包手机正式发售，超38万人预约，定价5999元起！（21世纪经济报道）
+      url: https://www.21jingji.com/article/20260917/herald/3dd987a1a981435d75c9c5eb3c710aec.html
+    - type: news
+      title: “豆包手机”今日正式发售，512GB定价5999元起，可调用字节全系列产品（华尔街见闻）
+      url: https://wallstreetcn.com/articles/3781882
+    - type: news
+      title: 一手实测努比亚“豆包AI手机”，支付环节交还用户执行（第一财经）
+      url: https://www.yicai.com/news/103366765.html
 - id: 2026-09-17-xai-grok-voice-transcribe-2
   date: 2026-09-17
   category: model
@@ -6032,6 +6173,39 @@
     - type: official
       title: "xAI Docs: Models & Pricing"
       url: https://docs.x.ai/developers/models
+- id: 2026-10-14-doubao-phone-saep-refusals
+  date: 2026-10-14
+  category: policy
+  importance: 4
+  region: cn
+  org: ByteDance (Doubao)
+  tags:
+    - 豆包手机
+    - SAEP
+    - GUI Agent
+    - Agent
+  title:
+    zh: 155 款应用拒绝豆包手机助手 GUI 自动化
+    en: 155 apps opt out of Doubao phone assistant GUI automation
+  summary:
+    zh: 2026 年 10 月 14 日，豆包手机助手宣布 SAEP（屏幕自动化操作声明协议）30 天公示期结束，将逐步放开未声明拒绝的第三方应用的 GUI 自动化操作权限；官方拒绝清单共 155 款应用，其中腾讯及关联生态 66 款（微信、QQ、元宝、王者荣耀等）、阿里及关联 23 款（淘宝、支付宝、高德、千问等）、快手系 14 款、美团系 11 款、萤石系 7 款，另有 DeepSeek、Kimi、拼多多、小红书、WPS、百度地图及多家银行和三大运营商；拒绝仅针对读屏与模拟点击的代操作能力，用户仍可手动使用这些 App；同期仅曹操出行、地图、汽水音乐等约 3 款第三方应用向豆包开放 MCP 调用。
+    en: On October 14, 2026, Doubao Phone Assistant said the 30-day public comment period for SAEP, its screen automation declaration protocol, had ended and it would gradually open GUI automation to third-party apps that had not opted out; its official refusal list contained 155 apps, including 66 Tencent-affiliated apps (WeChat, QQ, Yuanbao, Honor of Kings and others), 23 Alibaba-affiliated apps (Taobao, Alipay, Amap, Qwen and others), 14 Kuaishou apps, 11 Meituan apps, 7 Ezviz apps, plus DeepSeek, Kimi, Pinduoduo, Xiaohongshu, WPS, Baidu Maps, banks and the three carriers. The refusal covers only screen-reading and simulated-click automation, so users can still use those apps manually; only about three third-party apps—Cao Cao Mobility, Maps and Soda Music—opened MCP access to Doubao.
+  sources:
+    - type: official
+      title: 豆包手机助手官网
+      url: https://o.doubao.com/mobile
+    - type: news
+      title: 155款应用拒绝接入豆包手机助手，覆盖腾讯、阿里、快手、美团系（澎湃新闻）
+      url: https://www.thepaper.cn/newsDetail_forward_34250739
+    - type: news
+      title: 150余款应用拒绝接入豆包手机助手 努比亚：智能体能力会持续进化（证券时报）
+      url: https://www.stcn.com/article/detail/4218863.html
+    - type: news
+      title: 153款应用声明拒绝，豆包手机助手建生态圈，要翻几座大山？（21世纪经济报道）
+      url: https://www.21jingji.com/article/20261014/herald/162823a6eea67a23a8fbd90be5ecf8be.html
+    - type: news
+      title: 豆包手机助手宣布陆续放开第三方应用屏幕自动化操作权限，阿里、腾讯系等 App 明确拒绝（IT之家）
+      url: https://www.ithome.com/1/012/704.htm
 - id: 2026-10-15-intern-s2-ghys-conjecture
   date: 2026-10-15
   category: research
@@ -6683,6 +6857,36 @@
     - type: news
       title: OpenAI gets $11 billion funding at $1.25 trillion valuation, source says（路透社稿件）
       url: https://www.channelnewsasia.com/business/openai-gets-11-billion-funding-125-trillion-valuation-source-says-6532301
+- id: 2026-11-06-miit-agent-terminal-network-access-notice
+  date: 2026-11-06
+  category: policy
+  importance: 5
+  region: cn
+  org: 工业和信息化部 (MIIT)
+  tags:
+    - 工信部
+    - 智能体终端
+    - AI 手机
+    - Agent
+  title:
+    zh: 工信部发布智能体终端进网管理通知
+    en: MIIT issues network-access rules for agent terminals and app consent
+  summary:
+    zh: 2026 年 11 月 6 日，工信部办公厅公布《关于加强智能体终端设备进网管理的通知》（工信厅信管〔2026〕42号，成文日期 10 月 24 日），首次将预置智能体的手机、平板、可穿戴设备纳入进网管理：要求开展智能体与终端适配验证并公示适配列表，进网检测加入智能体适配验证、涉诈风险评估与反诈前置评测，终端上的智能体须配备唯一身份码；OTA 升级智能体须提交现网升级方案与报告，经专家评估、征求意见后方可提供服务；应用分发平台须推动开发者通过电子签名主动声明是否同意智能体调用，未经声明同意的智能体不得强制调用调取应用，并不得向用户提供不兼容设备型号的智能体下载安装。该规则在行政监管层面确立“用户+应用”双重授权，直接影响手机 GUI 智能体路线。
+    en: On November 6, 2026, MIIT published the Notice on Strengthening Network Access Management of Agent Terminal Equipment (Gong Xin Ting Xin Guan [2026] No. 42, dated October 24), bringing phones, tablets and wearables with preinstalled agents into network-access regulation for the first time. It requires agent-terminal adaptation verification and a public compatibility list, adds agent adaptation checks, fraud-risk assessment and anti-fraud pre-evaluation to network-access testing, and mandates a unique identity code for each agent; OTA agent upgrades need a filed plan and report plus expert review before reaching users. App distribution platforms must have developers declare by electronic signature whether they consent to agent invocation, with no forced invocation of apps lacking declared consent and no distribution to incompatible device models, establishing a dual user-plus-app authorization rule that directly affects GUI phone agents.
+  sources:
+    - type: gov
+      title: 工业和信息化部办公厅关于加强智能体终端设备进网管理的通知（工信部）
+      url: https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bc3e3e4c3fa84ca2a1c14ff1067ab844.html
+    - type: gov
+      title: 《关于加强智能体终端设备进网管理的通知》政策解读（工信部）
+      url: https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_7ebf90533ca74af78542c70d3adaabb9.html
+    - type: news
+      title: 规范来了！工信部发文加强智能体终端管理如何影响用户体验（央广网）
+      url: http://finance.cnr.cn/ycbd/20261107/t20261107_527865633.shtml
+    - type: news
+      title: 工信部为智能体终端立规 AI手机之战阶段性胜负已分？（21世纪经济报道）
+      url: https://www.21jingji.com/article/20261106/herald/b8ef10c4c6ec2f6616adf48265591dd4.html
 - id: 2026-11-07-alibaba-qwenwork-2
   date: 2026-11-07
   category: model
@@ -7616,6 +7820,36 @@
     - type: official
       title: HappyWan 全新发布：45 秒直出，一次成片（阿里巴巴）
       url: https://mp.weixin.qq.com/s/_bXI5-D2lMmn5bEh8GwM6w
+- id: 2026-12-08-stepx-neo-wechat-a2a
+  date: 2026-12-08
+  category: model
+  importance: 3
+  region: cn
+  org: 阶跃星辰 (StepFun)
+  tags:
+    - 阶跃星辰
+    - STEPX Neo
+    - 微信
+    - Agent
+  title:
+    zh: 阶跃 STEPX Neo 支持微信 A2A 能力
+    en: StepFun's STEPX Neo phone adds WeChat A2A capability
+  summary:
+    zh: 2026 年 12 月 8 日，阶跃终端宣布其大模型原生智能体手机 STEPX Neo 正式支持微信 A2A 能力：经用户授权并确认后，个人智能体阶跃 Amoo 可用一句话向微信联系人发送消息、发起语音或视频通话；目前微信、QQ 音乐、微信读书、WorkBuddy 等腾讯产品均已接入 Amoo，支付宝也可协同完成点单、用券与支付。STEPX Neo 先行版于 2026 年 10 月 16 日开售，搭载 Step AOS 1.0、第五代骁龙 8、16GB+256GB，软硬模全栈价 3999 元，内置 Amoo 已与近百家企业及产品合作。
+    en: "On December 8, 2026, StepFun's terminal unit said its LLM-native agent phone STEPX Neo now supports WeChat A2A: after user authorization and confirmation, its Amoo agent can send messages to WeChat contacts and start voice or video calls from a single sentence. WeChat, QQ Music, WeRead and WorkBuddy have connected to Amoo, and Alipay can be used through Amoo for ordering, coupons and payments. The STEPX Neo Pioneer Edition went on sale on October 16, 2026 with Step AOS 1.0, Snapdragon 8 Gen 5, 16GB+256GB and a RMB 3,999 full-stack price including hardware, OS/tools and models, and Amoo has partnered with nearly 100 companies and products."
+  sources:
+    - type: official
+      title: 阶跃星辰官网
+      url: https://www.stepfun.com/
+    - type: news
+      title: 阶跃终端 STEPX Neo 手机官宣支持微信 A2A 能力，支持一句话发消息、打电话（IT之家）
+      url: https://www.ithome.com/1/038/695.htm
+    - type: news
+      title: STEPX Neo再迎更新：支持微信A2A能力，支付宝更多服务加入阶跃Amoo（澎湃新闻）
+      url: https://www.thepaper.cn/newsDetail_forward_34651746
+    - type: news
+      title: STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话（雷峰网）
+      url: https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html
 - id: 2026-12-10-deepseek-star-ipo-plan
   date: 2026-12-10
   category: business
@@ -7744,6 +7978,36 @@
     - type: official
       title: Meet Skydive
       url: https://openai.com/index/meet-skydive/
+- id: 2026-12-14-doubao-phone-system-agent-offline
+  date: 2026-12-14
+  category: business
+  importance: 4
+  region: cn
+  org: ByteDance (Doubao), ZTE nubia
+  tags:
+    - 豆包手机
+    - 豆包手机助手
+    - GUI Agent
+    - Agent
+  title:
+    zh: 豆包手机助手下线系统级智能体服务
+    en: Doubao phone assistant takes system-level agent services offline
+  summary:
+    zh: 2026 年 12 月 14 日 22 时，豆包手机助手团队公告称因功能调整，下线系统级智能体服务（含图形界面智能体等功能），涉及努比亚 M153 与 NaviX Ultra 两款机型，豆包 App 及语音助手等基础功能仍可正常使用；此时距 NaviX Ultra 9 月 16 日开售仅 89 天。此前 10 月 14 日已有 155 款应用拒绝其 GUI 自动化操作，11 月 6 日工信部新规要求应用开发者声明同意后智能体方可调用；补偿方案为 M153 用户二选一（中兴 U30 Pro 随身 WiFi 或豆包标准版一年会员），NaviX Ultra 用户三选一（努比亚 M153 手机、努比亚平板 Pro 或豆包加强版一年会员）。据行业人士和媒体，二代手机上市首月向渠道备货超 10 万台但实际销量远低，此后周销量约 1000 台。
+    en: At 22:00 on December 14, 2026, the Doubao Phone Assistant team announced that due to functional adjustments it was taking system-level agent services, including GUI agent features, offline on the Nubia M153 and NaviX Ultra, while the Doubao app and voice assistant remained available; the move came just 89 days after the NaviX Ultra went on sale on September 16. Previously 155 apps had refused GUI automation on October 14, and on November 6 MIIT required app developers to declare consent before agents could invoke them. Compensation options are a ZTE U30 Pro portable Wi-Fi or one year of Doubao Standard for M153 owners, and a Nubia M153, Nubia Pad Pro or one year of Doubao Plus for NaviX Ultra owners; industry sources and media said the second-generation phone shipped over 100,000 units to channels in its first month but sold far fewer, later averaging about 1,000 units a week.
+  sources:
+    - type: official
+      title: 豆包手机助手下线系统级智能体服务公告（豆包手机助手社区）
+      url: https://community.doubao-dev.com/post_detail?id=8
+    - type: news
+      title: 实测｜豆包手机跨应用自动操作下线，字节转身把智能体收进应用层（每日经济新闻）
+      url: https://www.nbd.com.cn/articles/2026-12-15/4679168.html
+    - type: news
+      title: 豆包手机助手下线系统级智能体服务 涉及两款努比亚手机（证券时报）
+      url: https://www.stcn.com/article/detail/4379849.html
+    - type: news
+      title: 字节，该造手机了（36氪）
+      url: https://www.36kr.com/p/4077729297667205
 - id: 2026-12-15-google-gemini-decision-2
   date: 2026-12-15
   category: model
