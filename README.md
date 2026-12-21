@@ -13,14 +13,15 @@ A bilingual (English / Chinese) archive of key AI events from 1986 to today: a *
 
 ## Dataset
 
-**815 events · 1,628 source links · 89% primary sources** (as of 2026-12-18)
+**832 events · 1,662 source links · 89% primary sources** (as of 2026-12-21)
 
-- **Years:** 2023 (99) · 2024 (154) · 2025 (201) · 2026 (277) · historical foundations 1986–2022 (84)
-- **Categories:** `model` 341 · `research` 124 · `opensource` 156 · `business` 89 · `policy` 63 · `compute` 42
-- **Regions:** US 470 · China 270 · UK 36 · EU 21 · Canada 8 · Global 7 · Japan 1 · India 1 · Korea 1
-- **Sources:** official blogs/announcements 881 · papers 209 · media 182 · repos 244 · government 75 · filings 37
+- **Years:** 2023 (103) · 2024 (158) · 2025 (209) · 2026 (277) · historical foundations 1986–2022 (85)
+- **Categories:** `model` 347 · `research` 124 · `opensource` 165 · `business` 91 · `policy` 63 · `compute` 42
+- **Regions:** US 480 · China 275 · UK 37 · EU 21 · Canada 8 · Global 8 · Japan 1 · India 1 · Korea 1
+- **Sources:** official blogs/announcements 901 · papers 209 · media 186 · repos 254 · government 75 · filings 37
 - **Deep coverage:** Google / DeepMind, OpenAI, Anthropic, Meta, DeepSeek, xAI (Grok), Moonshot AI (Kimi), MiniMax, Zhipu AI (GLM), Xiaomi (MiMo), Alibaba / Qwen, Tencent (Hunyuan / Hy), Baidu (ERNIE), plus Cohere, Perplexity, Thinking Machines Lab, Sakana AI, Sarvam AI, Scale AI and video & image generation (Sora, Veo, Midjourney, FLUX, Runway, Seedance, Seedream, Kling, Wan, Vidu) — every model release and key event from 2023–2026
-- **Historical foundations (1986–2022, 84 entries):** backpropagation, LSTM, LeNet, CUDA and general-purpose GPU computing, ImageNet, AlexNet, ResNet, Transformer (Attention Is All You Need), BERT, GPT-1/2/3, Chinchilla, InstructGPT, ChatGPT, Stable Diffusion and more — 66 of their sources are papers
+- **Agent & chat clients:** official agent milestones from OpenAI, Anthropic and Google (Operator, deep research, ChatGPT agent, Agents SDK, MCP, Claude Code, Codex, A2A) alongside widely used third-party tools — LangChain, AutoGPT, Dify, Coze, Cursor — and chat clients including ChatGPT/Claude desktop apps, Open WebUI, LobeChat, Cherry Studio and Chatbox
+- **Historical foundations (1986–2022, 85 entries):** backpropagation, LSTM, LeNet, CUDA and general-purpose GPU computing, ImageNet, AlexNet, ResNet, Transformer (Attention Is All You Need), BERT, GPT-1/2/3, Chinchilla, InstructGPT, ChatGPT, Stable Diffusion, LangChain and more — 66 of their sources are papers
 
 Data principles:
 
@@ -35,7 +36,7 @@ Full field reference: [`docs/SCHEMA.md`](docs/SCHEMA.md).
 
 - **Timeline & Card views** (`/`, `/en/`): year/month grouping (1986–2026), milestone cards spanning two columns, detail modal with all sources, full-text search across titles, companies, tags and source links (`/` or `⌘/Ctrl+K`), multi-select filters (category, region, year, importance, source type and “primary only”), quick-pick topic and company chips, clickable `#tags` and organization names, live statistics, dark/light theme.
 - **Sharing & export:** `#event-<id>` deep links and copy-link in details; timeline search, filters, view and order sync to the URL; JSON/CSV export (`/data/events.json`, `/data/events.csv`) and Chinese/English RSS (`/feed.xml`, `/en/feed.xml`), plus favicon, Open Graph, sitemap and robots.txt.
-- **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 815-point timeline opening on the most recent decade (2017–2026), with smooth zoom/pan, adaptive ticks (5-year → hour), minimap, hover tooltips, deep-linkable detail panel with copy-link, **lanes / mixed** dot layouts, compact filter bar, and ascending 1986 → 2026 jump buttons; **Fit all** shows the full 1986–2026 span.
+- **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 832-point timeline opening on the most recent decade (2017–2026), with smooth zoom/pan, adaptive ticks (5-year → hour), minimap, hover tooltips, deep-linkable detail panel with copy-link, **lanes / mixed** dot layouts, compact filter bar, and ascending 1986 → 2026 jump buttons; **Fit all** shows the full 1986–2026 span.
 - **Global “Today”:** set what “today” is from the header and the whole site hides every event and dot after that date; the axis draws a boundary line and refocuses, and counts update with the filters. The setting is remembered across pages and languages (or open a snapshot with `?asof=YYYY-MM-DD`).
 - **Offline ready:** double-click `dist/index.html` after building — CSS is inlined and all links are relative.
 

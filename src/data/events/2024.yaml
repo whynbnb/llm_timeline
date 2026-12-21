@@ -101,6 +101,30 @@
     - type: repo
       title: "GitHub: meta-llama/codellama"
       url: https://github.com/meta-llama/codellama
+- id: 2024-02-01-bytedance-coze
+  date: 2024-02-01
+  category: model
+  importance: 3
+  region: cn
+  org: ByteDance
+  tags:
+    - Coze
+    - 扣子
+    - Agent
+    - 无代码
+  title:
+    zh: 字节跳动上线扣子 Coze：无代码 AI Bot 开发平台
+    en: ByteDance launches Coze, a no-code AI bot and agent development platform
+  summary:
+    zh: 2024 年 2 月 1 日，字节跳动在国内上线一站式 AI Bot 开发平台扣子（Coze），主打无代码/低代码创建智能体，宣称 30 秒即可生成 Bot，集成超过 60 种插件与工作流，并可一键发布到豆包、飞书、微信公众号等渠道。
+    en: On February 1, 2024, ByteDance launched Coze (Kouzi) in China, a one-stop AI bot development platform for creating agents with no-code and low-code tools; it claimed bots could be built in 30 seconds, offered more than 60 plugins and workflows, and could be published to Doubao, Feishu, WeChat official accounts and other channels.
+  sources:
+    - type: official
+      title: 扣子 Coze 官网
+      url: https://www.coze.cn/
+    - type: news
+      title: 字节跳动推出“一站式 AI 开发平台”Coze 扣子，支持 30 秒无代码生成 AI 机器人（IT之家）
+      url: https://www.ithome.com/0/748/811.htm
 - id: 2024-02-05-deepseekmath-grpo
   date: 2024-02-05
   category: research
@@ -924,6 +948,30 @@
     - type: official
       title: GPT-4o model page (OpenAI API docs)
       url: https://developers.openai.com/api/docs/models/gpt-4o
+- id: 2024-05-13-chatgpt-macos-app
+  date: 2024-05-13
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - ChatGPT
+    - 桌面客户端
+    - Chat 客户端
+    - macOS
+  title:
+    zh: OpenAI 推出 macOS 版 ChatGPT 桌面客户端
+    en: OpenAI launches the ChatGPT desktop client for macOS
+  summary:
+    zh: OpenAI 随 GPT-4o 发布 macOS 版 ChatGPT 桌面应用，Plus 用户自 2024 年 5 月 13 日起率先使用，可通过 ⌥Space 快捷键随时唤起并截图向 ChatGPT 提问；此后向免费用户开放，Windows 桌面版随后推出。
+    en: OpenAI launched a macOS desktop app for ChatGPT alongside GPT-4o, initially for Plus users on May 13, 2024, with a system-wide Option+Space shortcut for asking questions and discussing screenshots; it later opened to free users and was followed by a Windows app, becoming one of the most widely used first-party chat clients.
+  sources:
+    - type: official
+      title: Downloading the ChatGPT macOS app (OpenAI Help Center)
+      url: https://help.openai.com/en/articles/9275200-using-the-chatgpt-macos-app
+    - type: official
+      title: ChatGPT release notes (OpenAI Help Center)
+      url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 - id: 2024-05-14-anthropic-claude-europe
   date: 2024-05-14
   category: model
@@ -1173,6 +1221,30 @@
     - type: news
       title: 国家集成电路产业投资基金三期成立：注册资本3440亿元 多家大行拟出资（央广网）
       url: https://www.cnr.cn/jrpd/mxdj/20240527/t20240527_526720907.shtml
+- id: 2024-05-24-cherry-studio-open-source
+  date: 2024-05-24
+  category: opensource
+  importance: 3
+  region: cn
+  org: Cherry Studio
+  tags:
+    - Cherry Studio
+    - Chat 客户端
+    - 开源
+    - 桌面端
+  title:
+    zh: Cherry Studio 开源：多模型桌面 AI 聊天客户端
+    en: Cherry Studio launches as an open-source multi-model desktop chat client
+  summary:
+    zh: Cherry Studio 在 GitHub 开源，提供 Windows、macOS 与 Linux 桌面多模型 Chat 客户端，支持 OpenAI、Claude、Gemini、Ollama 等云端与本地模型；项目后续加入知识库、MCP 与 Agent 工作台，截至 2026 年 12 月 GitHub Stars 超过 5.4 万。
+    en: Cherry Studio was open-sourced on GitHub as a multi-model desktop chat client for Windows, macOS and Linux supporting OpenAI, Claude, Gemini, Ollama and other cloud or local models; it later added knowledge bases, MCP and an agent workspace, and by December 2026 had over 54,000 GitHub stars as one of the most widely used third-party chat clients.
+  sources:
+    - type: repo
+      title: CherryHQ/cherry-studio (GitHub)
+      url: https://github.com/CherryHQ/cherry-studio
+    - type: official
+      title: Cherry Studio 官网
+      url: https://cherryai.com/
 - id: 2024-06-05-nvidia-three-trillion-market-cap
   date: 2024-06-05
   category: compute
@@ -2811,6 +2883,30 @@
     - type: official
       title: Introducing ChatGPT search (OpenAI)
       url: https://openai.com/index/introducing-chatgpt-search/
+- id: 2024-10-31-anthropic-claude-desktop
+  date: 2024-10-31
+  category: model
+  importance: 3
+  region: us
+  org: Anthropic
+  tags:
+    - Claude
+    - 桌面客户端
+    - Chat 客户端
+    - Anthropic
+  title:
+    zh: Anthropic 推出 Claude 桌面客户端公测版
+    en: Anthropic releases public beta desktop clients for Claude
+  summary:
+    zh: Anthropic 面向 macOS 与 Windows 发布 Claude 桌面客户端公测版，免费与付费用户均可从官方下载，提供独立应用窗口与快捷唤起；11 月 25 日该客户端率先接入 Model Context Protocol（MCP），成为后续桌面 Agent 生态的重要入口。
+    en: Anthropic launched public beta Claude desktop clients for macOS and Windows, free for both free and paid users to download from its official site; on November 25 the app became an early host for the Model Context Protocol (MCP), making it a key entry point for desktop agent ecosystems and one of the most widely used chat clients.
+  sources:
+    - type: official
+      title: Download Claude (Anthropic)
+      url: https://claude.com/download
+    - type: news
+      title: Claude gets desktop apps and dictation support (TechCrunch)
+      url: https://techcrunch.com/2024/10/31/claude-gets-desktop-apps-and-dictation-support/
 - id: 2024-11-04-anthropic-claude-3-5-haiku-ga
   date: 2024-11-04
   category: model

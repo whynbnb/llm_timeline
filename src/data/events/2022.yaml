@@ -318,6 +318,27 @@
     - type: gov
       title: "Implementation of Additional Export Controls (Federal Register, 2022-10-13)"
       url: https://www.federalregister.gov/documents/2022/10/13/2022-21658/implementation-of-additional-export-controls-certain-advanced-computing-and-semiconductor-manufacturing
+- id: 2022-10-17-langchain-open-source
+  date: 2022-10-17
+  category: opensource
+  importance: 4
+  region: us
+  org: LangChain
+  tags:
+    - LangChain
+    - 开源框架
+    - Agent
+    - 开发者工具
+  title:
+    zh: LangChain 开源发布：模块化 LLM 与 Agent 框架
+    en: LangChain launches as an open-source framework for LLM and agent apps
+  summary:
+    zh: LangChain 在 GitHub 开源，以模块化组件串联大模型、提示词、工具调用、记忆与检索，成为构建 Agent 与 LLM 应用最常用的第三方开源框架之一；截至 2026 年 12 月其 GitHub Stars 超过 15 万。
+    en: LangChain was open-sourced on GitHub as a modular framework connecting LLMs, prompts, tool calls, memory and retrieval, and became one of the most widely used third-party open-source frameworks for LLM and agent applications; by December 2026 its GitHub stars exceeded 150,000.
+  sources:
+    - type: repo
+      title: langchain-ai/langchain (GitHub)
+      url: https://github.com/langchain-ai/langchain
 - id: 2022-11-30-chatgpt
   date: 2022-11-30
   category: model

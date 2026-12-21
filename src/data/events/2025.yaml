@@ -125,6 +125,33 @@
     - type: official
       title: OpenAI：Announcing The Stargate Project
       url: https://openai.com/index/announcing-the-stargate-project/
+- id: 2025-01-23-openai-operator
+  date: 2025-01-23
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - Operator
+    - CUA
+    - Computer Use
+    - Agent
+  title:
+    zh: OpenAI 推出 Operator：可操作浏览器的研究预览
+    en: OpenAI launches Operator, a browser-operating agent in research preview
+  summary:
+    zh: OpenAI 发布首个可独立操作浏览器的研究预览产品 Operator，由结合 GPT-4o 视觉能力与强化学习的 Computer-Using Agent（CUA）模型驱动，可截图查看网页并执行点击、输入与滚动；首批面向美国 Pro 用户开放，CUA 在 OSWorld、WebArena 与 WebVoyager 分别取得 38.1%、58.1% 与 87.0%。
+    en: OpenAI launched Operator, a research preview agent that can operate its own browser, powered by the Computer-Using Agent (CUA) model combining GPT-4o vision with reinforcement learning to see web pages via screenshots and click, type and scroll; it debuted for US Pro users at operator.chatgpt.com, with CUA scoring 38.1% on OSWorld, 58.1% on WebArena and 87.0% on WebVoyager.
+  sources:
+    - type: official
+      title: Introducing Operator (OpenAI)
+      url: https://openai.com/index/introducing-operator/
+    - type: official
+      title: Computer-Using Agent (OpenAI)
+      url: https://openai.com/index/computer-using-agent/
+    - type: official
+      title: Operator System Card (OpenAI PDF)
+      url: https://cdn.openai.com/operator_system_card.pdf
 - id: 2025-01-27-deepseek-market-shock
   date: 2025-01-27
   category: business
@@ -219,6 +246,30 @@
     - type: official
       title: "OpenAI: OpenAI o3-mini"
       url: https://openai.com/index/openai-o3-mini/
+- id: 2025-02-02-openai-deep-research
+  date: 2025-02-02
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - Deep Research
+    - Agent
+    - o3
+    - 深度研究
+  title:
+    zh: OpenAI 推出 deep research 深度研究智能体
+    en: OpenAI launches deep research, an agentic research capability in ChatGPT
+  summary:
+    zh: OpenAI 在 ChatGPT 上线 deep research，由针对网页浏览与数据分析优化的早期版 o3 驱动，可自主检索、阅读并整合数百个在线来源，在 5–30 分钟内生成带引用的研究报告；该模型在 Humanity's Last Exam 得 26.6%，在 GAIA 基准 pass@1 达 67.36%（cons@64 为 72.57%），首发面向 Pro 用户每月 100 次查询。
+    en: OpenAI launched deep research in ChatGPT, powered by an early version of o3 optimized for web browsing and data analysis to search, read and synthesize hundreds of online sources into cited reports in 5–30 minutes; the model scored 26.6% on Humanity's Last Exam and 67.36% pass@1 (72.57% cons@64) on GAIA, debuting for Pro users with up to 100 queries per month.
+  sources:
+    - type: official
+      title: Introducing deep research (OpenAI)
+      url: https://openai.com/index/introducing-deep-research/
+    - type: official
+      title: Deep research System Card (OpenAI PDF)
+      url: https://cdn.openai.com/deep-research-system-card.pdf
 - id: 2025-02-05-google-gemini-2-0-family
   date: 2025-02-05
   category: model
@@ -484,6 +535,30 @@
     - type: news
       title: Tencent releases new AI model, says replies faster than DeepSeek-R1 (Reuters)
       url: https://www.reuters.com/technology/artificial-intelligence/tencent-releases-new-ai-model-says-replies-faster-than-deepseek-r1-2025-02-27
+- id: 2025-02-28-dify-1-0-plugins
+  date: 2025-02-28
+  category: opensource
+  importance: 3
+  region: cn
+  org: LangGenius (Dify)
+  tags:
+    - Dify
+    - Agent
+    - 开源平台
+    - 插件
+  title:
+    zh: Dify 发布 1.0：开源 Agent 平台推出插件系统
+    en: Dify releases 1.0 with a plugin system for its open-source agent platform
+  summary:
+    zh: 开源 LLM 应用与 Agent 工作流平台 Dify 发布 v1.0.0，推出以 .difypkg 为格式的插件系统，使模型、工具与外部服务可通过插件安装扩展；Dify 于 2023 年 4 月开源，截至 2026 年 12 月 GitHub Stars 超过 16 万。
+    en: Open-source LLM app and agent workflow platform Dify released v1.0.0, introducing a plugin system using .difypkg packages so models, tools and external services can be added as modular extensions; Dify was open-sourced in April 2023 and had over 160,000 GitHub stars by December 2026.
+  sources:
+    - type: repo
+      title: Dify v1.0.0 Release (GitHub)
+      url: https://github.com/langgenius/dify/releases/tag/1.0.0
+    - type: repo
+      title: langgenius/dify (GitHub)
+      url: https://github.com/langgenius/dify
 - id: 2025-03-01-deepseek-v3-r1-inference-margin
   date: 2025-03-01
   category: business
@@ -568,6 +643,30 @@
     - type: gov
       title: European Commission：Third Draft of the General-Purpose AI Code of Practice published
       url: https://digital-strategy.ec.europa.eu/en/library/third-draft-general-purpose-ai-code-practice-published-written-independent-experts
+- id: 2025-03-11-openai-agents-sdk
+  date: 2025-03-11
+  category: opensource
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI
+    - Agents SDK
+    - Responses API
+    - Agent
+  title:
+    zh: OpenAI 发布 Responses API 与 Agents SDK
+    en: OpenAI launches the Responses API and open-source Agents SDK
+  summary:
+    zh: OpenAI 推出面向 Agent 开发的新工具集：Responses API 整合 Chat Completions 的简洁性与 Assistants API 的工具能力，内置网页搜索、文件搜索与 computer use；同时开源 Agents SDK，提供 Agent、Handoffs、Guardrails 与 Tracing，取代实验性框架 Swarm，并计划于 2026 年中停止 Assistants API。
+    en: "OpenAI released new building blocks for agents: the Responses API combines Chat Completions simplicity with Assistants API tool use plus built-in web search, file search and computer use, while the open-source Agents SDK adds agents, handoffs, guardrails and tracing as the successor to experimental Swarm; OpenAI also said the Assistants API was targeted for deprecation in mid-2026."
+  sources:
+    - type: official
+      title: New tools for building agents (OpenAI)
+      url: https://openai.com/index/new-tools-for-building-agents/
+    - type: repo
+      title: openai/openai-agents-python (GitHub)
+      url: https://github.com/openai/openai-agents-python
 - id: 2025-03-12-google-gemma-3
   date: 2025-03-12
   category: opensource
@@ -915,6 +1014,33 @@
     - type: official
       title: Hugging Face Blog：Welcome Llama 4 Maverick & Scout on Hugging Face
       url: https://huggingface.co/blog/llama4-release
+- id: 2025-04-09-google-a2a-protocol
+  date: 2025-04-09
+  category: opensource
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - A2A
+    - Google
+    - Agent
+    - 互操作协议
+  title:
+    zh: Google 发布 A2A 开放协议，连接不同厂商 Agent
+    en: Google announces the Agent2Agent (A2A) open protocol for agent interoperability
+  summary:
+    zh: 在 Google Cloud Next '25 上，谷歌联合 50 多家技术伙伴发布开放协议 Agent2Agent（A2A），让基于不同框架与厂商构建的 AI Agent 能够安全地相互发现、通信与协作；首批支持者包括 Atlassian、Box、Cohere、Intuit、LangChain、MongoDB、Salesforce、SAP 与 ServiceNow，谷歌同步在 GitHub 开源协议规范与示例。
+    en: At Google Cloud Next '25, Google and more than 50 technology partners launched the open Agent2Agent (A2A) protocol so AI agents built on different frameworks and vendors can securely discover, communicate and collaborate; initial supporters included Atlassian, Box, Cohere, Intuit, LangChain, MongoDB, Salesforce, SAP and ServiceNow, with the specification and samples released open source on GitHub.
+  sources:
+    - type: official
+      title: Announcing the Agent2Agent Protocol (A2A) (Google Developers Blog)
+      url: https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/
+    - type: official
+      title: Building the industry's best agentic AI ecosystem with partners (Google Cloud Blog)
+      url: https://cloud.google.com/blog/topics/partners/best-agentic-ecosystem-helping-partners-build-ai-agents-next25
+    - type: repo
+      title: a2aproject/A2A (GitHub)
+      url: https://github.com/a2aproject/A2A
 - id: 2025-04-10-huawei-cloudmatrix-384-ascend-roadmap
   date: 2025-04-10
   category: compute
@@ -1443,6 +1569,30 @@
     - type: repo
       title: XiaomiMiMo/MiMo-VL-7B-RL (Hugging Face)
       url: https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-RL
+- id: 2025-06-05-cursor-series-c
+  date: 2025-06-05
+  category: business
+  importance: 4
+  region: us
+  org: Anysphere (Cursor)
+  tags:
+    - Cursor
+    - AI编程
+    - 融资
+    - Agent
+  title:
+    zh: Cursor 完成 9 亿美元 C 轮融资，估值 99 亿美元
+    en: Cursor raises $900 million Series C at a $9.9 billion valuation
+  summary:
+    zh: AI 编程工具 Cursor 的母公司 Anysphere 宣布完成 9 亿美元 C 轮融资，估值 99 亿美元，由 Thrive、Accel、Andreessen Horowitz 与 DST 投资；官方称 Cursor 年化收入已超过 5 亿美元，并被财富 500 强中超过一半的公司使用，包括 NVIDIA、Uber 与 Adobe。
+    en: Anysphere, maker of the AI coding tool Cursor, raised $900 million in Series C funding at a $9.9 billion valuation from Thrive, Accel, Andreessen Horowitz and DST; it said Cursor had grown to more than $500 million in ARR and was used by over half of the Fortune 500, including NVIDIA, Uber and Adobe.
+  sources:
+    - type: official
+      title: Series C and Scale (Cursor)
+      url: https://cursor.com/blog/series-c
+    - type: news
+      title: Cursor's Anysphere nabs $9.9B valuation, soars past $500M ARR (TechCrunch)
+      url: https://techcrunch.com/2025/06/05/cursors-anysphere-nabs-9-9b-valuation-soars-past-500m-arr/
 - id: 2025-06-10-openai-o3-pro
   date: 2025-06-10
   category: model
@@ -1977,6 +2127,30 @@
     - type: news
       title: Mira Murati's Thinking Machines Lab is worth $12B in seed round (TechCrunch)
       url: https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/
+- id: 2025-07-17-openai-chatgpt-agent
+  date: 2025-07-17
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - ChatGPT Agent
+    - Agent
+    - Operator
+    - 深度研究
+  title:
+    zh: OpenAI 将 Operator 与深度研究整合为 ChatGPT agent
+    en: OpenAI unifies Operator and deep research into ChatGPT agent
+  summary:
+    zh: OpenAI 发布统一智能体系统 ChatGPT agent，整合 Operator 的网页操作、deep research 的信息综合与 ChatGPT 的对话能力，在自有虚拟电脑中调用可视化浏览器、文本浏览器、终端、API 与连接器；Pro、Plus、Team 用户首发，Pro 每月 400 条消息、其他付费用户 40 条，模型在 Humanity's Last Exam 得 41.6%、BrowseComp 68.9%、FrontierMath 27.4%。
+    en: OpenAI launched ChatGPT agent, a unified agentic system combining Operator's web interaction, deep research's synthesis and ChatGPT's conversational abilities on its own virtual computer with a visual browser, text browser, terminal, API access and connectors; it debuted for Pro, Plus and Team users with 400 messages per month for Pro and 40 for other paid tiers, scoring 41.6% on Humanity's Last Exam, 68.9% on BrowseComp and 27.4% on FrontierMath.
+  sources:
+    - type: official
+      title: "Introducing ChatGPT agent: bridging research and action (OpenAI)"
+      url: https://openai.com/index/introducing-chatgpt-agent/
+    - type: official
+      title: ChatGPT agent System Card (OpenAI)
+      url: https://openai.com/index/chatgpt-agent-system-card/
 - id: 2025-07-19-openai-imo-2025-gold
   date: 2025-07-19
   category: research
@@ -3559,6 +3733,30 @@
     - type: repo
       title: deepseek-ai/DeepSeek-OCR (Hugging Face)
       url: https://huggingface.co/deepseek-ai/DeepSeek-OCR
+- id: 2025-10-20-langchain-series-b
+  date: 2025-10-20
+  category: business
+  importance: 3
+  region: us
+  org: LangChain
+  tags:
+    - LangChain
+    - 融资
+    - Agent
+    - 开源框架
+  title:
+    zh: LangChain 完成 1.25 亿美元融资，估值 12.5 亿美元
+    en: LangChain raises $125 million at a $1.25 billion valuation
+  summary:
+    zh: Agent 工程平台公司 LangChain 宣布完成 1.25 亿美元融资，估值 12.5 亿美元，由 IVP 领投，Sequoia、Benchmark、Amplify、CapitalG 与 Sapphire Ventures 参投；同步发布 LangChain 与 LangGraph 1.0，官方称两者合计月下载量达 9,000 万次、35% 的财富 500 强使用其服务，客户包括 Replit、Cloudflare、Cisco 与 Workday。
+    en: Agent engineering platform company LangChain raised $125 million at a $1.25 billion valuation led by IVP with Sequoia, Benchmark, Amplify, CapitalG and Sapphire Ventures; it released LangChain and LangGraph 1.0, citing 90 million combined monthly downloads, adoption by 35% of the Fortune 500 and customers including Replit, Cloudflare, Cisco and Workday.
+  sources:
+    - type: official
+      title: LangChain raises $125M to build the platform for agent engineering (LangChain Blog)
+      url: https://blog.langchain.com/series-b/
+    - type: news
+      title: Open source agentic startup LangChain hits $1.25B valuation (TechCrunch)
+      url: https://techcrunch.com/2025/10/21/open-source-agentic-startup-langchain-hits-1-25b-valuation/
 - id: 2025-10-22-meta-msl-layoffs
   date: 2025-10-22
   category: business

@@ -103,6 +103,30 @@
     - type: official
       title: Introducing APIs for GPT-3.5 Turbo and Whisper (OpenAI)
       url: https://openai.com/index/introducing-chatgpt-and-whisper-apis/
+- id: 2023-03-06-chatbox-open-source
+  date: 2023-03-06
+  category: opensource
+  importance: 3
+  region: cn
+  org: Chatbox AI
+  tags:
+    - Chatbox
+    - Chat 客户端
+    - 开源
+    - 桌面客户端
+  title:
+    zh: Chatbox 开源发布：跨平台 AI 桌面聊天客户端
+    en: Chatbox launches as an open-source cross-platform AI desktop chat client
+  summary:
+    zh: Chatbox 在 GitHub 开源，提供 Windows、macOS、Linux 及移动端与网页端客户端，可接入 OpenAI、Claude、Gemini、Ollama 等云端与本地模型；截至 2026 年 12 月 GitHub Stars 超过 4.2 万，是最常用的第三方 Chat 客户端之一。
+    en: Chatbox was open-sourced on GitHub as an AI chat client for Windows, macOS, Linux, mobile and web, connecting to cloud and local models such as OpenAI, Claude, Gemini and Ollama; by December 2026 it had more than 42,000 GitHub stars, making it one of the most widely used third-party chat clients.
+  sources:
+    - type: repo
+      title: chatboxai/chatbox (GitHub)
+      url: https://github.com/chatboxai/chatbox
+    - type: official
+      title: Chatbox AI 官网
+      url: https://chatboxai.app/
 - id: 2023-03-14-anthropic-claude-launch
   date: 2023-03-14
   category: model
@@ -259,6 +283,27 @@
     - type: official
       title: ChatGPT plugins (OpenAI)
       url: https://openai.com/index/chatgpt-plugins/
+- id: 2023-03-30-autogpt-open-source
+  date: 2023-03-30
+  category: opensource
+  importance: 4
+  region: uk
+  org: Significant Gravitas
+  tags:
+    - AutoGPT
+    - Agent
+    - 开源
+    - 自主智能体
+  title:
+    zh: AutoGPT 开源发布：自主执行多步任务的 AI Agent
+    en: AutoGPT is released as an open-source autonomous AI agent
+  summary:
+    zh: 英国爱丁堡开发者 Toran Bruce Richards（Significant Gravitas）在 GitHub 发布 AutoGPT，基于 GPT-4 让模型自行拆解目标、连续调用浏览与文件等工具并循环执行任务，引爆 2023 年开源自主 Agent 热潮；截至 2026 年 12 月 GitHub Stars 超过 18.8 万。
+    en: Toran Bruce Richards of Edinburgh-based Significant Gravitas released AutoGPT on GitHub, using GPT-4 to break down goals, call tools such as web browsing and file operations and loop through tasks autonomously; the project sparked the 2023 open-source autonomous agent wave and had over 188,000 GitHub stars by December 2026.
+  sources:
+    - type: repo
+      title: Significant-Gravitas/AutoGPT (GitHub)
+      url: https://github.com/Significant-Gravitas/AutoGPT
 - id: 2023-04-05-meta-segment-anything
   date: 2023-04-05
   category: research
@@ -498,6 +543,30 @@
     - type: paper
       title: "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models (arXiv:2305.08322)"
       url: https://arxiv.org/abs/2305.08322
+- id: 2023-05-21-lobechat-open-source
+  date: 2023-05-21
+  category: opensource
+  importance: 3
+  region: cn
+  org: LobeHub (LobeChat)
+  tags:
+    - LobeChat
+    - Chat 客户端
+    - 开源
+    - 多模型
+  title:
+    zh: LobeChat 开源发布：多模型可扩展聊天客户端
+    en: LobeChat launches as an open-source extensible multi-model chat client
+  summary:
+    zh: LobeChat 在 GitHub 开源（现名 LobeHub），支持 OpenAI、Claude、Gemini、Ollama 等多家模型与本地模型，提供插件、知识库、自托管及网页与桌面端使用方式；截至 2026 年 12 月 GitHub Stars 超过 8.6 万。
+    en: LobeChat was open-sourced on GitHub (now LobeHub) as an extensible chat client supporting OpenAI, Claude, Gemini, Ollama and other cloud or local models, with plugins, knowledge bases, self-hosting plus web and desktop clients; by December 2026 it had over 86,000 GitHub stars.
+  sources:
+    - type: repo
+      title: lobehub/lobehub (GitHub)
+      url: https://github.com/lobehub/lobehub
+    - type: official
+      title: LobeHub 官网
+      url: https://lobehub.com/
 - id: 2023-05-22-meta-mms
   date: 2023-05-22
   category: opensource
@@ -1459,6 +1528,30 @@
     - type: official
       title: Mistral 7B (Mistral AI)
       url: https://mistral.ai/news/announcing-mistral-7b/
+- id: 2023-10-06-open-webui-open-source
+  date: 2023-10-06
+  category: opensource
+  importance: 3
+  region: global
+  org: Open WebUI
+  tags:
+    - Open WebUI
+    - Chat 客户端
+    - 开源
+    - Ollama
+  title:
+    zh: Open WebUI 开源：本地大模型的自托管聊天界面
+    en: Open WebUI launches as a self-hosted chat interface for local LLMs
+  summary:
+    zh: 前身 Ollama WebUI 的 Open WebUI 在 GitHub 开源，提供类似 ChatGPT 的离线聊天界面，支持 Ollama、OpenAI 兼容 API、RAG、工具调用与多用户管理；截至 2026 年 12 月 GitHub Stars 超过 16.1 万，是使用最广的自托管 Chat 客户端之一。
+    en: Open WebUI, originally Ollama WebUI, was open-sourced on GitHub to provide a ChatGPT-like offline interface for Ollama and OpenAI-compatible APIs with RAG, tool calls and multi-user support; by December 2026 it had over 161,000 GitHub stars, making it one of the most widely used self-hosted chat clients.
+  sources:
+    - type: repo
+      title: open-webui/open-webui (GitHub)
+      url: https://github.com/open-webui/open-webui
+    - type: official
+      title: Open WebUI 官网
+      url: https://openwebui.com/
 - id: 2023-10-09-moonshot-kimi-chat
   date: 2023-10-09
   category: model
