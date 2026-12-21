@@ -202,6 +202,30 @@
     - type: paper
       title: "Janus-Pro: Unified Multimodal Understanding and Generation with Data and Model Scaling (arXiv:2501.17811)"
       url: https://arxiv.org/abs/2501.17811
+- id: 2025-01-28-block-goose
+  date: 2025-01-28
+  category: opensource
+  importance: 3
+  region: us
+  org: Block
+  tags:
+    - Goose
+    - Block
+    - Agent
+    - 开源
+  title:
+    zh: Block 开源 Goose：可扩展的本地 AI Agent 框架
+    en: Block open-sources goose, an extensible on-machine AI agent framework
+  summary:
+    zh: Block 于 2025 年 1 月 28 日开源 Goose（codename goose），采用 Apache-2.0 许可，提供桌面端与 CLI，可通过 Model Context Protocol（MCP）连接外部工具、选择任意 LLM 并在本地执行读写文件、运行命令与测试等软件工程任务；截至 2026 年 12 月 GitHub Stars 约 5.8 万，项目后转入 Agentic AI Foundation。
+    en: Block open-sourced goose (codename goose) on January 28, 2025 under Apache-2.0, with desktop and CLI interfaces, Model Context Protocol (MCP) extensions, any LLM provider and local execution for tasks such as editing files, running commands and tests; by December 2026 it had about 58,000 GitHub stars and the project later moved into the Agentic AI Foundation.
+  sources:
+    - type: official
+      title: Block Open Source Introduces "codename goose" (Block)
+      url: https://block.xyz/inside/block-open-source-introduces-codename-goose
+    - type: repo
+      title: aaif-goose/goose (GitHub)
+      url: https://github.com/aaif-goose/goose
 - id: 2025-01-30-italy-garante-blocks-deepseek
   date: 2025-01-30
   category: policy
@@ -987,6 +1011,27 @@
     - type: official
       title: xAI Docs（2025-04-15 存档）：Models and Pricing
       url: https://web.archive.org/web/20250415074433/https://docs.x.ai/docs/models
+- id: 2025-04-03-cognition-devin-2
+  date: 2025-04-03
+  category: model
+  importance: 4
+  region: us
+  org: Cognition
+  tags:
+    - Devin
+    - Cognition
+    - Agent
+    - AI IDE
+  title:
+    zh: Cognition 发布 Devin 2.0：起价 20 美元/月
+    en: Cognition launches Devin 2.0 with plans starting at $20 per month
+  summary:
+    zh: Cognition 于 2025 年 4 月 3 日发布 Devin 2.0，引入 Agent 原生 IDE 体验与起价 20 美元/月的新套餐（此前起步价为 500 美元/月）；可并行启动多个各自拥有云端 IDE 的 Devin，并新增 Interactive Planning、Devin Search 与自动索引仓库生成架构图的 Devin Wiki。
+    en: Cognition released Devin 2.0 on April 3, 2025 with an agent-native IDE experience and a new plan starting at $20 per month versus the earlier $500 entry price; users can run multiple parallel Devins each with its own cloud IDE, plus new Interactive Planning, Devin Search and Devin Wiki features that index repositories and generate architecture diagrams.
+  sources:
+    - type: official
+      title: Devin 2.0 (Cognition)
+      url: https://cognition.com/blog/devin-2
 - id: 2025-04-05-meta-llama-4
   date: 2025-04-05
   category: opensource
@@ -1445,6 +1490,27 @@
     - type: official
       title: OpenAI：Introducing Codex
       url: https://openai.com/index/introducing-codex/
+- id: 2025-05-19-github-copilot-coding-agent-preview
+  date: 2025-05-19
+  category: model
+  importance: 4
+  region: us
+  org: GitHub
+  tags:
+    - GitHub
+    - Copilot
+    - Agent
+    - 云端
+  title:
+    zh: GitHub 开启 Copilot coding agent 公测
+    en: GitHub opens public preview of Copilot coding agent
+  summary:
+    zh: GitHub 于 2025 年 5 月 19 日开放 Copilot coding agent 公开预览，用户可从 github.com、GitHub Mobile 或 GitHub CLI 将 Issue 分配给 Copilot，让其在由 GitHub Actions 驱动的安全云端环境中自主浏览仓库、修改代码并用测试与 linter 验证后提交 Pull Request；首批面向 Copilot Pro+ 与 Enterprise 订阅用户。
+    en: GitHub opened the public preview of Copilot coding agent on May 19, 2025, letting users assign issues from github.com, GitHub Mobile or the GitHub CLI so Copilot works in a secure GitHub Actions-powered cloud environment, explores the repo, makes changes, validates with tests and linters and opens a pull request; it launched for Copilot Pro+ and Enterprise subscribers.
+  sources:
+    - type: official
+      title: GitHub Copilot coding agent in public preview (GitHub Changelog)
+      url: https://github.blog/changelog/2025-05-19-github-copilot-coding-agent-in-public-preview/
 - id: 2025-05-20-google-gemini-2-5-io-updates
   date: 2025-05-20
   category: model
@@ -1922,6 +1988,27 @@
     - type: gov
       title: GovInfo：Andrea Bartz et al. v. Anthropic PBC, Order on Fair Use（N.D. Cal.，2025-06-23）
       url: https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-0.pdf
+- id: 2025-06-24-warp-2-0-ade
+  date: 2025-06-24
+  category: model
+  importance: 4
+  region: us
+  org: Warp
+  tags:
+    - Warp
+    - Agent
+    - ADE
+    - 终端
+  title:
+    zh: Warp 2.0 发布：首个 Agent 开发环境
+    en: Warp 2.0 launches as an Agentic Development Environment
+  summary:
+    zh: Warp 于 2025 年 6 月 24 日发布 Warp 2.0，提出“Agentic Development Environment（ADE）”定位，将原本的终端扩展为以 Prompt 与多 Agent 协作为核心的开发环境，结合 Warp Drive 知识共享与 MCP 上下文；Warp 后于 2026 年 3 月宣布达到约 100 万活跃用户并推出 Oz 云 Agent 平台。
+    en: Warp launched Warp 2.0 on June 24, 2025, positioning it as an Agentic Development Environment that expands its terminal into a prompt-first workspace for collaborating with multiple agents, combined with Warp Drive knowledge sharing and MCP context; Warp later said it reached about 1 million active users and launched its Oz cloud agent platform in March 2026.
+  sources:
+    - type: official
+      title: "Introducing Warp 2.0: Reimagining coding with the Agentic Development Environment (Warp)"
+      url: https://www.warp.dev/blog/reimagining-coding-agentic-development-environment
 - id: 2025-06-25-google-alphagenome
   date: 2025-06-25
   category: research
@@ -2266,6 +2353,30 @@
     - type: official
       title: "Google DeepMind: Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad"
       url: https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/
+- id: 2025-07-21-bytedance-trae-2-solo
+  date: 2025-07-21
+  category: model
+  importance: 4
+  region: cn
+  org: ByteDance (TRAE)
+  tags:
+    - Trae
+    - SOLO
+    - 字节跳动
+    - Agent
+  title:
+    zh: 字节跳动 TRAE 2.0 推出 SOLO 模式
+    en: ByteDance TRAE 2.0 launches the SOLO mode
+  summary:
+    zh: 字节跳动 TRAE 于 2025 年 7 月 21 日发布 TRAE 2.0 与 SOLO 模式，主打“Context Engineer”理念，将需求文档、IDE、终端与浏览器四类上下文工具整合到同一窗口，由 Coding Agent 自动拆解任务并完成从需求到部署的交付；官方称当时月活用户超过 100 万、累计生成并被采纳代码超过 60 亿行，SOLO 先面向国际版 Pro 用户开放。
+    en: ByteDance's TRAE launched TRAE 2.0 and its SOLO mode on July 21, 2025 around a "Context Engineer" concept, combining Doc, IDE, Terminal and Browser context tools in one window so a coding agent decomposes tasks and delivers from requirements to deployment; TRAE cited over 1 million monthly active users and more than 6 billion lines of generated and adopted code, with SOLO initially opening to international Pro users.
+  sources:
+    - type: official
+      title: SOLO is All You Need (TRAE)
+      url: https://www.trae.ai/blog/product_solo
+    - type: official
+      title: "TRAE 2.0: Fresh New Look (TRAE)"
+      url: https://www.trae.ai/blog/product_new_look
 - id: 2025-07-22-alibaba-qwen3-coder
   date: 2025-07-22
   category: opensource
@@ -2696,6 +2807,27 @@
     - type: official
       title: "OpenAI: Introducing GPT-5"
       url: https://openai.com/index/introducing-gpt-5/
+- id: 2025-08-07-cursor-agent-cli
+  date: 2025-08-07
+  category: model
+  importance: 3
+  region: us
+  org: Anysphere (Cursor)
+  tags:
+    - Cursor
+    - CLI
+    - Agent
+    - 终端
+  title:
+    zh: Cursor 推出 Agent CLI 终端编码工具
+    en: Cursor launches its Agent CLI for terminal and headless coding
+  summary:
+    zh: Cursor 于 2025 年 8 月 7 日随 GPT-5 发布推出 Agent CLI 公测，可在任意终端或无头环境中通过 cursor-agent 命令使用与 IDE 相同的编码 Agent，读取、修改和删除文件并执行经用户批准的 Shell 命令，支持 macOS、Linux 与 WSL；该 CLI 后在 2026 年随 SpaceX 收购 Cursor 更名为 Grok Build TUI。
+    en: Cursor launched its Agent CLI in beta on August 7, 2025 alongside GPT-5, bringing the same coding agent to any terminal or headless environment through the cursor-agent command to read, modify and delete files and run approved shell commands on macOS, Linux and WSL; the CLI was later renamed Grok Build TUI in 2026 after SpaceX acquired Cursor.
+  sources:
+    - type: official
+      title: Cursor Agent CLI (Cursor)
+      url: https://cursor.com/blog/cli
 - id: 2025-08-11-zhipu-glm-4-5v
   date: 2025-08-11
   category: opensource
@@ -2837,6 +2969,30 @@
     - type: official
       title: "Change Log: 2025-08-21 DeepSeek-V3.1 (DeepSeek API Docs)"
       url: https://api-docs.deepseek.com/updates
+- id: 2025-08-22-alibaba-qoder-launch
+  date: 2025-08-22
+  category: model
+  importance: 4
+  region: cn
+  org: Alibaba (Qoder)
+  tags:
+    - Qoder
+    - 阿里
+    - Agent
+    - AI IDE
+  title:
+    zh: 阿里发布 Qoder：Agentic 编程平台
+    en: Alibaba launches Qoder, an agentic coding platform
+  summary:
+    zh: 阿里巴巴于 2025 年 8 月 22 日面向全球发布 Agentic 编程平台 Qoder，内置代码检索引擎可一次检索 10 万个代码文件，支持 Repo Wiki、长短期记忆系统，并提供 Ask、Agent 与 Quest（AI 自主研发）三种模式；Quest 模式可把模糊需求转为设计规范并自主完成研发，官方称可将部分开发效率提升 10 倍以上，Windows 与 macOS 版限时免费。
+    en: Alibaba launched the agentic coding platform Qoder globally on August 22, 2025, with an internal code search engine that can query 100,000 code files at once, Repo Wiki, long- and short-term memory, and Ask, Agent and Quest (autonomous development) modes; Quest turns vague requirements into design specs and executes work autonomously, with Alibaba claiming over 10x efficiency gains on some tasks and a free preview on Windows and macOS.
+  sources:
+    - type: official
+      title: Qoder Introduction (Qoder)
+      url: https://qoder.com/blog/qoder-introduction
+    - type: news
+      title: 阿里发布新一代 AI 编程平台 Qoder（科技日报）
+      url: https://www.stdaily.com/web/gdxw/2025-08/22/content_388981.html
 - id: 2025-08-26-gemini-2-5-flash-image-nano-banana
   date: 2025-08-26
   category: model
@@ -4020,6 +4176,33 @@
     - type: news
       title: 开源全球第一！MiniMax新一代大模型M2到底有多强 (澎湃新闻)
       url: https://www.thepaper.cn/newsDetail_forward_31844583
+- id: 2025-10-27-moonshot-kimi-cli-preview
+  date: 2025-10-27
+  category: opensource
+  importance: 3
+  region: cn
+  org: 月之暗面 (Moonshot AI)
+  tags:
+    - Kimi CLI
+    - Agent
+    - 开源
+    - 终端
+  title:
+    zh: 月之暗面发布 Kimi CLI 技术预览
+    en: Moonshot AI launches the Kimi CLI technical preview
+  summary:
+    zh: 月之暗面于 2025 年 10 月 27 日发布开源终端 Agent Kimi CLI 技术预览与 Kimi for Coding 订阅，采用类似 Shell 的交互界面并支持 Shell 命令执行、Zsh 集成、MCP 工具与 Agent Client Protocol（ACP）；项目以 Apache-2.0 开源，后续被 2026 年新版 Kimi Code CLI 取代。
+    en: Moonshot AI launched the open-source Kimi CLI technical preview and Kimi for Coding subscription on October 27, 2025, with a shell-like UI, shell command execution, Zsh integration, MCP tools and Agent Client Protocol (ACP) support; released under Apache-2.0, it was later succeeded by the new Kimi Code CLI in 2026.
+  sources:
+    - type: official
+      title: Introducing Kimi CLI Technical Preview & Kimi For Coding (Kimi on X)
+      url: https://x.com/Kimi_Moonshot/status/1984207733177090274
+    - type: official
+      title: Kimi Open Platform Changelog (October 27, 2025)
+      url: https://platform.kimi.ai/blog/posts/changelog
+    - type: repo
+      title: MoonshotAI/kimi-cli (GitHub)
+      url: https://github.com/MoonshotAI/kimi-cli
 - id: 2025-10-28-github-agent-hq
   date: 2025-10-28
   category: model

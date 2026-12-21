@@ -577,6 +577,30 @@
     - type: official
       title: "OpenAI API: GPT-5.3-Codex Model"
       url: https://developers.openai.com/api/docs/models/gpt-5.3-codex
+- id: 2026-02-05-claude-code-agent-teams
+  date: 2026-02-05
+  category: model
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude Code
+    - Agent Teams
+    - Agent
+    - Anthropic
+  title:
+    zh: Claude Code 推出 Agent Teams 研究预览
+    en: Claude Code adds agent teams in research preview
+  summary:
+    zh: Anthropic 于 2026 年 2 月 5 日在 Claude Code v2.1.32 中推出 Agent Teams（又称 Agent Swarms）研究预览：由一个主会话担任团队负责人，把任务委派给多个拥有独立上下文窗口的 Claude Code 实例并行研究、调试和编码，成员通过共享任务列表与邮箱协调；该功能默认关闭，需设置 CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1 启用。
+    en: "Anthropic shipped agent teams (also called agent swarms) in Claude Code v2.1.32 on February 5, 2026 as a research preview: a lead session delegates work to multiple Claude Code instances with their own context windows that research, debug and build in parallel, coordinating through a shared task list and mailbox; the feature is off by default and requires CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1."
+  sources:
+    - type: official
+      title: Orchestrate teams of Claude Code sessions (Claude Code Docs)
+      url: https://code.claude.com/docs/en/agent-teams
+    - type: repo
+      title: anthropics/claude-code CHANGELOG (GitHub)
+      url: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md
 - id: 2026-02-06-baidu-ernie-5-0-tech-report
   date: 2026-02-06
   category: research
@@ -842,6 +866,30 @@
     - type: paper
       title: "Anthropic: Claude Sonnet 4.6 System Card (PDF)"
       url: https://www-cdn.anthropic.com/78073f739564e986ff3e28522761a7a0b4484f84.pdf
+- id: 2026-02-17-cline-cli-npm-supply-chain-attack
+  date: 2026-02-17
+  category: policy
+  importance: 3
+  region: us
+  org: Cline
+  tags:
+    - Cline
+    - 安全事件
+    - Agent
+    - 供应链攻击
+  title:
+    zh: Cline CLI 2.3.0 遭 npm 供应链攻击
+    en: Cline CLI 2.3.0 compromised in an npm supply-chain attack
+  summary:
+    zh: 2026 年 2 月 17 日，攻击者使用被盗的 npm 发布令牌上传 Cline CLI 2.3.0，该版本在安装时静默部署 OpenClaw 自主 Agent，约 8 小时内被下载约 4,000 次；Cline 于 11:23 PT 发布干净的 2.4.0、弃用 2.3.0 并撤销令牌，官方确认仅 Cline CLI 的 npm 包 2.3.0 受影响，未涉及 IDE 扩展或 SDK。
+    en: On February 17, 2026, an attacker used a stolen npm publish token to upload Cline CLI 2.3.0, which silently installed the OpenClaw autonomous agent on install and was downloaded about 4,000 times over roughly 8 hours; Cline published a clean 2.4.0 at 11:23 PT, deprecated 2.3.0 and revoked the token, confirming only the Cline CLI npm package version 2.3.0 was affected, not IDE extensions or the SDK.
+  sources:
+    - type: official
+      title: "Post-mortem: Unauthorized Cline CLI npm publish on February 17, 2026 (Cline)"
+      url: https://cline.bot/blog/post-mortem-unauthorized-cline-cli-npm
+    - type: news
+      title: "Cline Supply Chain Attack Detected: cline@2.3.0 Silently Installs OpenClaw (StepSecurity)"
+      url: https://www.stepsecurity.io/blog/cline-supply-chain-attack-detected-cline-2-3-0-silently-installs-openclaw
 - id: 2026-02-18-moonshot-700m-funding
   date: 2026-02-18
   category: business
@@ -1710,6 +1758,33 @@
     - type: official
       title: TRAE 2025 Unwrapped (TRAE)
       url: https://www.trae.ai/blog/trae_2025_yearly_review
+- id: 2026-03-31-claude-code-npm-source-leak
+  date: 2026-03-31
+  category: policy
+  importance: 4
+  region: us
+  org: Anthropic
+  tags:
+    - Claude Code
+    - 源码泄漏
+    - Agent
+    - Anthropic
+  title:
+    zh: Anthropic 误将 Claude Code 源码发布到 npm
+    en: Anthropic accidentally publishes Claude Code source code via npm
+  summary:
+    zh: 2026 年 3 月 31 日，Anthropic 发布的 Claude Code v2.1.88 npm 包意外附带 59.8MB 的 main.js.map 源映射，指向公开 R2 存储桶中的 src.zip，暴露约 1,900 个文件、51.2 万行 TypeScript 源码；研究者 Chaofan Shou 最早公开发现，Anthropic 随后撤包并称系人为失误、非安全漏洞且无客户数据受影响，但代码已被大量镜像与下载。
+    en: On March 31, 2026, Anthropic's Claude Code v2.1.88 npm package shipped with a 59.8 MB main.js.map source map pointing to a public R2 bucket containing src.zip, exposing about 1,900 files and 512,000 lines of TypeScript source; researcher Chaofan Shou was first to flag it publicly, and Anthropic pulled the package and called it human error rather than a security breach with no customer data affected, though the code was widely mirrored.
+  sources:
+    - type: repo
+      title: "npm: @anthropic-ai/claude-code v2.1.88"
+      url: https://www.npmjs.com/package/@anthropic-ai/claude-code/v/2.1.88
+    - type: news
+      title: Anthropic's Claude Code source code leaked via npm source map (The Register)
+      url: https://www.theregister.com/2026/03/31/anthropic_claude_code_source_code/
+    - type: news
+      title: Anthropic accidentally publishes Claude Code source code for anyone to find (The Decoder)
+      url: https://the-decoder.com/anthropic-accidentally-publishes-claude-code-source-code-for-anyone-to-find/
 - id: 2026-04-01-alibaba-qwen3-6-plus
   date: 2026-04-01
   category: model
@@ -2313,6 +2388,57 @@
     - type: official
       title: "Xiaomi MiMo API Platform: Model Release Notes"
       url: https://platform.xiaomimimo.com/docs/en-US/updates/model
+- id: 2026-04-27-openai-symphony
+  date: 2026-04-27
+  category: opensource
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI
+    - Symphony
+    - Codex
+    - Agent
+  title:
+    zh: OpenAI 开源 Symphony：用任务看板调度 Codex
+    en: OpenAI open-sources Symphony, turning issue trackers into Codex orchestrators
+  summary:
+    zh: OpenAI 于 2026 年 4 月 27 日开源 Symphony（Apache-2.0），一套把 Linear 等任务看板变成 Codex 编码 Agent 控制面的规范与 Elixir 参考实现：每个未完成任务自动分配独立工作区和 Agent，崩溃或停滞时自动重启，支持任务依赖与 PR/CI 跟踪；OpenAI 称部分内部团队落地 PR 数量在三周内提升 500%，并明确不将其作为独立产品维护。
+    en: "OpenAI open-sourced Symphony under Apache-2.0 on April 27, 2026, a specification and Elixir reference implementation that turns issue trackers such as Linear into control planes for Codex agents: every open task gets an isolated workspace and agent, stalled agents restart automatically, and dependencies, PRs and CI are tracked; OpenAI cited a 500% increase in landed pull requests on some internal teams in three weeks and said it would not maintain Symphony as a standalone product."
+  sources:
+    - type: official
+      title: "An open-source spec for Codex orchestration: Symphony (OpenAI)"
+      url: https://openai.com/index/open-source-codex-orchestration-symphony
+    - type: repo
+      title: openai/symphony (GitHub)
+      url: https://github.com/openai/symphony
+- id: 2026-04-28-warp-open-source
+  date: 2026-04-28
+  category: opensource
+  importance: 4
+  region: us
+  org: Warp
+  tags:
+    - Warp
+    - Oz
+    - 开源
+    - Agent
+  title:
+    zh: Warp 客户端开源：AGPLv3 与 Oz 云平台
+    en: Warp open-sources its client under AGPLv3 alongside the Oz cloud platform
+  summary:
+    zh: Warp 于 2026 年 4 月 28 日宣布将 Agentic Development Environment 客户端以 AGPLv3 开源（warpui_core 与 warpui UI crates 采用 MIT），OpenAI 为开源仓库创始赞助方，贡献流程由闭源的 Oz 云 Agent 编排平台管理；Warp 称已有约 100 万活跃用户，开源仓库迅速获得约 3.6 万 Stars，服务端与 Oz 仍保持专有。
+    en: Warp announced on April 28, 2026 that its Agentic Development Environment client is open source under AGPLv3, with the warpui_core and warpui UI crates under MIT; OpenAI is founding sponsor of the repository and contributions are managed through Warp's proprietary Oz cloud agent orchestration platform, while Warp cited about 1 million active users, the repo quickly reached roughly 36,000 stars, and Warp's servers and Oz remain proprietary.
+  sources:
+    - type: official
+      title: Warp is now open-source (Warp)
+      url: https://www.warp.dev/blog/warp-is-now-open-source
+    - type: repo
+      title: warpdotdev/warp (GitHub)
+      url: https://github.com/warpdotdev/warp
+    - type: official
+      title: Warp reaches 1 million active users, launches Oz cloud platform (Warp Newsroom)
+      url: https://www.warp.dev/newsroom/2026/3/22/warp-reaches-one-million-active-users-launches-oz-cloud-platform
 - id: 2026-05-05-openai-gpt-5-5-instant
   date: 2026-05-05
   category: model
@@ -2529,6 +2655,30 @@
     - type: news
       title: 我国提出加快人工智能健康发展立法 专家建议（中国新闻网/法治日报）
       url: https://www.chinanews.com.cn/gn/2026/07-03/10651809.shtml
+- id: 2026-05-15-roo-code-sunset
+  date: 2026-05-15
+  category: business
+  importance: 3
+  region: us
+  org: Roo Code
+  tags:
+    - Roo Code
+    - Roomote
+    - Agent
+    - 开源
+  title:
+    zh: Roo Code 关停并归档，团队转向 Roomote
+    en: Roo Code shuts down and archives its extension to focus on Roomote
+  summary:
+    zh: Roo Code 于 2026 年 4 月宣布、并在 5 月 15 日正式关停 VS Code 扩展、Roo Code Cloud 与 Roo Code Router，归档开源仓库并退还余额；团队称该扩展累计安装量超过 300 万次，但认为 IDE 不是编码的未来，将全员转向 Slack 优先的云端 Agent 产品 Roomote，并建议用户迁移到曾衍生出 Roo 的 Cline。
+    en: Roo Code announced in April 2026 and completed on May 15 the shutdown of its VS Code extension, Roo Code Cloud and Roo Code Router, archiving the open-source repository and refunding balances; the team said the extension passed 3 million installs but argued IDEs are not the future of coding, pivoting to its Slack-first cloud agent Roomote and pointing users to Cline, the project from which Roo was forked.
+  sources:
+    - type: official
+      title: Sunsetting Roo Code (Extension, Cloud, and Router) (Roo Code Docs)
+      url: https://docs.roocode.com/sunset
+    - type: official
+      title: Roo Code hit 3 million installs. We are shutting it down to go all-in on Roomote (Matt Rubens on X)
+      url: https://x.com/mattrubens/status/2046636598859559114
 - id: 2026-05-19-deepmind-co-scientist-nature
   date: 2026-05-19
   category: research
@@ -3112,6 +3262,54 @@
     - type: paper
       title: "IndexShare: Efficient Sparse Attention Indexing (arXiv)"
       url: https://arxiv.org/abs/2603.12201
+- id: 2026-06-16-cursor-acquires-continue
+  date: 2026-06-16
+  category: business
+  importance: 3
+  region: us
+  org: Anysphere (Cursor), Continue
+  tags:
+    - Cursor
+    - Continue
+    - 收购
+    - 开源
+  title:
+    zh: Cursor 收购 Continue，开源项目停止维护
+    en: Cursor acquires Continue, ending active development of the open-source agent
+  summary:
+    zh: Cursor 母公司 Anysphere 于 2026 年 6 月中旬收购开源编码 Agent Continue（YC S23，2023 年发布，GitHub 约 3.4 万 Stars），交易金额未披露；Continue 主页改为“Continue has joined Cursor”，托管服务停运并设 7 月 15 日数据导出截止日，6 月 19 日发布最终 2.0.0 版本后仓库转为只读。
+    en: Cursor parent Anysphere acquired open-source coding agent Continue (YC S23, launched in 2023, about 34,000 GitHub stars) in mid-June 2026 for undisclosed terms; Continue's homepage changed to "Continue has joined Cursor", its hosted service wound down with a July 15 data-export deadline, and its final 2.0.0 release on June 19 left the repository read-only.
+  sources:
+    - type: official
+      title: Continue has joined Cursor (Continue)
+      url: https://continue.dev/
+    - type: repo
+      title: continuedev/continue (GitHub)
+      url: https://github.com/continuedev/continue
+    - type: news
+      title: Cursor acquires open source coding assistant Continue (The New Stack)
+      url: https://thenewstack.io/cursor-acquires-continue-coding/
+- id: 2026-06-17-jetbrains-junie-ga
+  date: 2026-06-17
+  category: model
+  importance: 4
+  region: eu
+  org: JetBrains
+  tags:
+    - Junie
+    - JetBrains
+    - Agent
+    - AI IDE
+  title:
+    zh: JetBrains Junie 结束测试正式可用
+    en: JetBrains makes its Junie coding agent generally available
+  summary:
+    zh: JetBrains 于 2026 年 6 月 17 日宣布编码 Agent Junie 结束测试正式可用，覆盖所有 JetBrains IDE 与 Junie CLI，并支持在 GitHub 与 GitLab CI 中运行；Junie 采用模型无关设计，.junie/ 中的 guidelines、skills 与 plans 可跨 IDE、终端和 CI 共享，JetBrains 引用 SWE-Rebench 称 Junie 以 61.6% resolved、72.7% pass@5 排名第一。
+    en: JetBrains made its coding agent Junie generally available on June 17, 2026 across all JetBrains IDEs and the Junie CLI, plus GitHub and GitLab CI; Junie is model-agnostic and shares guidelines, skills and plans from .junie/ across IDE, terminal and CI, with JetBrains citing SWE-Rebench where Junie ranked first at 61.6% resolved and 72.7% pass@5.
+  sources:
+    - type: official
+      title: "Junie: The JetBrains AI Coding Agent Leaves Beta (JetBrains)"
+      url: https://blog.jetbrains.com/junie/2026/06/junie-coding-agent-out-of-beta/
 - id: 2026-06-26-deepseek-dspark
   date: 2026-06-26
   category: opensource
@@ -3377,6 +3575,30 @@
     - type: official
       title: "OpenAI: GPT-Red: Unlocking Self-Improvement for Robustness"
       url: https://openai.com/index/unlocking-self-improvement-gpt-red/
+- id: 2026-07-15-anaconda-acquires-kilo
+  date: 2026-07-15
+  category: business
+  importance: 3
+  region: us
+  org: Anaconda, Kilo Code
+  tags:
+    - Kilo Code
+    - Anaconda
+    - 收购
+    - 开源
+  title:
+    zh: Anaconda 收购 Kilo Code
+    en: Anaconda acquires Kilo Code, an open-source agentic engineering platform
+  summary:
+    zh: Anaconda 于 2026 年 7 月 15 日宣布收购开源、模型无关的编码 Agent 平台 Kilo Code，交易金额未披露；Kilo 覆盖 VS Code、JetBrains、Web 与 CLI，被超过 300 万名开发者使用，支持 500 多种模型并每月编排近 10 万亿 tokens，收购后现有产品、定价与开源仓库保持不变。
+    en: Anaconda announced on July 15, 2026 that it had acquired Kilo Code, an open-source, model-agnostic agentic engineering platform, for undisclosed terms; Kilo spans VS Code, JetBrains, web and CLI, is used by more than 3 million developers, routes across 500+ models and orchestrates nearly 10 trillion tokens per month, with existing products, pricing and the open-source repo unchanged.
+  sources:
+    - type: official
+      title: Anaconda Acquires Kilo Code to Power the Trillion-Token Enterprise (Anaconda)
+      url: https://www.anaconda.com/press/anaconda-acquires-kilo-code
+    - type: official
+      title: "AI on Your Own Terms: Anaconda Acquires Kilo Code (Anaconda Blog)"
+      url: https://www.anaconda.com/blog/anaconda-acquires-kilo-code
 - id: 2026-07-16-waico-established-shanghai
   date: 2026-07-16
   category: policy
@@ -5288,6 +5510,33 @@
     - type: paper
       title: "An Open Recipe for IMO Gold: Training Nemotron for Olympiad Mathematics (arXiv:2609.10712)"
       url: https://arxiv.org/abs/2609.10712
+- id: 2026-10-08-tensorlake-npm-worm
+  date: 2026-10-08
+  category: policy
+  importance: 3
+  region: global
+  org: Tensorlake
+  tags:
+    - 安全事件
+    - Agent
+    - Shai-Hulud
+    - 供应链攻击
+  title:
+    zh: Tensorlake npm 包遭 Shai-Hulud 蠕虫攻击
+    en: Tensorlake npm package compromised with the Shai-Hulud worm
+  summary:
+    zh: 2026 年 10 月 8 日，AI Agent 沙箱平台 Tensorlake 的 TypeScript SDK npm 包 0.5.144 被植入 Shai-Hulud 蠕虫变种：preinstall 钩子运行约 856KB 混淆载荷，窃取 GitHub/npm 令牌、云与 Kubernetes/Vault 密钥、SSH 密钥、浏览器登录信息以及 Claude、Cursor、Windsurf 等 AI 工具配置，并写入 .claude/settings.json 与 .vscode/tasks.json 持久化；该版本带有有效构建溯源，已被下架，0.5.143 未受影响。
+    en: "On October 8, 2026, Tensorlake's TypeScript SDK npm package 0.5.144 was poisoned with a Shai-Hulud worm variant: a preinstall hook ran an 856 KB obfuscated payload stealing GitHub and npm tokens, cloud, Kubernetes and Vault secrets, SSH keys, browser logins and AI tool configs for Claude, Cursor and Windsurf, and wrote .claude/settings.json and .vscode/tasks.json for persistence; the release carried valid build provenance, was removed, and 0.5.143 was clean."
+  sources:
+    - type: repo
+      title: tensorlakeai/tensorlake malicious main commit (GitHub)
+      url: https://github.com/tensorlakeai/tensorlake/commit/e90c47bbb208e99cac8aa678405b2133f6cb3f52
+    - type: news
+      title: "Tensorlake npm Package Compromised: A Worm With a Hostage Token (StepSecurity)"
+      url: https://www.stepsecurity.io/blog/tensorlake-npm-compromised-hostage-token-worm
+    - type: news
+      title: tensorlake NPM package compromised with Shai Hulud worm (Aikido)
+      url: https://www.aikido.dev/blog/tensorlake-npm-package-compromised
 - id: 2026-10-12-muse-wonder
   date: 2026-10-12
   category: model
@@ -5849,6 +6098,33 @@
     - type: repo
       title: tencent/Hy4 (Hugging Face)
       url: https://huggingface.co/tencent/Hy4
+- id: 2026-11-04-meta-acquires-conductor
+  date: 2026-11-04
+  category: business
+  importance: 4
+  region: us
+  org: Meta, Conductor
+  tags:
+    - Meta
+    - Conductor
+    - 收购
+    - Agent
+  title:
+    zh: Meta 收购 Conductor：并行 Agent 工作台
+    en: Meta acquires Conductor, a workspace for running coding agents in parallel
+  summary:
+    zh: Meta 于 2026 年 11 月 4 日收购 Conductor，后者是 2025 年 7 月推出的 Mac 应用，可在隔离的 git worktree 中并行运行 Claude Code、Codex、Cursor 与 OpenCode 等编码 Agent；交易金额未披露，Conductor 团队加入 Meta Superintelligence Labs 开发下一代界面，Conductor Cloud 于 11 月 13 日转为只读、11 月 20 日关闭，本地版继续维护至 2027 年初。
+    en: Meta acquired Conductor on November 4, 2026, the Mac app launched in July 2025 for running coding agents such as Claude Code, Codex, Cursor and OpenCode in parallel across isolated git worktrees; terms were undisclosed, the team joined Meta Superintelligence Labs to build a next interface, Conductor Cloud went read-only on November 13 and shut down on November 20, and the local app continues until early 2027.
+  sources:
+    - type: official
+      title: Conductor is joining Meta (Conductor)
+      url: https://conductor.build/announcement
+    - type: official
+      title: "0.93.0: Conductor is joining Meta (Conductor Changelog)"
+      url: https://conductor.build/changelog/0.93.0-conductor-is-joining-meta
+    - type: news
+      title: Meta acquires AI coding startup Conductor (TechCrunch)
+      url: https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/
 - id: 2026-11-05-google-gemini-omni-1-2-flash
   date: 2026-11-05
   category: model

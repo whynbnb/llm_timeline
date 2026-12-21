@@ -449,6 +449,30 @@
     - type: official
       title: Introducing the next generation of Claude (Anthropic)
       url: https://www.anthropic.com/news/claude-3-family
+- id: 2024-03-13-opendevin-open-source
+  date: 2024-03-13
+  category: opensource
+  importance: 3
+  region: us
+  org: OpenHands (OpenDevin)
+  tags:
+    - OpenHands
+    - OpenDevin
+    - Agent
+    - 开源
+  title:
+    zh: OpenDevin 开源：复现 Devin 的开放编码 Agent
+    en: OpenDevin launches as an open-source answer to Devin
+  summary:
+    zh: OpenDevin 于 2024 年 3 月 13 日在 GitHub 开源，目标是复现并改进 Cognition 的 Devin 自主软件工程能力，采用 MIT 许可，支持读写文件、运行终端命令、浏览网页与执行多步开发任务；项目后更名为 OpenHands，截至 2026 年 12 月 GitHub Stars 超过 9.5 万。
+    en: OpenDevin was open-sourced on GitHub on March 13, 2024 to replicate and improve on Cognition's Devin autonomous software engineering agent, under the MIT license with file editing, terminal commands, web browsing and multi-step task execution; renamed OpenHands, it had over 95,000 GitHub stars by December 2026.
+  sources:
+    - type: repo
+      title: OpenHands/OpenHands (GitHub)
+      url: https://github.com/OpenHands/OpenHands
+    - type: official
+      title: OpenHands 官网
+      url: https://www.openhands.dev/
 - id: 2024-03-17-xai-grok-1-open-weights
   date: 2024-03-17
   category: opensource
@@ -1645,6 +1669,27 @@
     - type: gov
       title: 人工智能全球治理上海宣言（全文，中华人民共和国外交部）
       url: https://www.mfa.gov.cn/wjb_673085/zzjg_673183/jks_674633/fywj_674643/202407/t20240704_11448293.shtml
+- id: 2024-07-06-cline-open-source
+  date: 2024-07-06
+  category: opensource
+  importance: 3
+  region: us
+  org: Cline
+  tags:
+    - Cline
+    - Agent
+    - 开源
+    - VS Code
+  title:
+    zh: Cline 开源：VS Code 内的自主编码 Agent
+    en: Cline launches as an open-source autonomous coding agent for VS Code
+  summary:
+    zh: Cline（最初名为 Claude Dev）于 2024 年 7 月 6 日在 GitHub 开源，作为 VS Code 扩展可读取与编辑文件、运行终端命令、使用浏览器并逐步请求用户批准，采用 Apache-2.0 许可；截至 2026 年 12 月 GitHub Stars 超过 7.2 万。
+    en: Cline, originally launched as Claude Dev, was open-sourced on GitHub on July 6, 2024 as a VS Code extension that reads and edits files, runs terminal commands, uses a browser and asks for user approval step by step, under Apache-2.0; by December 2026 it had over 72,000 GitHub stars.
+  sources:
+    - type: repo
+      title: cline/cline (GitHub)
+      url: https://github.com/cline/cline
 - id: 2024-07-16-anthropic-claude-android
   date: 2024-07-16
   category: model
@@ -3058,6 +3103,30 @@
     - type: official
       title: 腾讯公布二零二四年第三季业绩（腾讯官网新闻稿）
       url: https://static.www.tencent.com/uploads/2024/11/13/309f975d755016a10be34254968a1651.pdf
+- id: 2024-11-13-windsurf-editor-launch
+  date: 2024-11-13
+  category: model
+  importance: 4
+  region: us
+  org: Codeium (Windsurf)
+  tags:
+    - Windsurf
+    - Cascade
+    - Agent
+    - AI IDE
+  title:
+    zh: Codeium 推出 Windsurf Editor 与 Cascade
+    en: Codeium launches the Windsurf Editor and its Cascade agent
+  summary:
+    zh: 2024 年 11 月 13 日，Codeium 发布基于 VS Code 分支的 Windsurf Editor，称为首个 Agentic IDE，核心是名为 Cascade 的协作式编程 Agent，可实时理解开发者操作、调用工具并执行多步编码；发布初期对个人开发者限时免费，Windsurf 后于 2025 年 7 月被 Cognition 收购。
+    en: On November 13, 2024, Codeium launched the Windsurf Editor, a VS Code fork it called the first agentic IDE, centered on a collaborative coding agent named Cascade that follows developer actions in real time, uses tools and executes multi-step coding work; it was free for individual developers for a limited time, and Windsurf was acquired by Cognition in July 2025.
+  sources:
+    - type: official
+      title: Windsurf Launch (Windsurf)
+      url: https://devin.ai/blog/windsurf-launch
+    - type: news
+      title: Codeium Introduces the Windsurf Editor, Enabling Developers to Work with AI Flows (WebWire)
+      url: https://www.webwire.com/ViewPressRel.asp?aId=329485
 - id: 2024-11-20-deepmind-alphaqubit
   date: 2024-11-20
   category: research
