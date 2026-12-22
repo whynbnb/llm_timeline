@@ -70,12 +70,23 @@ const familyData = lineageFamilies
     const familyName = localized(family.name);
     const familySummary = localized(family.summary);
     const search = [family.name.zh, family.name.en, familyName, family.org].join(' ').toLowerCase();
+    const seenNav = new Set<string>();
+    const navNodes: typeof allNodes = [];
+    for (const tr of tracks) {
+      for (const n of tr.nodes) {
+        if (seenNav.has(n.eventId)) continue;
+        seenNav.add(n.eventId);
+        navNodes.push(n);
+      }
+    }
+    navNodes.sort((a, b) => a.date.localeCompare(b.date) || a.label.localeCompare(b.label));
     return {
       id: family.id,
       name: familyName,
       org: family.org,
       summary: familySummary,
       tracks,
+      navNodes,
       nodeCount: allNodes.length,
       firstDate: dates[0] ?? '',
       lastDate: dates[dates.length - 1] ?? '',
@@ -85,8 +96,32 @@ const familyData = lineageFamilies
   .filter((f) => f.tracks.length > 0);
 
 const orgs = [...new Set(familyData.map((f) => f.org))];
+const orgGroups: Array<{ org: string; families: typeof familyData; nodeCount: number }> = [];
+for (const f of familyData) {
+  let group = orgGroups.find((g) => g.org === f.org);
+  if (!group) {
+    group = { org: f.org, families: [], nodeCount: 0 };
+    orgGroups.push(group);
+  }
+  group.families.push(f);
+  group.nodeCount += f.nodeCount;
+}
 const totalNodes = familyData.reduce((n, f) => n + f.nodeCount, 0);
 const totalTracks = familyData.reduce((n, f) => n + f.tracks.length, 0);
+const allNodeDates = familyData
+  .flatMap((f) => f.tracks.flatMap((tr) => tr.nodes.map((n) => n.date)))
+  .filter(Boolean)
+  .sort();
+const mapMinDate = allNodeDates[0] || '';
+const mapMaxDate = allNodeDates[allNodeDates.length - 1] || '';
+const mapMinMs = mapMinDate ? Date.parse(`${mapMinDate}T00:00:00Z`) : 0;
+const mapMaxMs = mapMaxDate ? Date.parse(`${mapMaxDate}T00:00:00Z`) : 1;
+const mapPos = (date: string) => {
+  if (!date || !mapMaxMs) return 50;
+  const ms = Date.parse(`${date}T00:00:00Z`);
+  const pct = mapMinMs === mapMaxMs ? 50 : ((ms - mapMinMs) / (mapMaxMs - mapMinMs)) * 100;
+  return Math.max(1.5, Math.min(98.5, pct));
+};
 
 const referencedIds = new Set(familyData.flatMap((f) => f.tracks.flatMap((tr) => tr.nodes.map((n) => n.eventId))));
 const lineageEvents: Record<string, unknown> = {};
@@ -202,6 +237,97 @@ const clientI18n = {
       </div>
     </section>
 
+    <section class="lineage-map-wrap" id="lineage-map" aria-labelledby="lineage-map-title">
+      <div class="container">
+        <details class="lineage-map-details" id="lineage-map-details" open>
+          <summary class="lineage-map-summary">
+            <span class="lineage-map-heading">
+              <span class="lineage-map-title" id="lineage-map-title">{t.lineageMapTitle}</span>
+              <span class="lineage-map-sub">{familyData.length} {t.lineageFamilyCountUnit} · {totalNodes} {t.lineageVersionsUnit}</span>
+            </span>
+            <span class="lineage-map-range">{mapMinDate.slice(0, 4)} → {mapMaxDate.slice(0, 4)}</span>
+          </summary>
+          <div class="lineage-map-body">
+            <div class="lineage-map-legend" aria-hidden="true">
+              {CATEGORY_KEYS.map((k) => (
+                <span class="lineage-map-legend-item">
+                  <i style={`--dot:${catColor[k]}`}></i>
+                  {t.categories[k]}
+                </span>
+              ))}
+            </div>
+            <div class="lineage-map-groups">
+              {orgGroups.map((g) => (
+                <section class="lineage-map-group">
+                  <header class="lineage-map-group-head">
+                    <h3>{g.org}</h3>
+                    <span>{g.families.length} {t.lineageFamilyCountUnit} · {g.nodeCount} {t.lineageVersionsUnit}</span>
+                  </header>
+                  <div class="lineage-map-families">
+                    {g.families.map((f) => (
+                      <button
+                        class="lineage-map-family"
+                        type="button"
+                        data-jump={f.id}
+                        title={`${f.name} · ${f.firstDate} — ${f.lastDate}`}
+                      >
+                        <span class="lineage-map-family-name">{f.name}</span>
+                        <span class="lineage-map-strip" aria-hidden="true">
+                          {f.tracks.flatMap((tr) => tr.nodes).map((n) => (
+                            <i
+                              class="lineage-map-dot"
+                              style={`left:${mapPos(n.date).toFixed(1)}%;--dot:${catColor[n.category] ?? 'var(--accent)'}`}
+                            ></i>
+                          ))}
+                        </span>
+                        <span class="lineage-map-count">{f.nodeCount}</span>
+                      </button>
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+            <p class="lineage-map-note">{t.lineageMapNote}</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <div class="lineage-quicknav" id="lineage-quicknav" aria-label={t.lineageNavDirectory}>
+      <div class="container lineage-quicknav-inner">
+        <button class="quicknav-map-btn" id="lineage-nav-map" type="button" title={t.lineageMapTitle}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M6 11l6-6 6 6"></path>
+          </svg>
+          <span>{t.lineageBackToMap}</span>
+        </button>
+        <div class="quicknav-jump">
+          <button class="quicknav-arrow" id="lineage-prev-family" type="button" aria-label={t.lineagePrevFamily} title={t.lineagePrevFamily}>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+          </button>
+          <select class="quicknav-select" id="lineage-jump-select" aria-label={t.lineageJumpLabel}>
+            <option value="">{t.lineageJumpPlaceholder}</option>
+            {orgGroups.map((g) => (
+              <optgroup label={g.org}>
+                {g.families.map((f) => (
+                  <option value={f.id}>{f.name}</option>
+                ))}
+              </optgroup>
+            ))}
+          </select>
+          <button class="quicknav-arrow" id="lineage-next-family" type="button" aria-label={t.lineageNextFamily} title={t.lineageNextFamily}>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+          </button>
+        </div>
+        <button class="quicknav-dir-btn" id="lineage-open-nav" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"></path>
+          </svg>
+          <span>{t.lineageNavDirectory}</span>
+        </button>
+      </div>
+    </div>
+
     <section class="lineage-toolbar-wrap" aria-label={t.lineageTitle}>
       <div class="container">
         <div class="toolbar lineage-toolbar">
@@ -237,25 +363,6 @@ const clientI18n = {
         </div>
       </div>
     </section>
-
-    <nav class="lineage-index-wrap" aria-label={t.lineageIndexLabel}>
-      <div class="container">
-        <details class="lineage-index-details" id="lineage-index-details">
-          <summary class="lineage-index-summary">
-            <span>{t.lineageIndexLabel}</span>
-            <span class="lineage-index-hint">{familyData.length} {t.lineageFamilyCountUnit}</span>
-          </summary>
-          <div class="lineage-index" id="lineage-index">
-            {familyData.map((f) => (
-              <button class="lineage-index-item" type="button" data-jump={f.id}>
-                {f.name}
-                <span class="lineage-index-count">{f.nodeCount}</span>
-              </button>
-            ))}
-          </div>
-        </details>
-      </div>
-    </nav>
 
     <section id="lineage-list" class="lineage-list container">
       {familyData.map((f) => (
@@ -375,6 +482,63 @@ const clientI18n = {
     </div>
   </aside>
 
+  <div class="lineage-nav-overlay" id="lineage-nav-overlay" hidden>
+    <div class="lineage-nav-backdrop" data-nav-close></div>
+    <aside class="lineage-nav-drawer" id="lineage-nav-drawer" role="dialog" aria-modal="true" aria-labelledby="lineage-nav-title" tabindex="-1">
+      <header class="lineage-nav-head">
+        <div>
+          <h2 class="lineage-nav-title" id="lineage-nav-title">{t.lineageNavDirectory}</h2>
+          <p class="lineage-nav-hint">{t.lineageNavHint}</p>
+        </div>
+        <button class="lineage-nav-close" id="lineage-nav-close" type="button" aria-label={t.closeLabel}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </header>
+      <label class="lineage-nav-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+        <input id="lineage-nav-search" type="search" placeholder={t.lineageNavSearchPlaceholder} autocomplete="off" spellcheck="false" />
+      </label>
+      <div class="lineage-nav-list" id="lineage-nav-list">
+        {orgGroups.map((g) => (
+          <section class="lineage-nav-group" data-nav-group data-search={g.org.toLowerCase()}>
+            <h3 class="lineage-nav-group-title">
+              {g.org}
+              <span>{g.nodeCount} {t.lineageVersionsUnit}</span>
+            </h3>
+            {g.families.map((f) => (
+              <div class="lineage-nav-family" data-nav-family={f.id} data-search={f.search}>
+                <button class="lineage-nav-family-btn" type="button" data-jump={f.id}>
+                  <span class="lineage-nav-family-name">{f.name}</span>
+                  <span class="lineage-nav-family-count">{f.nodeCount} {t.lineageVersionsUnit}</span>
+                </button>
+                <div class="lineage-nav-models">
+                  {f.navNodes.map((n) => (
+                    <button
+                      class="lineage-nav-model"
+                      type="button"
+                      data-nav-model={n.eventId}
+                      data-search={`${n.search} ${n.date}`}
+                      title={n.title}
+                    >
+                      <span class="lineage-nav-model-label">{n.label}</span>
+                      <span class="lineage-nav-model-date">{n.date}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </section>
+        ))}
+        <p class="lineage-nav-empty" id="lineage-nav-empty" hidden>{t.lineageEmpty}</p>
+      </div>
+    </aside>
+  </div>
+
   <footer class="footer">
     <div class="container footer-inner">
       <span>{t.siteName} · {t.axisNavLineage}</span>
@@ -393,7 +557,15 @@ const clientI18n = {
       const $$ = (sel) => Array.from(document.querySelectorAll(sel));
       const norm = (s) => (s || '').toLowerCase().trim();
 
-      const state = { query: '', org: 'all', asOf: '', favorites: new Set(), selectedId: null };
+      const state = {
+        query: '',
+        org: 'all',
+        asOf: '',
+        favorites: new Set(),
+        selectedId: null,
+        currentFamily: '',
+        autoScrollTarget: '',
+      };
       try {
         state.asOf = window.__getAsOf ? window.__getAsOf() : '';
       } catch (e) {}
@@ -491,7 +663,6 @@ const clientI18n = {
       const orgChips = $('#lineage-org-chips');
       const countEl = $('#lineage-count');
       const emptyEl = $('#lineage-empty');
-      const indexEl = $('#lineage-index');
       const families = $$('.lineage-family-card');
       const allSteps = $$('.lineage-step');
       const TOTAL_NODES = allSteps.length;
@@ -558,15 +729,6 @@ const clientI18n = {
             I18N.text.versions + ' · ' + visibleFamilies + ' ' + I18N.text.of + ' ' + TOTAL_FAMILIES + ' ' + I18N.text.families;
         }
         if (emptyEl) emptyEl.hidden = visibleNodes !== 0;
-        if (indexEl) {
-          Array.from(indexEl.querySelectorAll('.lineage-index-item')).forEach((item) => {
-            const id = item.dataset.jump || '';
-            const fam = families.find((f) => f.dataset.family === id);
-            const hidden = !fam || fam.classList.contains('is-hidden');
-            item.classList.toggle('is-hidden', hidden);
-            item.disabled = hidden;
-          });
-        }
         const statNodes = $('#lineage-stat-nodes');
         if (statNodes) statNodes.textContent = String(visibleNodes);
         const statFamilies = $('#lineage-stat-families');
@@ -608,27 +770,203 @@ const clientI18n = {
 
       $('#lineage-reset').addEventListener('click', resetFilters);
 
-      if (indexEl) {
-        indexEl.addEventListener('click', (ev) => {
-          const item = ev.target.closest('.lineage-index-item');
-          if (!item) return;
-          const id = item.dataset.jump || '';
-          let fam = families.find((f) => f.dataset.family === id);
-          if (!fam) return;
-          if (fam.classList.contains('is-hidden')) {
-            resetFilters();
-            fam = families.find((f) => f.dataset.family === id);
-          }
-          if (!fam) return;
-          if (fam.classList.contains('is-collapsed')) setCollapsed(fam, false);
-          const details = $('#lineage-index-details');
-          if (details) details.open = false;
-          fam.scrollIntoView({
-            behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
-            block: 'start',
+      // ---------- overview map, sticky jump bar & directory drawer ----------
+      const navSelect = $('#lineage-jump-select');
+      const navPrev = $('#lineage-prev-family');
+      const navNext = $('#lineage-next-family');
+      const navOverlay = $('#lineage-nav-overlay');
+      const navDrawer = $('#lineage-nav-drawer');
+      const navSearch = $('#lineage-nav-search');
+      const navList = $('#lineage-nav-list');
+      const navEmpty = $('#lineage-nav-empty');
+      const mapDetails = $('#lineage-map-details');
+      const listEl = $('#lineage-list');
+      let lastNavFocus = null;
+      let navOverflowSave = '';
+      let autoScrollTimer = 0;
+
+      const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function updateStickyOffset() {
+        const topbar = document.querySelector('.topbar');
+        if (!topbar) return;
+        document.documentElement.style.setProperty('--lineage-sticky-top', topbar.offsetHeight + 'px');
+      }
+
+      function selectFamilyValue(id) {
+        if (!navSelect) return;
+        navSelect.value = id || '';
+        const opt = navSelect.options[navSelect.selectedIndex];
+        navSelect.title = opt && id ? opt.textContent : '';
+      }
+
+      function jumpToFamily(id, opts) {
+        if (!id) return;
+        let fam = families.find((f) => f.dataset.family === id);
+        if (!fam) return;
+        if (fam.classList.contains('is-hidden')) {
+          resetFilters();
+          fam = families.find((f) => f.dataset.family === id);
+        }
+        if (!fam) return;
+        if (fam.classList.contains('is-collapsed')) setCollapsed(fam, false);
+        if (navOverlay && !navOverlay.hidden) closeNav();
+        state.currentFamily = id;
+        state.autoScrollTarget = id;
+        selectFamilyValue(id);
+        fam.scrollIntoView({
+          behavior: opts && opts.instant ? 'auto' : reduceMotion() ? 'auto' : 'smooth',
+          block: 'start',
+        });
+        clearTimeout(autoScrollTimer);
+        autoScrollTimer = setTimeout(
+          () => {
+            state.autoScrollTarget = '';
+            updateCurrentFamily();
+          },
+          opts && opts.instant ? 40 : reduceMotion() ? 80 : 700
+        );
+        fam.classList.add('is-target');
+        clearTimeout(fam._targetTimer);
+        fam._targetTimer = setTimeout(() => fam.classList.remove('is-target'), 1400);
+        if (opts && opts.eventId) openPanel(opts.eventId);
+      }
+
+      function visibleFamilyIds() {
+        return families
+          .filter((f) => !f.classList.contains('is-hidden'))
+          .map((f) => f.dataset.family || '')
+          .filter(Boolean);
+      }
+
+      function moveFamily(delta) {
+        const ids = visibleFamilyIds();
+        if (!ids.length) return;
+        const idx = ids.indexOf(state.currentFamily);
+        const next = idx === -1 ? (delta > 0 ? 0 : ids.length - 1) : (idx + delta + ids.length) % ids.length;
+        jumpToFamily(ids[next]);
+      }
+
+      let currentScrollRaf = 0;
+      function updateCurrentFamily() {
+        currentScrollRaf = 0;
+        if (state.autoScrollTarget) return;
+        const visible = families.filter((f) => !f.classList.contains('is-hidden'));
+        if (!visible.length) return;
+        const stickyTop =
+          parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--lineage-sticky-top')) || 60;
+        const threshold = stickyTop + 90;
+        if (listEl && listEl.getBoundingClientRect().top > threshold) {
+          state.currentFamily = '';
+          selectFamilyValue('');
+          return;
+        }
+        let current = visible[0].dataset.family || '';
+        for (const fam of visible) {
+          if (fam.getBoundingClientRect().top <= threshold) current = fam.dataset.family || '';
+          else break;
+        }
+        if (current !== state.currentFamily) {
+          state.currentFamily = current;
+          selectFamilyValue(current);
+        }
+      }
+      window.addEventListener(
+        'scroll',
+        () => {
+          if (!currentScrollRaf) currentScrollRaf = requestAnimationFrame(updateCurrentFamily);
+        },
+        { passive: true }
+      );
+      window.addEventListener('resize', () => {
+        updateStickyOffset();
+        updateCurrentFamily();
+      });
+
+      if (navSelect) {
+        navSelect.addEventListener('change', () => {
+          if (navSelect.value) jumpToFamily(navSelect.value);
+        });
+      }
+      if (navPrev) navPrev.addEventListener('click', () => moveFamily(-1));
+      if (navNext) navNext.addEventListener('click', () => moveFamily(1));
+
+      const mapButton = $('#lineage-nav-map');
+      if (mapButton) {
+        mapButton.addEventListener('click', () => {
+          if (mapDetails) mapDetails.open = true;
+          const mapEl = $('#lineage-map');
+          if (mapEl) mapEl.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
+        });
+      }
+
+      function filterNav() {
+        if (!navList) return;
+        const tokens = norm(navSearch ? navSearch.value : '').split(/\s+/).filter(Boolean);
+        let visibleModels = 0;
+        $$('.lineage-nav-group').forEach((group) => {
+          const gHay = group.dataset.search || '';
+          let groupVisible = 0;
+          group.querySelectorAll('.lineage-nav-family').forEach((fam) => {
+            const fHay = fam.dataset.search || '';
+            let famVisible = 0;
+            fam.querySelectorAll('.lineage-nav-model').forEach((model) => {
+              const hay = gHay + ' ' + fHay + ' ' + (model.dataset.search || '');
+              const match = !tokens.length || tokens.every((token) => hay.includes(token));
+              model.classList.toggle('is-hidden', !match);
+              if (match) famVisible++;
+            });
+            fam.classList.toggle('is-hidden', famVisible === 0);
+            if (famVisible > 0) {
+              groupVisible++;
+              visibleModels += famVisible;
+            }
           });
-          fam.classList.add('is-target');
-          setTimeout(() => fam.classList.remove('is-target'), 1400);
+          group.classList.toggle('is-hidden', groupVisible === 0);
+        });
+        if (navEmpty) navEmpty.hidden = visibleModels !== 0;
+      }
+
+      function openNav() {
+        if (!navOverlay) return;
+        lastNavFocus = document.activeElement;
+        navOverlay.hidden = false;
+        navOverlay.classList.add('is-open');
+        navOverflowSave = document.body.style.overflow;
+        document.body.style.overflow = 'hidden';
+        if (navSearch) {
+          navSearch.value = '';
+          filterNav();
+          try {
+            navSearch.focus();
+          } catch (e) {}
+        } else {
+          try {
+            if (navDrawer) navDrawer.focus({ preventScroll: true });
+          } catch (e) {}
+        }
+      }
+
+      function closeNav() {
+        if (!navOverlay || navOverlay.hidden) return;
+        navOverlay.hidden = true;
+        navOverlay.classList.remove('is-open');
+        document.body.style.overflow = navOverflowSave || '';
+        navOverflowSave = '';
+        try {
+          if (lastNavFocus && typeof lastNavFocus.focus === 'function') lastNavFocus.focus();
+        } catch (e) {}
+        lastNavFocus = null;
+      }
+
+      const openNavBtn = $('#lineage-open-nav');
+      const closeNavBtn = $('#lineage-nav-close');
+      if (openNavBtn) openNavBtn.addEventListener('click', openNav);
+      if (closeNavBtn) closeNavBtn.addEventListener('click', closeNav);
+      if (navSearch) navSearch.addEventListener('input', filterNav);
+      if (navOverlay) {
+        navOverlay.addEventListener('click', (ev) => {
+          if (ev.target.closest('[data-nav-close]')) closeNav();
         });
       }
 
@@ -837,6 +1175,23 @@ const clientI18n = {
       }
 
       document.addEventListener('click', (ev) => {
+        const navModelBtn = ev.target.closest('[data-nav-model]');
+        if (navModelBtn) {
+          ev.preventDefault();
+          const famEl = navModelBtn.closest('.lineage-nav-family');
+          jumpToFamily(famEl ? famEl.dataset.navFamily : '', { eventId: navModelBtn.dataset.navModel });
+          return;
+        }
+        const jumpBtn = ev.target.closest('[data-jump]');
+        if (jumpBtn) {
+          ev.preventDefault();
+          jumpToFamily(jumpBtn.dataset.jump);
+          return;
+        }
+        if (ev.target.closest('[data-nav-close]')) {
+          closeNav();
+          return;
+        }
         const collapseBtn = ev.target.closest('[data-collapse]');
         if (collapseBtn) {
           const fam = collapseBtn.closest('.lineage-family-card');
@@ -900,6 +1255,7 @@ const clientI18n = {
           closePanel();
         }
         applyFilter();
+        requestAnimationFrame(updateCurrentFamily);
       });
 
       window.addEventListener('storage', (ev) => {
@@ -915,10 +1271,38 @@ const clientI18n = {
       });
 
       document.addEventListener('keydown', (ev) => {
+        const navOpen = !!(navOverlay && !navOverlay.hidden);
         if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === 'k') {
           ev.preventDefault();
-          searchInput.focus();
-          searchInput.select();
+          const target = navOpen && navSearch ? navSearch : searchInput;
+          target.focus();
+          if (typeof target.select === 'function') target.select();
+          return;
+        }
+        if (ev.key === 'Tab' && navOpen) {
+          const scope = navDrawer || navOverlay;
+          const items = Array.from(
+            scope.querySelectorAll(
+              'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])'
+            )
+          ).filter((n) => !n.hidden && n.getClientRects().length > 0);
+          if (items.length) {
+            const first = items[0];
+            const last = items[items.length - 1];
+            const inside = scope.contains(document.activeElement);
+            if (ev.shiftKey && (!inside || document.activeElement === first)) {
+              ev.preventDefault();
+              last.focus();
+            } else if (!ev.shiftKey && (!inside || document.activeElement === last)) {
+              ev.preventDefault();
+              first.focus();
+            }
+          }
+          return;
+        }
+        if (ev.key === 'Escape' && navOpen) {
+          ev.preventDefault();
+          closeNav();
           return;
         }
         if (ev.key === 'Tab' && panel.classList.contains('is-open')) {
@@ -953,12 +1337,15 @@ const clientI18n = {
         }
       });
 
+      updateStickyOffset();
+      if (mapDetails && window.matchMedia('(max-width: 760px)').matches) mapDetails.open = false;
       loadFavorites();
       Array.from(orgChips.querySelectorAll('.chip')).forEach((c) => {
         c.setAttribute('aria-pressed', c.classList.contains('is-active') ? 'true' : 'false');
       });
       syncFavUI();
       applyFilter();
+      updateCurrentFamily();
 
       const initialId = eventIdFromHash();
       if (initialId && DATA[initialId]) {
