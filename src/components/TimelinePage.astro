@@ -5,6 +5,7 @@ import { events, groupByYearMonth, computeStats } from '../lib/events';
 import { getUI } from '../lib/i18n';
 import { CATEGORIES, CATEGORY_KEYS, REGION_KEYS, SOURCE_TYPES } from '../lib/schema';
 import { getEventFacts } from '../lib/facts';
+import { getEventLineage } from '../lib/lineage';
 import type { Locale } from '../lib/types';
 import type { TimelineEvent } from '../lib/schema';
 
@@ -54,6 +55,8 @@ const levelLabels: Record<number, string> = {
   4: t.levelMajor,
   3: t.levelNotable,
 };
+
+const lineageByEvent = new Map(events.map((e) => [e.id, getEventLineage(e.id, locale)]));
 
 const cardGroups = grouped.map((yg) => ({
   year: yg.year,
@@ -107,6 +110,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         <a id="nav-timeline" href="#timeline">{locale === 'zh' ? '时间线' : 'Timeline'}</a>
         <a id="nav-cards" href="#cards">{locale === 'zh' ? '卡片' : 'Cards'}</a>
         <a href="axis/index.html">{locale === 'zh' ? '时间轴' : 'Time Axis'}</a>
+        <a href="lineage/index.html">{t.axisNavLineage}</a>
         <a href="#about">{locale === 'zh' ? '关于' : 'About'}</a>
       </nav>
       <div class="topbar-actions">
@@ -439,6 +443,31 @@ function sourceTypeSummary(e: TimelineEvent) {
                                   </dl>
                                 </section>
                               ))}
+                            </div>
+                          )}
+
+                          {(lineageByEvent.get(e.id) ?? []).length > 0 && (
+                            <div class="event-lineage" hidden>
+                              <h5 class="lineage-heading">{t.axisNavLineage}</h5>
+                              {(lineageByEvent.get(e.id) ?? []).map((rel) => (
+                                <div class="lineage-rel">
+                                  <span class="lineage-family">{rel.familyName}</span>
+                                  <div class="lineage-nodes">
+                                    {rel.previous && (
+                                      <a class="lineage-node is-prev" href={`#event-${rel.previous.id}`} data-lineage-id={rel.previous.id}>
+                                        <span class="lineage-arrow">←</span>{rel.previous.label}
+                                      </a>
+                                    )}
+                                    <span class="lineage-node is-current">{rel.current.label}</span>
+                                    {rel.next && (
+                                      <a class="lineage-node is-next" href={`#event-${rel.next.id}`} data-lineage-id={rel.next.id}>
+                                        {rel.next.label}<span class="lineage-arrow">→</span>
+                                      </a>
+                                    )}
+                                  </div>
+                                </div>
+                              ))}
+                              <a class="lineage-all" href="lineage/index.html">{t.lineageOpen}</a>
                             </div>
                           )}
                         </div>
@@ -1434,6 +1463,13 @@ function sourceTypeSummary(e: TimelineEvent) {
           detailBody.appendChild(factsClone);
         }
 
+        const lineageSrc = src.querySelector('.event-lineage');
+        if (lineageSrc) {
+          const lineageClone = lineageSrc.cloneNode(true);
+          lineageClone.hidden = false;
+          detailBody.appendChild(lineageClone);
+        }
+
         const sourcesLabel = src.querySelector('.sources-label');
         const sourceAnchors = Array.from(src.querySelectorAll('.source-list .source'));
         detailBody.appendChild(
@@ -1488,6 +1524,13 @@ function sourceTypeSummary(e: TimelineEvent) {
         syncDetailHash('');
         if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
       }
+
+      detailBody.addEventListener('click', (ev) => {
+        const link = ev.target.closest('a[data-lineage-id]');
+        if (!link) return;
+        ev.preventDefault();
+        openDetail(link.dataset.lineageId);
+      });
 
       // open detail from cards view (explicit button, or clicking the card body)
       document.addEventListener('click', (ev) => {

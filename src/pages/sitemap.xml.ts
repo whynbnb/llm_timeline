@@ -7,8 +7,10 @@ export const GET: APIRoute = () => {
   const urls = [
     { loc: SITE_ROOT, priority: '1.0' },
     { loc: `${SITE_ROOT}axis/`, priority: '0.9' },
+    { loc: `${SITE_ROOT}lineage/`, priority: '0.8' },
     { loc: `${SITE_ROOT}en/`, priority: '0.8' },
     { loc: `${SITE_ROOT}en/axis/`, priority: '0.8' },
+    { loc: `${SITE_ROOT}en/lineage/`, priority: '0.7' },
   ];
   const body = [
     '<?xml version="1.0" encoding="UTF-8"?>',

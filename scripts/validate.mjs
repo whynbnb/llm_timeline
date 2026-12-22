@@ -32,6 +32,7 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const errors = [];
 const warnings = [];
 const seenIds = new Map();
+const eventDates = new Map();
 const seenZhTitles = new Map();
 let total = 0;
 const catCount = {};
@@ -97,6 +98,7 @@ for (const file of files) {
         warn(file, id, `not sorted ascending by date (${e.date} after ${prevDate})`);
       }
       prevDate = e.date;
+      if (typeof id === 'string') eventDates.set(id, e.date);
       const year = Number(e.date.slice(0, 4));
       const fileYear = file.replace(/\.ya?ml$/, '');
       if (/^\d{4}$/.test(fileYear) && Number(fileYear) !== year) {
@@ -318,10 +320,78 @@ for (const file of files) {
   });
 }
 
+// Validate event lineage relationships (src/data/lineage.yaml)
+let lineageNodes = 0;
+let lineageFamilies = 0;
+try {
+  const lineage = parse(readFileSync(join(root, 'src/data/lineage.yaml'), 'utf8'));
+  if (!Array.isArray(lineage)) {
+    errors.push('src/data/lineage.yaml: top-level YAML must be a list of families');
+  } else {
+    lineageFamilies = lineage.length;
+    const familyIds = new Set();
+    for (const family of lineage) {
+      if (!family || typeof family !== 'object') {
+        errors.push('src/data/lineage.yaml: family must be an object');
+        continue;
+      }
+      const fid = family.id;
+      const label = `src/data/lineage.yaml [${fid || '?'}]`;
+      if (typeof fid !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(fid)) {
+        errors.push(`${label}: id must be lowercase letters, digits and hyphens`);
+      } else if (familyIds.has(fid)) {
+        errors.push(`${label}: duplicate family id`);
+      } else {
+        familyIds.add(fid);
+      }
+      if (!family.name || typeof family.name !== 'object' || !['zh', 'en'].every((l) => typeof family.name[l] === 'string' && family.name[l].trim())) {
+        errors.push(`${label}: name.zh and name.en are required`);
+      }
+      if (typeof family.org !== 'string' || !family.org.trim()) {
+        errors.push(`${label}: org is required`);
+      }
+      if (!Array.isArray(family.nodes) || family.nodes.length === 0) {
+        errors.push(`${label}: nodes must be a non-empty list`);
+        continue;
+      }
+      const seenNodes = new Set();
+      let prev = '';
+      family.nodes.forEach((node, ni) => {
+        const nlabel = `${label}.nodes[${ni}]`;
+        if (!node || typeof node !== 'object') {
+          errors.push(`${nlabel}: node must be an object`);
+          return;
+        }
+        const eventId = node.event;
+        if (typeof eventId !== 'string' || !seenIds.has(eventId)) {
+          errors.push(`${nlabel}: unknown event id "${eventId}"`);
+          return;
+        }
+        if (seenNodes.has(eventId)) {
+          errors.push(`${nlabel}: duplicate event id "${eventId}" in family`);
+        }
+        seenNodes.add(eventId);
+        if (typeof node.label !== 'string' || !node.label.trim()) {
+          errors.push(`${nlabel}: label is required`);
+        }
+        const date = eventDates.get(eventId) || '';
+        if (prev && date < prev) {
+          errors.push(`${nlabel}: node date ${date} is earlier than previous node (${prev})`);
+        }
+        prev = date;
+        lineageNodes++;
+      });
+    }
+  }
+} catch (e) {
+  errors.push(`src/data/lineage.yaml: ${e.message}`);
+}
+
 if (!quiet) {
   console.log(`\nValidated ${total} events in ${files.length} files.`);
   console.log('By category:', catCount);
   console.log('By region:', regionCount);
+  console.log(`Validated ${lineageNodes} lineage nodes in ${lineageFamilies} families.`);
   if (warnings.length) {
     console.log(`\n${warnings.length} warning(s):`);
     for (const w of warnings) console.log('  ⚠ ' + w);

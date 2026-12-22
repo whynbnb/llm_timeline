@@ -1,0 +1,804 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TodayControl from './TodayControl.astro';
+import { events } from '../lib/events';
+import { getUI } from '../lib/i18n';
+import { CATEGORIES, CATEGORY_KEYS } from '../lib/schema';
+import { getEventFacts } from '../lib/facts';
+import { lineageFamilies, getEventLineage } from '../lib/lineage';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getUI(locale);
+const isZh = locale === 'zh';
+
+const catColor: Record<string, string> = {
+  model: '#5f86bd',
+  opensource: '#4f9880',
+  research: '#8879bd',
+  compute: '#bd8f45',
+  policy: '#bf6464',
+  business: '#b06f90',
+};
+
+const eventMap = new Map(events.map((e) => [e.id, e]));
+
+const familyData = lineageFamilies
+  .map((family) => {
+    const nodes = family.nodes
+      .map((node) => {
+        const ev = eventMap.get(node.eventId);
+        if (!ev) return null;
+        return {
+          eventId: node.eventId,
+          label: node.label,
+          date: ev.date,
+          category: ev.category,
+          categoryLabel: t.categories[ev.category],
+          org: ev.org,
+          importance: ev.importance,
+          title: ev.title[locale],
+        };
+      })
+      .filter((n): n is NonNullable<typeof n> => !!n);
+    const search = [family.name.zh, family.name.en, family.org, ...nodes.map((n) => `${n.label} ${n.title} ${n.org}`)]
+      .join(' ')
+      .toLowerCase();
+    return {
+      id: family.id,
+      name: family.name[locale] || family.name.zh || family.name.en,
+      org: family.org,
+      nodes,
+      firstDate: nodes[0]?.date ?? '',
+      lastDate: nodes[nodes.length - 1]?.date ?? '',
+      search,
+    };
+  })
+  .filter((f) => f.nodes.length > 0);
+
+const orgs = [...new Set(familyData.map((f) => f.org))];
+const totalNodes = familyData.reduce((n, f) => n + f.nodes.length, 0);
+
+const referencedIds = new Set(familyData.flatMap((f) => f.nodes.map((n) => n.eventId)));
+const lineageEvents: Record<string, unknown> = {};
+for (const id of referencedIds) {
+  const ev = eventMap.get(id);
+  if (!ev) continue;
+  lineageEvents[id] = {
+    id: ev.id,
+    date: ev.date,
+    category: ev.category,
+    importance: ev.importance,
+    region: ev.region,
+    org: ev.org,
+    tags: ev.tags,
+    title: ev.title[locale],
+    summary: ev.summary[locale],
+    sources: ev.sources,
+    facts: getEventFacts(ev, locale),
+    lineage: getEventLineage(ev.id, locale),
+    categoryLabel: t.categories[ev.category],
+    regionLabel: t.regions[ev.region],
+    importanceLabel: ({ 5: t.levelMilestone, 4: t.levelMajor, 3: t.levelNotable } as Record<number, string>)[ev.importance] || '',
+  };
+}
+const eventsJson = JSON.stringify(lineageEvents).replace(/</g, '\\u003c');
+
+const homeHref = '../index.html';
+const cardsHref = '../index.html?view=cards';
+const axisHref = '../axis/index.html';
+const langHref = isZh ? '../en/lineage/index.html' : '../../lineage/index.html';
+const exportBase = isZh ? '../' : '../../';
+
+const clientI18n = {
+  locale,
+  isZh,
+  homeHref,
+  catColors: catColor,
+  catIcons: Object.fromEntries(CATEGORY_KEYS.map((k) => [k, CATEGORIES[k].icon])),
+  text: {
+    showing: t.lineageShowing,
+    of: t.of,
+    versions: t.lineageVersionsUnit,
+    families: t.lineageFamilyCountUnit,
+    empty: t.lineageEmpty,
+    lineageInTimeline: t.lineageInTimeline,
+    sourcesLabel: t.sourcesLabel,
+    closeLabel: t.closeLabel,
+    copied: t.copied,
+    sourceVerified: t.facts.sourceVerified,
+    sourceArchive: t.facts.sourceArchive,
+    sourceStatuses: t.facts.sourceStatuses,
+    sourceTypeLabels: t.sourceTypes,
+    lineageTitle: t.axisNavLineage,
+    favAdd: t.favAdd,
+    favSaved: t.favSaved,
+    favRemove: t.favRemove,
+    favAdded: t.favAdded,
+    favRemoved: t.favRemoved,
+    importanceUnit: t.importanceUnit,
+  },
+};
+---
+
+<BaseLayout locale={locale} title={`${t.lineageTitle} · ${t.siteName}`} description={t.lineageSubtitle}>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href={homeHref}>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v5l3 2"></path>
+          </svg>
+        </span>
+        <span class="brand-name">{t.siteName}</span>
+      </a>
+      <nav class="topnav" aria-label="Primary">
+        <a href={homeHref}>{t.axisNavTimeline}</a>
+        <a href={cardsHref}>{t.axisNavCards}</a>
+        <a href={axisHref}>{t.axisNavAxis}</a>
+        <a class="is-current" href="./index.html" aria-current="page">{t.axisNavLineage}</a>
+        <a href="#about">{t.axisNavAbout}</a>
+      </nav>
+      <div class="topbar-actions">
+        <TodayControl locale={locale} />
+        <a class="lang-switch" href={langHref}>{t.langSwitch}</a>
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle} data-label-dark={t.themeToDark} data-label-light={t.themeToLight}>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="axis-hero lineage-hero">
+      <div class="container">
+        <p class="eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          {t.lineageEyebrow}
+        </p>
+        <h1 class="hero-title axis-hero-title">{t.lineageTitle}</h1>
+        <p class="hero-sub">{t.lineageSubtitle}</p>
+      </div>
+    </section>
+
+    <section class="lineage-toolbar-wrap" aria-label={t.lineageTitle}>
+      <div class="container">
+        <div class="toolbar lineage-toolbar">
+          <div class="search-row">
+            <label class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M20 20l-3.5-3.5"></path>
+              </svg>
+              <input id="lineage-search" type="search" placeholder={t.lineageSearchPlaceholder} autocomplete="off" spellcheck="false" />
+            </label>
+          </div>
+
+          <div class="filter-row lineage-org-row">
+            <span class="filter-label">{t.lineageOrgLabel}</span>
+            <div class="chips" id="lineage-org-chips">
+              <button class="chip is-active" type="button" data-org="all">{t.all}</button>
+              {orgs.map((org) => (
+                <button class="chip" type="button" data-org={org}>
+                  {org}
+                  <span class="chip-count">{familyData.filter((f) => f.org === org).length}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div class="toolbar-foot">
+            <span class="result-count" id="lineage-count" aria-live="polite">
+              {t.lineageShowing} <b>{totalNodes}</b> {t.of} {totalNodes} {t.lineageVersionsUnit} · {familyData.length} {t.lineageFamilyCountUnit}
+            </span>
+            <button id="lineage-reset" class="reset-btn" type="button">{t.clearFilters}</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lineage-list" class="lineage-list container">
+      {familyData.map((f) => (
+        <article class="lineage-family-card" data-family={f.id} data-org={f.org} data-search={f.search}>
+          <header class="lineage-family-head">
+            <h2 class="lineage-family-title">{f.name}</h2>
+            <p class="lineage-family-meta">
+              {f.org} · {f.nodes.length} {t.lineageVersionsUnit} · {f.firstDate} — {f.lastDate}
+            </p>
+          </header>
+          <div class="lineage-track">
+            {f.nodes.map((n, i) => (
+              <div class="lineage-step" data-date={n.date} data-search={`${n.label} ${n.title} ${n.org} ${n.categoryLabel}`.toLowerCase()}>
+                {i > 0 && (
+                  <span class="lineage-connector" aria-hidden="true">
+                    <svg viewBox="0 0 36 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M1 6h31M27 2l5 4-5 4"></path>
+                    </svg>
+                  </span>
+                )}
+                <button
+                  class="lineage-card"
+                  type="button"
+                  data-lineage-event={n.eventId}
+                  data-date={n.date}
+                  style={`--cat:${catColor[n.category] ?? 'var(--accent)'}`}
+                >
+                  <span class="lineage-card-top">
+                    <time class="lineage-card-date" datetime={n.date}>{n.date}</time>
+                    <span class="lineage-card-level" aria-label={`${t.importanceUnit} ${n.importance}/5`}>{'◆'.repeat(n.importance)}</span>
+                  </span>
+                  <span class="lineage-card-label">{n.label}</span>
+                  <span class="lineage-card-title">{n.title}</span>
+                  <span class="lineage-card-org">{n.org}</span>
+                </button>
+              </div>
+            ))}
+          </div>
+        </article>
+      ))}
+    </section>
+
+    <div id="lineage-empty" class="empty-state" hidden>
+      <div class="empty-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+      </div>
+      <p>{t.lineageEmpty}</p>
+    </div>
+
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title">{t.axisAboutTitle}</h2>
+          <ul class="method-list">
+            <li>{t.lineageNote}</li>
+            <li>{t.lineageSubtitle}</li>
+          </ul>
+        </div>
+        <div class="about-card axis-stats-card">
+          <h3>{isZh ? '当前数据' : 'Current data'}</h3>
+          <div class="axis-stats-grid">
+            <div><b id="lineage-stat-families">{familyData.length}</b><span>{t.lineageFamilyCountUnit}</span></div>
+            <div><b id="lineage-stat-nodes">{totalNodes}</b><span>{t.lineageVersionsUnit}</span></div>
+          </div>
+          <p class="about-note">{t.footerNote}</p>
+          <div class="export-links">
+            <a href={`${exportBase}data/events.json`}>JSON</a>
+            <a href={`${exportBase}data/events.csv`}>CSV</a>
+            <a href={`${exportBase}feed.xml`}>RSS</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="axis-panel lineage-panel" id="lineage-panel" role="dialog" aria-modal="true" aria-labelledby="lineage-panel-title" aria-hidden="true" tabindex="-1">
+    <div class="axis-panel-inner">
+      <button class="detail-share" id="lineage-panel-share" type="button" aria-label={t.copyLink} title={t.copyLink}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 13a5 5 0 007.07 0l3-3a5 5 0 00-7.07-7.07l-1.5 1.5"></path>
+          <path d="M14 11a5 5 0 00-7.07 0l-3 3a5 5 0 007.07 7.07l1.5-1.5"></path>
+        </svg>
+      </button>
+      <button class="detail-close" id="lineage-panel-close" type="button" aria-label={t.closeLabel}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"></path>
+        </svg>
+      </button>
+      <div id="lineage-panel-body"></div>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>{t.siteName} · {t.axisNavLineage}</span>
+      <span>{familyData.length} {t.lineageFamilyCountUnit} · {totalNodes} {t.lineageVersionsUnit}</span>
+    </div>
+  </footer>
+
+  <script type="application/json" id="lineage-events-data" set:html={eventsJson}></script>
+  <script is:inline define:vars={{ I18N: clientI18n }}>
+    (function () {
+      const DATA = JSON.parse(document.getElementById('lineage-events-data').textContent || '{}');
+      const FAV_KEY = 'ai-timeline-favorites';
+      const STAR_SVG =
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z"></path></svg>';
+      const $ = (sel) => document.querySelector(sel);
+      const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+      const norm = (s) => (s || '').toLowerCase().trim();
+
+      const state = { query: '', org: 'all', asOf: '', favorites: new Set(), selectedId: null };
+      try {
+        state.asOf = window.__getAsOf ? window.__getAsOf() : '';
+      } catch (e) {}
+
+      function loadFavorites() {
+        try {
+          const raw = JSON.parse(localStorage.getItem(FAV_KEY) || '[]');
+          state.favorites = new Set(Array.isArray(raw) ? raw.filter((id) => typeof id === 'string') : []);
+        } catch (e) {
+          state.favorites = new Set();
+        }
+      }
+      function persistFavorites() {
+        try {
+          localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(state.favorites)));
+        } catch (e) {}
+      }
+
+      function el(tag, cls, text) {
+        const node = document.createElement(tag);
+        if (cls) node.className = cls;
+        if (text != null) node.textContent = text;
+        return node;
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        let toast = document.getElementById('copy-toast');
+        if (!toast) {
+          toast = el('div', 'copy-toast');
+          toast.id = 'copy-toast';
+          toast.setAttribute('role', 'status');
+          document.body.appendChild(toast);
+        }
+        toast.textContent = msg;
+        toast.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 1800);
+      }
+
+      function fallbackCopy(text) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.top = '-9999px';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+        } catch (e) {}
+      }
+      function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+        }
+        fallbackCopy(text);
+        return Promise.resolve();
+      }
+
+      function syncFavUI() {
+        $$('.fav-btn').forEach((btn) => {
+          const id = btn.dataset.fav;
+          const on = !!id && state.favorites.has(id);
+          btn.classList.toggle('is-fav', on);
+          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+          const label = on ? I18N.text.favRemove : I18N.text.favAdd;
+          btn.setAttribute('aria-label', label);
+          btn.title = label;
+          const text = btn.querySelector('.fav-btn-text');
+          if (text) text.textContent = on ? I18N.text.favSaved : I18N.text.favAdd;
+        });
+        $$('.lineage-card').forEach((card) => {
+          card.classList.toggle('is-fav', state.favorites.has(card.dataset.lineageEvent));
+        });
+      }
+
+      function toggleFavorite(id) {
+        if (!id) return;
+        if (state.favorites.has(id)) {
+          state.favorites.delete(id);
+          showToast(I18N.text.favRemoved);
+        } else {
+          state.favorites.add(id);
+          showToast(I18N.text.favAdded);
+        }
+        persistFavorites();
+        syncFavUI();
+      }
+
+      // ---------- filters ----------
+      const searchInput = $('#lineage-search');
+      const orgChips = $('#lineage-org-chips');
+      const countEl = $('#lineage-count');
+      const emptyEl = $('#lineage-empty');
+      const families = $$('.lineage-family-card');
+      const allSteps = $$('.lineage-step');
+      const TOTAL_NODES = allSteps.length;
+      const TOTAL_FAMILIES = families.length;
+
+      function stepVisible(step, familyEl) {
+        if (state.asOf && step.dataset.date > state.asOf) return false;
+        if (state.org !== 'all' && familyEl.dataset.org !== state.org) return false;
+        if (!state.query) return true;
+        const hay = ((familyEl.dataset.search || '') + ' ' + (step.dataset.search || '')).toLowerCase();
+        for (const token of state.query.split(/\s+/)) {
+          if (token && !hay.includes(token)) return false;
+        }
+        return true;
+      }
+
+      function applyFilter() {
+        let visibleNodes = 0;
+        let visibleFamilies = 0;
+        for (const familyEl of families) {
+          let firstVisible = true;
+          let familyCount = 0;
+          for (const step of familyEl.querySelectorAll('.lineage-step')) {
+            const ok = stepVisible(step, familyEl);
+            step.classList.toggle('is-hidden', !ok);
+            const connector = step.querySelector('.lineage-connector');
+            if (ok) {
+              if (connector) connector.hidden = firstVisible;
+              firstVisible = false;
+              familyCount++;
+            }
+          }
+          familyEl.classList.toggle('is-hidden', familyCount === 0);
+          if (familyCount > 0) visibleFamilies++;
+          visibleNodes += familyCount;
+        }
+        if (countEl) {
+          countEl.innerHTML =
+            I18N.text.showing + ' <b>' + visibleNodes + '</b> ' + I18N.text.of + ' ' + TOTAL_NODES + ' ' +
+            I18N.text.versions + ' · ' + visibleFamilies + ' ' + I18N.text.families;
+        }
+        if (emptyEl) emptyEl.hidden = visibleNodes !== 0;
+        const statNodes = $('#lineage-stat-nodes');
+        if (statNodes) statNodes.textContent = String(visibleNodes);
+        const statFamilies = $('#lineage-stat-families');
+        if (statFamilies) statFamilies.textContent = String(visibleFamilies);
+      }
+
+      let searchTimer = null;
+      searchInput.addEventListener('input', () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => {
+          state.query = norm(searchInput.value);
+          applyFilter();
+        }, 100);
+      });
+
+      orgChips.addEventListener('click', (ev) => {
+        const chip = ev.target.closest('.chip');
+        if (!chip) return;
+        state.org = chip.dataset.org || 'all';
+        Array.from(orgChips.querySelectorAll('.chip')).forEach((c) => {
+          const on = (c.dataset.org || 'all') === state.org;
+          c.classList.toggle('is-active', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        applyFilter();
+      });
+
+      $('#lineage-reset').addEventListener('click', () => {
+        state.query = '';
+        state.org = 'all';
+        searchInput.value = '';
+        Array.from(orgChips.querySelectorAll('.chip')).forEach((c) => {
+          const on = (c.dataset.org || 'all') === 'all';
+          c.classList.toggle('is-active', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        applyFilter();
+      });
+
+      // ---------- detail panel ----------
+      const panel = $('#lineage-panel');
+      const panelBody = $('#lineage-panel-body');
+      const panelClose = $('#lineage-panel-close');
+      const panelShare = $('#lineage-panel-share');
+      let lastPanelFocus = null;
+
+      function eventIdFromHash() {
+        const m = /^#event-(.+)$/.exec(location.hash || '');
+        return m ? decodeURIComponent(m[1]) : '';
+      }
+      function syncPanelHash(id) {
+        try {
+          const url = new URL(location.href);
+          if (id) url.hash = 'event-' + id;
+          else if (/^#event-/.test(url.hash)) url.hash = '';
+          if (url.href !== location.href) history.replaceState(null, '', url.href);
+        } catch (e) {}
+      }
+
+      function addLineageBlock(container, relations) {
+        if (!relations || !relations.length) return;
+        const wrap = el('div', 'detail-lineage');
+        wrap.appendChild(el('h5', 'lineage-heading', I18N.text.lineageTitle));
+        for (const rel of relations) {
+          const row = el('div', 'lineage-rel');
+          row.appendChild(el('span', 'lineage-family', rel.familyName));
+          const nodes = el('div', 'lineage-nodes');
+          if (rel.previous) {
+            const a = el('a', 'lineage-node is-prev');
+            a.href = '#event-' + rel.previous.id;
+            a.dataset.lineageId = rel.previous.id;
+            a.appendChild(el('span', 'lineage-arrow', '←'));
+            a.appendChild(document.createTextNode(rel.previous.label));
+            nodes.appendChild(a);
+          }
+          nodes.appendChild(el('span', 'lineage-node is-current', rel.current.label));
+          if (rel.next) {
+            const a = el('a', 'lineage-node is-next');
+            a.href = '#event-' + rel.next.id;
+            a.dataset.lineageId = rel.next.id;
+            a.appendChild(document.createTextNode(rel.next.label));
+            a.appendChild(el('span', 'lineage-arrow', '→'));
+            nodes.appendChild(a);
+          }
+          row.appendChild(nodes);
+          wrap.appendChild(row);
+        }
+        container.appendChild(wrap);
+      }
+
+      function openPanel(id) {
+        const e = DATA[id];
+        if (!e) return;
+        if (state.asOf && e.date > state.asOf) return;
+        if (!panel.classList.contains('is-open')) lastPanelFocus = document.activeElement;
+        state.selectedId = id;
+        syncPanelHash(id);
+        panelBody.replaceChildren();
+
+        const color = I18N.catColors[e.category] || 'var(--accent)';
+        const meta = el('div', 'detail-meta');
+        meta.appendChild(el('time', 'event-date', e.date));
+        const cat = el('span', 'badge badge-cat');
+        cat.style.setProperty('--cat', color);
+        cat.innerHTML =
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' +
+          (I18N.catIcons[e.category] || '') +
+          '"></path></svg>';
+        cat.appendChild(document.createTextNode(e.categoryLabel));
+        meta.appendChild(cat);
+        meta.appendChild(el('span', 'badge badge-region', e.regionLabel));
+        const imp = el('span', 'imp detail-imp');
+        for (let i = 1; i <= 5; i++) imp.appendChild(el('i', i <= e.importance ? 'on' : '', '◆'));
+        meta.appendChild(imp);
+        meta.appendChild(el('span', 'ecard-level lv-' + e.importance, e.importanceLabel || ''));
+        panelBody.appendChild(meta);
+
+        const h2 = el('h2', 'detail-title', e.title);
+        h2.id = 'lineage-panel-title';
+        panelBody.appendChild(h2);
+        panelBody.appendChild(el('p', 'detail-org', e.org));
+        panelBody.appendChild(el('p', 'detail-summary', e.summary));
+
+        if (e.tags && e.tags.length) {
+          const tagWrap = el('div', 'detail-tags');
+          for (const tag of e.tags) tagWrap.appendChild(el('span', 'tag axis-tag', '#' + tag));
+          panelBody.appendChild(tagWrap);
+        }
+
+        const actions = el('div', 'detail-actions');
+        const favAction = el('button', 'detail-action fav-btn');
+        favAction.type = 'button';
+        favAction.dataset.fav = e.id;
+        favAction.innerHTML = STAR_SVG + '<span class="fav-btn-text"></span>';
+        actions.appendChild(favAction);
+        const timelineLink = el('a', 'detail-action', I18N.text.lineageInTimeline);
+        timelineLink.href = I18N.homeHref + '#event-' + encodeURIComponent(e.id);
+        actions.appendChild(timelineLink);
+        panelBody.appendChild(actions);
+
+        if (e.facts && e.facts.length) {
+          const factsWrap = el('div', 'detail-facts-inner');
+          for (const group of e.facts) {
+            const section = el('section', 'fact-group');
+            section.dataset.fact = group.key;
+            section.appendChild(el('h5', 'fact-title', group.title));
+            const rows = el('dl', 'fact-rows');
+            for (const row of group.rows) {
+              const item = el('div', 'fact-row');
+              item.appendChild(el('dt', '', row.label));
+              item.appendChild(el('dd', '', row.value));
+              rows.appendChild(item);
+            }
+            section.appendChild(rows);
+            factsWrap.appendChild(section);
+          }
+          panelBody.appendChild(factsWrap);
+        }
+
+        addLineageBlock(panelBody, e.lineage);
+
+        panelBody.appendChild(el('div', 'detail-sources-title', I18N.text.sourcesLabel + ' · ' + e.sources.length));
+        const list = el('div', 'detail-sources-list');
+        for (const s of e.sources) {
+          const a = el('a', 'source detail-source type-' + s.type);
+          a.href = s.url;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.appendChild(el('span', 'source-type', I18N.text.sourceTypeLabels[s.type] || s.type));
+          a.appendChild(el('span', 'source-title', s.title));
+          let domain = '';
+          try {
+            domain = new URL(s.url).hostname.replace(/^www\./, '');
+          } catch (err) {}
+          if (domain) a.appendChild(el('span', 'source-domain', domain));
+          const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          svg.setAttribute('viewBox', '0 0 24 24');
+          svg.setAttribute('fill', 'none');
+          svg.setAttribute('stroke', 'currentColor');
+          svg.setAttribute('stroke-width', '2');
+          svg.setAttribute('stroke-linecap', 'round');
+          svg.setAttribute('stroke-linejoin', 'round');
+          svg.setAttribute('aria-hidden', 'true');
+          const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          path.setAttribute('d', 'M7 17L17 7M9 7h8v8');
+          svg.appendChild(path);
+          a.appendChild(svg);
+          if (s.verified || s.archive || s.status) {
+            const wrap = el('div', 'detail-source-wrap');
+            wrap.appendChild(a);
+            const metaRow = el('div', 'detail-source-meta');
+            if (s.status) {
+              const stEl = el('span', 'source-status status-' + s.status, I18N.text.sourceStatuses[s.status] || s.status);
+              metaRow.appendChild(stEl);
+            }
+            if (s.verified) metaRow.appendChild(el('span', 'source-verified', I18N.text.sourceVerified + ' ' + s.verified));
+            if (s.archive) {
+              const archive = el('a', 'source-archive', I18N.text.sourceArchive);
+              archive.href = s.archive;
+              archive.target = '_blank';
+              archive.rel = 'noopener noreferrer';
+              metaRow.appendChild(archive);
+            }
+            wrap.appendChild(metaRow);
+            list.appendChild(wrap);
+          } else {
+            list.appendChild(a);
+          }
+        }
+        panelBody.appendChild(list);
+
+        panel.classList.add('is-open');
+        panel.setAttribute('aria-hidden', 'false');
+        syncFavUI();
+        try {
+          panelClose.focus();
+        } catch (err) {}
+      }
+
+      function closePanel() {
+        if (!panel.classList.contains('is-open')) return;
+        panel.classList.remove('is-open');
+        panel.setAttribute('aria-hidden', 'true');
+        state.selectedId = null;
+        syncPanelHash('');
+        try {
+          if (lastPanelFocus && typeof lastPanelFocus.focus === 'function') lastPanelFocus.focus();
+        } catch (err) {}
+        lastPanelFocus = null;
+      }
+
+      panelClose.addEventListener('click', closePanel);
+      if (panelShare) {
+        panelShare.addEventListener('click', () => {
+          if (!state.selectedId) return;
+          const url = new URL(location.href);
+          url.hash = 'event-' + state.selectedId;
+          copyText(url.href).then(() => showToast(I18N.text.copied));
+        });
+      }
+
+      document.addEventListener('click', (ev) => {
+        const fav = ev.target.closest('.fav-btn');
+        if (fav) {
+          ev.preventDefault();
+          ev.stopPropagation();
+          toggleFavorite(fav.dataset.fav);
+          return;
+        }
+        const card = ev.target.closest('[data-lineage-event]');
+        if (card) openPanel(card.dataset.lineageEvent);
+      });
+
+      panelBody.addEventListener('click', (ev) => {
+        const link = ev.target.closest('a[data-lineage-id]');
+        if (!link) return;
+        ev.preventDefault();
+        openPanel(link.dataset.lineageId);
+      });
+
+      window.addEventListener('hashchange', () => {
+        const id = eventIdFromHash();
+        if (id && DATA[id]) {
+          if (!(state.asOf && DATA[id].date > state.asOf)) openPanel(id);
+        } else if (state.selectedId) {
+          closePanel();
+        }
+      });
+
+      window.addEventListener('asofchange', (ev) => {
+        state.asOf = ev.detail || '';
+        if (state.selectedId && DATA[state.selectedId] && state.asOf && DATA[state.selectedId].date > state.asOf) {
+          closePanel();
+        }
+        applyFilter();
+      });
+
+      window.addEventListener('storage', (ev) => {
+        if (ev.key === FAV_KEY) {
+          loadFavorites();
+          syncFavUI();
+        }
+      });
+
+      const themeBtn = document.getElementById('theme-toggle');
+      themeBtn.addEventListener('click', () => {
+        window.__setTheme(window.__getTheme() === 'light' ? 'dark' : 'light');
+      });
+
+      document.addEventListener('keydown', (ev) => {
+        if ((ev.metaKey || ev.ctrlKey) && ev.key.toLowerCase() === 'k') {
+          ev.preventDefault();
+          searchInput.focus();
+          searchInput.select();
+          return;
+        }
+        if (ev.key === 'Tab' && panel.classList.contains('is-open')) {
+          const items = Array.from(
+            panel.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')
+          ).filter((n) => !n.hidden && n.getClientRects().length > 0);
+          if (items.length) {
+            const first = items[0];
+            const last = items[items.length - 1];
+            const inside = panel.contains(document.activeElement);
+            if (ev.shiftKey && (!inside || document.activeElement === first)) {
+              ev.preventDefault();
+              last.focus();
+            } else if (!ev.shiftKey && (!inside || document.activeElement === last)) {
+              ev.preventDefault();
+              first.focus();
+            }
+          }
+          return;
+        }
+        if (ev.target && /input|textarea/i.test(ev.target.tagName || '')) {
+          if (ev.key === 'Escape' && ev.target === searchInput) searchInput.blur();
+          return;
+        }
+        if (ev.key === 'Escape') {
+          closePanel();
+          return;
+        }
+        if (ev.key === '/') {
+          ev.preventDefault();
+          searchInput.focus();
+        }
+      });
+
+      loadFavorites();
+      Array.from(orgChips.querySelectorAll('.chip')).forEach((c) => {
+        c.setAttribute('aria-pressed', c.classList.contains('is-active') ? 'true' : 'false');
+      });
+      syncFavUI();
+      applyFilter();
+
+      const initialId = eventIdFromHash();
+      if (initialId && DATA[initialId]) {
+        if (!(state.asOf && DATA[initialId].date > state.asOf)) openPanel(initialId);
+      }
+    })();
+  </script>
+</BaseLayout>

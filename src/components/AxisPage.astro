@@ -5,6 +5,7 @@ import { events, computeStats } from '../lib/events';
 import { getUI } from '../lib/i18n';
 import { CATEGORIES, CATEGORY_KEYS, REGION_KEYS, SOURCE_TYPES } from '../lib/schema';
 import { getEventFacts } from '../lib/facts';
+import { getEventLineage } from '../lib/lineage';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -43,6 +44,7 @@ const axisData = events.map((e) => ({
   ].join(' '),
   sources: e.sources,
   facts: getEventFacts(e, locale),
+  lineage: getEventLineage(e.id, locale),
 }));
 const dataJson = JSON.stringify(axisData).replace(/</g, '\\u003c');
 
@@ -99,6 +101,9 @@ const clientI18n = {
     sourceVerified: t.facts.sourceVerified,
     sourceArchive: t.facts.sourceArchive,
     zh: isZh,
+    lineageTitle: t.axisNavLineage,
+    lineageHref: '../lineage/index.html',
+    lineageOpen: t.lineageOpen,
     favAdd: t.favAdd,
     favSaved: t.favSaved,
     favRemove: t.favRemove,
@@ -124,6 +129,7 @@ const clientI18n = {
         <a href={homeHref}>{t.axisNavTimeline}</a>
         <a href={cardsHref}>{t.axisNavCards}</a>
         <a class="is-current" href="./index.html" aria-current="page">{t.axisNavAxis}</a>
+        <a href="../lineage/index.html">{t.axisNavLineage}</a>
         <a href="#about">{t.axisNavAbout}</a>
       </nav>
       <div class="topbar-actions">
@@ -1509,6 +1515,38 @@ const clientI18n = {
           }
           panelBody.appendChild(factsWrap);
         }
+        if (e.lineage && e.lineage.length) {
+          const lineageWrap = el('div', 'detail-lineage');
+          lineageWrap.appendChild(el('h5', 'lineage-heading', I18N.text.lineageTitle));
+          for (const rel of e.lineage) {
+            const row = el('div', 'lineage-rel');
+            row.appendChild(el('span', 'lineage-family', rel.familyName));
+            const nodes = el('div', 'lineage-nodes');
+            if (rel.previous) {
+              const a = el('a', 'lineage-node is-prev');
+              a.href = '#event-' + rel.previous.id;
+              a.dataset.lineageId = rel.previous.id;
+              a.appendChild(el('span', 'lineage-arrow', '←'));
+              a.appendChild(document.createTextNode(rel.previous.label));
+              nodes.appendChild(a);
+            }
+            nodes.appendChild(el('span', 'lineage-node is-current', rel.current.label));
+            if (rel.next) {
+              const a = el('a', 'lineage-node is-next');
+              a.href = '#event-' + rel.next.id;
+              a.dataset.lineageId = rel.next.id;
+              a.appendChild(document.createTextNode(rel.next.label));
+              a.appendChild(el('span', 'lineage-arrow', '→'));
+              nodes.appendChild(a);
+            }
+            row.appendChild(nodes);
+            lineageWrap.appendChild(row);
+          }
+          const allLink = el('a', 'lineage-all', I18N.text.lineageOpen);
+          allLink.href = I18N.text.lineageHref;
+          lineageWrap.appendChild(allLink);
+          panelBody.appendChild(lineageWrap);
+        }
         panelBody.appendChild(el('div', 'detail-sources-title', I18N.text.sourcesLabel + ' · ' + e.sources.length));
         const list = el('div', 'detail-sources-list');
         for (const s of e.sources) {
@@ -1583,6 +1621,13 @@ const clientI18n = {
           copyText(url.href).then(() => showToast(I18N.text.copied));
         });
       }
+      panelBody.addEventListener('click', (ev) => {
+        const link = ev.target.closest('a[data-lineage-id]');
+        if (!link) return;
+        ev.preventDefault();
+        const evObj = events.find((x) => x.id === link.dataset.lineageId);
+        if (evObj && !(state.asOf && evObj.date > state.asOf)) openPanel(evObj);
+      });
       window.addEventListener('hashchange', () => {
         const id = eventIdFromHash();
         if (id) {
