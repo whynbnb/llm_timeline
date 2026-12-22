@@ -208,8 +208,8 @@
   name: { zh: Google Gemini 系列, en: Google Gemini family }
   org: Google DeepMind
   summary:
-    zh: 从 Bard / PaLM 2 到 Gemini，按 Pro、Flash、Deep Think、Nano Banana、语音与转写、Omni、Decision 与 Gemini 4 代际分为平行分支。
-    en: From Bard / PaLM 2 to Gemini, split into parallel Pro, Flash, Deep Think, Nano Banana, voice and transcription, Omni, Decision and Gemini 4 tracks.
+    zh: 从 Bard / PaLM 2 到 Gemini，按 Pro、Flash、Deep Think、语音与转写、Omni、Decision、专用模型与 Gemini 4 代际分为平行分支；图像生成见 Google 图像生成（Imagen / Nano Banana）家族。
+    en: From Bard / PaLM 2 to Gemini, split into parallel Pro, Flash, Deep Think, voice and transcription, Omni, Decision, specialised and Gemini 4 tracks; image generation lives in the Google Imagen / Nano Banana family.
   tracks:
     - id: legacy
       name: { zh: Bard / PaLM 2 前身, en: Bard / PaLM 2 predecessors }
@@ -247,15 +247,6 @@
         - { event: 2025-08-01-google-gemini-2-5-deep-think, label: Gemini 2.5 Deep Think }
         - { event: 2025-12-04-google-gemini-3-deep-think, label: Gemini 3 Deep Think }
         - { event: 2026-02-12-google-gemini-3-deep-think-upgrade, label: Gemini 3 Deep Think 升级 }
-    - id: nano-banana
-      name: { zh: Nano Banana 图像分支, en: Nano Banana image branch }
-      nodes:
-        - { event: 2025-08-26-gemini-2-5-flash-image-nano-banana, label: Nano Banana (2.5 Flash Image) }
-        - { event: 2025-11-20-google-nano-banana-pro, label: Nano Banana Pro }
-        - { event: 2026-02-26-google-nano-banana-2, label: Nano Banana 2 }
-        - { event: 2026-06-30-google-nano-banana-2-lite-omni-flash, label: Nano Banana 2 Lite }
-        - { event: 2026-10-06-google-nano-banana-2-1, label: Nano Banana 2.1 }
-        - { event: 2026-12-08-google-nano-banana-3, label: Nano Banana 3 }
     - id: gemini-4
       name: { zh: Gemini 4 代际, en: Gemini 4 generation }
       note:
@@ -346,6 +337,10 @@
   name: { zh: Google Veo 视频模型, en: Google Veo video models }
   org: Google DeepMind
   tracks:
+    - id: legacy
+      name: { zh: Imagen Video 前身, en: Imagen Video predecessor }
+      nodes:
+        - { event: 2022-10-05-google-imagen-video, label: Imagen Video }
     - id: main
       name: { zh: Veo 主线, en: Veo mainline }
       nodes:
@@ -356,18 +351,40 @@
         - { event: 2026-03-31-google-veo-3-1-lite, label: Veo 3.1 Lite }
 
 - id: google-imagen
-  name: { zh: Google Imagen 图像模型, en: Google Imagen image models }
+  name: { zh: Google 图像生成 Imagen / Nano Banana, en: Google image generation Imagen / Nano Banana }
   org: Google DeepMind
+  summary:
+    zh: 两条图像生成主线：Imagen 从研究模型到 Imagen 4 Ultra / Fast；Nano Banana（Gemini Image）从 2.5 Flash Image 到 Nano Banana 3，并含 Lite 轻量分支。Imagen 3 于 2024-08-28 接入 Gemini 应用。
+    en: Two image-generation lines — Imagen from the research model to Imagen 4 Ultra / Fast, and Nano Banana (Gemini Image) from 2.5 Flash Image to Nano Banana 3 with a Lite branch. Imagen 3 was integrated into the Gemini app on 2024-08-28.
   tracks:
-    - id: main
+    - id: imagen
       name: { zh: Imagen 主线, en: Imagen mainline }
+      note:
+        zh: Imagen 3 于 2024-08-28 接入 Gemini 应用；Imagen 4 于 2025-08-15 扩充 Ultra 与 Fast 档位并正式商用。
+        en: Imagen 3 was integrated into the Gemini app on 2024-08-28; Imagen 4 added Ultra and Fast tiers at GA on 2025-08-15.
       nodes:
         - { event: 2022-05-23-google-imagen, label: Imagen }
         - { event: 2023-12-13-google-gemini-pro-api, label: Imagen 2 }
         - { event: 2024-05-14-google-veo-imagen-3, label: Imagen 3 }
-        - { event: 2024-12-16-google-veo-2-imagen-3, label: Imagen 3 (新版) }
+        - { event: 2024-08-28-google-imagen-3-gemini, label: Imagen 3 接入 Gemini }
+        - { event: 2024-12-16-google-veo-2-imagen-3, label: Imagen 3 (更新版) }
         - { event: 2025-05-20-google-io-veo-3-imagen-4, label: Imagen 4 }
-        - { event: 2025-08-15-google-imagen-4-ga, label: Imagen 4 Ultra / Fast (GA) }
+        - { event: 2025-08-15-google-imagen-4-ga, label: Imagen 4 Ultra / Fast }
+    - id: nano-banana
+      name: { zh: Nano Banana / Gemini Image 主线, en: Nano Banana / Gemini Image mainline }
+      note:
+        zh: Gemini 图像生成模型主线，内部代号 Nano Banana：2.5 Flash Image → 3 Pro Image → 3.1 Flash Image → 2.1 → 3。
+        en: "The Gemini image mainline codenamed Nano Banana — 2.5 Flash Image → 3 Pro Image → 3.1 Flash Image → 2.1 → 3."
+      nodes:
+        - { event: 2025-08-26-gemini-2-5-flash-image-nano-banana, label: Nano Banana (Gemini 2.5 Flash Image) }
+        - { event: 2025-11-20-google-nano-banana-pro, label: Nano Banana Pro (Gemini 3 Pro Image) }
+        - { event: 2026-02-26-google-nano-banana-2, label: Nano Banana 2 (Gemini 3.1 Flash Image) }
+        - { event: 2026-10-06-google-nano-banana-2-1, label: Nano Banana 2.1 }
+        - { event: 2026-12-08-google-nano-banana-3, label: Nano Banana 3 }
+    - id: nano-banana-lite
+      name: { zh: Nano Banana Lite 轻量分支, en: Nano Banana Lite branch }
+      nodes:
+        - { event: 2026-06-30-google-nano-banana-2-lite-omni-flash, label: Nano Banana 2 Lite (Gemini 3.1 Flash-Lite Image) }
 
 - id: google-genie
   name: { zh: Google DeepMind Genie 世界模型, en: Google DeepMind Genie world models }
@@ -388,6 +405,7 @@
       name: { zh: MusicLM → Lyria 主线, en: MusicLM → Lyria mainline }
       nodes:
         - { event: 2023-05-10-google-musiclm, label: MusicLM }
+        - { event: 2025-05-20-google-io-veo-3-imagen-4, label: Lyria 2 }
         - { event: 2026-03-25-google-lyria-3, label: Lyria 3 / 3 Pro }
         - { event: 2026-07-29-google-lyria-3-5, label: Lyria 3.5 }
         - { event: 2026-12-15-google-lyria-4, label: Lyria 4 }
