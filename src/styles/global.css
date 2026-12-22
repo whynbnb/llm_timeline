@@ -4262,10 +4262,6 @@ button.org:hover {
 }
 
 @media (max-width: 760px) {
-  .event-top .fav-btn {
-    margin-left: auto;
-  }
-
   .saved-view-item .saved-view-chip {
     max-width: 150px;
   }
