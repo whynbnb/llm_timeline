@@ -111,6 +111,7 @@ const clientI18n = {
     favRemove: t.favRemove,
     favAdded: t.favAdded,
     favRemoved: t.favRemoved,
+    shareCardGenerate: t.shareCardGenerate,
   },
 };
 ---
@@ -1500,6 +1501,13 @@ const clientI18n = {
         favAction.dataset.fav = e.id;
         favAction.innerHTML = STAR_SVG + '<span class="fav-btn-text"></span>';
         actions.appendChild(favAction);
+        const shareAction = el('button', 'detail-action share-card-btn');
+        shareAction.type = 'button';
+        shareAction.innerHTML =
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><circle cx="8.5" cy="9.5" r="1.5"></circle><path d="M21 15l-5-4-8 7"></path></svg><span></span>';
+        const shareText = shareAction.querySelector('span');
+        if (shareText) shareText.textContent = I18N.text.shareCardGenerate;
+        actions.appendChild(shareAction);
         panelBody.appendChild(actions);
         if (e.facts && e.facts.length) {
           const factsWrap = el('div', 'detail-facts-inner');
@@ -1624,6 +1632,30 @@ const clientI18n = {
         });
       }
       panelBody.addEventListener('click', (ev) => {
+        const shareBtn = ev.target.closest('.share-card-btn');
+        if (shareBtn) {
+          ev.preventDefault();
+          const evObj = events.find((x) => x.id === selectedId);
+          if (!evObj) return;
+          const url = new URL(location.href);
+          url.hash = 'event-' + evObj.id;
+          window.__openShareCard({
+            id: evObj.id,
+            date: evObj.date,
+            title: evObj.title,
+            summary: evObj.summary,
+            org: evObj.org,
+            categoryLabel: I18N.catLabels[catIdx[evObj.category]] || '',
+            categoryColor: I18N.catColors[evObj.category] || '',
+            regionLabel: I18N.regionLabels[evObj.region] || '',
+            importance: evObj.importance,
+            importanceLabel: I18N.levels[evObj.importance] || '',
+            tags: evObj.tags || [],
+            sourceCount: evObj.sources ? evObj.sources.length : 0,
+            url: url.href,
+          });
+          return;
+        }
         const link = ev.target.closest('a[data-lineage-id]');
         if (!link) return;
         ev.preventDefault();

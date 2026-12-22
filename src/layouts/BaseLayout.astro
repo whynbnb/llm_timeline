@@ -30,6 +30,22 @@ const ogImage = `${siteRoot}og.png`;
 const faviconSvg =
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#f7f5f0"/><circle cx="32" cy="32" r="19" fill="none" stroke="#22252a" stroke-width="4"/><path d="M32 20v13l9 6" fill="none" stroke="#22252a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const faviconHref = `data:image/svg+xml,${encodeURIComponent(faviconSvg)}`;
+const shareI18n = {
+  locale,
+  siteName: t.siteName,
+  tagline: t.shareCardTagline,
+  title: t.shareCardTitle,
+  download: t.shareCardDownload,
+  copy: t.shareCardCopy,
+  copyOk: t.shareCardCopyOk,
+  copyFail: t.shareCardCopyFail,
+  native: t.shareCardNative,
+  previewAlt: t.shareCardPreviewAlt,
+  sourcesUnit: t.shareCardSourcesUnit,
+  url: t.shareCardUrl,
+  saved: t.shareCardSaved,
+  close: t.closeLabel,
+};
 const jsonLd = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -450,6 +466,491 @@ const jsonLd = JSON.stringify({
         }
         if (document.readyState === 'complete') register();
         else window.addEventListener('load', register, { once: true });
+      })();
+    </script>
+    <script is:inline define:vars={{ shareI18n }}>
+      (function () {
+        var I18N = shareI18n;
+        var SANS = '-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif';
+        var SERIF = '"Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", "Noto Serif SC", Georgia, serif';
+        var overlay = null;
+        var previewImg = null;
+        var downloadLink = null;
+        var copyBtn = null;
+        var nativeBtn = null;
+        var statusEl = null;
+        var lastFocus = null;
+        var currentBlob = null;
+        var currentFile = null;
+        var currentObjectUrl = '';
+        var previousBodyOverflow = '';
+        var statusTimer = null;
+
+        function cssVar(name, fallback) {
+          try {
+            var v = getComputedStyle(document.documentElement).getPropertyValue(name);
+            return (v || '').trim() || fallback;
+          } catch (e) {
+            return fallback;
+          }
+        }
+
+        function themeColors() {
+          return {
+            bg: cssVar('--bg', '#f7f5f0'),
+            card: cssVar('--card-solid', '#fffefb'),
+            text: cssVar('--text', '#22252a'),
+            dim: cssVar('--text-dim', '#525860'),
+            faint: cssVar('--text-faint', '#6e747c'),
+            accent: cssVar('--accent', '#a44a2a'),
+            border: cssVar('--border', '#e2ddd2'),
+            borderStrong: cssVar('--border-strong', '#c5beb0'),
+          };
+        }
+
+        function hexToRgba(hex, alpha) {
+          var h = String(hex || '').trim();
+          if (!/^#[0-9a-fA-F]{3,6}$/.test(h)) return 'rgba(95,134,189,' + alpha + ')';
+          if (h.length === 4) h = '#' + h[1] + h[1] + h[2] + h[2] + h[3] + h[3];
+          var n = parseInt(h.slice(1), 16);
+          return 'rgba(' + ((n >> 16) & 255) + ',' + ((n >> 8) & 255) + ',' + (n & 255) + ',' + alpha + ')';
+        }
+
+        function sanitizeColor(value, fallback) {
+          var v = String(value || '').trim();
+          if (/^#[0-9a-fA-F]{3}(?:[0-9a-fA-F]{3})?$/.test(v)) return v;
+          return fallback || '#5f86bd';
+        }
+
+        function roundRect(ctx, x, y, w, h, r) {
+          ctx.beginPath();
+          ctx.moveTo(x + r, y);
+          ctx.arcTo(x + w, y, x + w, y + h, r);
+          ctx.arcTo(x + w, y + h, x, y + h, r);
+          ctx.arcTo(x, y + h, x, y, r);
+          ctx.arcTo(x, y, x + w, y, r);
+          ctx.closePath();
+        }
+
+        function fitText(ctx, text, maxWidth) {
+          var value = String(text || '');
+          if (!value || ctx.measureText(value).width <= maxWidth) return value;
+          var cut = value;
+          while (cut.length > 1 && ctx.measureText(cut + '…').width > maxWidth) cut = cut.slice(0, -1);
+          return cut.replace(/[ ,.;:，。；：]+$/, '') + '…';
+        }
+
+        function wrapText(ctx, text, maxWidth, maxLines) {
+          var raw = String(text || '').replace(/\s+/g, ' ').trim();
+          if (!raw) return { lines: [], truncated: false };
+          var tokens = raw.match(/[\u2e80-\u9fff\uf900-\ufaff\u3040-\u30ff\uac00-\ud7af]|[^\s\u2e80-\u9fff\uf900-\ufaff\u3040-\u30ff\uac00-\ud7af]+|\s+/g) || [raw];
+          var lines = [];
+          var line = '';
+          function flush() {
+            if (line.trim()) lines.push(line.trim());
+            line = '';
+          }
+          for (var i = 0; i < tokens.length; i++) {
+            var tok = tokens[i];
+            if (/^\s+$/.test(tok)) {
+              if (line && line.charAt(line.length - 1) !== ' ') line += ' ';
+              continue;
+            }
+            var candidate = line + tok;
+            if (ctx.measureText(candidate).width <= maxWidth) {
+              line = candidate;
+              continue;
+            }
+            if (line.trim()) flush();
+            if (ctx.measureText(tok).width <= maxWidth) {
+              line = tok;
+              continue;
+            }
+            var chars = Array.from(tok);
+            var chunk = '';
+            for (var j = 0; j < chars.length; j++) {
+              var ch = chars[j];
+              if (chunk && ctx.measureText(chunk + ch).width > maxWidth) {
+                lines.push(chunk);
+                chunk = ch;
+              } else {
+                chunk += ch;
+              }
+            }
+            line = chunk;
+          }
+          if (line.trim()) lines.push(line.trim());
+          var truncated = false;
+          if (lines.length > maxLines) {
+            lines.length = maxLines;
+            truncated = true;
+            var last = lines[maxLines - 1];
+            while (last.length > 1 && ctx.measureText(last + '…').width > maxWidth) last = last.slice(0, -1);
+            lines[maxLines - 1] = last.replace(/[ ,.;:，。；：]+$/, '') + '…';
+          }
+          return { lines: lines, truncated: truncated };
+        }
+
+        function renderShareCard(data) {
+          var W = 1200;
+          var H = 630;
+          var scale = 2;
+          var canvas = document.createElement('canvas');
+          canvas.width = W * scale;
+          canvas.height = H * scale;
+          var ctx = canvas.getContext('2d');
+          if (!ctx) return canvas;
+          ctx.scale(scale, scale);
+          var theme = themeColors();
+          var catColor = sanitizeColor(data.categoryColor, '#5f86bd');
+          var isZh = I18N.locale === 'zh';
+          var L = 72;
+          var R = 1128;
+          var maxW = R - L;
+
+          ctx.fillStyle = theme.bg;
+          ctx.fillRect(0, 0, W, H);
+          ctx.fillStyle = catColor;
+          ctx.fillRect(0, 0, 10, H);
+
+          // Header
+          var bx = 88;
+          var by = 72;
+          var br = 15;
+          ctx.strokeStyle = theme.text;
+          ctx.lineWidth = 2.4;
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+          ctx.beginPath();
+          ctx.arc(bx, by, br, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(bx, by - 6);
+          ctx.lineTo(bx, by + 2);
+          ctx.lineTo(bx + 6, by + 5);
+          ctx.stroke();
+
+          ctx.textAlign = 'left';
+          ctx.textBaseline = 'top';
+          ctx.fillStyle = theme.text;
+          ctx.font = '700 22px ' + SANS;
+          ctx.fillText(I18N.siteName, 116, 50);
+          ctx.fillStyle = theme.faint;
+          ctx.font = '400 14px ' + SANS;
+          ctx.fillText(I18N.tagline, 116, 80);
+
+          ctx.textAlign = 'right';
+          ctx.fillStyle = theme.faint;
+          ctx.font = '600 19px ' + SANS;
+          ctx.fillText(String(data.date || ''), R, 60);
+
+          ctx.strokeStyle = theme.border;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(L, 114);
+          ctx.lineTo(R, 114);
+          ctx.stroke();
+
+          // Category / region / importance
+          var label = String(data.categoryLabel || '');
+          ctx.font = '600 16px ' + SANS;
+          var tw = ctx.measureText(label).width;
+          var pillW = tw + 26;
+          var pillX = L;
+          var pillY = 134;
+          var pillH = 30;
+          roundRect(ctx, pillX, pillY, pillW, pillH, 4);
+          ctx.fillStyle = hexToRgba(catColor, 0.15);
+          ctx.fill();
+          ctx.strokeStyle = hexToRgba(catColor, 0.42);
+          ctx.lineWidth = 1;
+          ctx.stroke();
+          ctx.fillStyle = catColor;
+          ctx.textAlign = 'left';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(label, pillX + 13, pillY + pillH / 2 + 1);
+          if (data.regionLabel) {
+            ctx.fillStyle = theme.faint;
+            ctx.font = '500 16px ' + SANS;
+            ctx.fillText(String(data.regionLabel), pillX + pillW + 16, pillY + pillH / 2 + 1);
+          }
+          var imp = Math.max(0, Math.min(5, Number(data.importance) || 0));
+          var dx0 = R - 64;
+          ctx.font = '600 14px ' + SANS;
+          ctx.textAlign = 'center';
+          for (var di = 1; di <= 5; di++) {
+            ctx.fillStyle = di <= imp ? theme.accent : theme.borderStrong;
+            ctx.fillText('◆', dx0 + (di - 1) * 15, pillY + pillH / 2 + 1);
+          }
+
+          // Title
+          var rawTitle = String(data.title || '');
+          var titleSize = isZh ? 50 : 52;
+          if (rawTitle.length > 64) titleSize = isZh ? 42 : 44;
+          if (rawTitle.length > 96) titleSize = 38;
+          var titleLineH = Math.round(titleSize * 1.28);
+          ctx.font = '700 ' + titleSize + 'px ' + SERIF;
+          var titleWrap = wrapText(ctx, rawTitle, maxW, 3);
+          var y = 186;
+          ctx.fillStyle = theme.text;
+          ctx.textAlign = 'left';
+          ctx.textBaseline = 'top';
+          for (var ti = 0; ti < titleWrap.lines.length; ti++) {
+            ctx.fillText(titleWrap.lines[ti], L, y);
+            y += titleLineH;
+          }
+
+          // Summary
+          var sSize = 22;
+          var sLineH = 36;
+          var summaryStart = y + 18;
+          var maxSummaryLines = Math.floor((522 - summaryStart) / sLineH);
+          maxSummaryLines = Math.max(1, Math.min(4, maxSummaryLines));
+          ctx.font = '400 ' + sSize + 'px ' + SANS;
+          var sumWrap = wrapText(ctx, String(data.summary || ''), maxW, maxSummaryLines);
+          ctx.fillStyle = theme.dim;
+          var sy = summaryStart;
+          for (var si = 0; si < sumWrap.lines.length; si++) {
+            ctx.fillText(sumWrap.lines[si], L, sy);
+            sy += sLineH;
+          }
+
+          // Footer
+          ctx.strokeStyle = theme.border;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(L, 544);
+          ctx.lineTo(R, 544);
+          ctx.stroke();
+
+          ctx.textBaseline = 'top';
+          ctx.textAlign = 'left';
+          ctx.fillStyle = theme.text;
+          ctx.font = '600 19px ' + SANS;
+          ctx.fillText(fitText(ctx, String(data.org || ''), 560), L, 560);
+          var tags = Array.isArray(data.tags)
+            ? data.tags
+                .filter(Boolean)
+                .map(function (tag) {
+                  return '#' + tag;
+                })
+                .join('  ')
+            : '';
+          ctx.fillStyle = theme.faint;
+          ctx.font = '400 15px ' + SANS;
+          ctx.fillText(fitText(ctx, tags || String(data.importanceLabel || ''), 560), L, 590);
+
+          ctx.textAlign = 'right';
+          var sc = Number(data.sourceCount) || 0;
+          var sourceText = isZh ? sc + ' ' + I18N.sourcesUnit : sc + ' ' + (sc === 1 ? 'source' : 'sources');
+          ctx.fillStyle = theme.dim;
+          ctx.font = '500 16px ' + SANS;
+          ctx.fillText(sourceText, R, 562);
+          ctx.fillStyle = theme.faint;
+          ctx.font = '400 14px ' + SANS;
+          ctx.fillText(I18N.url, R, 591);
+
+          return canvas;
+        }
+
+        function setStatus(msg) {
+          if (!statusEl) return;
+          statusEl.textContent = msg || '';
+          clearTimeout(statusTimer);
+          if (msg) statusTimer = setTimeout(function () { statusEl.textContent = ''; }, 2600);
+        }
+
+        function ensureOverlay() {
+          if (overlay) return overlay;
+          overlay = document.createElement('div');
+          overlay.className = 'detail-overlay sharecard-overlay';
+          overlay.id = 'sharecard-overlay';
+          overlay.hidden = true;
+
+          var panel = document.createElement('div');
+          panel.className = 'detail-panel sharecard-panel';
+          panel.setAttribute('role', 'dialog');
+          panel.setAttribute('aria-modal', 'true');
+          panel.setAttribute('aria-labelledby', 'sharecard-title');
+
+          var closeBtn = document.createElement('button');
+          closeBtn.className = 'detail-close';
+          closeBtn.type = 'button';
+          closeBtn.setAttribute('aria-label', I18N.close);
+          closeBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>';
+          closeBtn.addEventListener('click', closeShareOverlay);
+          panel.appendChild(closeBtn);
+
+          var title = document.createElement('h2');
+          title.className = 'sharecard-title';
+          title.id = 'sharecard-title';
+          title.textContent = I18N.title;
+          panel.appendChild(title);
+
+          var preview = document.createElement('div');
+          preview.className = 'sharecard-preview';
+          previewImg = document.createElement('img');
+          previewImg.alt = I18N.previewAlt;
+          previewImg.decoding = 'async';
+          preview.appendChild(previewImg);
+          panel.appendChild(preview);
+
+          var actions = document.createElement('div');
+          actions.className = 'sharecard-actions';
+          downloadLink = document.createElement('a');
+          downloadLink.className = 'detail-action sharecard-download is-primary';
+          downloadLink.textContent = I18N.download;
+          downloadLink.addEventListener('click', function () { setStatus(I18N.saved); });
+          actions.appendChild(downloadLink);
+
+          copyBtn = document.createElement('button');
+          copyBtn.className = 'detail-action';
+          copyBtn.type = 'button';
+          copyBtn.textContent = I18N.copy;
+          copyBtn.addEventListener('click', copyShareImage);
+          actions.appendChild(copyBtn);
+
+          nativeBtn = document.createElement('button');
+          nativeBtn.className = 'detail-action';
+          nativeBtn.type = 'button';
+          nativeBtn.textContent = I18N.native;
+          nativeBtn.hidden = true;
+          nativeBtn.addEventListener('click', function () {
+            if (!currentFile || !navigator.share) return;
+            navigator.share({ files: [currentFile], title: currentTitle, text: currentText }).catch(function () {});
+          });
+          actions.appendChild(nativeBtn);
+
+          var dismiss = document.createElement('button');
+          dismiss.className = 'detail-action';
+          dismiss.type = 'button';
+          dismiss.textContent = I18N.close;
+          dismiss.addEventListener('click', closeShareOverlay);
+          actions.appendChild(dismiss);
+          panel.appendChild(actions);
+
+          statusEl = document.createElement('p');
+          statusEl.className = 'sharecard-status';
+          statusEl.setAttribute('role', 'status');
+          statusEl.setAttribute('aria-live', 'polite');
+          panel.appendChild(statusEl);
+
+          overlay.appendChild(panel);
+          overlay.addEventListener('click', function (ev) {
+            if (ev.target === overlay) closeShareOverlay();
+          });
+          document.body.appendChild(overlay);
+          return overlay;
+        }
+
+        var currentTitle = '';
+        var currentText = '';
+
+        function copyShareImage() {
+          if (!currentBlob) return;
+          try {
+            if (navigator.clipboard && window.ClipboardItem) {
+              navigator.clipboard
+                .write([new ClipboardItem({ 'image/png': currentBlob })])
+                .then(function () { setStatus(I18N.copyOk); })
+                .catch(function () { setStatus(I18N.copyFail); });
+            } else {
+              setStatus(I18N.copyFail);
+            }
+          } catch (e) {
+            setStatus(I18N.copyFail);
+          }
+        }
+
+        function showOverlay(blob, data) {
+          ensureOverlay();
+          currentBlob = blob;
+          currentTitle = String(data.title || '');
+          currentText = String(data.summary || '');
+          var filename = 'ai-timeline-' + String(data.id || 'event') + '.png';
+          if (currentObjectUrl) {
+            try { URL.revokeObjectURL(currentObjectUrl); } catch (e) {}
+          }
+          currentObjectUrl = URL.createObjectURL(blob);
+          previewImg.src = currentObjectUrl;
+          downloadLink.href = currentObjectUrl;
+          downloadLink.download = filename;
+          try {
+            currentFile = new File([blob], filename, { type: 'image/png' });
+            var canNative = !!(navigator.canShare && navigator.share && navigator.canShare({ files: [currentFile] }));
+            nativeBtn.hidden = !canNative;
+          } catch (e) {
+            currentFile = null;
+            nativeBtn.hidden = true;
+          }
+          lastFocus = document.activeElement;
+          previousBodyOverflow = document.body.style.overflow;
+          overlay.hidden = false;
+          requestAnimationFrame(function () { overlay.classList.add('is-open'); });
+          document.body.style.overflow = 'hidden';
+          try {
+            var closeBtn = overlay.querySelector('.detail-close');
+            if (closeBtn) closeBtn.focus();
+          } catch (e) {}
+        }
+
+        function closeShareOverlay() {
+          if (!overlay || overlay.hidden) return;
+          overlay.classList.remove('is-open');
+          window.setTimeout(function () {
+            if (overlay && !overlay.classList.contains('is-open')) overlay.hidden = true;
+          }, 160);
+          document.body.style.overflow = previousBodyOverflow;
+          if (lastFocus && typeof lastFocus.focus === 'function' && lastFocus.isConnected) {
+            try { lastFocus.focus(); } catch (e) {}
+          }
+          lastFocus = null;
+        }
+
+        window.__openShareCard = function (data) {
+          if (!data) return;
+          try {
+            var canvas = renderShareCard(data);
+            if (canvas.toBlob) {
+              canvas.toBlob(function (blob) {
+                if (blob) showOverlay(blob, data);
+              }, 'image/png');
+            }
+          } catch (e) {}
+        };
+        window.__renderShareCard = renderShareCard;
+
+        document.addEventListener(
+          'keydown',
+          function (ev) {
+            if (!overlay || overlay.hidden) return;
+            ev.stopImmediatePropagation();
+            if (ev.key === 'Escape') {
+              ev.preventDefault();
+              closeShareOverlay();
+              return;
+            }
+            if (ev.key === 'Tab') {
+              var panel = overlay.querySelector('.sharecard-panel');
+              if (!panel) return;
+              var items = Array.from(
+                panel.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')
+              ).filter(function (n) { return !n.hidden && n.getClientRects().length > 0; });
+              if (!items.length) return;
+              var first = items[0];
+              var last = items[items.length - 1];
+              var inside = panel.contains(document.activeElement);
+              if (ev.shiftKey && (!inside || document.activeElement === first)) {
+                ev.preventDefault();
+                last.focus();
+              } else if (!ev.shiftKey && (!inside || document.activeElement === last)) {
+                ev.preventDefault();
+                first.focus();
+              }
+            }
+          },
+          true
+        );
       })();
     </script>
   </head>

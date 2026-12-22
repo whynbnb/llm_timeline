@@ -703,6 +703,7 @@ function sourceTypeSummary(e: TimelineEvent) {
     savedViewEmpty: t.saveViewEmpty,
     saveViewDelete: t.saveViewDelete,
     saveViewLimit: t.saveViewLimit,
+    shareCardGenerate: t.shareCardGenerate,
   } }}>
     (function () {
       const state = {
@@ -1472,6 +1473,13 @@ function sourceTypeSummary(e: TimelineEvent) {
         favAction.dataset.fav = id;
         favAction.innerHTML = STAR_SVG + '<span class="fav-btn-text"></span>';
         actions.appendChild(favAction);
+        const shareAction = el('button', 'detail-action share-card-btn');
+        shareAction.type = 'button';
+        shareAction.innerHTML =
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><circle cx="8.5" cy="9.5" r="1.5"></circle><path d="M21 15l-5-4-8 7"></path></svg><span></span>';
+        const shareText = shareAction.querySelector('span');
+        if (shareText) shareText.textContent = i18n.shareCardGenerate;
+        actions.appendChild(shareAction);
         detailBody.appendChild(actions);
 
         const factsSrc = src.querySelector('.event-facts');
@@ -1543,6 +1551,32 @@ function sourceTypeSummary(e: TimelineEvent) {
       }
 
       detailBody.addEventListener('click', (ev) => {
+        const shareBtn = ev.target.closest('.share-card-btn');
+        if (shareBtn) {
+          ev.preventDefault();
+          if (!currentDetailId) return;
+          const src = document.getElementById(currentDetailId);
+          if (!src) return;
+          const url = new URL(location.href);
+          url.hash = 'event-' + currentDetailId;
+          const levelEl = document.querySelector('.ecard[data-event-id="' + currentDetailId + '"] .ecard-level');
+          window.__openShareCard({
+            id: currentDetailId,
+            date: src.dataset.date || '',
+            title: (src.querySelector('.event-title') || {}).textContent || '',
+            summary: (src.querySelector('.event-summary') || {}).textContent || '',
+            org: (src.querySelector('.org') || {}).textContent || '',
+            categoryLabel: ((src.querySelector('.badge-cat') || {}).textContent || '').trim(),
+            categoryColor: (src.style.getPropertyValue('--cat') || '').trim(),
+            regionLabel: ((src.querySelector('.badge-region') || {}).textContent || '').trim(),
+            importance: Number(src.dataset.importance) || 3,
+            importanceLabel: levelEl ? levelEl.textContent : '',
+            tags: Array.from(src.querySelectorAll('.event-meta .tag')).map((x) => x.dataset.tag || x.textContent.replace(/^#/, '')),
+            sourceCount: src.querySelectorAll('.source-list .source').length,
+            url: url.href,
+          });
+          return;
+        }
         const link = ev.target.closest('a[data-lineage-id]');
         if (!link) return;
         ev.preventDefault();
