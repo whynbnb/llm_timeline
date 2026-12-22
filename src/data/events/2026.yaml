@@ -2824,6 +2824,35 @@
     - type: news
       title: DeepSeek V4—almost on the frontier, a fraction of the price (Simon Willison)
       url: https://simonwillison.net/2026/apr/24/deepseek-v4/
+  details:
+    model:
+      totalParameters: 1.6T（V4-Pro）/ 284B（V4-Flash）
+      activeParameters: 49B / 13B
+      contextWindow: 1000000
+      modalities:
+        - text
+        - code
+      license: MIT
+      openWeights: true
+      apiPrice:
+        input: 1.74
+        output: 3.48
+        cachedInput: 0.145
+        unit: per 1M tokens
+        note: V4-Pro；V4-Flash 为 $0.14/$0.28，缓存命中 $0.028
+      inferenceCost: 1M 上下文下 V4-Pro 单 token 推理 FLOPs 为 V3.2 的 27%、KV Cache 为 10%
+      version:
+        stage: preview
+        previous: DeepSeek-V3.2
+        successor: DeepSeek-V4-Pro / V4-Flash 正式版
+      note: 预训练数据超过 32T tokens；专家参数 FP4、其余多为 FP8；支持 Non-think / Think High / Think Max 三档模式
+    benchmarks:
+      - name: Codeforces
+        score: "3206"
+        setting: V4-Pro-Max
+      - name: SWE-bench Verified
+        score: "80.6"
+        setting: V4-Pro-Max
 - id: 2026-04-27-xiaomi-mimo-v2-5-pro
   date: 2026-04-27
   category: opensource
