@@ -18,6 +18,8 @@ let relPath = Astro.url.pathname;
 if (relPath.startsWith(basePath)) relPath = relPath.slice(basePath.length);
 relPath = relPath.replace(/^\/+/, '').replace(/index\.html$/i, '');
 if (relPath && !relPath.endsWith('/')) relPath += '/';
+const relDepth = relPath ? relPath.split('/').filter(Boolean).length : 0;
+const assetBase = relDepth === 0 ? './' : '../'.repeat(relDepth);
 const zhRel = relPath.startsWith('en/') ? relPath.slice(3) : relPath;
 const enRel = relPath.startsWith('en/') ? relPath : `en/${relPath}`;
 const zhUrl = `${siteRoot}${zhRel}`;
@@ -52,7 +54,13 @@ const jsonLd = JSON.stringify({
     <meta name="description" content={description} />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#f7f5f0" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content={t.siteName} />
     <link rel="icon" type="image/svg+xml" href={faviconHref} />
+    <link rel="manifest" href={`${assetBase}manifest.webmanifest`} />
+    <link rel="apple-touch-icon" href={`${assetBase}apple-touch-icon.png`} />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang="zh-CN" href={zhUrl} />
     <link rel="alternate" hreflang="en" href={enUrl} />
@@ -427,6 +435,21 @@ const jsonLd = JSON.stringify({
             window.__syncAsOf();
           }
         });
+      })();
+    </script>
+    <script is:inline define:vars={{ assetBase }}>
+      (function () {
+        if (!('serviceWorker' in navigator)) return;
+        if (!/^https?:$/.test(location.protocol)) return;
+        function register() {
+          try {
+            var swUrl = new URL(assetBase + 'sw.js', location.href).href;
+            var scopeUrl = new URL(assetBase, location.href).pathname;
+            navigator.serviceWorker.register(swUrl, { scope: scopeUrl }).catch(function () {});
+          } catch (e) {}
+        }
+        if (document.readyState === 'complete') register();
+        else window.addEventListener('load', register, { once: true });
       })();
     </script>
   </head>
