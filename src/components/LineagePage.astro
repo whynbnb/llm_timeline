@@ -240,14 +240,20 @@ const clientI18n = {
 
     <nav class="lineage-index-wrap" aria-label={t.lineageIndexLabel}>
       <div class="container">
-        <div class="lineage-index" id="lineage-index">
-          {familyData.map((f) => (
-            <button class="lineage-index-item" type="button" data-jump={f.id}>
-              {f.name}
-              <span class="lineage-index-count">{f.nodeCount}</span>
-            </button>
-          ))}
-        </div>
+        <details class="lineage-index-details" id="lineage-index-details">
+          <summary class="lineage-index-summary">
+            <span>{t.lineageIndexLabel}</span>
+            <span class="lineage-index-hint">{familyData.length} {t.lineageFamilyCountUnit}</span>
+          </summary>
+          <div class="lineage-index" id="lineage-index">
+            {familyData.map((f) => (
+              <button class="lineage-index-item" type="button" data-jump={f.id}>
+                {f.name}
+                <span class="lineage-index-count">{f.nodeCount}</span>
+              </button>
+            ))}
+          </div>
+        </details>
       </div>
     </nav>
 
@@ -615,6 +621,8 @@ const clientI18n = {
           }
           if (!fam) return;
           if (fam.classList.contains('is-collapsed')) setCollapsed(fam, false);
+          const details = $('#lineage-index-details');
+          if (details) details.open = false;
           fam.scrollIntoView({
             behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
             block: 'start',
