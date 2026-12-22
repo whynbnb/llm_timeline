@@ -76,6 +76,7 @@ export function buildCsv(events: TimelineEvent[]) {
     'summary_en',
     'source_count',
     'sources',
+    'details_json',
   ];
   const rows = events.map((e) => {
     const sources = e.sources.map((s) => `${s.type}|${s.title}|${s.url}`).join(' ; ');
@@ -93,6 +94,7 @@ export function buildCsv(events: TimelineEvent[]) {
       e.summary.en,
       e.sources.length,
       sources,
+      e.details ? JSON.stringify(e.details) : '',
     ].map(csvCell).join(',');
   });
   return `\uFEFF${header.join(',')}\n${rows.join('\n')}\n`;

@@ -322,6 +322,10 @@
     - type: news
       title: Voice AI startup ElevenLabs closes new funding round at $3.3 billion valuation (Reuters)
       url: https://www.reuters.com/technology/artificial-intelligence/voice-ai-startup-elevenlabs-closes-new-funding-round-33-billion-valuation-2025-01-30/
+  details:
+    revisions:
+      - date: 2026-12-21
+        note: 修正估值描述为“升至一年前估值的 3 倍”
 - id: 2025-01-31-openai-o3-mini
   date: 2025-01-31
   category: model
@@ -342,6 +346,31 @@
     - type: official
       title: "OpenAI: OpenAI o3-mini"
       url: https://openai.com/index/openai-o3-mini/
+  details:
+    model:
+      contextWindow: 200000
+      modalities:
+        - text
+      license: Proprietary
+      openWeights: false
+      apiPrice:
+        input: 1.1
+        output: 4.4
+        unit: per 1M tokens
+      version:
+        stage: ga
+        previous: o1-mini
+      note: 支持 low/medium/high 三档推理强度
+    benchmarks:
+      - name: AIME 2024
+        score: 87.3%
+        setting: high 推理强度
+      - name: GPQA Diamond
+        score: 77.2%
+        setting: high 推理强度
+      - name: SWE-bench Verified
+        score: 49.3%
+        setting: high 推理强度
 - id: 2025-02-02-openai-deep-research
   date: 2025-02-02
   category: model
@@ -943,9 +972,23 @@
     - type: official
       title: Measuring AI Ability to Complete Long Tasks (METR)
       url: https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/
+      status: ok
     - type: paper
       title: Measuring AI Ability to Complete Long Software Tasks (arXiv:2503.14499)
       url: https://arxiv.org/abs/2503.14499
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2503.14499
+      status: ok
+  details:
+    benchmarks:
+      - name: 50% 任务完成时界翻倍时间
+        score: 约 7 个月
+        setting: 2019–2024 年多代模型
+      - name: Claude 3.7 Sonnet 50% 任务时界
+        score: 约 50 分钟
+        setting: 论文评测套件
 - id: 2025-03-20-openai-audio-models
   date: 2025-03-20
   category: model
@@ -1019,6 +1062,33 @@
     - type: repo
       title: deepseek-ai/DeepSeek-V3-0324 (Hugging Face)
       url: https://huggingface.co/deepseek-ai/DeepSeek-V3-0324
+  details:
+    model:
+      totalParameters: 671B
+      activeParameters: 37B
+      contextWindow: 128000
+      modalities:
+        - text
+        - code
+      license: MIT
+      openWeights: true
+      version:
+        stage: upgrade
+        previous: DeepSeek-V3
+      note: 开源权重上下文 128K，网页/App/API 为 64K；仅改进后训练
+    benchmarks:
+      - name: MMLU-Pro
+        score: "81.2"
+        setting: V3 为 75.9
+      - name: GPQA
+        score: "68.4"
+        setting: V3 为 59.1
+      - name: AIME
+        score: "59.4"
+        setting: V3 为 39.6
+      - name: LiveCodeBench
+        score: "49.2"
+        setting: V3 为 39.2
 - id: 2025-03-25-google-gemini-2-5-pro
   date: 2025-03-25
   category: model
@@ -1173,9 +1243,24 @@
     - type: official
       title: Isomorphic Labs announces $600m external investment round (Isomorphic Labs)
       url: https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-600m-external-investment-round
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-600m-external-investment-round
+      status: ok
     - type: official
       title: Isomorphic Labs announces $600 million funding (press release PDF)
       url: https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/ISOMORPHIC_LABS_FUNDING_31-03-25.pdf
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/ISOMORPHIC_LABS_FUNDING_31-03-25.pdf
+      status: ok
+  details:
+    business:
+      type: funding
+      round: 首轮外部融资
+      amountUsd: 600000000
+      investors:
+        - Thrive Capital
+        - GV
+        - Alphabet
 - id: 2025-04-03-midjourney-v7
   date: 2025-04-03
   category: model
@@ -1293,9 +1378,26 @@
     - type: official
       title: AI Index Report 2025 (Stanford HAI)
       url: https://hai.stanford.edu/ai-index/2025-ai-index-report
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://hai.stanford.edu/ai-index/2025-ai-index-report
+      status: ok
     - type: paper
       title: Artificial Intelligence Index Report 2025 (PDF, Stanford HAI)
       url: https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf
+      status: ok
+  details:
+    benchmarks:
+      - name: 2024 年全球私人 AI 投资
+        score: $252.3B
+        setting: 同比 +26%；生成式 AI $33.9B（+18.7%）
+      - name: GPT-3.5 水平推理成本变化
+        score: 下降 280 倍
+        setting: 2022-11 至 2024-10
+      - name: 组织 AI 采用率
+        score: 78%
+        setting: 2024 年，较 2023 年 55% 上升
 - id: 2025-04-09-google-a2a-protocol
   date: 2025-04-09
   category: opensource
@@ -1986,12 +2088,27 @@
     - type: gov
       title: 人工知能関連技術の研究開発及び活用の推進に関する法律 (e-Gov Law Search)
       url: https://laws.e-gov.go.jp/law/507AC0000000053
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://laws.e-gov.go.jp/law/507AC0000000053
+      status: ok
     - type: news
       title: "Understanding Japan’s AI Promotion Act: An “Innovation-First” Blueprint for AI Regulation (Future of Privacy Forum)"
       url: https://fpf.org/blog/understanding-japans-ai-promotion-act-an-innovation-first-blueprint-for-ai-regulation/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://fpf.org/blog/understanding-japans-ai-promotion-act-an-innovation-first-blueprint-for-ai-regulation/
+      status: ok
     - type: news
       title: "AI Watch: Global regulatory tracker - Japan (White & Case)"
       url: https://www.whitecase.com/insight-our-thinking/ai-watch-global-regulatory-tracker-japan
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.whitecase.com/insight-our-thinking/ai-watch-global-regulatory-tracker-japan
+      status: blocked
+  details:
+    policy:
+      jurisdiction: Japan
+      status: in_force
+      effectiveDate: 2025-05-28
+      note: 公布日部分施行；其余条款于 2025-09-01 全面生效，未设罚则
 - id: 2025-05-30-xiaomi-mimo-vl-7b
   date: 2025-05-30
   category: opensource
@@ -2037,9 +2154,20 @@
     - type: official
       title: Constellation, Meta Sign 20-Year Deal for Clean, Reliable Nuclear Energy in Illinois (Constellation)
       url: https://www.constellationenergy.com/news/2025/constellation-meta-sign-20-year-deal-for-clean-reliable-nuclear-energy-in-illinois.html
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.constellationenergy.com/news/2025/constellation-meta-sign-20-year-deal-for-clean-reliable-nuclear-energy-in-illinois.html
+      status: ok
     - type: news
       title: Meta, Constellation ink 20-year nuclear power deal to support AI goals (Utility Dive)
       url: https://www.utilitydive.com/news/meta-constellation-illinois-clinton-nuclear-ppa-support-ai-goals/749992/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.utilitydive.com/news/meta-constellation-illinois-clinton-nuclear-ppa-support-ai-goals/749992/
+      status: ok
+  details:
+    business:
+      type: ppa
+      counterparty: Constellation
+      note: 20 年 PPA，1,121 MW，自 2027 年 6 月起生效
 - id: 2025-06-05-cursor-series-c
   date: 2025-06-05
   category: business
@@ -3224,6 +3352,12 @@
     - type: gov
       title: General-purpose AI obligations under the AI Act (European Commission)
       url: https://digital-strategy.ec.europa.eu/en/factpages/general-purpose-ai-obligations-under-ai-act
+  details:
+    policy:
+      jurisdiction: European Union
+      status: in_force
+      effectiveDate: 2025-08-02
+      note: 2026-08-02 起委员会可执法罚款；存量模型须于 2027-08-02 前合规
 - id: 2025-08-04-alibaba-qwen-image
   date: 2025-08-04
   category: opensource
@@ -3642,12 +3776,27 @@
     - type: gov
       title: Resolution A/RES/79/325 (United Nations)
       url: https://docs.un.org/en/A/RES/79/325
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://docs.un.org/en/A/RES/79/325
+      status: ok
     - type: gov
       title: Independent International Scientific Panel on AI (United Nations)
       url: https://www.un.org/independent-international-scientific-panel-ai/en
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.un.org/independent-international-scientific-panel-ai/en
+      status: ok
     - type: gov
       title: Global Dialogue on AI Governance (United Nations)
       url: https://www.un.org/global-dialogue-ai-governance/en
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.un.org/global-dialogue-ai-governance/en
+      status: ok
+  details:
+    policy:
+      jurisdiction: Global (United Nations)
+      status: adopted
+      effectiveDate: 2025-08-26
+      note: A/RES/79/325；科学小组 40 名成员，2026-03-03 首次会议
 - id: 2025-08-27-zed-agent-client-protocol
   date: 2025-08-27
   category: opensource
@@ -3831,9 +3980,21 @@
     - type: official
       title: Broadcom Inc. Announces Third Quarter Fiscal Year 2025 Financial Results (Broadcom)
       url: https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2025-financial
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2025-financial
+      status: blocked
     - type: news
       title: Broadcom Strengthens Growth Amid AI Demand (Yahoo Finance)
       url: https://finance.yahoo.com/news/broadcom-strengthens-growth-amid-ai-231833378.html
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://finance.yahoo.com/news/broadcom-strengthens-growth-amid-ai-231833378.html
+      status: ok
+  details:
+    business:
+      type: deal
+      counterparty: 未具名新客户（后广泛报道为 OpenAI）
+      amountUsd: 10000000000
+      note: 定制 AI 加速器 XPU 订单；当季 AI 半导体收入 $5.2B（+63%）
 - id: 2025-09-09-baidu-ernie-x1-1-thinking
   date: 2025-09-09
   category: opensource
@@ -4074,9 +4235,15 @@
     - type: official
       title: "Meta Ray-Ban Display: AI Glasses With an EMG Wristband (Meta Newsroom)"
       url: https://www.about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/
+      status: ok
     - type: news
       title: Mark Zuckerberg unveils $799 Meta Ray-Ban Display glasses (CNBC)
       url: https://www.cnbc.com/2025/09/17/zuckerberg-799-meta-ray-ban-display-glasses.html
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.cnbc.com/2025/09/17/zuckerberg-799-meta-ray-ban-display-glasses.html
+      status: ok
 - id: 2025-09-19-xai-grok-4-fast
   date: 2025-09-19
   category: model
@@ -5052,6 +5219,12 @@
     - type: official
       title: The next chapter of the Microsoft–OpenAI partnership (Microsoft)
       url: https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/
+  details:
+    business:
+      type: investment
+      counterparty: OpenAI Group PBC
+      stakePct: 27
+      note: 微软持有约 135 亿美元权益，按转换后全面摊薄约 27%；IP 权延续至 2032 年
 - id: 2025-10-28-questmobile-q3-2025-doubao
   date: 2025-10-28
   category: business
@@ -5097,9 +5270,15 @@
     - type: official
       title: NEO Home Robot (1X)
       url: https://www.1x.tech/discover/neo-home-robot
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.1x.tech/discover/neo-home-robot
+      status: ok
     - type: official
       title: "Order NEO: pricing and delivery (1X)"
       url: https://www.1x.tech/order
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.1x.tech/order
+      status: ok
 - id: 2025-10-29-character-ai-under-18-chat-ban
   date: 2025-10-29
   category: policy
@@ -5245,12 +5424,27 @@
     - type: gov
       title: "Getty Images (US) Inc v Stability AI Ltd: Approved Judgment (Judiciary of England and Wales)"
       url: https://www.judiciary.uk/wp-content/uploads/2025/11/Getty-Images-v-Stability-AI.pdf
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.judiciary.uk/wp-content/uploads/2025/11/Getty-Images-v-Stability-AI.pdf
+      status: ok
     - type: official
       title: Getty Images issues statement on ruling in Stability AI UK litigation (Getty Images)
       url: https://investors.gettyimages.com/news-releases/news-release-details/getty-images-issues-statement-ruling-stability-ai-uk-litigation/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://investors.gettyimages.com/news-releases/news-release-details/getty-images-issues-statement-ruling-stability-ai-uk-litigation/
+      status: blocked
     - type: news
       title: "Getty Images v. Stability AI: English High Court Rejects Secondary Copyright Claim (Latham & Watkins)"
       url: https://www.lw.com/en/insights/getty-images-v-stability-ai-english-high-court-rejects-secondary-copyright-claim
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.lw.com/en/insights/getty-images-v-stability-ai-english-high-court-rejects-secondary-copyright-claim
+      status: ok
+  details:
+    policy:
+      jurisdiction: England and Wales (UK)
+      status: ruling
+      effectiveDate: 2025-11-04
+      note: 驳回次级版权侵权与数据库权主张；仅有限商标侵权成立
 - id: 2025-11-05-india-ai-governance-guidelines
   date: 2025-11-05
   category: policy
@@ -5272,12 +5466,27 @@
     - type: gov
       title: MeitY Unveils India AI Governance Guidelines under IndiaAI Mission (PIB)
       url: https://pib.gov.in/PressReleasePage.aspx?PRID=2186639
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://pib.gov.in/PressReleasePage.aspx?PRID=2186639
+      status: ok
     - type: gov
       title: "India AI Governance Guidelines: Enabling Safe and Trusted AI Innovation (PDF, PIB)"
       url: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf
+      status: ok
     - type: official
       title: "India AI Governance Guidelines: Empowering Ethical and Responsible AI (IndiaAI)"
       url: https://indiaai.gov.in/article/india-ai-governance-guidelines-empowering-ethical-and-responsible-ai
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://indiaai.gov.in/article/india-ai-governance-guidelines-empowering-ethical-and-responsible-ai
+      status: blocked
+  details:
+    policy:
+      jurisdiction: India
+      status: guidelines
+      effectiveDate: 2025-11-05
+      note: 七项原则（Sutras）、六大支柱与短中长期行动计划；自愿性框架
 - id: 2025-11-06-moonshot-kimi-k2-thinking
   date: 2025-11-06
   category: opensource
@@ -5580,6 +5789,37 @@
     - type: official
       title: "Google: Gemini 3 Deep Think is now available"
       url: https://blog.google/products-and-platforms/products/gemini/gemini-3-deep-think/
+  details:
+    model:
+      contextWindow: 1000000
+      modalities:
+        - text
+        - image
+        - audio
+        - video
+      license: Proprietary
+      openWeights: false
+      apiPrice:
+        input: 2
+        output: 12
+        unit: per 1M tokens
+        note: 预览版；>200K 输入/输出 $4/$18
+      version:
+        stage: ga
+      note: 支持 64K 输出
+    benchmarks:
+      - name: LMArena Elo
+        score: "1501"
+        setting: 发布时登顶
+      - name: Humanity's Last Exam
+        score: 37.5%
+        setting: 无工具
+      - name: GPQA Diamond
+        score: 91.9%
+      - name: SWE-bench Verified
+        score: 76.2%
+      - name: Terminal-Bench 2.0
+        score: 54.2%
 - id: 2025-11-18-microsoft-nvidia-anthropic
   date: 2025-11-18
   category: business

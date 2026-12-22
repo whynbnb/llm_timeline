@@ -65,10 +65,139 @@ export interface LocalizedText {
   en: string;
 }
 
+export const MODALITIES = [
+  'text',
+  'image',
+  'audio',
+  'speech',
+  'video',
+  'code',
+  'protein-sequence',
+  'protein-structure',
+  'protein-function',
+  'music',
+] as const;
+export type Modality = (typeof MODALITIES)[number];
+
+export const VERSION_STAGES = {
+  preview: { zh: '预览版', en: 'Preview' },
+  beta: { zh: '测试版', en: 'Beta' },
+  ga: { zh: '正式版', en: 'GA' },
+  upgrade: { zh: '升级版', en: 'Upgrade' },
+  successor: { zh: '后继版本', en: 'Successor' },
+} as const;
+export type VersionStage = keyof typeof VERSION_STAGES;
+
+export interface ApiPrice {
+  input?: number;
+  output?: number;
+  cachedInput?: number;
+  unit?: string;
+  note?: string;
+}
+
+export interface ModelVersion {
+  stage?: VersionStage;
+  previous?: string;
+  successor?: string;
+  note?: string;
+}
+
+export interface ModelDetails {
+  totalParameters?: string;
+  activeParameters?: string;
+  contextWindow?: number;
+  modalities?: Modality[];
+  license?: string;
+  openWeights?: boolean;
+  apiPrice?: ApiPrice;
+  inferenceCost?: string;
+  trainingCost?: string;
+  version?: ModelVersion;
+  note?: string;
+}
+
+export interface BenchmarkEntry {
+  name: string;
+  score: string;
+  setting?: string;
+}
+
+export const BUSINESS_TYPES = {
+  funding: { zh: '融资', en: 'Funding' },
+  acquisition: { zh: '收购', en: 'Acquisition' },
+  ipo: { zh: '上市', en: 'IPO' },
+  investment: { zh: '投资', en: 'Investment' },
+  valuation: { zh: '估值', en: 'Valuation' },
+  deal: { zh: '交易', en: 'Deal' },
+  ppa: { zh: '购电协议', en: 'Power purchase agreement' },
+  revenue: { zh: '营收', en: 'Revenue' },
+} as const;
+export type BusinessType = keyof typeof BUSINESS_TYPES;
+
+export interface BusinessDetails {
+  type?: BusinessType;
+  round?: string;
+  amount?: number;
+  currency?: 'USD' | 'CNY' | 'HKD' | 'EUR';
+  amountUsd?: number;
+  preMoneyUsd?: number;
+  postMoneyUsd?: number;
+  valuationUsd?: number;
+  stakePct?: number;
+  counterparty?: string;
+  investors?: string[];
+  note?: string;
+}
+
+export const POLICY_STATUSES = {
+  proposed: { zh: '提案中', en: 'Proposed' },
+  filed: { zh: '已起诉/立案', en: 'Filed' },
+  adopted: { zh: '已通过', en: 'Adopted' },
+  enacted: { zh: '已颁布', en: 'Enacted' },
+  in_force: { zh: '已生效', en: 'In force' },
+  guidelines: { zh: '准则/指引', en: 'Guidelines' },
+  ruling: { zh: '司法判决', en: 'Court ruling' },
+  settlement: { zh: '和解', en: 'Settlement' },
+  withdrawn: { zh: '已撤回/撤销', en: 'Withdrawn' },
+  voluntary: { zh: '自愿框架', en: 'Voluntary framework' },
+} as const;
+export type PolicyStatus = keyof typeof POLICY_STATUSES;
+
+export interface PolicyDetails {
+  jurisdiction?: string;
+  status?: PolicyStatus;
+  effectiveDate?: string;
+  note?: string;
+}
+
+export interface RevisionEntry {
+  date: string;
+  note: string;
+}
+
+export interface EventDetails {
+  model?: ModelDetails;
+  benchmarks?: BenchmarkEntry[];
+  business?: BusinessDetails;
+  policy?: PolicyDetails;
+  revisions?: RevisionEntry[];
+}
+
+export const SOURCE_STATUSES = {
+  ok: { zh: '可访问', en: 'Reachable' },
+  blocked: { zh: '站点限制', en: 'Site blocks bots' },
+  dead: { zh: '已失效', en: 'Dead' },
+} as const;
+export type SourceStatus = keyof typeof SOURCE_STATUSES;
+
 export interface Source {
   type: SourceType;
   title: string;
   url: string;
+  verified?: string;
+  archive?: string;
+  status?: SourceStatus;
 }
 
 export interface TimelineEvent {
@@ -82,4 +211,5 @@ export interface TimelineEvent {
   title: LocalizedText;
   summary: LocalizedText;
   sources: Source[];
+  details?: EventDetails;
 }

@@ -358,9 +358,15 @@
     - type: official
       title: Micron Commences Volume Production of Industry-Leading HBM3E Solution (Micron)
       url: https://investors.micron.com/news/press-release/2024/Micron-Commences-Volume-Production-of-Industry-Leading-HBM3E-Solution-to-Accelerate-the-Growth-of-AI-02-26-2024/default.aspx
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://investors.micron.com/news/press-release/2024/Micron-Commences-Volume-Production-of-Industry-Leading-HBM3E-Solution-to-Accelerate-the-Growth-of-AI-02-26-2024/default.aspx
+      status: blocked
     - type: news
       title: Micron starts mass production of memory chips for use in Nvidia’s AI semiconductors (Reuters)
       url: https://www.reuters.com/technology/micron-starts-mass-production-its-memory-chips-use-nvidias-ai-semiconductors-2024-02-26/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.reuters.com/technology/micron-starts-mass-production-its-memory-chips-use-nvidias-ai-semiconductors-2024-02-26/
+      status: blocked
 - id: 2024-02-29-figure-675m-series-b
   date: 2024-02-29
   category: business
@@ -657,12 +663,21 @@
     - type: official
       title: SK hynix Begins Volume Production of Industry’s First HBM3E (SK hynix Newsroom)
       url: https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-industry-first-hbm3e/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-industry-first-hbm3e/
+      status: ok
     - type: official
       title: SK hynix Begins Volume Production of the World’s First 12-Layer HBM3E (SK hynix Newsroom)
       url: https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-the-world-first-12-layer-hbm3e/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-the-world-first-12-layer-hbm3e/
+      status: ok
     - type: news
       title: Nvidia supplier SK Hynix begins mass production of next generation memory chip (Reuters)
       url: https://www.reuters.com/technology/nvidia-supplier-sk-hynix-begins-mass-production-next-generation-memory-chip-2024-03-19/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.reuters.com/technology/nvidia-supplier-sk-hynix-begins-mass-production-next-generation-memory-chip-2024-03-19/
+      status: blocked
 - id: 2024-03-21-un-general-assembly-ai-resolution
   date: 2024-03-21
   category: policy
@@ -735,9 +750,27 @@
     - type: official
       title: Introducing v3 (Suno Blog)
       url: https://suno.com/blog/v3
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://suno.com/blog/v3
+      status: ok
     - type: official
       title: Suno Release Notes
       url: https://suno.com/release-notes
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://suno.com/release-notes
+      status: ok
+  details:
+    model:
+      modalities:
+        - text
+        - music
+        - audio
+        - speech
+      license: Proprietary
+      openWeights: false
+      version:
+        stage: ga
+      note: 首个可生成两分钟“电台级质量”完整歌曲的版本
 - id: 2024-03-28-xai-grok-1-5
   date: 2024-03-28
   category: model
@@ -881,12 +914,33 @@
     - type: official
       title: Former Google DeepMind researchers launch Udio, an AI-powered music app (PR Newswire)
       url: https://www.prnewswire.com/news-releases/former-google-deepmind-researchers-assemble-luminaries-across-music-and-tech-to-launch-udio-a-new-ai-powered-app-that-allows-anyone-to-create-extraordinary-music-in-an-instant-302113166.html
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.prnewswire.com/news-releases/former-google-deepmind-researchers-assemble-luminaries-across-music-and-tech-to-launch-udio-a-new-ai-powered-app-that-allows-anyone-to-create-extraordinary-music-in-an-instant-302113166.html
+      status: ok
     - type: news
       title: New AI-powered “instant” music-making app Udio raises $10m; launches with backing from will.i.am, Common, UnitedMasters, a16z (Music Business Worldwide)
       url: https://www.musicbusinessworldwide.com/new-ai-powered-instant-music-making-app-udio-raises-10m-launches-with-backing-from-will-i-am-common-unitedmasters-a16z/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.musicbusinessworldwide.com/new-ai-powered-instant-music-making-app-udio-raises-10m-launches-with-backing-from-will-i-am-common-unitedmasters-a16z/
+      status: blocked
     - type: news
       title: New AI music generator Udio synthesizes realistic music on demand (Ars Technica)
       url: https://arstechnica.com/information-technology/2024/04/new-ai-music-generator-udio-synthesizes-realistic-music-on-demand/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://arstechnica.com/information-technology/2024/04/new-ai-music-generator-udio-synthesizes-realistic-music-on-demand/
+      status: ok
+  details:
+    model:
+      modalities:
+        - text
+        - music
+        - audio
+        - speech
+      license: Proprietary
+      openWeights: false
+      version:
+        stage: beta
+      note: 不到 40 秒生成完整混音歌曲，测试期免费用户每月最多 1,200 首
 - id: 2024-04-12-xai-grok-1-5v
   date: 2024-04-12
   category: model
@@ -1146,6 +1200,24 @@
     - type: official
       title: GPT-4o model page (OpenAI API docs)
       url: https://developers.openai.com/api/docs/models/gpt-4o
+  details:
+    model:
+      contextWindow: 128000
+      modalities:
+        - text
+        - image
+        - audio
+        - video
+      license: Proprietary
+      openWeights: false
+      apiPrice:
+        input: 5
+        output: 15
+        unit: per 1M tokens
+      version:
+        stage: ga
+        previous: GPT-4 Turbo
+      note: 单一神经网络端到端处理文本、音频、图像与视频；音频响应最快 232 毫秒
 - id: 2024-05-13-chatgpt-macos-app
   date: 2024-05-13
   category: model
@@ -1677,9 +1749,15 @@
     - type: official
       title: Announcing ARC Prize (ARC Prize Foundation)
       url: https://arcprize.org/blog/launch
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://arcprize.org/blog/launch
+      status: ok
     - type: paper
       title: "ARC Prize 2024: Technical Report (arXiv:2412.04604)"
       url: https://arxiv.org/abs/2412.04604
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2412.04604
+      status: ok
 - id: 2024-06-12-luma-dream-machine
   date: 2024-06-12
   category: model
@@ -1897,12 +1975,37 @@
     - type: official
       title: "ESM3: Simulating 500 million years of evolution with a language model (EvolutionaryScale)"
       url: https://www.evolutionaryscale.ai/blog/esm3-release
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.evolutionaryscale.ai/blog/esm3-release
+      status: ok
     - type: paper
       title: Simulating 500 million years of evolution with a language model (Science)
       url: https://www.science.org/doi/10.1126/science.ads0018
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.science.org/doi/10.1126/science.ads0018
+      status: blocked
     - type: paper
       title: ESM3 preprint (bioRxiv)
       url: https://www.biorxiv.org/content/10.1101/2024.07.01.600583v1
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.biorxiv.org/content/10.1101/2024.07.01.600583v1
+      status: blocked
+  details:
+    model:
+      totalParameters: 98B（最大版本）；1.4B 开放版本
+      modalities:
+        - protein-sequence
+        - protein-structure
+        - protein-function
+      license: Proprietary（98B）；ESM3-open 社区许可（1.4B）
+      openWeights: false
+      version:
+        stage: ga
+      note: 同时开放 1.4B 参数的 ESM3-open；98B 权重未开放
+    benchmarks:
+      - name: esmGFP 与最近已知荧光蛋白序列一致性
+        score: 58%
+        setting: 相当于约 5 亿年进化距离
 - id: 2024-06-27-google-gemini-1-5-pro-2m
   date: 2024-06-27
   category: model
@@ -2417,9 +2520,28 @@
     - type: official
       title: Groq raises $640M to meet soaring demand for fast AI inference (PR Newswire)
       url: https://www.prnewswire.com/news-releases/groq-raises-640m-to-meet-soaring-demand-for-fast-ai-inference-302214097.html
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.prnewswire.com/news-releases/groq-raises-640m-to-meet-soaring-demand-for-fast-ai-inference-302214097.html
+      status: ok
     - type: news
       title: AI chip startup Groq valued at $2.8 bln after latest funding round (Reuters)
       url: https://www.reuters.com/technology/artificial-intelligence/ai-chip-startup-groq-valued-28-bln-after-latest-funding-round-2024-08-05/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.reuters.com/technology/artificial-intelligence/ai-chip-startup-groq-valued-28-bln-after-latest-funding-round-2024-08-05/
+      status: blocked
+  details:
+    business:
+      type: funding
+      round: Series D
+      amountUsd: 640000000
+      postMoneyUsd: 2800000000
+      investors:
+        - BlackRock Private Equity Partners
+        - Neuberger Berman
+        - Type One Ventures
+        - Cisco Investments
+        - KDDI
+        - Samsung Catalyst Fund
 - id: 2024-08-06-openai-structured-outputs
   date: 2024-08-06
   category: model
@@ -2899,12 +3021,26 @@
     - type: official
       title: Constellation to Launch Crane Clean Energy Center, Restoring Jobs and Carbon-Free Power to The Grid (Constellation)
       url: https://www.constellationenergy.com/news/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid.html
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.constellationenergy.com/news/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid.html
+      status: ok
     - type: gov
       title: Crane Restart (U.S. Department of Energy)
       url: https://www.energy.gov/edf/crane-restart
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.energy.gov/edf/crane-restart
+      status: ok
     - type: news
       title: Constellation plans 2028 restart of Three Mile Island unit 1, spurred by Microsoft PPA (Utility Dive)
       url: https://www.utilitydive.com/news/constellation-three-mile-island-nuclear-power-plant-microsoft-data-center-ppa/727652/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.utilitydive.com/news/constellation-three-mile-island-nuclear-power-plant-microsoft-data-center-ppa/727652/
+      status: ok
+  details:
+    business:
+      type: ppa
+      counterparty: Constellation
+      note: 20 年 PPA，约 835 MW，机组预计 2028 年重启，投资约 16 亿美元
 - id: 2024-09-22-un-global-digital-compact
   date: 2024-09-22
   category: policy
@@ -2926,9 +3062,24 @@
     - type: gov
       title: Global Digital Compact (United Nations)
       url: https://www.un.org/digital-emerging-technologies/global-digital-compact
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.un.org/digital-emerging-technologies/global-digital-compact
+      status: ok
     - type: gov
       title: Global Digital Compact — adopted text (PDF, United Nations)
       url: https://www.un.org/global-digital-compact/sites/default/files/2024-09/Global%20Digital%20Compact%20-%20English_0.pdf
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.un.org/global-digital-compact/sites/default/files/2024-09/Global%20Digital%20Compact%20-%20English_0.pdf
+      status: ok
+  details:
+    policy:
+      jurisdiction: Global (UN 193 member states)
+      status: adopted
+      effectiveDate: 2024-09-22
+      note: 《未来契约》附件，承诺设立独立国际 AI 科学小组与全球 AI 治理对话
+    revisions:
+      - date: 2026-12-22
+        note: 将契约 PDF 链接更正为联合国正式文本地址
 - id: 2024-09-24-google-gemini-1-5-002
   date: 2024-09-24
   category: model
@@ -3226,9 +3377,20 @@
     - type: official
       title: New nuclear clean energy agreement with Kairos Power (Google)
       url: https://blog.google/outreach-initiatives/sustainability/google-kairos-power-nuclear-energy-agreement/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://blog.google/outreach-initiatives/sustainability/google-kairos-power-nuclear-energy-agreement/
+      status: ok
     - type: official
       title: Google and Kairos Power partner to deploy 500 MW of clean electricity generation (Kairos Power)
       url: https://kairospower.com/external_updates/google-and-kairos-power-partner-to-deploy-500-mw-of-clean-electricity-generation/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://kairospower.com/external_updates/google-and-kairos-power-partner-to-deploy-500-mw-of-clean-electricity-generation/
+      status: ok
+  details:
+    business:
+      type: ppa
+      counterparty: Kairos Power
+      note: 首座 50 MW 机组目标 2030 年投运，2035 年前最多 500 MW
 - id: 2024-10-16-amazon-x-energy-smr
   date: 2024-10-16
   category: compute
@@ -3250,9 +3412,23 @@
     - type: official
       title: Amazon signs agreements for innovative nuclear energy projects (About Amazon)
       url: https://www.aboutamazon.com/news/sustainability/amazon-nuclear-small-modular-reactor-net-carbon-zero
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.aboutamazon.com/news/sustainability/amazon-nuclear-small-modular-reactor-net-carbon-zero
+      status: ok
     - type: official
       title: Amazon Invests in X-energy to Support Advanced Small Modular Nuclear Reactors (X-energy)
       url: https://x-energy.com/news/amazon-invests-in-x-energy-to-support-advanced-small-modular-nuclear-reactors-and-expand-carbon-free-power/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://x-energy.com/news/amazon-invests-in-x-energy-to-support-advanced-small-modular-nuclear-reactors-and-expand-carbon-free-power/
+      status: ok
+  details:
+    business:
+      type: investment
+      counterparty: X-energy
+      amountUsd: 500000000
+      investors:
+        - Amazon
+      note: C-1 轮锚定投资；目标 2039 年前在美国部署超过 5 GW 的 Xe-100 SMR
 - id: 2024-10-17-janus
   date: 2024-10-17
   category: research
@@ -3301,12 +3477,21 @@
     - type: official
       title: TSMC 3Q24 Earnings Call Transcript (TSMC Investor Relations)
       url: https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2024-10/b474da862d1c24b1aa0c635a9f771261d93d3154/TSMC%203Q24%20Transcript.pdf
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2024-10/b474da862d1c24b1aa0c635a9f771261d93d3154/TSMC%203Q24%20Transcript.pdf
+      status: blocked
     - type: official
       title: TSMC Reports Third Quarter EPS of NT$12.54 (TSMC)
       url: https://pr.tsmc.com/english/news/3180
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://pr.tsmc.com/english/news/3180
+      status: blocked
     - type: news
       title: TSMC’s CoWoS Capacity Doubles for Two Years, Still Insufficient (TrendForce)
       url: https://www.trendforce.com/news/2024/10/21/news-cowos-capacity-doubles-for-two-years-still-insufficient-positive-outlook-for-suppliers/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.trendforce.com/news/2024/10/21/news-cowos-capacity-doubles-for-two-years-still-insufficient-positive-outlook-for-suppliers/
+      status: ok
 - id: 2024-10-22-anthropic-claude-3-5-sonnet-computer-use
   date: 2024-10-22
   category: model
@@ -3640,9 +3825,23 @@
     - type: official
       title: "FrontierMath: Benchmarking AI against advanced mathematical research (Epoch AI)"
       url: https://epoch.ai/frontiermath
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://epoch.ai/frontiermath
+      status: ok
     - type: paper
       title: "FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI (arXiv:2411.04872)"
       url: https://arxiv.org/abs/2411.04872
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2411.04872
+      status: ok
+  details:
+    benchmarks:
+      - name: FrontierMath（发布时）
+        score: 主流模型不足 2%
+        setting: 2024-11 初始版本
+      - name: FrontierMath（OpenAI o3 早期版本）
+        score: 25.2%
+        setting: OpenAI 2024-12 公布
 - id: 2024-11-12-baidu-world-2024
   date: 2024-11-12
   category: model
@@ -4436,3 +4635,37 @@
     - type: paper
       title: DeepSeek-V3 Technical Report（arXiv:2412.19437）
       url: https://arxiv.org/abs/2412.19437
+  details:
+    model:
+      totalParameters: 671B
+      activeParameters: 37B
+      contextWindow: 128000
+      modalities:
+        - text
+        - code
+      license: DeepSeek Model License（代码 MIT）
+      openWeights: true
+      apiPrice:
+        input: 0.27
+        cachedInput: 0.07
+        output: 1.1
+        unit: per 1M tokens
+        note: 2025-02-08 起
+      trainingCost: 557.6 万美元（2048×H800，278.8 万 GPU 小时，按 $2/GPU·h 计）
+      version:
+        stage: ga
+        previous: DeepSeek-V2
+      note: MoE：61 层、256 路由专家 + 1 共享专家，每 token 激活 8 个路由专家；FP8 训练
+    benchmarks:
+      - name: MMLU
+        score: "88.5"
+      - name: MMLU-Pro
+        score: "75.9"
+      - name: GPQA Diamond
+        score: "59.1"
+      - name: MATH-500
+        score: "90.2"
+      - name: LiveCodeBench
+        score: "40.5"
+      - name: SWE-bench Verified
+        score: "42.0"

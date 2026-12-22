@@ -4,6 +4,7 @@ import TodayControl from './TodayControl.astro';
 import { events, groupByYearMonth, computeStats } from '../lib/events';
 import { getUI } from '../lib/i18n';
 import { CATEGORIES, CATEGORY_KEYS, REGION_KEYS, SOURCE_TYPES } from '../lib/schema';
+import { getEventFacts } from '../lib/facts';
 import type { Locale } from '../lib/types';
 import type { TimelineEvent } from '../lib/schema';
 
@@ -75,6 +76,7 @@ function searchBlob(e: TimelineEvent) {
     e.summary.zh,
     e.summary.en,
     e.sources.map((s) => `${s.title} ${s.url}`).join(' '),
+    e.details ? JSON.stringify(e.details) : '',
     t.categories[e.category],
     t.regions[e.region],
   ]
@@ -371,6 +373,9 @@ function sourceTypeSummary(e: TimelineEvent) {
                                   target="_blank"
                                   rel="noopener noreferrer"
                                   title={s.title}
+                                  data-verified={s.verified || ''}
+                                  data-archive={s.archive || ''}
+                                  data-status={s.status || ''}
                                 >
                                   <span class="source-type">{t.sourceTypes[s.type] ?? SOURCE_TYPES[s.type]?.en ?? s.type}</span>
                                   <span class="source-title">{s.title}</span>
@@ -381,6 +386,24 @@ function sourceTypeSummary(e: TimelineEvent) {
                               ))}
                             </div>
                           </div>
+
+                          {getEventFacts(e, locale).length > 0 && (
+                            <div class="event-facts" hidden>
+                              {getEventFacts(e, locale).map((group) => (
+                                <section class="fact-group" data-fact={group.key}>
+                                  <h5 class="fact-title">{group.title}</h5>
+                                  <dl class="fact-rows">
+                                    {group.rows.map((row) => (
+                                      <div class="fact-row">
+                                        <dt>{row.label}</dt>
+                                        <dd>{row.value}</dd>
+                                      </div>
+                                    ))}
+                                  </dl>
+                                </section>
+                              ))}
+                            </div>
+                          )}
                         </div>
                       </article>
                     ))}
@@ -577,6 +600,7 @@ function sourceTypeSummary(e: TimelineEvent) {
     copied: t.copied,
     recentFrom: RECENT_FROM,
     otherYear: OTHER_YEAR,
+    facts: t.facts,
   } }}>
     (function () {
       const state = {
@@ -1059,6 +1083,13 @@ function sourceTypeSummary(e: TimelineEvent) {
           detailBody.appendChild(tagWrap);
         }
 
+        const factsSrc = src.querySelector('.event-facts');
+        if (factsSrc) {
+          const factsClone = factsSrc.cloneNode(true);
+          factsClone.hidden = false;
+          detailBody.appendChild(factsClone);
+        }
+
         const sourcesLabel = src.querySelector('.sources-label');
         const sourceAnchors = Array.from(src.querySelectorAll('.source-list .source'));
         detailBody.appendChild(
@@ -1071,7 +1102,25 @@ function sourceTypeSummary(e: TimelineEvent) {
           let domain = '';
           try { domain = new URL(row.href).hostname.replace(/^www\./, ''); } catch (e) {}
           if (domain) row.appendChild(el('span', 'source-domain', domain));
-          list.appendChild(row);
+          const verified = a.dataset.verified;
+          const archive = a.dataset.archive;
+          if (verified || archive) {
+            const wrap = el('div', 'detail-source-wrap');
+            wrap.appendChild(row);
+            const metaRow = el('div', 'detail-source-meta');
+            if (verified) metaRow.appendChild(el('span', 'source-verified', i18n.facts.sourceVerified + ' ' + verified));
+            if (archive) {
+              const link = el('a', 'source-archive', i18n.facts.sourceArchive);
+              link.href = archive;
+              link.target = '_blank';
+              link.rel = 'noopener noreferrer';
+              metaRow.appendChild(link);
+            }
+            wrap.appendChild(metaRow);
+            list.appendChild(wrap);
+          } else {
+            list.appendChild(row);
+          }
         }
         detailBody.appendChild(list);
 

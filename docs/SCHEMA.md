@@ -22,6 +22,62 @@
 | `sources[].type` | enum | 是 | `official` 官方博客/公告 · `paper` 论文/技术报告 · `gov` 政府/监管文件 · `filing` 财报/招股书/交易所公告 · `repo` 代码仓库/模型卡 · `news` 权威媒体报道（仅在没有一手来源时使用） |
 | `sources[].title` | string | 是 | 来源标题（中文备注可加在括号内） |
 | `sources[].url` | string | 是 | 链接必须真实可访问，优先官方原文 |
+| `sources[].verified` | string | 否 | 最近一次人工/脚本核验日期，`YYYY-MM-DD` |
+| `sources[].archive` | string | 否 | Wayback 存档链接（如 `https://web.archive.org/web/2026/<url>`） |
+| `sources[].status` | enum | 否 | `ok` 可访问 · `blocked` 站点限制/反爬 · `dead` 已失效 |
+| `details` | object | 否 | 结构化信息（见下），所有子字段均可选，向后兼容 |
+
+### 结构化信息（`details`）
+
+用于把关键事实从摘要自由文本中提取出来，供详情弹层、时间轴面板、搜索索引及 JSON/CSV 导出使用。只有能核实的数据才填写对应字段；未填写的字段不会显示。
+
+| 字段 | 类型 | 说明 |
+| --- | --- | --- |
+| `details.model` | object | 模型/产品规格 |
+| `details.model.totalParameters` | string | 总参数，如 `671B`、`1.8T` |
+| `details.model.activeParameters` | string | 激活参数，如 `37B` |
+| `details.model.contextWindow` | int | 上下文窗口（token 数），必须为正整数 |
+| `details.model.modalities` | enum[] | `text` / `image` / `audio` / `speech` / `video` / `code` / `protein-sequence` / `protein-structure` / `protein-function` / `music` |
+| `details.model.license` | string | 许可证或授权方式，如 `MIT`、`Apache-2.0`、`Proprietary` |
+| `details.model.openWeights` | boolean | 权重是否开放 |
+| `details.model.apiPrice` | object | API 价格：`input` / `output` / `cachedInput` 为非负数值，`unit`（如 `per 1M tokens`）与 `note` 为可选说明 |
+| `details.model.inferenceCost` | string | 推理成本说明（如每百万 token 成本、单次生成成本） |
+| `details.model.trainingCost` | string | 训练成本说明（如 GPU 小时、费用） |
+| `details.model.version` | object | 版本状态：`stage` 为 `preview` / `beta` / `ga` / `upgrade` / `successor`；可选 `previous`、`successor`、`note` |
+| `details.model.note` | string | 其他模型说明 |
+| `details.benchmarks` | object[] | 基准与关键指标：`{ name, score, setting? }`，`name` 与 `score` 必填字符串 |
+| `details.business` | object | 融资与交易：`type` 为 `funding` / `acquisition` / `ipo` / `investment` / `valuation` / `deal` / `ppa` / `revenue`；可选 `round`；金额使用 `amount` + `currency`（`USD` / `CNY` / `HKD` / `EUR`）或 `amountUsd`；可选 `preMoneyUsd`、`postMoneyUsd`、`valuationUsd`、`stakePct`（0–100）、`counterparty`、`investors[]`、`note` |
+| `details.policy` | object | 政策信息：`jurisdiction`（适用辖区）、`status`（`proposed` / `filed` / `adopted` / `enacted` / `in_force` / `guidelines` / `ruling` / `settlement` / `withdrawn` / `voluntary`）、`effectiveDate`（`YYYY-MM-DD`）、`note` |
+| `details.revisions` | object[] | 更新/纠错日志：`{ date: YYYY-MM-DD, note }`，用于记录实质修改（如金额更正、来源替换、表述修正） |
+
+示例：
+
+```yaml
+- id: 2026-02-05-claude-opus-4-6
+  # ... 基本字段
+  details:
+    model:
+      contextWindow: 1000000
+      modalities: [text, image]
+      license: Proprietary
+      openWeights: false
+      apiPrice: { input: 5, output: 25, unit: per 1M tokens }
+      version: { stage: upgrade, previous: Claude Opus 4.5 }
+    benchmarks:
+      - { name: SWE-bench Verified, score: 80.8% }
+      - { name: Terminal-Bench 2.0, score: 65.4% }
+    revisions:
+      - { date: 2026-12-22, note: 补充结构化字段 }
+  sources:
+    - type: official
+      title: Claude Opus 4.6 (Anthropic)
+      url: https://www.anthropic.com/news/claude-opus-4-6
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.anthropic.com/news/claude-opus-4-6
+      status: ok
+```
+
+当前已有 54 条事件填写了 `details`，38 条新事件的 89 条来源带有 `verified` / `archive` / `status` 元数据；其余事件仍保持最小字段，后续可按同一规范逐步补齐。
 
 ## 分类说明
 
@@ -51,7 +107,7 @@
 ## 校验
 
 ```bash
-npm run validate     # 字段完整性、枚举、id 唯一、日期升序与格式、中文标题 ≤40 字
+npm run validate     # 字段完整性、枚举、id 唯一、日期升序与格式、中文标题 ≤40 字、details 与来源元数据校验
 npm run check-links  # 检查所有 source URL 可访问（需网络，可用代理）
 ```
 

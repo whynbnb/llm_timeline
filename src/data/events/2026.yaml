@@ -68,6 +68,13 @@
     - type: news
       title: “全球大模型第一股”登陆港股，谁是背后资本？（财经网）
       url: https://m.caijing.com.cn/article/202601/390674
+  details:
+    business:
+      type: ipo
+      round: 港交所主板 IPO（02513.HK）
+      amount: 4350000000
+      currency: HKD
+      note: 发行价 116.20 港元，全球发售 3,741.95 万股 H 股；首日收涨 13.17%，市值约 579 亿港元
 - id: 2026-01-09-minimax-hkex-ipo
   date: 2026-01-09
   category: business
@@ -91,6 +98,13 @@
     - type: news
       title: Chinese AI start-up MiniMax closes over 100% higher on 1st HKEX trading day (Global Times)
       url: https://www.globaltimes.cn/page/202601/1352748.shtml
+  details:
+    business:
+      type: ipo
+      round: 港交所主板 IPO（0100.HK）
+      amount: 4818000000
+      currency: HKD
+      note: 发行价 165.00 港元，公开发售获 1,837.17 倍认购；首日收涨 109.1%，市值超 1,030 亿港元
 - id: 2026-01-12-claude-cowork
   date: 2026-01-12
   category: opensource
@@ -282,6 +296,12 @@
     - type: gov
       title: "MSIT: The AI Basic Act Comes into Force to Lay the Foundation for Korea to Become an AI G3"
       url: https://www.msit.go.kr/eng/bbs/view.do?bbsSeqNo=42&mId=4&nttSeqNo=1214&sCode=eng
+  details:
+    policy:
+      jurisdiction: South Korea
+      status: in_force
+      effectiveDate: 2026-01-22
+      note: 至少一年宽限期，暂缓罚款与事实调查
 - id: 2026-01-26-stepfun-b-plus-round
   date: 2026-01-26
   category: business
@@ -550,6 +570,22 @@
     - type: news
       title: Waymo valued at $126 billion in latest financing as robotaxis gather steam (Reuters)
       url: https://www.reuters.com/business/waymo-valued-126-billion-latest-financing-2026-02-02/
+  details:
+    business:
+      type: funding
+      amountUsd: 16000000000
+      postMoneyUsd: 126000000000
+      investors:
+        - Dragoneer
+        - DST Global
+        - Sequoia Capital
+        - Alphabet
+        - a16z
+        - Mubadala
+        - Bessemer
+        - Silver Lake
+        - Tiger Global
+        - T. Rowe Price
 - id: 2026-02-05-claude-opus-4-6
   date: 2026-02-05
   category: model
@@ -574,6 +610,35 @@
     - type: paper
       title: "Anthropic: Claude Opus 4.6 System Card"
       url: https://www.anthropic.com/claude-opus-4-6-system-card
+  details:
+    model:
+      contextWindow: 1000000
+      modalities:
+        - text
+        - image
+      license: Proprietary
+      openWeights: false
+      apiPrice:
+        input: 5
+        output: 25
+        unit: per 1M tokens
+        note: ">200K 输入 $10 / 输出 $37.50"
+      version:
+        stage: upgrade
+        previous: Claude Opus 4.5
+      note: Opus 系列首次支持 1M 上下文（测试版），128K 输出
+    benchmarks:
+      - name: SWE-bench Verified
+        score: 80.8%
+      - name: Terminal-Bench 2.0
+        score: 65.4%
+      - name: ARC-AGI-2
+        score: 68.8%
+      - name: OSWorld-Verified
+        score: 72.7%
+      - name: MRCR v2 (1M context)
+        score: 76%
+        setting: Sonnet 4.5 为 18.5%
 - id: 2026-02-05-kuaishou-kling-3
   date: 2026-02-05
   category: model
@@ -727,6 +792,26 @@
     - type: paper
       title: "GLM-5: from Vibe Coding to Agentic Engineering (arXiv:2602.15763)"
       url: https://arxiv.org/abs/2602.15763
+  details:
+    model:
+      totalParameters: 744B
+      activeParameters: 40B
+      modalities:
+        - text
+        - code
+      license: MIT
+      openWeights: true
+      version:
+        stage: ga
+        previous: GLM-4.5（355B-A32B）
+      note: 预训练数据 28.5T token，首次集成 DeepSeek Sparse Attention
+    benchmarks:
+      - name: SWE-bench Verified
+        score: "77.8"
+        setting: 开源 SOTA
+      - name: Terminal Bench 2.0
+        score: "56.2"
+        setting: 开源 SOTA
 - id: 2026-02-12-anthropic-series-g
   date: 2026-02-12
   category: business
@@ -748,6 +833,22 @@
     - type: official
       title: "Anthropic: Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation"
       url: https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation
+  details:
+    business:
+      type: funding
+      round: Series G
+      amountUsd: 30000000000
+      postMoneyUsd: 380000000000
+      investors:
+        - GIC
+        - Coatue
+        - D. E. Shaw
+        - Dragoneer
+        - Founders Fund
+        - ICONIQ
+        - MGX
+        - Microsoft
+        - NVIDIA
 - id: 2026-02-12-google-gemini-3-deep-think-upgrade
   date: 2026-02-12
   category: model
@@ -1043,12 +1144,21 @@
     - type: filing
       title: Tesla Q1 2026 Update (SEC Exhibit 99.1)
       url: https://www.sec.gov/Archives/edgar/data/1318605/000162828026026551/exhibit991.htm
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.sec.gov/Archives/edgar/data/1318605/000162828026026551/exhibit991.htm
+      status: blocked
     - type: filing
       title: Tesla Q1 2026 Update (Tesla IR PDF)
       url: https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q1-2026-Update.pdf
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q1-2026-Update.pdf
+      status: blocked
     - type: news
       title: Tesla Begins Cybercab Production. Now Comes The Hard Part (InsideEVs)
       url: https://insideevs.com/news/787560/tesla-cybercab-robotaxi-giga-texas-production/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://insideevs.com/news/787560/tesla-cybercab-robotaxi-giga-texas-production/
+      status: ok
 - id: 2026-02-18-moonshot-700m-funding
   date: 2026-02-18
   category: business
@@ -1955,6 +2065,10 @@
     - type: news
       title: Dubai rolls out driverless taxis; residents can now book rides with no human driver (Khaleej Times)
       url: https://www.khaleejtimes.com/uae/transport/dubai-rolls-out-driverless-taxis-residents-can-now-book-rides
+  details:
+    revisions:
+      - date: 2026-12-21
+        note: 补充 Khaleej Times 关于首批投放的报道来源
 - id: 2026-03-31-google-veo-3-1-lite
   date: 2026-03-31
   category: model
@@ -2004,6 +2118,17 @@
     - type: news
       title: "CNBC: OpenAI closes funding round at an $852 billion valuation"
       url: https://www.cnbc.com/2026/03/31/openai-funding-round-ipo.html
+  details:
+    business:
+      type: funding
+      amountUsd: 122000000000
+      postMoneyUsd: 852000000000
+      investors:
+        - Amazon
+        - NVIDIA
+        - SoftBank
+        - Microsoft
+      note: 当时史上最大规模私募融资；另通过银行渠道向个人投资者募集逾 30 亿美元
 - id: 2026-03-31-zhipu-fy2025-results
   date: 2026-03-31
   category: business
@@ -2286,9 +2411,29 @@
     - type: official
       title: The 2026 AI Index Report (Stanford HAI)
       url: https://hai.stanford.edu/ai-index/2026-ai-index-report
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://hai.stanford.edu/ai-index/2026-ai-index-report
+      status: ok
     - type: official
       title: "AI Index 2026: State of AI in 10 Charts (Stanford HAI)"
       url: https://hai.stanford.edu/news/ai-index-2026-state-of-ai-in-10-charts
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://hai.stanford.edu/news/ai-index-2026-state-of-ai-in-10-charts
+      status: ok
+  details:
+    benchmarks:
+      - name: 2025 年全球企业 AI 投资
+        score: $581.7B
+        setting: 同比 +130%
+      - name: 2025 年私人 AI 投资
+        score: $344.7B
+        setting: 同比 +127.5%
+      - name: 中美顶尖模型差距
+        score: 2.7 个百分点
+        setting: 截至 2026-03
+      - name: 网络安全 Agent 任务成功率
+        score: 93%
+        setting: 2024 年为 15%
 - id: 2026-04-14-deepmind-gemini-robotics-er-1-6
   date: 2026-04-14
   category: model
@@ -2994,9 +3139,28 @@
     - type: official
       title: Isomorphic Labs secures $2.1 Billion funding to scale its AI drug design engine (Isomorphic Labs)
       url: https://www.isomorphiclabs.com/press/isomorphic-labs-funding
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.isomorphiclabs.com/press/isomorphic-labs-funding
+      status: ok
     - type: official
       title: Isomorphic Labs $2.1 Billion Series B press release (PDF)
       url: https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/ISOMORPHIC_LABS_FUNDING_12-05-26.pdf
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/ISOMORPHIC_LABS_FUNDING_12-05-26.pdf
+      status: ok
+  details:
+    business:
+      type: funding
+      round: Series B
+      amountUsd: 2100000000
+      investors:
+        - Thrive Capital
+        - Alphabet
+        - GV
+        - MGX
+        - Temasek
+        - CapitalG
+        - UK Sovereign AI Fund
 - id: 2026-05-15-roo-code-sunset
   date: 2026-05-15
   category: business
@@ -3261,6 +3425,24 @@
     - type: official
       title: "Anthropic: Anthropic raises $65B in Series H funding at $965B post-money valuation"
       url: https://www.anthropic.com/news/series-h
+  details:
+    business:
+      type: funding
+      round: Series H
+      amountUsd: 65000000000
+      postMoneyUsd: 965000000000
+      investors:
+        - Altimeter
+        - Dragoneer
+        - Greenoaks
+        - Sequoia
+        - Capital Group
+        - Coatue
+        - D1
+        - GIC
+        - ICONIQ
+        - XN
+        - Amazon
 - id: 2026-05-28-claude-opus-4-8
   date: 2026-05-28
   category: model
@@ -4673,6 +4855,26 @@
     - type: news
       title: Inside Alibaba's Two New Models, Qwen3.8-Max and Qwen3.8-27B (The Batch)
       url: https://www.deeplearning.ai/the-batch/qwen-3-8-max-lands-with-a-bang
+  details:
+    model:
+      totalParameters: 2.4T
+      activeParameters: 95B
+      contextWindow: 1000000
+      modalities:
+        - text
+        - image
+        - video
+      license: Proprietary
+      openWeights: false
+      apiPrice:
+        input: 2
+        output: 6
+        cachedInput: 0.25
+        unit: per 1M tokens
+      version:
+        stage: upgrade
+        previous: Qwen3.7-Max
+      note: 支持 low/medium/xhigh 推理强度；官方宣布将首次开源 Max 级权重（后于 2026-08-12 发布）
 - id: 2026-08-03-alibaba-qwenwork-beta
   date: 2026-08-03
   category: model
@@ -5471,6 +5673,34 @@
     - type: news
       title: OpenAI announces rollout of GPT-6 Astra model
       url: https://www.cnbc.com/2026/09/03/open-ai-astra-gpt-6-cyber.html
+  details:
+    model:
+      contextWindow: 1050000
+      license: Proprietary
+      openWeights: false
+      apiPrice:
+        input: 10
+        output: 50
+        unit: per 1M tokens
+      version:
+        stage: ga
+        successor: GPT-6.2 Astra（2026-11-17）
+      note: 128K 输出，知识截止 2026-04-30
+    benchmarks:
+      - name: FrontierMath Tier 4
+        score: 97.6%
+      - name: ARC-AGI-3
+        score: 99.9%
+      - name: ExploitBench
+        score: 100%
+      - name: ARC-AGI-2
+        score: 95.0%
+      - name: Terminal-Bench 4.0
+        score: 57.9%
+      - name: DeepSWE v1.1
+        score: 74.1%
+      - name: OSWorld 2.0
+        score: 72.6%
 - id: 2026-09-03-nvidia-acquire-hugging-face
   date: 2026-09-03
   category: business
@@ -5498,6 +5728,13 @@
     - type: official
       title: NVIDIA to Acquire Hugging Face（NVIDIA Newsroom）
       url: https://nvidianews.nvidia.com/news/nvidia-to-acquire-hugging-face
+  details:
+    business:
+      type: acquisition
+      amountUsd: 12930000000
+      counterparty: Hugging Face
+      stakePct: 100
+      note: 约 119 亿美元支付给股东，最高约 10 亿美元员工股权留任计划；预计 2027 年上半年完成
 - id: 2026-09-03-moonshot-hk-ipo-filing
   date: 2026-09-03
   category: business
@@ -7073,9 +7310,23 @@
     - type: official
       title: Agility Robotics and Churchill Capital Corp XI Complete Business Combination (GlobeNewswire)
       url: https://www.globenewswire.com/news-release/2026/11/04/3395899/0/en/agility-robotics-and-churchill-capital-corp-xi-complete-business-combination.html
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.globenewswire.com/news-release/2026/11/04/3395899/0/en/agility-robotics-and-churchill-capital-corp-xi-complete-business-combination.html
+      status: blocked
     - type: news
       title: Agility Robotics begins trading on Nasdaq (Material Handling & Logistics)
       url: https://www.mmh.com/article/agility_robotics_begins_trading_on_nasdaq
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.mmh.com/article/agility_robotics_begins_trading_on_nasdaq
+      status: ok
+  details:
+    business:
+      type: ipo
+      round: "SPAC merger with Churchill Capital Corp XI (Nasdaq: AGLT)"
+      amountUsd: 465000000
+      valuationUsd: 2500000000
+      counterparty: Churchill Capital Corp XI
+      note: 约 4.65 亿美元总资金（交易费用前）；2026-11-05 起交易
 - id: 2026-11-05-google-gemini-omni-1-2-flash
   date: 2026-11-05
   category: model
@@ -7607,9 +7858,31 @@
     - type: official
       title: Isomorphic Labs announces Series C investment round (Isomorphic Labs)
       url: https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round
+      status: ok
     - type: official
       title: Isomorphic Labs announces $5 Billion Series C funding (PR Newswire)
       url: https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html
+      status: ok
+  details:
+    business:
+      type: funding
+      round: Series C
+      amountUsd: 5000000000
+      investors:
+        - Greenoaks
+        - Sequoia Capital
+        - Andreessen Horowitz
+        - Alphabet
+        - Thrive Capital
+        - MGX
+        - GV
+        - CapitalG
+        - Temasek
+        - UK Sovereign AI Fund
 - id: 2026-11-18-anthropic-ipo
   date: 2026-11-18
   category: business

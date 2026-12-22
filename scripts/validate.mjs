@@ -15,6 +15,17 @@ const quiet = process.argv.includes('--quiet');
 const CATEGORIES = new Set(['model', 'opensource', 'research', 'compute', 'policy', 'business']);
 const REGIONS = new Set(['cn', 'us', 'ca', 'eu', 'uk', 'jp', 'kr', 'in', 'global']);
 const SOURCE_TYPES = new Set(['official', 'paper', 'gov', 'filing', 'repo', 'news']);
+const SOURCE_STATUSES = new Set(['ok', 'blocked', 'dead']);
+const MODALITIES = new Set([
+  'text', 'image', 'audio', 'speech', 'video', 'code',
+  'protein-sequence', 'protein-structure', 'protein-function', 'music',
+]);
+const VERSION_STAGES = new Set(['preview', 'beta', 'ga', 'upgrade', 'successor']);
+const BUSINESS_TYPES = new Set(['funding', 'acquisition', 'ipo', 'investment', 'valuation', 'deal', 'ppa', 'revenue']);
+const CURRENCIES = new Set(['USD', 'CNY', 'HKD', 'EUR']);
+const POLICY_STATUSES = new Set([
+  'proposed', 'filed', 'adopted', 'enacted', 'in_force', 'guidelines', 'ruling', 'settlement', 'withdrawn', 'voluntary',
+]);
 const ID_RE = /^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -163,9 +174,145 @@ for (const file of files) {
         if (typeof s.url !== 'string' || !/^https?:\/\/\S+$/.test(s.url)) {
           err(file, id, `sources[${si}].url must be an http(s) URL`);
         }
+        if (s.verified !== undefined && (typeof s.verified !== 'string' || !isValidDate(s.verified))) {
+          err(file, id, `sources[${si}].verified must be a valid YYYY-MM-DD date`);
+        }
+        if (s.archive !== undefined && (typeof s.archive !== 'string' || !/^https?:\/\/\S+$/.test(s.archive))) {
+          err(file, id, `sources[${si}].archive must be an http(s) URL`);
+        }
+        if (s.status !== undefined && !SOURCE_STATUSES.has(s.status)) {
+          err(file, id, `sources[${si}].status invalid ("${s.status}")`);
+        }
       });
       if (e.sources.every((s) => s && s.type === 'news')) {
         warn(file, id, 'only media (news) sources — try to add a primary source');
+      }
+    }
+    // optional structured details
+    if (e.details !== undefined) {
+      const d = e.details;
+      if (!d || typeof d !== 'object' || Array.isArray(d)) {
+        err(file, id, 'details must be an object');
+      } else {
+        const nonEmpty = (v) => typeof v === 'string' && v.trim().length > 0;
+        const nonNeg = (v) => typeof v === 'number' && Number.isFinite(v) && v >= 0;
+        if (d.model !== undefined) {
+          const m = d.model;
+          if (!m || typeof m !== 'object' || Array.isArray(m)) {
+            err(file, id, 'details.model must be an object');
+          } else {
+            for (const k of ['totalParameters', 'activeParameters', 'license', 'inferenceCost', 'trainingCost', 'note']) {
+              if (m[k] !== undefined && typeof m[k] !== 'string') err(file, id, `details.model.${k} must be a string`);
+            }
+            if (m.contextWindow !== undefined && (!Number.isInteger(m.contextWindow) || m.contextWindow <= 0)) {
+              err(file, id, 'details.model.contextWindow must be a positive integer');
+            }
+            if (m.modalities !== undefined) {
+              if (!Array.isArray(m.modalities) || m.modalities.length === 0 || m.modalities.some((x) => !MODALITIES.has(x))) {
+                err(file, id, `details.model.modalities must be an array of: ${[...MODALITIES].join(', ')}`);
+              }
+            }
+            if (m.openWeights !== undefined && typeof m.openWeights !== 'boolean') {
+              err(file, id, 'details.model.openWeights must be a boolean');
+            }
+            if (m.apiPrice !== undefined) {
+              const p = m.apiPrice;
+              if (!p || typeof p !== 'object' || Array.isArray(p)) {
+                err(file, id, 'details.model.apiPrice must be an object');
+              } else {
+                for (const k of ['input', 'output', 'cachedInput']) {
+                  if (p[k] !== undefined && !nonNeg(p[k])) err(file, id, `details.model.apiPrice.${k} must be a non-negative number`);
+                }
+                for (const k of ['unit', 'note']) {
+                  if (p[k] !== undefined && typeof p[k] !== 'string') err(file, id, `details.model.apiPrice.${k} must be a string`);
+                }
+              }
+            }
+            if (m.version !== undefined) {
+              const v = m.version;
+              if (!v || typeof v !== 'object' || Array.isArray(v)) {
+                err(file, id, 'details.model.version must be an object');
+              } else {
+                if (v.stage !== undefined && !VERSION_STAGES.has(v.stage)) {
+                  err(file, id, `details.model.version.stage must be one of: ${[...VERSION_STAGES].join(', ')}`);
+                }
+                for (const k of ['previous', 'successor', 'note']) {
+                  if (v[k] !== undefined && typeof v[k] !== 'string') err(file, id, `details.model.version.${k} must be a string`);
+                }
+              }
+            }
+          }
+        }
+        if (d.benchmarks !== undefined) {
+          if (!Array.isArray(d.benchmarks)) {
+            err(file, id, 'details.benchmarks must be an array');
+          } else {
+            d.benchmarks.forEach((b, bi) => {
+              if (!b || typeof b !== 'object' || !nonEmpty(b.name) || !nonEmpty(b.score)) {
+                err(file, id, `details.benchmarks[${bi}] must have non-empty name and score strings`);
+              } else if (b.setting !== undefined && typeof b.setting !== 'string') {
+                err(file, id, `details.benchmarks[${bi}].setting must be a string`);
+              }
+            });
+          }
+        }
+        if (d.business !== undefined) {
+          const b = d.business;
+          if (!b || typeof b !== 'object' || Array.isArray(b)) {
+            err(file, id, 'details.business must be an object');
+          } else {
+            if (b.type !== undefined && !BUSINESS_TYPES.has(b.type)) {
+              err(file, id, `details.business.type must be one of: ${[...BUSINESS_TYPES].join(', ')}`);
+            }
+            if (b.currency !== undefined && !CURRENCIES.has(b.currency)) {
+              err(file, id, `details.business.currency must be one of: ${[...CURRENCIES].join(', ')}`);
+            }
+            for (const k of ['amount', 'amountUsd', 'preMoneyUsd', 'postMoneyUsd', 'valuationUsd']) {
+              if (b[k] !== undefined && !nonNeg(b[k])) err(file, id, `details.business.${k} must be a non-negative number`);
+            }
+            if (b.stakePct !== undefined && (!nonNeg(b.stakePct) || b.stakePct > 100)) {
+              err(file, id, 'details.business.stakePct must be a number between 0 and 100');
+            }
+            for (const k of ['round', 'counterparty', 'note']) {
+              if (b[k] !== undefined && typeof b[k] !== 'string') err(file, id, `details.business.${k} must be a string`);
+            }
+            if (b.investors !== undefined && (!Array.isArray(b.investors) || b.investors.some((x) => !nonEmpty(x)))) {
+              err(file, id, 'details.business.investors must be an array of non-empty strings');
+            }
+          }
+        }
+        if (d.policy !== undefined) {
+          const p = d.policy;
+          if (!p || typeof p !== 'object' || Array.isArray(p)) {
+            err(file, id, 'details.policy must be an object');
+          } else {
+            for (const k of ['jurisdiction', 'note']) {
+              if (p[k] !== undefined && typeof p[k] !== 'string') err(file, id, `details.policy.${k} must be a string`);
+            }
+            if (p.status !== undefined && !POLICY_STATUSES.has(p.status)) {
+              err(file, id, `details.policy.status must be one of: ${[...POLICY_STATUSES].join(', ')}`);
+            }
+            if (p.effectiveDate !== undefined && (typeof p.effectiveDate !== 'string' || !isValidDate(p.effectiveDate))) {
+              err(file, id, 'details.policy.effectiveDate must be a valid YYYY-MM-DD date');
+            }
+          }
+        }
+        if (d.revisions !== undefined) {
+          if (!Array.isArray(d.revisions)) {
+            err(file, id, 'details.revisions must be an array');
+          } else {
+            d.revisions.forEach((r, ri) => {
+              if (!r || typeof r !== 'object' || typeof r.date !== 'string' || !isValidDate(r.date) || typeof r.note !== 'string' || !r.note.trim()) {
+                err(file, id, `details.revisions[${ri}] must have a valid date and non-empty note`);
+              }
+            });
+          }
+        }
+        for (const k of Object.keys(d)) {
+          if (!['model', 'benchmarks', 'business', 'policy', 'revisions'].includes(k)) {
+            err(file, id, `details.${k} is not a recognized key`);
+          }
+        }
       }
     }
   });

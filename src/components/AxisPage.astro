@@ -4,6 +4,7 @@ import TodayControl from './TodayControl.astro';
 import { events, computeStats } from '../lib/events';
 import { getUI } from '../lib/i18n';
 import { CATEGORIES, CATEGORY_KEYS, REGION_KEYS, SOURCE_TYPES } from '../lib/schema';
+import { getEventFacts } from '../lib/facts';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -38,8 +39,10 @@ const axisData = events.map((e) => ({
     e.summary.zh,
     e.summary.en,
     ...e.sources.flatMap((s) => [s.title, s.url]),
+    e.details ? JSON.stringify(e.details) : '',
   ].join(' '),
   sources: e.sources,
+  facts: getEventFacts(e, locale),
 }));
 const dataJson = JSON.stringify(axisData).replace(/</g, '\\u003c');
 
@@ -93,6 +96,8 @@ const clientI18n = {
     pointsUnit: isZh ? '个事件点' : 'event dots',
     noMatch: t.axisNoMatch,
     copied: t.copied,
+    sourceVerified: t.facts.sourceVerified,
+    sourceArchive: t.facts.sourceArchive,
     zh: isZh,
   },
 };
@@ -1389,6 +1394,24 @@ const clientI18n = {
           for (const tag of e.tags) tagWrap.appendChild(el('span', 'tag axis-tag', '#' + tag));
           panelBody.appendChild(tagWrap);
         }
+        if (e.facts && e.facts.length) {
+          const factsWrap = el('div', 'detail-facts-inner');
+          for (const group of e.facts) {
+            const section = el('section', 'fact-group');
+            section.dataset.fact = group.key;
+            section.appendChild(el('h5', 'fact-title', group.title));
+            const rows = el('dl', 'fact-rows');
+            for (const row of group.rows) {
+              const item = el('div', 'fact-row');
+              item.appendChild(el('dt', '', row.label));
+              item.appendChild(el('dd', '', row.value));
+              rows.appendChild(item);
+            }
+            section.appendChild(rows);
+            factsWrap.appendChild(section);
+          }
+          panelBody.appendChild(factsWrap);
+        }
         panelBody.appendChild(el('div', 'detail-sources-title', I18N.text.sourcesLabel + ' · ' + e.sources.length));
         const list = el('div', 'detail-sources-list');
         for (const s of e.sources) {
@@ -1413,7 +1436,23 @@ const clientI18n = {
           path.setAttribute('d', 'M7 17L17 7M9 7h8v8');
           svg.appendChild(path);
           a.appendChild(svg);
-          list.appendChild(a);
+          if (s.verified || s.archive) {
+            const wrap = el('div', 'detail-source-wrap');
+            wrap.appendChild(a);
+            const metaRow = el('div', 'detail-source-meta');
+            if (s.verified) metaRow.appendChild(el('span', 'source-verified', I18N.text.sourceVerified + ' ' + s.verified));
+            if (s.archive) {
+              const archive = el('a', 'source-archive', I18N.text.sourceArchive);
+              archive.href = s.archive;
+              archive.target = '_blank';
+              archive.rel = 'noopener noreferrer';
+              metaRow.appendChild(archive);
+            }
+            wrap.appendChild(metaRow);
+            list.appendChild(wrap);
+          } else {
+            list.appendChild(a);
+          }
         }
         panelBody.appendChild(list);
 

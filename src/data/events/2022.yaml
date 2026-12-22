@@ -267,12 +267,33 @@
     - type: official
       title: Introducing Whisper (OpenAI)
       url: https://openai.com/index/whisper/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://openai.com/index/whisper/
+      status: ok
     - type: repo
       title: "openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision (GitHub)"
       url: https://github.com/openai/whisper
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://github.com/openai/whisper
+      status: ok
     - type: paper
       title: Robust Speech Recognition via Large-Scale Weak Supervision (OpenAI)
       url: https://cdn.openai.com/papers/whisper.pdf
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://cdn.openai.com/papers/whisper.pdf
+      status: ok
+  details:
+    model:
+      totalParameters: 1.55B (large)
+      modalities:
+        - audio
+        - speech
+        - text
+      license: MIT
+      openWeights: true
+      version:
+        stage: ga
+      note: 在 68 万小时多语言弱监督音频上训练，可转写、翻译与做语种识别
 - id: 2022-09-29-meta-make-a-video
   date: 2022-09-29
   category: research
@@ -408,12 +429,31 @@
     - type: official
       title: "ESM Metagenomic Atlas: The first view of the “dark matter” of the protein universe (Meta AI)"
       url: https://ai.meta.com/blog/protein-folding-esmfold-metagenomics/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://ai.meta.com/blog/protein-folding-esmfold-metagenomics/
+      status: ok
     - type: paper
       title: Evolutionary-scale prediction of atomic-level protein structure with a language model (Science)
       url: https://www.science.org/doi/10.1126/science.ade2574
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.science.org/doi/10.1126/science.ade2574
+      status: blocked
     - type: news
       title: AlphaFold’s new rival? Meta AI predicts shape of 600 million proteins (Nature)
       url: https://www.nature.com/articles/d41586-022-03539-1
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.nature.com/articles/d41586-022-03539-1
+      status: ok
+  details:
+    model:
+      totalParameters: 15B (ESM-2)
+      modalities:
+        - protein-sequence
+        - protein-structure
+      openWeights: true
+      version:
+        stage: ga
+      note: ESMFold 基于 ESM-2 语言模型，无需多序列比对；图谱覆盖 6.17 亿个宏基因组蛋白结构
 - id: 2022-11-30-chatgpt
   date: 2022-11-30
   category: model

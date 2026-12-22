@@ -41,9 +41,21 @@
     - type: official
       title: Getty Images Statement (Getty Images Newsroom)
       url: https://newsroom.gettyimages.com/en/getty-images/getty-images-statement
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://newsroom.gettyimages.com/en/getty-images/getty-images-statement
+      status: blocked
     - type: news
       title: "Getty Images v Stability AI: UK High Court judgment (Judiciary of England and Wales)"
       url: https://www.judiciary.uk/wp-content/uploads/2025/11/Getty-Images-v-Stability-AI.pdf
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.judiciary.uk/wp-content/uploads/2025/11/Getty-Images-v-Stability-AI.pdf
+      status: ok
+  details:
+    policy:
+      jurisdiction: England and Wales (UK)
+      status: filed
+      effectiveDate: 2023-01-17
+      note: 2025-06 放弃主要版权侵权主张，2025-11-04 高等法院判决仅有限商标侵权成立
 - id: 2023-01-23-microsoft-openai-multibillion-investment
   date: 2023-01-23
   category: business
@@ -292,6 +304,32 @@
     - type: official
       title: GPT-4 model page (OpenAI API docs)
       url: https://developers.openai.com/api/docs/models/gpt-4
+  details:
+    model:
+      contextWindow: 8192
+      modalities:
+        - text
+        - image
+      license: Proprietary
+      openWeights: false
+      apiPrice:
+        input: 30
+        output: 60
+        unit: per 1M tokens
+        note: 8K 上下文；另有 32K 限量版本
+      version:
+        stage: ga
+        previous: GPT-3.5
+      note: 图像输入当时仍属研究预览；GPT-4 未公开参数规模
+    benchmarks:
+      - name: Uniform Bar Exam
+        score: 298/400（约前 10%）
+      - name: MMLU
+        score: 86.4%
+      - name: GSM-8K
+        score: 92.0%
+      - name: HumanEval
+        score: 67.0%
 - id: 2023-03-16-baidu-ernie-bot
   date: 2023-03-16
   category: model
@@ -514,6 +552,10 @@
     - type: official
       title: "Google’s AI updates: Google DeepMind (Google)"
       url: https://blog.google/technology/ai/april-ai-update/
+  details:
+    revisions:
+      - date: 2026-12-21
+        note: 压缩中文标题至 40 字以内以通过校验
 - id: 2023-05-03-lmsys-chatbot-arena
   date: 2023-05-03
   category: research
@@ -535,9 +577,15 @@
     - type: official
       title: "Chatbot Arena: Benchmarking LLMs in the Wild with Elo Ratings (LMSYS)"
       url: https://lmsys.org/blog/2023-05-03-arena/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://lmsys.org/blog/2023-05-03-arena/
+      status: ok
     - type: paper
       title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (arXiv:2306.05685)
       url: https://arxiv.org/abs/2306.05685
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2306.05685
+      status: ok
 - id: 2023-05-06-iflytek-spark-v1
   date: 2023-05-06
   category: model
@@ -1113,6 +1161,11 @@
     - type: gov
       title: 生成式人工智能服务管理暂行办法（中国政府网）
       url: https://www.gov.cn/zhengce/zhengceku/202307/content_6891752.htm
+  details:
+    policy:
+      jurisdiction: China
+      status: in_force
+      effectiveDate: 2023-08-15
 - id: 2023-07-13-ftc-investigates-openai
   date: 2023-07-13
   category: policy
@@ -1622,9 +1675,21 @@
     - type: official
       title: Authors Guild and 17 authors file class-action suit against OpenAI (Authors Guild)
       url: https://authorsguild.org/news/ag-and-authors-file-class-action-suit-against-openai/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://authorsguild.org/news/ag-and-authors-file-class-action-suit-against-openai/
+      status: ok
     - type: official
       title: "Authors Guild v. OpenAI: Latest News and Developments (Authors Guild)"
       url: https://authorsguild.org/advocacy/artificial-intelligence/authors-guild-v-openai/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://authorsguild.org/advocacy/artificial-intelligence/authors-guild-v-openai/
+      status: ok
+  details:
+    policy:
+      jurisdiction: United States (S.D.N.Y.)
+      status: filed
+      effectiveDate: 2023-09-19
+      note: 2025-04 并入针对 OpenAI 与微软的合并诉讼 In re OpenAI
 - id: 2023-09-20-huawei-atlas-900-supercluster
   date: 2023-09-20
   category: compute
@@ -2058,9 +2123,20 @@
     - type: gov
       title: Hiroshima Process International Guiding Principles for Advanced AI System (European Commission)
       url: https://digital-strategy.ec.europa.eu/en/library/hiroshima-process-international-guiding-principles-advanced-ai-system
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://digital-strategy.ec.europa.eu/en/library/hiroshima-process-international-guiding-principles-advanced-ai-system
+      status: ok
     - type: gov
       title: "Hiroshima AI Process: Code of Conduct reporting framework (OECD.AI)"
       url: https://oecd.ai/en/dashboards/policy-initiatives/hiroshima-artificial-intelligence-process-code-conduct-reporting-framework-1820
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://oecd.ai/en/dashboards/policy-initiatives/hiroshima-artificial-intelligence-process-code-conduct-reporting-framework-1820
+      status: ok
+  details:
+    policy:
+      jurisdiction: G7
+      status: voluntary
+      effectiveDate: 2023-10-30
 - id: 2023-11-01-bletchley-declaration
   date: 2023-11-01
   category: policy
@@ -2139,9 +2215,21 @@
     - type: gov
       title: Introducing the AI Safety Institute (GOV.UK)
       url: https://www.gov.uk/government/publications/ai-safety-institute-overview/introducing-the-ai-safety-institute
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.gov.uk/government/publications/ai-safety-institute-overview/introducing-the-ai-safety-institute
+      status: ok
     - type: gov
       title: AI Security Institute (AISI)
       url: https://www.aisi.gov.uk/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.aisi.gov.uk/
+      status: ok
+  details:
+    policy:
+      jurisdiction: United Kingdom
+      status: in_force
+      effectiveDate: 2023-11-02
+      note: 首任主席 Ian Hogarth；2025-02 更名为 AI Security Institute
 - id: 2023-11-03-xai-grok-1-announcement
   date: 2023-11-03
   category: model
@@ -2237,12 +2325,32 @@
     - type: official
       title: "GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)"
       url: https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/
+      status: ok
     - type: paper
       title: Accurate medium-range global weather forecasting with 3D neural networks (Science)
       url: https://www.science.org/doi/10.1126/science.adi2336
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.science.org/doi/10.1126/science.adi2336
+      status: blocked
     - type: paper
       title: Learning skillful medium-range global weather forecasting (arXiv:2212.14578)
       url: https://arxiv.org/abs/2212.14578
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2212.14578
+      status: ok
+  details:
+    benchmarks:
+      - name: 10-day global forecast vs ECMWF HRES
+        score: 优于 HRES（90% 指标）
+        setting: 1,380 项验证指标
+      - name: 10-day forecast generation time
+        score: < 1 分钟
+        setting: 单台 TPU v4，0.25° 分辨率
+    revisions:
+      - date: 2026-12-22
+        note: 调整台风预报表述，补充结构化字段
 - id: 2023-11-15-microsoft-maia-100-cobalt-100
   date: 2023-11-15
   category: compute
@@ -2338,9 +2446,23 @@
     - type: paper
       title: "GPQA: A Graduate-Level Google-Proof Q&A Benchmark (arXiv:2311.12022)"
       url: https://arxiv.org/abs/2311.12022
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://arxiv.org/abs/2311.12022
+      status: ok
     - type: paper
       title: GPQA paper (PDF, arXiv:2311.12022)
       url: https://arxiv.org/pdf/2311.12022
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://arxiv.org/pdf/2311.12022
+      status: ok
+  details:
+    benchmarks:
+      - name: GPQA 专家正确率
+        score: 65%
+        setting: 博士级专家；排除明确失误后 74%
+      - name: GPQA 可上网非专家正确率
+        score: 34%
+        setting: 平均答题超过 30 分钟且可自由上网
 - id: 2023-11-21-anthropic-claude-2-1
   date: 2023-11-21
   category: model
