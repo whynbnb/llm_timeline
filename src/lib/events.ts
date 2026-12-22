@@ -57,12 +57,18 @@ export function computeStats(list: TimelineEvent[]) {
   const byRegion: Record<string, number> = {};
   let sources = 0;
   let primarySources = 0;
+  const sourceHealth = { ok: 0, blocked: 0, dead: 0, verified: 0, archived: 0 };
   for (const e of list) {
     byCategory[e.category] = (byCategory[e.category] ?? 0) + 1;
     byRegion[e.region] = (byRegion[e.region] ?? 0) + 1;
     for (const s of e.sources) {
       sources++;
       if (s.type !== 'news') primarySources++;
+      if (s.status === 'ok') sourceHealth.ok++;
+      else if (s.status === 'blocked') sourceHealth.blocked++;
+      else if (s.status === 'dead') sourceHealth.dead++;
+      if (s.verified) sourceHealth.verified++;
+      if (s.archive) sourceHealth.archived++;
     }
   }
   const firstDate = list[0]?.date ?? '';
@@ -76,6 +82,7 @@ export function computeStats(list: TimelineEvent[]) {
     lastDate,
     byCategory,
     byRegion,
+    sourceHealth,
     years: [...new Set(list.map((e) => e.date.slice(0, 4)))],
   };
 }

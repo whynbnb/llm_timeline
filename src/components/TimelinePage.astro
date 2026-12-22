@@ -418,6 +418,13 @@ function sourceTypeSummary(e: TimelineEvent) {
                                   data-archive={s.archive || ''}
                                   data-status={s.status || ''}
                                 >
+                                  {s.status && (
+                                    <span
+                                      class={`source-status-dot status-${s.status}`}
+                                      title={t.facts.sourceStatuses[s.status]}
+                                      aria-label={t.facts.sourceStatuses[s.status]}
+                                    ></span>
+                                  )}
                                   <span class="source-type">{t.sourceTypes[s.type] ?? SOURCE_TYPES[s.type]?.en ?? s.type}</span>
                                   <span class="source-title">{s.title}</span>
                                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -627,6 +634,17 @@ function sourceTypeSummary(e: TimelineEvent) {
       title: ...
       url: https://...`}</code></pre>
           <p class="about-note">{t.footerNote}</p>
+          <div class="source-health">
+            <h4>{t.sourceHealthTitle}</h4>
+            <div class="source-health-chips">
+              <span class="source-status status-ok">{t.facts.sourceStatuses.ok} {stats.sourceHealth.ok}</span>
+              <span class="source-status status-blocked">{t.facts.sourceStatuses.blocked} {stats.sourceHealth.blocked}</span>
+              <span class="source-status status-dead">{t.facts.sourceStatuses.dead} {stats.sourceHealth.dead}</span>
+              <span class="source-health-stat">{t.statVerifiedSources} {stats.sourceHealth.verified}</span>
+              <span class="source-health-stat">{t.statArchivedSources} {stats.sourceHealth.archived}</span>
+            </div>
+            <p class="about-note">{t.sourceHealthHint}</p>
+          </div>
           <div class="export-links">
             <a href={`${exportBase}data/events.json`}>JSON</a>
             <a href={`${exportBase}data/events.csv`}>CSV</a>
@@ -1482,25 +1500,24 @@ function sourceTypeSummary(e: TimelineEvent) {
           let domain = '';
           try { domain = new URL(row.href).hostname.replace(/^www\./, ''); } catch (e) {}
           if (domain) row.appendChild(el('span', 'source-domain', domain));
+          const status = a.dataset.status;
           const verified = a.dataset.verified;
           const archive = a.dataset.archive;
-          if (verified || archive) {
-            const wrap = el('div', 'detail-source-wrap');
-            wrap.appendChild(row);
-            const metaRow = el('div', 'detail-source-meta');
-            if (verified) metaRow.appendChild(el('span', 'source-verified', i18n.facts.sourceVerified + ' ' + verified));
-            if (archive) {
-              const link = el('a', 'source-archive', i18n.facts.sourceArchive);
-              link.href = archive;
-              link.target = '_blank';
-              link.rel = 'noopener noreferrer';
-              metaRow.appendChild(link);
-            }
-            wrap.appendChild(metaRow);
-            list.appendChild(wrap);
-          } else {
-            list.appendChild(row);
+          const wayback = archive || 'https://web.archive.org/web/2026/' + a.href;
+          const wrap = el('div', 'detail-source-wrap');
+          wrap.appendChild(row);
+          const metaRow = el('div', 'detail-source-meta');
+          if (status) {
+            metaRow.appendChild(el('span', 'source-status status-' + status, i18n.facts.sourceStatuses[status] || status));
           }
+          if (verified) metaRow.appendChild(el('span', 'source-verified', i18n.facts.sourceVerified + ' ' + verified));
+          const link = el('a', 'source-archive', archive ? i18n.facts.sourceArchive : i18n.facts.sourceWayback);
+          link.href = wayback;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          metaRow.appendChild(link);
+          wrap.appendChild(metaRow);
+          list.appendChild(wrap);
         }
         detailBody.appendChild(list);
 

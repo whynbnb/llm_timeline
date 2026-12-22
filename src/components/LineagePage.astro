@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import TodayControl from './TodayControl.astro';
-import { events } from '../lib/events';
+import { events, computeStats } from '../lib/events';
 import { getUI } from '../lib/i18n';
 import { CATEGORIES, CATEGORY_KEYS } from '../lib/schema';
 import { getEventFacts } from '../lib/facts';
@@ -15,6 +15,7 @@ interface Props {
 const { locale } = Astro.props;
 const t = getUI(locale);
 const isZh = locale === 'zh';
+const stats = computeStats(events);
 
 const catColor: Record<string, string> = {
   model: '#5f86bd',
@@ -112,6 +113,7 @@ const clientI18n = {
     copied: t.copied,
     sourceVerified: t.facts.sourceVerified,
     sourceArchive: t.facts.sourceArchive,
+    sourceWayback: t.facts.sourceWayback,
     sourceStatuses: t.facts.sourceStatuses,
     sourceTypeLabels: t.sourceTypes,
     lineageTitle: t.axisNavLineage,
@@ -273,6 +275,8 @@ const clientI18n = {
           <div class="axis-stats-grid">
             <div><b id="lineage-stat-families">{familyData.length}</b><span>{t.lineageFamilyCountUnit}</span></div>
             <div><b id="lineage-stat-nodes">{totalNodes}</b><span>{t.lineageVersionsUnit}</span></div>
+            <div><b>{stats.sourceHealth.verified}</b><span>{t.statVerifiedSources}</span></div>
+            <div><b>{stats.sourceHealth.archived}</b><span>{t.statArchivedSources}</span></div>
           </div>
           <p class="about-note">{t.footerNote}</p>
           <div class="export-links">
@@ -647,27 +651,22 @@ const clientI18n = {
           path.setAttribute('d', 'M7 17L17 7M9 7h8v8');
           svg.appendChild(path);
           a.appendChild(svg);
-          if (s.verified || s.archive || s.status) {
-            const wrap = el('div', 'detail-source-wrap');
-            wrap.appendChild(a);
-            const metaRow = el('div', 'detail-source-meta');
-            if (s.status) {
-              const stEl = el('span', 'source-status status-' + s.status, I18N.text.sourceStatuses[s.status] || s.status);
-              metaRow.appendChild(stEl);
-            }
-            if (s.verified) metaRow.appendChild(el('span', 'source-verified', I18N.text.sourceVerified + ' ' + s.verified));
-            if (s.archive) {
-              const archive = el('a', 'source-archive', I18N.text.sourceArchive);
-              archive.href = s.archive;
-              archive.target = '_blank';
-              archive.rel = 'noopener noreferrer';
-              metaRow.appendChild(archive);
-            }
-            wrap.appendChild(metaRow);
-            list.appendChild(wrap);
-          } else {
-            list.appendChild(a);
+          const wrap = el('div', 'detail-source-wrap');
+          wrap.appendChild(a);
+          const metaRow = el('div', 'detail-source-meta');
+          if (s.status) {
+            const stEl = el('span', 'source-status status-' + s.status, I18N.text.sourceStatuses[s.status] || s.status);
+            metaRow.appendChild(stEl);
           }
+          if (s.verified) metaRow.appendChild(el('span', 'source-verified', I18N.text.sourceVerified + ' ' + s.verified));
+          const wayback = s.archive || 'https://web.archive.org/web/2026/' + s.url;
+          const archive = el('a', 'source-archive', s.archive ? I18N.text.sourceArchive : I18N.text.sourceWayback);
+          archive.href = wayback;
+          archive.target = '_blank';
+          archive.rel = 'noopener noreferrer';
+          metaRow.appendChild(archive);
+          wrap.appendChild(metaRow);
+          list.appendChild(wrap);
         }
         panelBody.appendChild(list);
 
