@@ -99,6 +99,11 @@ const clientI18n = {
     sourceVerified: t.facts.sourceVerified,
     sourceArchive: t.facts.sourceArchive,
     zh: isZh,
+    favAdd: t.favAdd,
+    favSaved: t.favSaved,
+    favRemove: t.favRemove,
+    favAdded: t.favAdded,
+    favRemoved: t.favRemoved,
   },
 };
 ---
@@ -230,6 +235,20 @@ const clientI18n = {
               <button class="chip is-active" type="button" data-imp="all">{t.importanceAll}</button>
               <button class="chip" type="button" data-imp="major">{t.importanceMajor}</button>
               <button class="chip" type="button" data-imp="milestone">{t.importanceMilestone}</button>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">{t.favoritesLabel}</span>
+            <div class="chips" data-axis-group="favorite">
+              <button class="chip is-active" type="button" data-favfilter="all">{t.all}</button>
+              <button class="chip" type="button" data-favfilter="only">
+                <svg class="chip-fav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z"></path>
+                </svg>
+                {t.favOnly}
+                <span class="chip-count" id="axis-fav-count">0</span>
+              </button>
             </div>
           </div>
 
@@ -430,7 +449,68 @@ const clientI18n = {
         source: 'all',
         query: '',
         asOf: '',
+        favorites: new Set(),
+        favOnly: false,
       };
+      const FAV_KEY = 'ai-timeline-favorites';
+      const STAR_SVG =
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z"></path></svg>';
+      const EVENT_IDS = new Set(events.map((e) => e.id));
+
+      function loadFavorites() {
+        try {
+          const raw = JSON.parse(localStorage.getItem(FAV_KEY) || '[]');
+          state.favorites = new Set(
+            Array.isArray(raw) ? raw.filter((id) => typeof id === 'string' && EVENT_IDS.has(id)) : []
+          );
+        } catch (e) {
+          state.favorites = new Set();
+        }
+      }
+      function persistFavorites() {
+        try {
+          localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(state.favorites)));
+        } catch (e) {}
+      }
+      function syncFavCount() {
+        const countEl = document.getElementById('axis-fav-count');
+        if (!countEl) return;
+        let n = 0;
+        for (const ev of events) {
+          if (!state.favorites.has(ev.id)) continue;
+          if (state.asOf && ev.date > state.asOf) continue;
+          n++;
+        }
+        countEl.textContent = String(n);
+      }
+      function syncFavUI() {
+        document.querySelectorAll('.fav-btn').forEach((btn) => {
+          const id = btn.dataset.fav;
+          const on = !!id && state.favorites.has(id);
+          btn.classList.toggle('is-fav', on);
+          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+          const label = on ? I18N.text.favRemove : I18N.text.favAdd;
+          btn.setAttribute('aria-label', label);
+          btn.title = label;
+          const text = btn.querySelector('.fav-btn-text');
+          if (text) text.textContent = on ? I18N.text.favSaved : I18N.text.favAdd;
+        });
+        syncFavCount();
+      }
+      function toggleFavorite(id) {
+        if (!id) return;
+        if (state.favorites.has(id)) {
+          state.favorites.delete(id);
+          showToast(I18N.text.favRemoved);
+        } else {
+          state.favorites.add(id);
+          showToast(I18N.text.favAdded);
+        }
+        persistFavorites();
+        syncFavUI();
+        refresh();
+      }
+      loadFavorites();
       try {
         state.asOf = window.__getAsOf ? window.__getAsOf() : '';
       } catch (e) {}
@@ -455,6 +535,7 @@ const clientI18n = {
 
       function isVisible(e) {
         if (state.asOf && e.date > state.asOf) return false;
+        if (state.favOnly && !state.favorites.has(e.id)) return false;
         if (state.hiddenCats.has(e.category)) return false;
         if (state.regions.size && !state.regions.has(e.region)) return false;
         if (state.years.size) {
@@ -870,6 +951,15 @@ const clientI18n = {
             ctx.beginPath();
             ctx.arc(x, y, r + 2.4, 0, Math.PI * 2);
             ctx.stroke();
+          }
+          if (state.favorites.has(e.id)) {
+            ctx.strokeStyle = p.accent;
+            ctx.globalAlpha = 0.72;
+            ctx.lineWidth = 1.2;
+            ctx.beginPath();
+            ctx.arc(x, y, r + (e.importance === 5 ? 5 : 2.8), 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.globalAlpha = 1;
           }
           if (e.importance === 5 && pxPerDay >= 14) {
             const label = e.title.length > 30 ? e.title.slice(0, 29) + '…' : e.title;
@@ -1394,6 +1484,13 @@ const clientI18n = {
           for (const tag of e.tags) tagWrap.appendChild(el('span', 'tag axis-tag', '#' + tag));
           panelBody.appendChild(tagWrap);
         }
+        const actions = el('div', 'detail-actions');
+        const favAction = el('button', 'detail-action fav-btn');
+        favAction.type = 'button';
+        favAction.dataset.fav = e.id;
+        favAction.innerHTML = STAR_SVG + '<span class="fav-btn-text"></span>';
+        actions.appendChild(favAction);
+        panelBody.appendChild(actions);
         if (e.facts && e.facts.length) {
           const factsWrap = el('div', 'detail-facts-inner');
           for (const group of e.facts) {
@@ -1458,6 +1555,7 @@ const clientI18n = {
 
         panel.classList.add('is-open');
         panel.setAttribute('aria-hidden', 'false');
+        syncFavUI();
         try {
           panelClose.focus();
         } catch (err) {}
@@ -1501,6 +1599,38 @@ const clientI18n = {
       const yearGroup = document.querySelector('[data-axis-group="year"]');
       const impGroup = document.querySelector('[data-axis-group="importance"]');
       const sourceGroup = document.querySelector('[data-axis-group="source"]');
+      const favoriteGroup = document.querySelector('[data-axis-group="favorite"]');
+
+      function syncFavoriteChips() {
+        Array.from(favoriteGroup.querySelectorAll('.chip')).forEach((chip) => {
+          const on = chip.dataset.favfilter === 'only' ? state.favOnly : !state.favOnly;
+          chip.classList.toggle('is-active', on);
+          chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      }
+      favoriteGroup.addEventListener('click', (ev) => {
+        const chip = ev.target.closest('.chip');
+        if (!chip) return;
+        state.favOnly = chip.dataset.favfilter === 'only';
+        syncFavoriteChips();
+        refresh();
+      });
+
+      document.addEventListener('click', (ev) => {
+        const btn = ev.target.closest('.fav-btn');
+        if (!btn) return;
+        ev.preventDefault();
+        ev.stopPropagation();
+        toggleFavorite(btn.dataset.fav);
+      });
+
+      window.addEventListener('storage', (ev) => {
+        if (ev.key === FAV_KEY) {
+          loadFavorites();
+          syncFavUI();
+          refresh();
+        }
+      });
 
       // ---------- global "today" cut-off (hide future event dots) ----------
       function syncAxisChipCounts() {
@@ -1546,6 +1676,7 @@ const clientI18n = {
           if (v === 'all') return;
           cnt.textContent = String(v === 'primary' ? primary : src[v] || 0);
         });
+        syncFavCount();
       }
 
       function applyAsOfState(value) {
@@ -1677,8 +1808,10 @@ const clientI18n = {
         state.hiddenCats.clear();
         state.imp = 'all';
         state.source = 'all';
+        state.favOnly = false;
         syncQuickChips();
         syncCatChips();
+        syncFavoriteChips();
         syncSetChips(regionGroup, state.regions, 'region');
         syncSetChips(yearGroup, state.years, 'yfilter');
         Array.from(impGroup.querySelectorAll('.chip')).forEach((c) => {
@@ -1806,6 +1939,8 @@ const clientI18n = {
       }
       window.addEventListener('resize', () => resize());
       syncCatChips();
+      syncFavoriteChips();
+      syncFavUI();
       syncSetChips(regionGroup, state.regions, 'region');
       syncSetChips(yearGroup, state.years, 'yfilter');
       sourceGroup.querySelectorAll('.chip').forEach((c) => {

@@ -268,6 +268,20 @@ function sourceTypeSummary(e: TimelineEvent) {
           </div>
 
           <div class="filter-row">
+            <span class="filter-label">{t.favoritesLabel}</span>
+            <div class="chips" data-filter="favorite">
+              <button class="chip chip-all is-active" type="button" data-value="all">{t.all}</button>
+              <button class="chip chip-fav" type="button" data-value="only">
+                <svg class="chip-fav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z"></path>
+                </svg>
+                {t.favOnly}
+                <span class="chip-count" id="fav-count">0</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="filter-row">
             <span class="filter-label">{t.sourcesLabel}</span>
             <div class="chips" data-filter="source">
               <button class="chip chip-all is-active" type="button" data-value="all">{t.all}</button>
@@ -290,6 +304,24 @@ function sourceTypeSummary(e: TimelineEvent) {
               {t.quickTopics.map((topic) => (
                 <button class="chip chip-quick" type="button" data-quick={topic}>{topic}</button>
               ))}
+            </div>
+          </div>
+
+          <div class="filter-row saved-views-row">
+            <span class="filter-label">{t.savedViewsLabel}</span>
+            <div class="saved-views">
+              <div class="saved-view-list" id="saved-view-list"></div>
+              <button class="saved-view-add" id="save-view-btn" type="button" aria-expanded="false" aria-controls="save-view-form">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14M5 12h14"></path>
+                </svg>
+                <span>{t.saveViewBtn}</span>
+              </button>
+              <form class="save-view-form" id="save-view-form" hidden>
+                <input id="save-view-name" type="text" maxlength="28" required placeholder={t.saveViewPlaceholder} aria-label={t.saveViewName} autocomplete="off" />
+                <button class="save-view-submit" type="submit">{t.saveViewConfirm}</button>
+                <button class="save-view-cancel" id="save-view-cancel" type="button">{t.saveViewCancel}</button>
+              </form>
             </div>
           </div>
 
@@ -347,6 +379,11 @@ function sourceTypeSummary(e: TimelineEvent) {
                                 <i class={i <= e.importance ? 'on' : ''}>◆</i>
                               ))}
                             </span>
+                            <button class="fav-btn" type="button" data-fav={e.id} aria-pressed="false" aria-label={`${t.favAdd}: ${e.title[locale]}`} title={t.favAdd}>
+                              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z"></path>
+                              </svg>
+                            </button>
                           </div>
 
                           <h4 class="event-title">{e.title[locale]}</h4>
@@ -454,13 +491,20 @@ function sourceTypeSummary(e: TimelineEvent) {
                       <span class="ecard-day">{e.date.slice(8, 10)}</span>
                       <span class="ecard-ym">{e.date.slice(0, 4)}.{e.date.slice(5, 7)}</span>
                     </div>
-                    <div class="ecard-levelwrap">
-                      <span class="imp" title={`${t.importanceUnit} ${e.importance}/5`} aria-label={`${t.importanceUnit} ${e.importance}/5`}>
-                        {[1, 2, 3, 4, 5].map((i) => (
-                          <i class={i <= e.importance ? 'on' : ''}>◆</i>
-                        ))}
-                      </span>
-                      <span class={`ecard-level lv-${e.importance}`}>{levelLabels[e.importance] ?? ''}</span>
+                    <div class="ecard-head-side">
+                      <button class="fav-btn" type="button" data-fav={e.id} aria-pressed="false" aria-label={`${t.favAdd}: ${e.title[locale]}`} title={t.favAdd}>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z"></path>
+                        </svg>
+                      </button>
+                      <div class="ecard-levelwrap">
+                        <span class="imp" title={`${t.importanceUnit} ${e.importance}/5`} aria-label={`${t.importanceUnit} ${e.importance}/5`}>
+                          {[1, 2, 3, 4, 5].map((i) => (
+                            <i class={i <= e.importance ? 'on' : ''}>◆</i>
+                          ))}
+                        </span>
+                        <span class={`ecard-level lv-${e.importance}`}>{levelLabels[e.importance] ?? ''}</span>
+                      </div>
                     </div>
                   </header>
 
@@ -601,6 +645,17 @@ function sourceTypeSummary(e: TimelineEvent) {
     recentFrom: RECENT_FROM,
     otherYear: OTHER_YEAR,
     facts: t.facts,
+    favAdd: t.favAdd,
+    favSaved: t.favSaved,
+    favRemove: t.favRemove,
+    favAdded: t.favAdded,
+    favRemoved: t.favRemoved,
+    savedViewSaved: t.saveViewSaved,
+    savedViewDeleted: t.saveViewDeleted,
+    savedViewApplied: t.saveViewApplied,
+    savedViewEmpty: t.saveViewEmpty,
+    saveViewDelete: t.saveViewDelete,
+    saveViewLimit: t.saveViewLimit,
   } }}>
     (function () {
       const state = {
@@ -613,6 +668,8 @@ function sourceTypeSummary(e: TimelineEvent) {
         order: 'desc',
         view: 'timeline',
         asOf: '',
+        favorites: new Set(),
+        favOnly: false,
       };
       try {
         state.asOf = window.__getAsOf ? window.__getAsOf() : '';
@@ -634,6 +691,11 @@ function sourceTypeSummary(e: TimelineEvent) {
       const events = $$('.event');
       const ecards = $$('.ecard');
       const total = events.length;
+      const FAV_KEY = 'ai-timeline-favorites';
+      const VIEWS_KEY = 'ai-timeline-saved-views';
+      const EVENT_IDS = new Set(events.map((el) => el.id));
+      const STAR_SVG =
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z"></path></svg>';
 
       // restore view preference (URL ?view=cards takes priority)
       try {
@@ -658,6 +720,7 @@ function sourceTypeSummary(e: TimelineEvent) {
           put('source', state.source === 'all' ? '' : state.source);
           put('order', state.order === 'desc' ? '' : state.order);
           put('view', state.view === 'cards' ? 'cards' : '');
+          put('fav', state.favOnly ? 'only' : '');
           if (url.href !== location.href) history.replaceState(null, '', url.href);
         } catch (e) {}
       }
@@ -673,6 +736,7 @@ function sourceTypeSummary(e: TimelineEvent) {
             else if (name === 'year') on = v === 'all' ? state.years.size === 0 : state.years.has(v);
             else if (name === 'importance') on = v === state.imp;
             else if (name === 'source') on = state.source === 'all' ? v === 'all' : v === state.source;
+            else if (name === 'favorite') on = (v === 'only') === state.favOnly;
             else return;
             chip.classList.toggle('is-active', on);
             chip.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -715,10 +779,187 @@ function sourceTypeSummary(e: TimelineEvent) {
         if (order === 'asc' || order === 'desc') state.order = order;
         const view = params.get('view');
         if (view === 'cards' || view === 'timeline') state.view = view;
+        if (params.get('fav') === 'only') state.favOnly = true;
+      }
+
+      // ---------- favorites / read later ----------
+      function loadFavorites() {
+        try {
+          const raw = JSON.parse(localStorage.getItem(FAV_KEY) || '[]');
+          state.favorites = new Set(
+            Array.isArray(raw) ? raw.filter((id) => typeof id === 'string' && EVENT_IDS.has(id)) : []
+          );
+        } catch (e) {
+          state.favorites = new Set();
+        }
+      }
+
+      function persistFavorites() {
+        try {
+          localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(state.favorites)));
+        } catch (e) {}
+      }
+
+      function syncFavCount() {
+        const countEl = $('#fav-count');
+        if (!countEl) return;
+        let n = 0;
+        for (const el of events) {
+          if (!state.favorites.has(el.id)) continue;
+          if (state.asOf && el.dataset.date > state.asOf) continue;
+          n++;
+        }
+        countEl.textContent = String(n);
+      }
+
+      function syncFavUI() {
+        $$('.fav-btn').forEach((btn) => {
+          const id = btn.dataset.fav;
+          const on = !!id && state.favorites.has(id);
+          btn.classList.toggle('is-fav', on);
+          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+          const label = on ? i18n.favRemove : i18n.favAdd;
+          btn.setAttribute('aria-label', label);
+          btn.title = label;
+          const text = btn.querySelector('.fav-btn-text');
+          if (text) text.textContent = on ? i18n.favSaved : i18n.favAdd;
+        });
+        syncFavCount();
+      }
+
+      function toggleFavorite(id) {
+        if (!id) return;
+        if (state.favorites.has(id)) {
+          state.favorites.delete(id);
+          showToast(i18n.favRemoved);
+        } else {
+          state.favorites.add(id);
+          showToast(i18n.favAdded);
+        }
+        persistFavorites();
+        syncFavUI();
+        apply();
+      }
+
+      // ---------- saved filter views ----------
+      let savedViews = [];
+
+      function stateSnapshot() {
+        return {
+          q: input.value.trim(),
+          cat: Array.from(state.cats),
+          region: Array.from(state.regions),
+          year: Array.from(state.years),
+          imp: state.imp,
+          source: state.source,
+          order: state.order,
+          view: state.view,
+          fav: state.favOnly ? 'only' : 'all',
+        };
+      }
+
+      function viewSignature(s) {
+        const v = s || stateSnapshot();
+        return JSON.stringify({
+          q: norm(v.q || ''),
+          cat: [...(Array.isArray(v.cat) ? v.cat : [])].sort(),
+          region: [...(Array.isArray(v.region) ? v.region : [])].sort(),
+          year: [...(Array.isArray(v.year) ? v.year : [])].sort(),
+          imp: v.imp || 'all',
+          source: v.source || 'all',
+          order: v.order === 'asc' ? 'asc' : 'desc',
+          view: v.view === 'cards' ? 'cards' : 'timeline',
+          fav: v.fav === 'only' ? 'only' : 'all',
+        });
+      }
+
+      function loadSavedViews() {
+        try {
+          const raw = JSON.parse(localStorage.getItem(VIEWS_KEY) || '[]');
+          savedViews = Array.isArray(raw)
+            ? raw
+                .filter((v) => v && typeof v.id === 'string' && typeof v.name === 'string' && v.state && typeof v.state === 'object')
+                .slice(0, 30)
+            : [];
+        } catch (e) {
+          savedViews = [];
+        }
+      }
+
+      function persistSavedViews() {
+        try {
+          localStorage.setItem(VIEWS_KEY, JSON.stringify(savedViews));
+        } catch (e) {}
+      }
+
+      function renderSavedViews() {
+        const list = $('#saved-view-list');
+        if (!list) return;
+        list.replaceChildren();
+        if (!savedViews.length) {
+          list.appendChild(el('span', 'saved-view-empty', i18n.savedViewEmpty));
+          return;
+        }
+        const current = viewSignature();
+        for (const view of savedViews) {
+          const item = el('span', 'saved-view-item');
+          const btn = el('button', 'chip saved-view-chip' + (viewSignature(view.state) === current ? ' is-active' : ''), view.name);
+          btn.type = 'button';
+          btn.dataset.viewId = view.id;
+          btn.title = view.name;
+          item.appendChild(btn);
+          const del = el('button', 'saved-view-del', '×');
+          del.type = 'button';
+          del.dataset.deleteView = view.id;
+          del.setAttribute('aria-label', i18n.saveViewDelete + ': ' + view.name);
+          del.title = i18n.saveViewDelete;
+          item.appendChild(del);
+          list.appendChild(item);
+        }
+      }
+
+      function syncSavedViewsActive() {
+        const list = $('#saved-view-list');
+        if (!list) return;
+        const current = viewSignature();
+        list.querySelectorAll('.saved-view-chip').forEach((btn) => {
+          const view = savedViews.find((v) => v.id === btn.dataset.viewId);
+          btn.classList.toggle('is-active', !!view && viewSignature(view.state) === current);
+        });
+      }
+
+      function applySavedView(view) {
+        const s = view && view.state ? view.state : {};
+        const validValues = (filter) =>
+          new Set($$('.chips[data-filter="' + filter + '"] .chip[data-value]').map((c) => c.dataset.value));
+        const pick = (arr, filter) => {
+          const valid = validValues(filter);
+          return new Set(
+            (Array.isArray(arr) ? arr : []).filter((x) => typeof x === 'string' && x !== 'all' && valid.has(x))
+          );
+        };
+        const q = typeof s.q === 'string' ? s.q : '';
+        input.value = q;
+        state.q = norm(q);
+        state.cats = pick(s.cat, 'category');
+        state.regions = pick(s.region, 'region');
+        state.years = pick(s.year, 'year');
+        state.imp = s.imp === 'major' || s.imp === 'milestone' ? s.imp : 'all';
+        const sourceValues = validValues('source');
+        state.source = typeof s.source === 'string' && s.source !== 'all' && sourceValues.has(s.source) ? s.source : 'all';
+        state.order = s.order === 'asc' ? 'asc' : 'desc';
+        state.favOnly = s.fav === 'only';
+        syncAllChips();
+        syncOrderUI();
+        reorderCards();
+        setView(s.view === 'cards' ? 'cards' : 'timeline', false);
+        apply();
+        showToast(i18n.savedViewApplied);
       }
 
       function matches(el) {
         if (state.asOf && el.dataset.date > state.asOf) return false;
+        if (state.favOnly && !state.favorites.has(el.id || el.dataset.eventId)) return false;
         if (state.cats.size && !state.cats.has(el.dataset.category)) return false;
         if (state.regions.size && !state.regions.has(el.dataset.region)) return false;
         if (state.years.size) {
@@ -821,6 +1062,8 @@ function sourceTypeSummary(e: TimelineEvent) {
           chip.classList.toggle('is-active', norm(chip.dataset.quick) === state.q);
         });
         syncStats(visibleEvents);
+        syncFavCount();
+        syncSavedViewsActive();
         syncUrl();
       }
 
@@ -895,6 +1138,13 @@ function sourceTypeSummary(e: TimelineEvent) {
             chip.classList.toggle('is-active', on);
             chip.setAttribute('aria-pressed', on ? 'true' : 'false');
           }
+        } else if (name === 'favorite') {
+          state.favOnly = value === 'only';
+          for (const chip of chips) {
+            const on = (chip.dataset.value === 'only') === state.favOnly;
+            chip.classList.toggle('is-active', on);
+            chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+          }
         }
         apply();
       }
@@ -963,9 +1213,95 @@ function sourceTypeSummary(e: TimelineEvent) {
         state.years.clear();
         state.imp = 'all';
         state.source = 'all';
+        state.favOnly = false;
+        if (saveViewForm && !saveViewForm.hidden) setSaveFormOpen(false);
         syncAllChips();
         apply();
       });
+
+      // ---------- favorite button delegation ----------
+      document.addEventListener('click', (ev) => {
+        const btn = ev.target.closest('.fav-btn');
+        if (!btn) return;
+        ev.preventDefault();
+        ev.stopPropagation();
+        toggleFavorite(btn.dataset.fav);
+      });
+
+      // ---------- saved views UI ----------
+      const saveViewBtn = $('#save-view-btn');
+      const saveViewForm = $('#save-view-form');
+      const saveViewName = $('#save-view-name');
+      const saveViewCancel = $('#save-view-cancel');
+
+      function setSaveFormOpen(open) {
+        if (!saveViewForm || !saveViewBtn) return;
+        saveViewForm.hidden = !open;
+        saveViewBtn.hidden = open;
+        saveViewBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (open && saveViewName) {
+          saveViewName.value = '';
+          saveViewName.focus();
+        }
+      }
+
+      if (saveViewBtn && saveViewForm) {
+        saveViewBtn.addEventListener('click', () => setSaveFormOpen(true));
+        if (saveViewCancel) {
+          saveViewCancel.addEventListener('click', () => {
+            setSaveFormOpen(false);
+            saveViewBtn.focus();
+          });
+        }
+        if (saveViewName) {
+          saveViewName.addEventListener('keydown', (ev) => {
+            if (ev.key === 'Escape') {
+              ev.preventDefault();
+              setSaveFormOpen(false);
+              saveViewBtn.focus();
+            }
+          });
+        }
+        saveViewForm.addEventListener('submit', (ev) => {
+          ev.preventDefault();
+          const name = (saveViewName ? saveViewName.value : '').trim();
+          if (!name) {
+            if (saveViewName) saveViewName.focus();
+            return;
+          }
+          if (savedViews.length >= 30) {
+            showToast(i18n.saveViewLimit);
+            return;
+          }
+          savedViews.push({
+            id: 'v-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 6),
+            name,
+            state: stateSnapshot(),
+            createdAt: new Date().toISOString(),
+          });
+          persistSavedViews();
+          renderSavedViews();
+          setSaveFormOpen(false);
+          showToast(i18n.savedViewSaved);
+        });
+        const savedList = $('#saved-view-list');
+        if (savedList) {
+          savedList.addEventListener('click', (ev) => {
+            const del = ev.target.closest('.saved-view-del');
+            if (del) {
+              savedViews = savedViews.filter((v) => v.id !== del.dataset.deleteView);
+              persistSavedViews();
+              renderSavedViews();
+              showToast(i18n.savedViewDeleted);
+              return;
+            }
+            const chip = ev.target.closest('.saved-view-chip');
+            if (!chip) return;
+            const view = savedViews.find((v) => v.id === chip.dataset.viewId);
+            if (view) applySavedView(view);
+          });
+        }
+      }
 
       // ---------- detail modal ----------
       const overlay = $('#detail-overlay');
@@ -1083,6 +1419,14 @@ function sourceTypeSummary(e: TimelineEvent) {
           detailBody.appendChild(tagWrap);
         }
 
+        const actions = el('div', 'detail-actions');
+        const favAction = el('button', 'detail-action fav-btn');
+        favAction.type = 'button';
+        favAction.dataset.fav = id;
+        favAction.innerHTML = STAR_SVG + '<span class="fav-btn-text"></span>';
+        actions.appendChild(favAction);
+        detailBody.appendChild(actions);
+
         const factsSrc = src.querySelector('.event-facts');
         if (factsSrc) {
           const factsClone = factsSrc.cloneNode(true);
@@ -1127,6 +1471,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         overlay.hidden = false;
         requestAnimationFrame(() => overlay.classList.add('is-open'));
         document.body.style.overflow = 'hidden';
+        syncFavUI();
         detailClose.focus();
       }
 
@@ -1272,12 +1617,27 @@ function sourceTypeSummary(e: TimelineEvent) {
         }
       });
 
+      loadFavorites();
+      loadSavedViews();
       restoreUrlState();
       syncAllChips();
       syncOrderUI();
       syncChipCounts();
       reorderCards();
+      renderSavedViews();
+      syncFavUI();
       apply();
+
+      window.addEventListener('storage', (ev) => {
+        if (ev.key === FAV_KEY) {
+          loadFavorites();
+          syncFavUI();
+          apply();
+        } else if (ev.key === VIEWS_KEY) {
+          loadSavedViews();
+          renderSavedViews();
+        }
+      });
 
       const initialEventId = eventIdFromHash();
       if (initialEventId && document.getElementById(initialEventId)) openDetail(initialEventId);
