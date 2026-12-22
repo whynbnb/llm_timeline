@@ -1,6 +1,7 @@
 ---
 import { getUI } from '../lib/i18n';
 import type { Locale } from '../lib/types';
+import { localISODate } from '../lib/date';
 
 interface Props {
   locale: Locale;
@@ -8,7 +9,7 @@ interface Props {
 
 const { locale } = Astro.props;
 const t = getUI(locale);
-const initialDate = new Date().toISOString().slice(0, 10);
+const initialDate = localISODate();
 ---
 
 <div class="today-wrap">

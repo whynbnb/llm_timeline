@@ -8,6 +8,7 @@ import { getEventFacts } from '../lib/facts';
 import { getEventLineage } from '../lib/lineage';
 import type { Locale } from '../lib/types';
 import type { TimelineEvent } from '../lib/schema';
+import { localISODate } from '../lib/date';
 
 interface Props {
   locale: Locale;
@@ -18,7 +19,7 @@ const t = getUI(locale);
 const stats = computeStats(events);
 const grouped = groupByYearMonth(events);
 const yearsDesc = [...stats.years].reverse();
-const buildDate = new Date().toISOString().slice(0, 10);
+const buildDate = localISODate();
 const exportBase = locale === 'zh' ? './' : '../';
 
 const catColor: Record<string, string> = {

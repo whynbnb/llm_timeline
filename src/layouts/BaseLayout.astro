@@ -153,32 +153,46 @@ const jsonLd = JSON.stringify({
         // On file:// some browsers isolate localStorage per file, so the theme
         // and the "as of" time point are also carried on internal links as
         // ?theme=dark|light and ?asof=YYYY-MM-DD.
+        function decorateHref(href, theme) {
+          if (!href || href.charAt(0) === '#' || /^(https?:|mailto:|tel:|javascript:)/i.test(href)) return '';
+          try {
+            var url = new URL(href, location.href);
+            if (url.protocol !== location.protocol || !/\.html$/i.test(url.pathname)) return '';
+            if (url.protocol !== 'file:' && url.origin !== location.origin) return '';
+            var changed = false;
+            if (window.__themeExplicit) {
+              url.searchParams.set('theme', theme);
+              changed = true;
+            }
+            if (window.__asOf) {
+              url.searchParams.set('asof', window.__asOf);
+              changed = true;
+            } else if (url.searchParams.has('asof')) {
+              url.searchParams.delete('asof');
+              changed = true;
+            }
+            return changed ? url.href : '';
+          } catch (e) {
+            return '';
+          }
+        }
+
+        function decorateAnchor(a, theme) {
+          if (!a || !a.getAttribute) return;
+          var next = decorateHref(a.getAttribute('href'), theme);
+          if (next) a.setAttribute('href', next);
+        }
+
         function decorateLinks(theme) {
           if (!document.body) return;
           var links = document.querySelectorAll('a[href]');
-          for (var i = 0; i < links.length; i++) {
-            var a = links[i];
-            var href = a.getAttribute('href');
-            if (!href || href.charAt(0) === '#' || /^(https?:|mailto:|tel:|javascript:)/i.test(href)) continue;
-            try {
-              var url = new URL(href, location.href);
-              if (url.protocol !== location.protocol || !/\.html$/i.test(url.pathname)) continue;
-              if (url.protocol !== 'file:' && url.origin !== location.origin) continue;
-              var changed = false;
-              if (window.__themeExplicit) {
-                url.searchParams.set('theme', theme);
-                changed = true;
-              }
-              if (window.__asOf) {
-                url.searchParams.set('asof', window.__asOf);
-                changed = true;
-              } else if (url.searchParams.has('asof')) {
-                url.searchParams.delete('asof');
-                changed = true;
-              }
-              if (changed) a.setAttribute('href', url.href);
-            } catch (e) {}
-          }
+          for (var i = 0; i < links.length; i++) decorateAnchor(links[i], theme);
+        }
+
+        function decorateEventLink(ev) {
+          var target = ev.target;
+          var a = target && target.closest ? target.closest('a[href]') : null;
+          if (a) decorateAnchor(a, window.__theme || root.getAttribute('data-theme') || 'light');
         }
 
         function updateLocation(theme) {
@@ -387,6 +401,11 @@ const jsonLd = JSON.stringify({
           return window.__asOf || '';
         };
 
+        window.__decorateHref = function (href) {
+          var theme = window.__theme || root.getAttribute('data-theme') || 'light';
+          return decorateHref(href, theme) || href;
+        };
+
         window.__setAsOf = function (value) {
           var next = normalizeAsOf(value);
           window.__asOf = next;
@@ -424,8 +443,14 @@ const jsonLd = JSON.stringify({
         document.addEventListener('DOMContentLoaded', function () {
           apply(root.getAttribute('data-theme'), false);
           decorate(window.__theme);
+          document.addEventListener('click', decorateEventLink, true);
+          document.addEventListener('auxclick', decorateEventLink, true);
           bindTodayUI();
           syncTodayUI();
+          window.addEventListener('focus', syncTodayUI);
+          document.addEventListener('visibilitychange', function () {
+            if (!document.hidden) syncTodayUI();
+          });
         });
 
         // Browser back/forward cache can restore an old DOM; resync.

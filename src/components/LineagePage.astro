@@ -243,9 +243,9 @@ const clientI18n = {
           <summary class="lineage-map-summary">
             <span class="lineage-map-heading">
               <span class="lineage-map-title" id="lineage-map-title">{t.lineageMapTitle}</span>
-              <span class="lineage-map-sub">{familyData.length} {t.lineageFamilyCountUnit} · {totalNodes} {t.lineageVersionsUnit}</span>
+              <span class="lineage-map-sub" id="lineage-map-sub">{familyData.length} {t.lineageFamilyCountUnit} · {totalNodes} {t.lineageVersionsUnit}</span>
             </span>
-            <span class="lineage-map-range">{mapMinDate.slice(0, 4)} → {mapMaxDate.slice(0, 4)}</span>
+            <span class="lineage-map-range" id="lineage-map-range">{mapMinDate.slice(0, 4)} → {mapMaxDate.slice(0, 4)}</span>
           </summary>
           <div class="lineage-map-body">
             <div class="lineage-map-legend" aria-hidden="true">
@@ -261,7 +261,7 @@ const clientI18n = {
                 <section class="lineage-map-group">
                   <header class="lineage-map-group-head">
                     <h3>{g.org}</h3>
-                    <span>{g.families.length} {t.lineageFamilyCountUnit} · {g.nodeCount} {t.lineageVersionsUnit}</span>
+                    <span data-map-group-count>{g.families.length} {t.lineageFamilyCountUnit} · {g.nodeCount} {t.lineageVersionsUnit}</span>
                   </header>
                   <div class="lineage-map-families">
                     {g.families.map((f) => (
@@ -276,6 +276,7 @@ const clientI18n = {
                           {f.tracks.flatMap((tr) => tr.nodes).map((n) => (
                             <i
                               class="lineage-map-dot"
+                              data-date={n.date}
                               style={`left:${mapPos(n.date).toFixed(1)}%;--dot:${catColor[n.category] ?? 'var(--accent)'}`}
                             ></i>
                           ))}
@@ -508,13 +509,13 @@ const clientI18n = {
           <section class="lineage-nav-group" data-nav-group data-search={g.org.toLowerCase()}>
             <h3 class="lineage-nav-group-title">
               {g.org}
-              <span>{g.nodeCount} {t.lineageVersionsUnit}</span>
+              <span data-nav-group-count>{g.nodeCount} {t.lineageVersionsUnit}</span>
             </h3>
             {g.families.map((f) => (
               <div class="lineage-nav-family" data-nav-family={f.id} data-search={f.search}>
                 <button class="lineage-nav-family-btn" type="button" data-jump={f.id}>
                   <span class="lineage-nav-family-name">{f.name}</span>
-                  <span class="lineage-nav-family-count">{f.nodeCount} {t.lineageVersionsUnit}</span>
+                  <span class="lineage-nav-family-count" data-nav-family-count>{f.nodeCount} {t.lineageVersionsUnit}</span>
                 </button>
                 <div class="lineage-nav-models">
                   {f.navNodes.map((n) => (
@@ -522,6 +523,7 @@ const clientI18n = {
                       class="lineage-nav-model"
                       type="button"
                       data-nav-model={n.eventId}
+                      data-date={n.date}
                       data-search={`${n.search} ${n.date}`}
                       title={n.title}
                     >
@@ -733,6 +735,7 @@ const clientI18n = {
         if (statNodes) statNodes.textContent = String(visibleNodes);
         const statFamilies = $('#lineage-stat-families');
         if (statFamilies) statFamilies.textContent = String(visibleFamilies);
+        syncNavigationSurfaces();
       }
 
       function resetFilters() {
@@ -785,6 +788,108 @@ const clientI18n = {
       let navOverflowSave = '';
       let autoScrollTimer = 0;
 
+      function syncNavigationSurfaces() {
+        const asOf = state.asOf;
+        const counts = new Map();
+        for (const famEl of families) {
+          let count = 0;
+          for (const step of famEl.querySelectorAll('.lineage-step')) {
+            const date = step.dataset.date || '';
+            if (!asOf || !date || date <= asOf) count++;
+          }
+          counts.set(famEl.dataset.family || '', count);
+        }
+
+        let totalFamilies = 0;
+        let totalNodes = 0;
+        let minDate = '';
+        let maxDate = '';
+        for (const group of $$('.lineage-map-group')) {
+          let gFamilies = 0;
+          let gNodes = 0;
+          for (const famBtn of group.querySelectorAll('.lineage-map-family')) {
+            const id = famBtn.dataset.jump || '';
+            const count = counts.get(id) || 0;
+            famBtn.classList.toggle('is-hidden', count === 0);
+            const countEl = famBtn.querySelector('.lineage-map-count');
+            if (countEl) countEl.textContent = String(count);
+            for (const dot of famBtn.querySelectorAll('.lineage-map-dot')) {
+              const date = dot.dataset.date || '';
+              const show = !asOf || !date || date <= asOf;
+              dot.classList.toggle('is-hidden', !show);
+              if (show && date) {
+                if (!minDate || date < minDate) minDate = date;
+                if (!maxDate || date > maxDate) maxDate = date;
+              }
+            }
+            if (count > 0) {
+              gFamilies++;
+              gNodes += count;
+              totalFamilies++;
+              totalNodes += count;
+            }
+          }
+          group.classList.toggle('is-hidden', gFamilies === 0);
+          const groupCount = group.querySelector('[data-map-group-count]');
+          if (groupCount) {
+            groupCount.textContent =
+              gFamilies + ' ' + I18N.text.families + ' · ' + gNodes + ' ' + I18N.text.versions;
+          }
+        }
+
+        const mapSub = $('#lineage-map-sub');
+        if (mapSub) {
+          mapSub.textContent =
+            totalFamilies + ' ' + I18N.text.families + ' · ' + totalNodes + ' ' + I18N.text.versions;
+        }
+        const mapRange = $('#lineage-map-range');
+        if (mapRange) {
+          mapRange.textContent = minDate && maxDate ? minDate.slice(0, 4) + ' → ' + maxDate.slice(0, 4) : '—';
+        }
+
+        for (const fam of $$('.lineage-nav-family')) {
+          const id = fam.dataset.navFamily || '';
+          const count = counts.get(id) || 0;
+          const countEl = fam.querySelector('[data-nav-family-count]');
+          if (countEl) countEl.textContent = count + ' ' + I18N.text.versions;
+          fam._asOfCount = count;
+        }
+        for (const group of $$('.lineage-nav-group')) {
+          let gNodes = 0;
+          for (const fam of group.querySelectorAll('.lineage-nav-family')) {
+            if ((fam._asOfCount || 0) > 0) gNodes += fam._asOfCount;
+          }
+          const countEl = group.querySelector('[data-nav-group-count]');
+          if (countEl) countEl.textContent = gNodes + ' ' + I18N.text.versions;
+        }
+
+        if (navSelect) {
+          const visible = new Set(
+            families
+              .filter((f) => !f.classList.contains('is-hidden'))
+              .map((f) => f.dataset.family || '')
+              .filter(Boolean)
+          );
+          for (const opt of Array.from(navSelect.options)) {
+            if (!opt.value) continue;
+            const ok = visible.has(opt.value);
+            opt.disabled = !ok;
+            opt.hidden = !ok;
+          }
+          for (const group of Array.from(navSelect.querySelectorAll('optgroup'))) {
+            const any = Array.from(group.querySelectorAll('option[value]')).some((opt) => !opt.disabled);
+            group.disabled = !any;
+            group.hidden = !any;
+          }
+          if (navSelect.value && !visible.has(navSelect.value)) {
+            state.currentFamily = '';
+            selectFamilyValue('');
+          }
+        }
+
+        if (navSearch) filterNav();
+      }
+
       const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
       function updateStickyOffset() {
@@ -808,7 +913,7 @@ const clientI18n = {
           resetFilters();
           fam = families.find((f) => f.dataset.family === id);
         }
-        if (!fam) return;
+        if (!fam || fam.classList.contains('is-hidden')) return;
         if (fam.classList.contains('is-collapsed')) setCollapsed(fam, false);
         if (navOverlay && !navOverlay.hidden) closeNav();
         state.currentFamily = id;
@@ -911,8 +1016,10 @@ const clientI18n = {
             const fHay = fam.dataset.search || '';
             let famVisible = 0;
             fam.querySelectorAll('.lineage-nav-model').forEach((model) => {
+              const date = model.dataset.date || '';
+              const dateOk = !state.asOf || !date || date <= state.asOf;
               const hay = gHay + ' ' + fHay + ' ' + (model.dataset.search || '');
-              const match = !tokens.length || tokens.every((token) => hay.includes(token));
+              const match = dateOk && (!tokens.length || tokens.every((token) => hay.includes(token)));
               model.classList.toggle('is-hidden', !match);
               if (match) famVisible++;
             });
@@ -1074,7 +1181,8 @@ const clientI18n = {
         if (shareText) shareText.textContent = I18N.text.shareCardGenerate;
         actions.appendChild(shareAction);
         const timelineLink = el('a', 'detail-action', I18N.text.lineageInTimeline);
-        timelineLink.href = I18N.homeHref + '#event-' + encodeURIComponent(e.id);
+        const timelineHref = I18N.homeHref + '#event-' + encodeURIComponent(e.id);
+        timelineLink.href = window.__decorateHref ? window.__decorateHref(timelineHref) : timelineHref;
         actions.appendChild(timelineLink);
         panelBody.appendChild(actions);
 
