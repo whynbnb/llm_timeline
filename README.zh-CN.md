@@ -6,10 +6,10 @@
 
 **在线站点：** https://whynbnb.github.io/llm_timeline/
 
-| | 时间线 / 卡片 | 可缩放时间轴 |
-| --- | --- | --- |
-| 中文 | [/](https://whynbnb.github.io/llm_timeline/) | [/axis/](https://whynbnb.github.io/llm_timeline/axis/) |
-| English | [/en/](https://whynbnb.github.io/llm_timeline/en/) | [/en/axis/](https://whynbnb.github.io/llm_timeline/en/axis/) |
+| | 时间线 / 卡片 | 可缩放时间轴 | 版本关系 |
+| --- | --- | --- | --- |
+| 中文 | [/](https://whynbnb.github.io/llm_timeline/) | [/axis/](https://whynbnb.github.io/llm_timeline/axis/) | [/lineage/](https://whynbnb.github.io/llm_timeline/lineage/) |
+| English | [/en/](https://whynbnb.github.io/llm_timeline/en/) | [/en/axis/](https://whynbnb.github.io/llm_timeline/en/axis/) | [/en/lineage/](https://whynbnb.github.io/llm_timeline/en/lineage/) |
 
 ## 数据概览
 
@@ -45,11 +45,13 @@
 ## 站点功能
 
 - **时间线与卡片视图**（`/`、`/en/`）：年/月分组（1986–2026）、里程碑卡片横跨两列、详情弹层展示全部来源、全文搜索（标题、公司、标签、来源链接与结构化字段，支持 `/` 与 `⌘/Ctrl+K`）、多选筛选（分类、地区、年份、重要度、来源类型与“仅一手”）、热门主题与公司快捷筛选、可点击 `#标签` 与机构名、动态统计、深/浅色主题。
-- **结构化字段与来源追溯**：详情视图会展示可选的结构化信息——模型参数（总参数 / 激活参数）、上下文长度、模态、许可证、权重是否开放、API 价格、版本阶段；基准分数；融资 / 交易条款（轮次、金额、投前 / 投后估值、投资方、股权比例）；政策适用辖区、法律状态与生效日期；来源核验日期与 Wayback 存档链接；以及更新 / 纠错日志。同样字段会随 JSON 导出，并在 CSV 的 `details_json` 列中提供。
-- **分享与导出**：详情支持 `#event-<id>` 深链与复制链接；时间线搜索、筛选、视图与排序状态写入 URL；提供 JSON/CSV 导出（`/data/events.json`、`/data/events.csv`）与中英文 RSS（`/feed.xml`、`/en/feed.xml`），并包含 favicon、Open Graph、sitemap 与 robots。
+- **收藏 / 稍后读与筛选视图**：时间线卡片、卡片视图、详情弹层、时间轴与版本关系面板均可收藏事件（`localStorage` 持久化，时间线可按“仅收藏”筛选、时间轴以高亮圆环标记）；可将当前搜索、筛选、排序与视图组合命名保存为筛选视图，一键应用或删除，并支持跨标签页同步。
+- **版本关系图**（`/lineage/`、`/en/lineage/`）：18 个模型家族、121 个版本节点（GPT-5 → GPT-5.1、Qwen3 → Qwen3.5、Claude Opus 4 → 4.5、Gemini Pro / Flash、DeepSeek V3 → V4、GLM、Grok、Kimi、Llama、Sora、Veo 等），按时间横向串联并支持按公司 / 关键词筛选；点击节点查看摘要、参数、来源并沿版本链前后跳转。时间线与时间轴的事件详情内也会显示该事件在家族中的前一版 / 后一版导航。
+- **结构化字段与来源追溯**：详情视图会展示可选的结构化信息——模型参数（总参数 / 激活参数）、上下文长度、模态、许可证、权重是否开放、API 价格、版本阶段；基准分数；融资 / 交易条款（轮次、金额、投前 / 投后估值、投资方、股权比例）；政策适用辖区、法律状态与生效日期；来源健康状态（可访问 / 站点限制 / 已失效）、核验日期与 Wayback 存档或查询链接；以及更新 / 纠错日志。同样字段会随 JSON 导出，并在 CSV 的 `details_json` 列中提供。
+- **分享、卡片图片与导出**：详情支持 `#event-<id>` 深链与复制链接；可从详情弹层、时间轴面板或版本关系面板生成 1200×630（2× 输出）事件分享卡片 PNG，预览后可下载、复制图片或调用系统分享；时间线搜索、筛选、视图与排序状态写入 URL；提供 JSON/CSV 导出（`/data/events.json`、`/data/events.csv`）与中英文 RSS（`/feed.xml`、`/en/feed.xml`），并包含 favicon、Open Graph、sitemap 与 robots。
 - **可缩放时间轴**（`/axis/`、`/en/axis/`）：Canvas 绘制 1032 个事件点，默认打开最近十年（2017–2026）视野，支持平滑缩放/平移、自适应刻度（5 年 → 小时）、缩略图、悬停提示、支持深链、复制链接与结构化信息的详情面板、**分类泳道 / 混合**点位模式、简化筛选栏，以及 1986 → 2026 正序「快速定位」；「全览」可查看 1986 年以来的完整跨度。
 - **全局“今天”**：在顶栏设定“今天”是哪一天，全站只显示该日期及之前的事件与事件点，之后的内容全部隐藏；时间轴会画出截止线并自动定位，统计与筛选计数同步更新。设置会记住并跨页面 / 语言保留（也可用 `?asof=YYYY-MM-DD` 打开归档快照）。
-- **离线可用**：构建后直接双击 `dist/index.html` 即可打开 —— CSS 全部内联，站内链接均为相对路径。
+- **离线可用与 PWA**：构建后直接双击 `dist/index.html` 即可打开 —— CSS 全部内联，站内链接均为相对路径；通过 HTTP(S) 访问时还会注册 Service Worker（`/sw.js`）与 Web App Manifest，首次访问后即可离线打开时间线、时间轴、版本关系页、JSON/CSV 与中英文 RSS，支持安装为桌面 / 移动应用。
 
 ## 技术栈
 
@@ -64,7 +66,7 @@ npm install
 npm run dev            # 本地预览 http://localhost:4321
 npm run build          # 生成静态站点到 dist/
 npm run validate       # Schema 校验
-npm run check-links    # 来源链接可达性检查（可选 --limit 20、--proxy <url>）
+npm run check-links    # 来源链接可达性检查（可选 --limit 20 --proxy <url> --wayback --json）
 ```
 
 ## 参与贡献
@@ -89,10 +91,12 @@ npm run check-links    # 来源链接可达性检查（可选 --limit 20、--pro
 ├── src/
 │   ├── components/TimelinePage.astro   # 时间线 + 卡片视图
 │   ├── components/AxisPage.astro       # 可缩放时间轴界面
-│   ├── data/events/1986–2026.yaml      # 数据源
-│   ├── layouts/BaseLayout.astro
-│   ├── lib/                            # schema / i18n / 数据加载
-│   ├── pages/                          # /, /en/, /axis/, /en/axis/
+│   ├── components/LineagePage.astro    # 事件版本关系图
+│   ├── data/events/1986–2026.yaml      # 事件数据源
+│   ├── data/lineage.yaml               # 版本家族关系
+│   ├── layouts/BaseLayout.astro        # 主题 / “今天” / PWA / 分享卡片
+│   ├── lib/                            # schema / i18n / facts / lineage / 数据加载
+│   ├── pages/                          # /, /en/, /axis/, /en/axis/, /lineage/, /en/lineage/
 │   └── styles/global.css
 └── dist/                          # 构建产物（生成后）
 ```

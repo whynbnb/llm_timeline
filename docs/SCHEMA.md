@@ -27,6 +27,8 @@
 | `sources[].status` | enum | 否 | `ok` 可访问 · `blocked` 站点限制/反爬 · `dead` 已失效 |
 | `details` | object | 否 | 结构化信息（见下），所有子字段均可选，向后兼容 |
 
+来源元数据会显示在事件详情弹层、时间轴面板与版本关系面板中：`status` 以彩色状态标签显示（时间线列表的已核验来源另有状态圆点），`verified` 显示核验日期，`archive` 显示存档链接；未填写 `archive` 的来源会自动生成 Wayback 查询链接 `https://web.archive.org/web/2026/<url>`。`scripts/check-links.mjs` 的 `--wayback` 选项可查询非 2xx/3xx 链接的最近 Wayback 快照。
+
 ### 结构化信息（`details`）
 
 用于把关键事实从摘要自由文本中提取出来，供详情弹层、时间轴面板、搜索索引及 JSON/CSV 导出使用。只有能核实的数据才填写对应字段；未填写的字段不会显示。
@@ -79,6 +81,35 @@
 
 当前已有 57 条事件填写了 `details`，本轮新增的 41 条事件共 97 条来源带有 `verified` / `archive` / `status` 元数据；其余事件仍保持最小字段，后续可按同一规范逐步补齐。
 
+## 版本关系（`src/data/lineage.yaml`）
+
+用于版本关系图（`/lineage/`、`/en/lineage/`）以及事件详情内的前后版本导航。每个家族按发布时间升序串联主线版本，节点通过 `event` 引用事件 id；`npm run validate` 会校验事件引用存在、家族 id 唯一、标签非空且节点日期升序。
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| `id` | string | 是 | 家族唯一标识（小写字母、数字、连字符） |
+| `name.zh` / `name.en` | string | 是 | 家族显示名称 |
+| `org` | string | 是 | 所属公司 / 机构，用于页面筛选 |
+| `nodes` | object[] | 是 | 按事件日期升序排列的版本节点 |
+| `nodes[].event` | string | 是 | 对应事件 id（必须存在于 `src/data/events/`） |
+| `nodes[].label` | string | 是 | 版本短标签，如 `GPT-5.1`、`Qwen3.5` |
+
+示例：
+
+```yaml
+- id: alibaba-qwen
+  name:
+    zh: 阿里通义千问 Qwen3 → Qwen3.8
+    en: Alibaba Qwen3 → Qwen3.8
+  org: Alibaba Cloud
+  nodes:
+    - { event: 2025-04-29-qwen3-open-source, label: Qwen3 }
+    - { event: 2025-09-24-alibaba-qwen3-max, label: Qwen3-Max }
+    - { event: 2026-02-16-alibaba-qwen-3-5-open-source, label: Qwen3.5 }
+```
+
+当前共 18 个家族、121 个版本节点。
+
 ## 分类说明
 
 | category | 中文 | 收录范围 |
@@ -107,8 +138,11 @@
 ## 校验
 
 ```bash
-npm run validate     # 字段完整性、枚举、id 唯一、日期升序与格式、中文标题 ≤40 字、details 与来源元数据校验
+npm run validate     # 字段完整性、枚举、id 唯一、日期升序与格式、中文标题 ≤40 字、details / 来源元数据 / lineage 校验
 npm run check-links  # 检查所有 source URL 可访问（需网络，可用代理）
+node scripts/check-links.mjs --limit 20 --proxy http://192.168.31.101:19998 --wayback --json
 ```
+
+`check-links.mjs` 将结果归类为 `ok`（2xx/3xx）、`blocked`（401/403/406/429/451）、`dead`（404/410）与 `unknown`（网络错误等）；`--wayback` 会为非 ok 链接查询最近的 Wayback 快照，`--json` 输出机器可读报告。
 
 校验器还会对重复中文标题、仅媒体来源、摘要缺少数字信息给出警告；git push 触发的 CI 会完整输出这些警告。

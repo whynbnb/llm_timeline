@@ -6,10 +6,10 @@ A bilingual (English / Chinese) archive of key AI events from 1986 to today: a *
 
 **Live site:** https://whynbnb.github.io/llm_timeline/
 
-| | Timeline & Cards | Zoomable Time Axis |
-| --- | --- | --- |
-| 中文 | [/](https://whynbnb.github.io/llm_timeline/) | [/axis/](https://whynbnb.github.io/llm_timeline/axis/) |
-| English | [/en/](https://whynbnb.github.io/llm_timeline/en/) | [/en/axis/](https://whynbnb.github.io/llm_timeline/en/axis/) |
+| | Timeline & Cards | Zoomable Time Axis | Version Lineage |
+| --- | --- | --- | --- |
+| 中文 | [/](https://whynbnb.github.io/llm_timeline/) | [/axis/](https://whynbnb.github.io/llm_timeline/axis/) | [/lineage/](https://whynbnb.github.io/llm_timeline/lineage/) |
+| English | [/en/](https://whynbnb.github.io/llm_timeline/en/) | [/en/axis/](https://whynbnb.github.io/llm_timeline/en/axis/) | [/en/lineage/](https://whynbnb.github.io/llm_timeline/en/lineage/) |
 
 ## Dataset
 
@@ -45,11 +45,13 @@ Full field reference: [`docs/SCHEMA.md`](docs/SCHEMA.md).
 ## Features
 
 - **Timeline & Card views** (`/`, `/en/`): year/month grouping (1986–2026), milestone cards spanning two columns, detail modal with all sources, full-text search across titles, companies, tags and source links plus structured facts (`/` or `⌘/Ctrl+K`), multi-select filters (category, region, year, importance, source type and “primary only”), quick-pick topic and company chips, clickable `#tags` and organization names, live statistics, dark/light theme.
-- **Structured facts & provenance:** detail views show optional model specs (total/active parameters, context window, modalities, license, open weights, API pricing, version stage), benchmark scores, funding/deal terms (round, amount, pre/post-money valuation, investors, stake), policy status and effective dates, source verification dates with Wayback archive links, and an update/correction log. The same fields are exported in JSON and in the CSV `details_json` column.
-- **Sharing & export:** `#event-<id>` deep links and copy-link in details; timeline search, filters, view and order sync to the URL; JSON/CSV export (`/data/events.json`, `/data/events.csv`) and Chinese/English RSS (`/feed.xml`, `/en/feed.xml`), plus favicon, Open Graph, sitemap and robots.txt.
+- **Saved / read-later and filter views:** favorite events from timeline cards, card view, detail modal, time axis and lineage panel (persisted in `localStorage`; timeline has a “Saved only” filter, the axis highlights saved dots with a ring); save the current search, filters, order and view as a named filter view, apply or delete it with one click, and sync across tabs.
+- **Version lineage** (`/lineage/`, `/en/lineage/`): 18 model families and 121 version nodes (GPT-5 → GPT-5.1, Qwen3 → Qwen3.5, Claude Opus 4 → 4.5, Gemini Pro / Flash, DeepSeek V3 → V4, GLM, Grok, Kimi, Llama, Sora, Veo, etc.) laid out chronologically with company and keyword filters; click a node for summary, specs and sources, and step backwards / forwards along the chain. Event details on the timeline and time axis also show previous / next version navigation.
+- **Structured facts & provenance:** detail views show optional model specs (total/active parameters, context window, modalities, license, open weights, API pricing, version stage), benchmark scores, funding/deal terms (round, amount, pre/post-money valuation, investors, stake), policy status and effective dates, source health status (reachable / blocked / dead), verification dates and Wayback archive or lookup links, plus an update/correction log. The same fields are exported in JSON and in the CSV `details_json` column.
+- **Sharing, share cards & export:** `#event-<id>` deep links and copy-link in details; generate a 1200×630 event share card PNG (2× output) from the detail modal, axis panel or lineage panel, preview it, then download, copy the image or use native sharing; timeline search, filters, view and order sync to the URL; JSON/CSV export (`/data/events.json`, `/data/events.csv`) and Chinese/English RSS (`/feed.xml`, `/en/feed.xml`), plus favicon, Open Graph, sitemap and robots.txt.
 - **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 1,032-point timeline opening on the most recent decade (2017–2026), with smooth zoom/pan, adaptive ticks (5-year → hour), minimap, hover tooltips, deep-linkable detail panel with copy-link and structured facts, **lanes / mixed** dot layouts, compact filter bar, and ascending 1986 → 2026 jump buttons; **Fit all** shows the full 1986–2026 span.
 - **Global “Today”:** set what “today” is from the header and the whole site hides every event and dot after that date; the axis draws a boundary line and refocuses, and counts update with the filters. The setting is remembered across pages and languages (or open a snapshot with `?asof=YYYY-MM-DD`).
-- **Offline ready:** double-click `dist/index.html` after building — CSS is inlined and all links are relative.
+- **Offline ready & PWA:** double-click `dist/index.html` after building — CSS is inlined and all links are relative; when served over HTTP(S), a service worker (`/sw.js`) and web app manifest are registered so the timeline, axis, lineage, JSON/CSV and feeds work offline after the first visit and the site can be installed as a desktop/mobile app.
 
 ## Tech Stack
 
@@ -64,7 +66,7 @@ npm install
 npm run dev            # local preview at http://localhost:4321
 npm run build          # build static site into dist/
 npm run validate       # schema check
-npm run check-links    # source link reachability (optional --limit 20, --proxy <url>)
+npm run check-links    # source link reachability (optional --limit 20 --proxy <url> --wayback --json)
 ```
 
 ## Contributing
@@ -89,10 +91,12 @@ Pushes to `main` trigger [`.github/workflows/deploy.yml`](.github/workflows/depl
 ├── src/
 │   ├── components/TimelinePage.astro   # timeline + card views
 │   ├── components/AxisPage.astro       # zoomable time axis
-│   ├── data/events/1986–2026.yaml      # dataset
-│   ├── layouts/BaseLayout.astro
-│   ├── lib/                            # schema / i18n / data loading
-│   ├── pages/                          # /, /en/, /axis/, /en/axis/
+│   ├── components/LineagePage.astro    # event version lineage
+│   ├── data/events/1986–2026.yaml      # event dataset
+│   ├── data/lineage.yaml               # version family relationships
+│   ├── layouts/BaseLayout.astro        # theme / today / PWA / share card
+│   ├── lib/                            # schema / i18n / facts / lineage / data loading
+│   ├── pages/                          # /, /en/, /axis/, /en/axis/, /lineage/, /en/lineage/
 │   └── styles/global.css
 └── dist/                          # build output (generated)
 ```
