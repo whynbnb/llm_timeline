@@ -83,32 +83,49 @@
 
 ## 版本关系（`src/data/lineage.yaml`）
 
-用于版本关系图（`/lineage/`、`/en/lineage/`）以及事件详情内的前后版本导航。每个家族按发布时间升序串联主线版本，节点通过 `event` 引用事件 id；`npm run validate` 会校验事件引用存在、家族 id 唯一、标签非空且节点日期升序。
+用于版本关系图（`/lineage/`、`/en/lineage/`）以及事件详情内的前后版本导航。数据分三层：**家族（family）→ 分支（track）→ 版本节点（node）**。每个家族可以有主线与专项分支（如 GPT 主线 / Codex / Cyber，Claude Opus / Sonnet / Haiku / Fable，Gemini Pro / Flash / Deep Think / Nano Banana），同一分支内的节点按事件日期升序排列；同一次发布可以同时出现在同家族的不同分支中（例如 Claude 4 同时属于 Opus 与 Sonnet），但同一分支内不可重复。节点通过 `event` 引用事件 id；`npm run validate` 会校验事件引用存在、家族与分支 id 唯一、双语名称完整、标签非空且每个分支内节点日期升序。
 
 | 字段 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | `id` | string | 是 | 家族唯一标识（小写字母、数字、连字符） |
 | `name.zh` / `name.en` | string | 是 | 家族显示名称 |
 | `org` | string | 是 | 所属公司 / 机构，用于页面筛选 |
-| `nodes` | object[] | 是 | 按事件日期升序排列的版本节点 |
-| `nodes[].event` | string | 是 | 对应事件 id（必须存在于 `src/data/events/`） |
-| `nodes[].label` | string | 是 | 版本短标签，如 `GPT-5.1`、`Qwen3.5` |
+| `summary.zh` / `summary.en` | string | 否 | 家族说明，显示在家族标题下方 |
+| `tracks` | object[] | 是 | 非空分支列表 |
+| `tracks[].id` | string | 是 | 分支唯一标识（家族内唯一） |
+| `tracks[].name.zh` / `.en` | string | 是 | 分支显示名称 |
+| `tracks[].note.zh` / `.en` | string | 否 | 分支说明，例如并行分支或派生关系 |
+| `tracks[].nodes` | object[] | 是 | 按事件日期升序排列的版本节点 |
+| `tracks[].nodes[].event` | string | 是 | 对应事件 id（必须存在于 `src/data/events/`） |
+| `tracks[].nodes[].label` | string | 是 | 版本短标签，如 `GPT-6.3 Astra`、`Qwen4-Max` |
 
 示例：
 
 ```yaml
 - id: alibaba-qwen
   name:
-    zh: 阿里通义千问 Qwen3 → Qwen3.8
-    en: Alibaba Qwen3 → Qwen3.8
+    zh: 阿里通义千问 Qwen
+    en: Alibaba Qwen
   org: Alibaba Cloud
-  nodes:
-    - { event: 2025-04-29-qwen3-open-source, label: Qwen3 }
-    - { event: 2025-09-24-alibaba-qwen3-max, label: Qwen3-Max }
-    - { event: 2026-02-16-alibaba-qwen-3-5-open-source, label: Qwen3.5 }
+  summary:
+    zh: 从通义千问到 Qwen4 的通用主线，并另列专项分支与图像生成分支。
+    en: The general Qwen line plus specialised and image-generation branches.
+  tracks:
+    - id: main
+      name: { zh: Qwen 主线, en: Qwen mainline }
+      nodes:
+        - { event: 2025-04-29-qwen3-open-source, label: Qwen3 }
+        - { event: 2025-09-24-alibaba-qwen3-max, label: Qwen3-Max }
+        - { event: 2026-02-16-alibaba-qwen-3-5-open-source, label: Qwen3.5 }
+        - { event: 2026-11-16-alibaba-qwen4-max, label: Qwen4-Max }
+    - id: specialised
+      name: { zh: 专项与开源分支, en: Specialised & open branches }
+      nodes:
+        - { event: 2025-07-22-alibaba-qwen3-coder, label: Qwen3-Coder }
+        - { event: 2026-03-30-alibaba-qwen-3-5-omni, label: Qwen3.5-Omni }
 ```
 
-当前共 18 个家族、121 个版本节点。
+当前共 25 个家族、57 条分支、303 个版本节点（包含跨分支共享的发布事件）。页面按家族渲染垂直时间线，浏览器脚本只使用 `tracks` 数据；旧版扁平 `nodes` 结构仍可被 `src/lib/lineage.ts` 兼容读取，但校验与新数据统一使用 `tracks`。
 
 ## 分类说明
 

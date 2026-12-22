@@ -458,7 +458,7 @@ function sourceTypeSummary(e: TimelineEvent) {
                               <h5 class="lineage-heading">{t.axisNavLineage}</h5>
                               {(lineageByEvent.get(e.id) ?? []).map((rel) => (
                                 <div class="lineage-rel">
-                                  <span class="lineage-family">{rel.familyName}</span>
+                                  <span class="lineage-family">{rel.familyName}{rel.trackName ? ` · ${rel.trackName}` : ''}</span>
                                   <div class="lineage-nodes">
                                     {rel.previous && (
                                       <a class="lineage-node is-prev" href={`#event-${rel.previous.id}`} data-lineage-id={rel.previous.id}>
@@ -474,7 +474,7 @@ function sourceTypeSummary(e: TimelineEvent) {
                                   </div>
                                 </div>
                               ))}
-                              <a class="lineage-all" href="lineage/index.html">{t.lineageOpen}</a>
+                              <a class="lineage-all" href={`lineage/index.html#event-${e.id}`}>{t.lineageOpen}</a>
                             </div>
                           )}
                         </div>

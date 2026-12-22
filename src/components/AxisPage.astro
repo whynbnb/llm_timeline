@@ -1532,7 +1532,7 @@ const clientI18n = {
           lineageWrap.appendChild(el('h5', 'lineage-heading', I18N.text.lineageTitle));
           for (const rel of e.lineage) {
             const row = el('div', 'lineage-rel');
-            row.appendChild(el('span', 'lineage-family', rel.familyName));
+            row.appendChild(el('span', 'lineage-family', rel.familyName + (rel.trackName ? ' · ' + rel.trackName : '')));
             const nodes = el('div', 'lineage-nodes');
             if (rel.previous) {
               const a = el('a', 'lineage-node is-prev');
@@ -1555,7 +1555,7 @@ const clientI18n = {
             lineageWrap.appendChild(row);
           }
           const allLink = el('a', 'lineage-all', I18N.text.lineageOpen);
-          allLink.href = I18N.text.lineageHref;
+          allLink.href = I18N.text.lineageHref + '#event-' + encodeURIComponent(e.id);
           lineageWrap.appendChild(allLink);
           panelBody.appendChild(lineageWrap);
         }

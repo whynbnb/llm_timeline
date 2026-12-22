@@ -1,248 +1,669 @@
-# 事件版本关系图：同一模型/产品主线按发布时间排列。
-# 每个节点通过 event 引用 src/data/events/ 中的事件 id，由 scripts/validate.mjs 校验。
+# 版本关系数据：家族（family）→ 分支（track）→ 按发布时间排列的版本节点（node）。
+# 节点通过 event 引用 src/data/events/ 中的事件 id；同一事件可以出现在同家族的不同分支中
+# （例如一次发布同时推出 Opus 与 Sonnet），但同一分支内不可重复。由 scripts/validate.mjs 校验。
 - id: openai-gpt
   name:
-    zh: OpenAI GPT-5 → GPT-6
-    en: OpenAI GPT-5 → GPT-6
+    zh: OpenAI GPT 主线与专项分支
+    en: OpenAI GPT mainline & specialised branches
   org: OpenAI
-  nodes:
-    - { event: 2025-08-07-openai-gpt-5, label: GPT-5 }
-    - { event: 2025-11-12-openai-gpt-5-1, label: GPT-5.1 }
-    - { event: 2025-12-11-openai-gpt-5-2, label: GPT-5.2 }
-    - { event: 2026-03-03-openai-gpt-5-3-instant, label: GPT-5.3 }
-    - { event: 2026-03-05-openai-gpt-5-4, label: GPT-5.4 }
-    - { event: 2026-04-23-openai-gpt-5-5, label: GPT-5.5 }
-    - { event: 2026-07-09-openai-gpt-5-6, label: GPT-5.6 }
-    - { event: 2026-09-03-gpt-6-astra, label: GPT-6 Astra }
-    - { event: 2026-09-29-openai-gpt-6-1-sol, label: GPT-6.1 Sol }
-    - { event: 2026-11-17-gpt-6-2-astra-sol, label: GPT-6.2 Astra }
-    - { event: 2026-12-11-gpt-6-3-astra, label: GPT-6.3 Astra }
+  summary:
+    zh: 从 GPT-1 到 GPT-6.3 的通用模型主线，以及推理、Codex 编程、网络安全、生命科学与实时语音分支。
+    en: The general-purpose GPT line from GPT-1 to GPT-6.3, plus reasoning, Codex coding, cybersecurity, life-science and realtime-voice branches.
+  tracks:
+    - id: main
+      name: { zh: GPT 主线, en: GPT mainline }
+      nodes:
+        - { event: 2018-06-11-gpt-1-paper, label: GPT-1 }
+        - { event: 2019-02-14-gpt-2-release, label: GPT-2 }
+        - { event: 2020-05-28-gpt-3-paper, label: GPT-3 }
+        - { event: 2022-11-30-chatgpt, label: GPT-3.5 / ChatGPT }
+        - { event: 2023-03-01-openai-gpt-3-5-turbo-whisper-api, label: GPT-3.5 Turbo }
+        - { event: 2023-03-14-openai-gpt-4, label: GPT-4 }
+        - { event: 2023-11-06-openai-devday-gpt-4-turbo, label: GPT-4 Turbo }
+        - { event: 2024-05-13-openai-gpt-4o, label: GPT-4o }
+        - { event: 2025-02-27-openai-gpt-4-5, label: GPT-4.5 }
+        - { event: 2025-04-14-openai-gpt-4-1, label: GPT-4.1 }
+        - { event: 2025-08-07-openai-gpt-5, label: GPT-5 }
+        - { event: 2025-11-12-openai-gpt-5-1, label: GPT-5.1 }
+        - { event: 2025-12-11-openai-gpt-5-2, label: GPT-5.2 }
+        - { event: 2026-03-03-openai-gpt-5-3-instant, label: GPT-5.3 Instant }
+        - { event: 2026-03-05-openai-gpt-5-4, label: GPT-5.4 }
+        - { event: 2026-04-23-openai-gpt-5-5, label: GPT-5.5 }
+        - { event: 2026-07-09-openai-gpt-5-6, label: GPT-5.6 (Sol / Terra / Luna) }
+        - { event: 2026-09-03-gpt-6-astra, label: GPT-6 Astra }
+        - { event: 2026-09-22-openai-gpt-6-sol-luna, label: GPT-6 Sol / Luna }
+        - { event: 2026-09-29-openai-gpt-6-1-sol, label: GPT-6.1 Sol }
+        - { event: 2026-10-26-openai-gpt-6-1-terra, label: GPT-6.1 Terra }
+        - { event: 2026-11-17-gpt-6-2-astra-sol, label: GPT-6.2 Astra / Sol }
+        - { event: 2026-12-11-gpt-6-3-astra, label: GPT-6.3 Astra }
+    - id: reasoning
+      name: { zh: o 系列推理模型, en: o-series reasoning models }
+      note:
+        zh: 与 GPT 主线并行的推理分支，覆盖 o1、o3 与 o4-mini 各档位。
+        en: Reasoning branch parallel to the GPT mainline, covering o1, o3 and o4-mini tiers.
+      nodes:
+        - { event: 2024-09-12-openai-o1-preview, label: o1-preview / o1-mini }
+        - { event: 2024-12-05-openai-o1-chatgpt-pro, label: o1 }
+        - { event: 2025-01-31-openai-o3-mini, label: o3-mini }
+        - { event: 2025-03-19-openai-o1-pro, label: o1-pro }
+        - { event: 2025-04-16-openai-o3-o4-mini, label: o3 / o4-mini }
+        - { event: 2025-06-10-openai-o3-pro, label: o3-pro }
+    - id: codex
+      name: { zh: Codex 编程分支, en: Codex coding branch }
+      note:
+        zh: 基于同期 GPT 版本的编程专用模型分支。
+        en: Coding-specialised branch derived from contemporary GPT releases.
+      nodes:
+        - { event: 2025-09-15-openai-gpt-5-codex, label: GPT-5-Codex }
+        - { event: 2025-11-07-openai-gpt-5-codex-mini, label: GPT-5-Codex-Mini }
+        - { event: 2025-11-13-openai-gpt-5-1-codex, label: GPT-5.1-Codex }
+        - { event: 2025-11-19-openai-gpt-5-1-codex-max, label: GPT-5.1-Codex-Max }
+        - { event: 2025-12-18-openai-gpt-5-2-codex, label: GPT-5.2-Codex }
+        - { event: 2026-02-05-openai-gpt-5-3-codex, label: GPT-5.3-Codex }
+        - { event: 2026-02-12-openai-gpt-5-3-codex-spark, label: GPT-5.3-Codex-Spark }
+    - id: cyber
+      name: { zh: Cyber 网络安全分支, en: Cyber security branch }
+      note:
+        zh: 面向防御者与关键基础设施的网络安全专项模型。
+        en: Cybersecurity-specialised models for defenders and critical infrastructure.
+      nodes:
+        - { event: 2026-04-14-openai-gpt-5-4-cyber, label: GPT-5.4-Cyber }
+        - { event: 2026-05-07-openai-gpt-5-5-cyber, label: GPT-5.5-Cyber }
+        - { event: 2026-08-10-openai-gpt-5-6-cyber, label: GPT-5.6-Cyber }
+        - { event: 2026-11-05-openai-gpt-6-cyber, label: GPT-6 Cyber }
+        - { event: 2026-12-01-openai-gpt-6-2-cyber, label: GPT-6.2 Cyber }
+    - id: rosalind
+      name: { zh: Rosalind 生命科学分支, en: Rosalind life-science branch }
+      note:
+        zh: 面向生命科学研究的专项模型系列。
+        en: Specialised model series for life-science research.
+      nodes:
+        - { event: 2026-04-16-openai-gpt-rosalind, label: GPT-Rosalind }
+        - { event: 2026-06-03-openai-gpt-rosalind-5-5, label: GPT-Rosalind 5.5 }
+        - { event: 2026-10-30-openai-gpt-6-rosalind-research, label: GPT-6 Rosalind Research }
+    - id: realtime
+      name: { zh: 实时语音与转写, en: Realtime voice & transcription }
+      note:
+        zh: 实时语音、全双工对话与转写模型分支。
+        en: Realtime voice, full-duplex speech and transcription models.
+      nodes:
+        - { event: 2025-08-28-openai-gpt-realtime-audio, label: gpt-realtime }
+        - { event: 2026-02-23-openai-gpt-realtime-1-5, label: GPT-Realtime-1.5 }
+        - { event: 2026-05-07-openai-gpt-realtime-2, label: GPT-Realtime-2 }
+        - { event: 2026-07-06-openai-gpt-realtime-2-1, label: GPT-Realtime-2.1 }
+        - { event: 2026-07-08-openai-gpt-live, label: GPT-Live }
+        - { event: 2026-07-28-openai-gpt-transcribe, label: GPT-Transcribe }
+        - { event: 2026-10-15-openai-gpt-live-1-1, label: GPT-Live 1.1 }
 
 - id: openai-sora
-  name:
-    zh: OpenAI Sora
-    en: OpenAI Sora
+  name: { zh: OpenAI Sora 视频模型, en: OpenAI Sora video models }
   org: OpenAI
-  nodes:
-    - { event: 2024-02-15-openai-sora, label: Sora }
-    - { event: 2024-12-09-openai-sora-public-launch, label: Sora 正式版 }
-    - { event: 2025-09-30-openai-sora-2, label: Sora 2 }
+  tracks:
+    - id: main
+      name: { zh: Sora 主线, en: Sora mainline }
+      nodes:
+        - { event: 2024-02-15-openai-sora, label: Sora }
+        - { event: 2024-12-09-openai-sora-public-launch, label: Sora 正式版 }
+        - { event: 2025-09-30-openai-sora-2, label: Sora 2 }
 
-- id: anthropic-claude-opus
-  name:
-    zh: Anthropic Claude Opus
-    en: Anthropic Claude Opus
+- id: openai-image
+  name: { zh: OpenAI 图像生成, en: OpenAI image generation }
+  org: OpenAI
+  tracks:
+    - id: main
+      name: { zh: DALL·E → GPT Image, en: DALL·E → GPT Image }
+      nodes:
+        - { event: 2021-01-05-dall-e, label: DALL·E }
+        - { event: 2022-04-06-dall-e-2, label: DALL·E 2 }
+        - { event: 2023-09-20-openai-dall-e-3, label: DALL·E 3 }
+        - { event: 2025-12-16-openai-gpt-image-1-5, label: GPT Image 1.5 }
+        - { event: 2026-04-21-openai-gpt-image-2, label: Images 2.0 }
+        - { event: 2026-09-08-openai-gpt-image-2-5, label: Images 2.5 }
+        - { event: 2026-11-04-openai-gpt-image-2-6, label: Images 2.6 }
+
+- id: anthropic-claude
+  name: { zh: Anthropic Claude 各系列, en: Anthropic Claude series }
   org: Anthropic
-  nodes:
-    - { event: 2025-05-22-anthropic-claude-4, label: Claude Opus 4 }
-    - { event: 2025-08-05-claude-opus-4-1, label: Claude Opus 4.1 }
-    - { event: 2025-11-24-claude-opus-4-5, label: Claude Opus 4.5 }
-    - { event: 2026-02-05-claude-opus-4-6, label: Claude Opus 4.6 }
-    - { event: 2026-04-16-claude-opus-4-7, label: Claude Opus 4.7 }
-    - { event: 2026-05-28-claude-opus-4-8, label: Claude Opus 4.8 }
-    - { event: 2026-07-24-claude-opus-5, label: Claude Opus 5 }
-    - { event: 2026-09-22-claude-opus-5-5, label: Claude Opus 5.5 }
+  summary:
+    zh: Claude 按 Opus、Sonnet、Haiku 与 Fable / Mythos 分为平行分支；同一代发布事件会同时出现在相关分支中。
+    en: Claude splits into parallel Opus, Sonnet, Haiku and Fable / Mythos branches; a shared launch event can appear in more than one branch.
+  tracks:
+    - id: opus
+      name: { zh: Opus 旗舰分支, en: Opus flagship branch }
+      nodes:
+        - { event: 2024-03-04-anthropic-claude-3, label: Claude 3 Opus }
+        - { event: 2025-05-22-anthropic-claude-4, label: Claude Opus 4 }
+        - { event: 2025-08-05-claude-opus-4-1, label: Claude Opus 4.1 }
+        - { event: 2025-11-24-claude-opus-4-5, label: Claude Opus 4.5 }
+        - { event: 2026-02-05-claude-opus-4-6, label: Claude Opus 4.6 }
+        - { event: 2026-04-16-claude-opus-4-7, label: Claude Opus 4.7 }
+        - { event: 2026-05-28-claude-opus-4-8, label: Claude Opus 4.8 }
+        - { event: 2026-07-24-claude-opus-5, label: Claude Opus 5 }
+        - { event: 2026-09-22-claude-opus-5-5, label: Claude Opus 5.5 }
+    - id: sonnet
+      name: { zh: Sonnet 均衡分支, en: Sonnet balanced branch }
+      nodes:
+        - { event: 2024-03-04-anthropic-claude-3, label: Claude 3 Sonnet }
+        - { event: 2024-06-20-anthropic-claude-3-5-sonnet, label: Claude 3.5 Sonnet }
+        - { event: 2024-10-22-anthropic-claude-3-5-sonnet-computer-use, label: Claude 3.5 Sonnet (computer use) }
+        - { event: 2025-02-24-claude-3-7-sonnet, label: Claude 3.7 Sonnet }
+        - { event: 2025-05-22-anthropic-claude-4, label: Claude Sonnet 4 }
+        - { event: 2025-09-29-claude-sonnet-4-5-claude-agent-sdk, label: Claude Sonnet 4.5 }
+        - { event: 2026-02-17-claude-sonnet-4-6, label: Claude Sonnet 4.6 }
+        - { event: 2026-06-30-claude-sonnet-5, label: Claude Sonnet 5 }
+        - { event: 2026-09-28-claude-sonnet-5-5, label: Claude Sonnet 5.5 }
+    - id: haiku
+      name: { zh: Haiku 轻量分支, en: Haiku lightweight branch }
+      nodes:
+        - { event: 2024-03-13-anthropic-claude-3-haiku, label: Claude 3 Haiku }
+        - { event: 2024-11-04-anthropic-claude-3-5-haiku-ga, label: Claude 3.5 Haiku }
+        - { event: 2025-10-15-claude-haiku-4-5, label: Claude Haiku 4.5 }
+        - { event: 2026-10-07-claude-haiku-5-5, label: Claude Haiku 5.5 }
+    - id: fable-mythos
+      name: { zh: Fable / Mythos 新系列, en: Fable / Mythos series }
+      note:
+        zh: 2026 年推出的 Mythos 级新系列，Fable 面向公众、Mythos 面向受限伙伴。
+        en: Mythos-class series launched in 2026; Fable is public-facing while Mythos is restricted to vetted partners.
+      nodes:
+        - { event: 2026-06-09-claude-fable-5-mythos-5, label: Fable 5 / Mythos 5 }
+        - { event: 2026-09-01-claude-fable-5-1-mythos-5-1, label: Fable 5.1 / Mythos 5.1 }
+        - { event: 2026-11-09-claude-fable-5-2-mythos-5-2, label: Fable 5.2 / Mythos 5.2 }
 
-- id: anthropic-claude-sonnet
-  name:
-    zh: Anthropic Claude Sonnet
-    en: Anthropic Claude Sonnet
-  org: Anthropic
-  nodes:
-    - { event: 2025-09-29-claude-sonnet-4-5-claude-agent-sdk, label: Claude Sonnet 4.5 }
-    - { event: 2026-02-17-claude-sonnet-4-6, label: Claude Sonnet 4.6 }
-    - { event: 2026-06-30-claude-sonnet-5, label: Claude Sonnet 5 }
-    - { event: 2026-09-28-claude-sonnet-5-5, label: Claude Sonnet 5.5 }
-
-- id: google-gemini-pro
-  name:
-    zh: Google Gemini Pro
-    en: Google Gemini Pro
+- id: google-gemini
+  name: { zh: Google Gemini 系列, en: Google Gemini family }
   org: Google DeepMind
-  nodes:
-    - { event: 2023-12-06-google-gemini-1, label: Gemini 1.0 }
-    - { event: 2024-02-15-google-gemini-1-5-pro, label: Gemini 1.5 Pro }
-    - { event: 2024-12-11-google-gemini-2-0, label: Gemini 2.0 }
-    - { event: 2025-03-25-google-gemini-2-5-pro, label: Gemini 2.5 Pro }
-    - { event: 2025-11-18-google-gemini-3, label: Gemini 3 Pro }
-    - { event: 2026-02-19-gemini-3-1-pro, label: Gemini 3.1 Pro }
-    - { event: 2026-11-12-google-gemini-4-hydrogen, label: Gemini 4 Hydrogen }
+  summary:
+    zh: Gemini 按 Pro、Flash、Deep Think、Nano Banana 图像与 Gemini 4 代际分为平行分支，分别展示各自演进。
+    en: Gemini is split into parallel Pro, Flash, Deep Think, Nano Banana image and Gemini 4 tracks so each line can be read on its own.
+  tracks:
+    - id: pro
+      name: { zh: Gemini Pro 分支, en: Gemini Pro branch }
+      nodes:
+        - { event: 2023-12-06-google-gemini-1, label: Gemini 1.0 }
+        - { event: 2024-02-15-google-gemini-1-5-pro, label: Gemini 1.5 Pro }
+        - { event: 2025-02-05-google-gemini-2-0-family, label: Gemini 2.0 Pro (实验) }
+        - { event: 2025-03-25-google-gemini-2-5-pro, label: Gemini 2.5 Pro }
+        - { event: 2025-11-18-google-gemini-3, label: Gemini 3 Pro }
+        - { event: 2026-02-19-gemini-3-1-pro, label: Gemini 3.1 Pro }
+    - id: flash
+      name: { zh: Gemini Flash 分支, en: Gemini Flash branch }
+      nodes:
+        - { event: 2024-05-14-google-gemini-1-5-flash, label: Gemini 1.5 Flash }
+        - { event: 2025-02-05-google-gemini-2-0-family, label: Gemini 2.0 Flash }
+        - { event: 2025-05-20-google-gemini-2-5-io-updates, label: Gemini 2.5 Flash }
+        - { event: 2025-07-22-google-gemini-2-5-flash-lite-ga, label: Gemini 2.5 Flash-Lite }
+        - { event: 2026-05-19-google-io-gemini-3-5-flash, label: Gemini 3.5 Flash }
+        - { event: 2026-07-21-google-gemini-3-6-flash-trio, label: Gemini 3.6 Flash }
+        - { event: 2026-08-13-google-gemini-3-7-flash, label: Gemini 3.7 Flash }
+        - { event: 2026-09-02-google-gemini-3-8-flash, label: Gemini 3.8 Flash }
+    - id: deep-think
+      name: { zh: Deep Think 推理分支, en: Deep Think reasoning branch }
+      nodes:
+        - { event: 2024-12-19-google-gemini-2-0-flash-thinking, label: Gemini 2.0 Flash Thinking }
+        - { event: 2025-08-01-google-gemini-2-5-deep-think, label: Gemini 2.5 Deep Think }
+        - { event: 2025-12-04-google-gemini-3-deep-think, label: Gemini 3 Deep Think }
+        - { event: 2026-02-12-google-gemini-3-deep-think-upgrade, label: Gemini 3 Deep Think 升级 }
+    - id: nano-banana
+      name: { zh: Nano Banana 图像分支, en: Nano Banana image branch }
+      nodes:
+        - { event: 2025-08-26-gemini-2-5-flash-image-nano-banana, label: Nano Banana (2.5 Flash Image) }
+        - { event: 2025-11-20-google-nano-banana-pro, label: Nano Banana Pro }
+        - { event: 2026-02-26-google-nano-banana-2, label: Nano Banana 2 }
+        - { event: 2026-06-30-google-nano-banana-2-lite-omni-flash, label: Nano Banana 2 Lite }
+        - { event: 2026-10-06-google-nano-banana-2-1, label: Nano Banana 2.1 }
+        - { event: 2026-12-08-google-nano-banana-3, label: Nano Banana 3 }
+    - id: gemini-4
+      name: { zh: Gemini 4 代际, en: Gemini 4 generation }
+      note:
+        zh: Gemini 4 代际内定位不同的模型（Argon / Carbon / Hydrogen / Neon / Titanium），按发布时间排列。
+        en: Distinct Gemini 4 models positioned for different workloads (Argon, Carbon, Hydrogen, Neon, Titanium), listed in release order.
+      nodes:
+        - { event: 2026-10-13-gemini-4-argon, label: Gemini 4 Argon }
+        - { event: 2026-10-28-google-gemini-4-carbon, label: Gemini 4 Carbon }
+        - { event: 2026-11-12-google-gemini-4-hydrogen, label: Gemini 4 Hydrogen }
+        - { event: 2026-11-18-google-gemini-4-neon, label: Gemini 4 Neon }
+        - { event: 2026-12-16-google-gemini-titanium, label: Gemini Titanium }
 
-- id: google-gemini-flash
-  name:
-    zh: Google Gemini Flash
-    en: Google Gemini Flash
+- id: google-gemma
+  name: { zh: Google Gemma 开放模型, en: Google Gemma open models }
   org: Google DeepMind
-  nodes:
-    - { event: 2025-02-05-google-gemini-2-0-family, label: Gemini 2.0 Flash }
-    - { event: 2025-05-20-google-gemini-2-5-io-updates, label: Gemini 2.5 Flash }
-    - { event: 2026-05-19-google-io-gemini-3-5-flash, label: Gemini 3.5 Flash }
-    - { event: 2026-07-21-google-gemini-3-6-flash-trio, label: Gemini 3.6 Flash }
-    - { event: 2026-08-13-google-gemini-3-7-flash, label: Gemini 3.7 Flash }
-    - { event: 2026-09-02-google-gemini-3-8-flash, label: Gemini 3.8 Flash }
+  tracks:
+    - id: main
+      name: { zh: Gemma 主线, en: Gemma mainline }
+      nodes:
+        - { event: 2024-02-21-google-gemma, label: Gemma }
+        - { event: 2024-06-27-google-gemma-2, label: Gemma 2 }
+        - { event: 2025-03-12-google-gemma-3, label: Gemma 3 }
+        - { event: 2025-06-26-google-gemma-3n, label: Gemma 3n }
+        - { event: 2026-04-02-gemma-4, label: Gemma 4 }
 
 - id: google-veo
-  name:
-    zh: Google Veo
-    en: Google Veo
+  name: { zh: Google Veo 视频模型, en: Google Veo video models }
   org: Google DeepMind
-  nodes:
-    - { event: 2024-05-14-google-veo-imagen-3, label: Veo }
-    - { event: 2024-12-16-google-veo-2-imagen-3, label: Veo 2 }
-    - { event: 2025-05-20-google-io-veo-3-imagen-4, label: Veo 3 }
-    - { event: 2025-10-15-google-veo-3-1, label: Veo 3.1 }
-    - { event: 2026-03-31-google-veo-3-1-lite, label: Veo 3.1 Lite }
-
-- id: alibaba-qwen
-  name:
-    zh: 阿里通义千问 Qwen3 → Qwen3.8
-    en: Alibaba Qwen3 → Qwen3.8
-  org: Alibaba Cloud
-  nodes:
-    - { event: 2025-04-29-qwen3-open-source, label: Qwen3 }
-    - { event: 2025-09-24-alibaba-qwen3-max, label: Qwen3-Max }
-    - { event: 2026-02-16-alibaba-qwen-3-5-open-source, label: Qwen3.5 }
-    - { event: 2026-04-01-alibaba-qwen3-6-plus, label: Qwen3.6-Plus }
-    - { event: 2026-05-20-alibaba-qwen3-7-max, label: Qwen3.7-Max }
-    - { event: 2026-08-03-alibaba-qwen3-8-max, label: Qwen3.8-Max }
-
-- id: alibaba-wan
-  name:
-    zh: 阿里通义万相 Wan
-    en: Alibaba Wan
-  org: Alibaba Cloud
-  nodes:
-    - { event: 2025-02-25-alibaba-wan-2-1, label: Wan 2.1 }
-    - { event: 2025-07-28-alibaba-wan-2-2, label: Wan 2.2 }
-    - { event: 2025-09-24-alibaba-wan-2-5-preview, label: Wan 2.5 Preview }
-    - { event: 2025-12-16-alibaba-wan-2-6, label: Wan 2.6 }
-    - { event: 2026-08-24-alibaba-wan-3-0, label: Wan 3.0 }
-
-- id: deepseek
-  name:
-    zh: DeepSeek V3 → V4
-    en: DeepSeek V3 → V4
-  org: DeepSeek
-  nodes:
-    - { event: 2024-12-26-deepseek-v3, label: DeepSeek-V3 }
-    - { event: 2025-03-25-deepseek-v3-0324, label: V3-0324 }
-    - { event: 2025-08-21-deepseek-v3-1, label: V3.1 }
-    - { event: 2025-12-01-deepseek-v3-2, label: V3.2 }
-    - { event: 2026-04-24-deepseek-v4-preview, label: V4 预览版 }
-    - { event: 2026-08-13-deepseek-v4-pro-ga, label: V4-Pro }
-    - { event: 2026-09-10-deepseek-v4-1-flash, label: V4.1-Flash }
-    - { event: 2026-12-14-deepseek-v4-1-flash-1214, label: V4.1-Flash-1214 }
-
-- id: zhipu-glm
-  name:
-    zh: 智谱 GLM-4 → GLM-5.4
-    en: Zhipu GLM-4 → GLM-5.4
-  org: Zhipu AI
-  nodes:
-    - { event: 2024-01-16-zhipu-glm4, label: GLM-4 }
-    - { event: 2025-07-28-glm-4-5, label: GLM-4.5 }
-    - { event: 2025-09-30-glm-4-6, label: GLM-4.6 }
-    - { event: 2025-12-22-zhipu-glm-4-7, label: GLM-4.7 }
-    - { event: 2026-02-11-zhipu-glm-5-open-source, label: GLM-5 }
-    - { event: 2026-04-07-zhipu-glm-5-1, label: GLM-5.1 }
-    - { event: 2026-06-16-zhipu-glm-5-2, label: GLM-5.2 }
-    - { event: 2026-08-14-zhipu-glm-5-3, label: GLM-5.3 }
-    - { event: 2026-11-23-zhipu-glm-5-4, label: GLM-5.4 }
-
-- id: xai-grok
-  name:
-    zh: xAI Grok 1 → Grok 4.7
-    en: xAI Grok 1 → Grok 4.7
-  org: xAI
-  nodes:
-    - { event: 2023-11-03-xai-grok-1-announcement, label: Grok-1 }
-    - { event: 2024-03-28-xai-grok-1-5, label: Grok-1.5 }
-    - { event: 2024-08-13-xai-grok-2-beta, label: Grok-2 }
-    - { event: 2025-02-19-xai-grok-3, label: Grok 3 }
-    - { event: 2025-07-09-xai-grok-4, label: Grok 4 }
-    - { event: 2025-11-17-xai-grok-4-1, label: Grok 4.1 }
-    - { event: 2026-03-10-xai-grok-4-20, label: Grok 4.20 }
-    - { event: 2026-05-05-xai-grok-4-3, label: Grok 4.3 }
-    - { event: 2026-07-16-xai-grok-4-5, label: Grok 4.5 }
-    - { event: 2026-08-12-xai-grok-4-6, label: Grok 4.6 }
-    - { event: 2026-09-21-xai-grok-4-7, label: Grok 4.7 }
-
-- id: moonshot-kimi
-  name:
-    zh: 月之暗面 Kimi K2 → K3.1
-    en: Moonshot Kimi K2 → K3.1
-  org: Moonshot AI
-  nodes:
-    - { event: 2025-07-11-kimi-k2, label: Kimi K2 }
-    - { event: 2026-01-27-moonshot-kimi-k2-5, label: Kimi K2.5 }
-    - { event: 2026-04-20-moonshot-kimi-k2-6, label: Kimi K2.6 }
-    - { event: 2026-06-12-moonshot-kimi-k2-7-code, label: Kimi K2.7 Code }
-    - { event: 2026-07-17-moonshot-kimi-k3-open-weights, label: Kimi K3 }
-    - { event: 2026-10-23-moonshot-kimi-k3-1-pro, label: Kimi K3.1 Pro }
+  tracks:
+    - id: main
+      name: { zh: Veo 主线, en: Veo mainline }
+      nodes:
+        - { event: 2024-05-14-google-veo-imagen-3, label: Veo }
+        - { event: 2024-12-16-google-veo-2-imagen-3, label: Veo 2 }
+        - { event: 2025-05-20-google-io-veo-3-imagen-4, label: Veo 3 }
+        - { event: 2025-10-15-google-veo-3-1, label: Veo 3.1 }
+        - { event: 2026-03-31-google-veo-3-1-lite, label: Veo 3.1 Lite }
 
 - id: meta-llama
-  name:
-    zh: Meta Llama 2 → Llama 4
-    en: Meta Llama 2 → Llama 4
+  name: { zh: Meta Llama 开源模型, en: Meta Llama open models }
   org: Meta
-  nodes:
-    - { event: 2023-07-18-meta-llama-2, label: Llama 2 }
-    - { event: 2024-04-18-meta-llama-3, label: Llama 3 }
-    - { event: 2024-07-23-meta-llama-3-1-405b, label: Llama 3.1 }
-    - { event: 2024-09-25-meta-llama-3-2, label: Llama 3.2 }
-    - { event: 2024-12-06-meta-llama-3-3-70b, label: Llama 3.3 }
-    - { event: 2025-04-05-meta-llama-4, label: Llama 4 }
+  tracks:
+    - id: main
+      name: { zh: Llama 主线, en: Llama mainline }
+      nodes:
+        - { event: 2023-02-27-meta-llama-paper, label: LLaMA }
+        - { event: 2023-07-18-meta-llama-2, label: Llama 2 }
+        - { event: 2024-04-18-meta-llama-3, label: Llama 3 }
+        - { event: 2024-07-23-meta-llama-3-1-405b, label: Llama 3.1 }
+        - { event: 2024-09-25-meta-llama-3-2, label: Llama 3.2 }
+        - { event: 2024-12-06-meta-llama-3-3-70b, label: Llama 3.3 }
+        - { event: 2025-04-05-meta-llama-4, label: Llama 4 }
+
+- id: meta-muse
+  name: { zh: Meta Muse 系列, en: Meta Muse series }
+  org: Meta
+  summary:
+    zh: Meta 超级智能实验室的 Muse 系列，包含 Spark 主线、Ember 轻量线、开源权重与媒体生成分支。
+    en: Meta Superintelligence Labs' Muse series, including the Spark mainline, Ember lightweight line, open weights and media generation.
+  tracks:
+    - id: spark
+      name: { zh: Muse Spark 主线, en: Muse Spark mainline }
+      nodes:
+        - { event: 2026-04-08-meta-muse-spark, label: Muse Spark }
+        - { event: 2026-07-09-muse-spark-1-1-model-api, label: Muse Spark 1.1 }
+        - { event: 2026-08-05-muse-code-spark-1-2, label: Muse Spark 1.2 }
+        - { event: 2026-09-02-muse-spark-1-3, label: Muse Spark 1.3 }
+        - { event: 2026-10-12-muse-wonder, label: Muse Wonder / Wonder Full }
+    - id: ember
+      name: { zh: Muse Ember 轻量分支, en: Muse Ember lightweight branch }
+      nodes:
+        - { event: 2026-11-09-muse-ember, label: Muse Ember }
+        - { event: 2026-12-08-muse-ember-1-1, label: Muse Ember 1.1 }
+    - id: open
+      name: { zh: 开放权重分支, en: Open-weights branch }
+      nodes:
+        - { event: 2026-08-10-muse-glimmer, label: Muse Glimmer (30B) }
+        - { event: 2026-10-15-meta-muse-spark-open, label: Muse Spark Open (816B) }
+    - id: media
+      name: { zh: Muse 图像与视频, en: Muse image & video }
+      nodes:
+        - { event: 2026-07-07-meta-muse-image-video, label: Muse Image / Video 预览 }
+        - { event: 2026-12-16-muse-video-2-image-2, label: Muse Image 2 / Video 2 }
+
+- id: deepseek
+  name: { zh: DeepSeek V 与 R 系列, en: DeepSeek V and R series }
+  org: DeepSeek
+  summary:
+    zh: DeepSeek 通用 V 系列、V4 的 Pro / Flash 分支，以及推理 R1 分支分开呈现。
+    en: DeepSeek's general V line, the V4 Pro / Flash branches and the reasoning R1 branch are shown separately.
+  tracks:
+    - id: v-series
+      name: { zh: V2 → V3.2 主线, en: V2 → V3.2 mainline }
+      nodes:
+        - { event: 2024-05-06-deepseek-v2, label: DeepSeek-V2 }
+        - { event: 2024-09-05-deepseek-v2-5, label: V2.5 }
+        - { event: 2024-12-10-deepseek-v2-5-1210, label: V2.5-1210 }
+        - { event: 2024-12-26-deepseek-v3, label: DeepSeek-V3 }
+        - { event: 2025-03-25-deepseek-v3-0324, label: V3-0324 }
+        - { event: 2025-08-21-deepseek-v3-1, label: V3.1 }
+        - { event: 2025-09-22-deepseek-v3-1-terminus, label: V3.1-Terminus }
+        - { event: 2025-09-29-deepseek-v3-2-exp, label: V3.2-Exp }
+        - { event: 2025-12-01-deepseek-v3-2, label: V3.2 }
+    - id: r1
+      name: { zh: R1 推理分支, en: R1 reasoning branch }
+      nodes:
+        - { event: 2024-11-20-deepseek-r1-lite-preview, label: R1-Lite-Preview }
+        - { event: 2025-01-20-deepseek-r1, label: R1 }
+        - { event: 2025-05-28-deepseek-r1-0528, label: R1-0528 }
+    - id: v4-pro
+      name: { zh: V4 Pro 分支, en: V4 Pro branch }
+      nodes:
+        - { event: 2026-04-24-deepseek-v4-preview, label: V4 预览版 (Pro / Flash) }
+        - { event: 2026-08-13-deepseek-v4-pro-ga, label: V4-Pro 正式版 }
+    - id: v4-flash
+      name: { zh: V4 Flash 分支, en: V4 Flash branch }
+      nodes:
+        - { event: 2026-07-31-deepseek-v4-flash-0731, label: V4-Flash (0731) }
+        - { event: 2026-09-10-deepseek-v4-1-flash, label: V4.1-Flash }
+        - { event: 2026-10-17-deepseek-v4-1-flash-1017, label: V4.1-Flash-1017 }
+        - { event: 2026-12-14-deepseek-v4-1-flash-1214, label: V4.1-Flash-1214 }
+
+- id: xai-grok
+  name: { zh: xAI Grok 系列, en: xAI Grok series }
+  org: xAI
+  summary:
+    zh: Grok 通用主线之外，另列 Fast 轻量、编码、语音与 Imagine 多媒体分支。
+    en: Alongside the main Grok line, separate branches cover Fast tiers, coding, voice and Imagine media models.
+  tracks:
+    - id: main
+      name: { zh: Grok 主线, en: Grok mainline }
+      nodes:
+        - { event: 2023-11-03-xai-grok-1-announcement, label: Grok-1 }
+        - { event: 2024-03-28-xai-grok-1-5, label: Grok-1.5 }
+        - { event: 2024-08-13-xai-grok-2-beta, label: Grok-2 }
+        - { event: 2025-02-19-xai-grok-3, label: Grok 3 }
+        - { event: 2025-07-09-xai-grok-4, label: Grok 4 }
+        - { event: 2025-11-17-xai-grok-4-1, label: Grok 4.1 }
+        - { event: 2026-03-10-xai-grok-4-20, label: Grok 4.20 }
+        - { event: 2026-05-05-xai-grok-4-3, label: Grok 4.3 }
+        - { event: 2026-07-16-xai-grok-4-5, label: Grok 4.5 }
+        - { event: 2026-08-12-xai-grok-4-6, label: Grok 4.6 }
+        - { event: 2026-09-21-xai-grok-4-7, label: Grok 4.7 }
+    - id: fast
+      name: { zh: Fast 轻量分支, en: Fast lightweight branch }
+      nodes:
+        - { event: 2025-09-19-xai-grok-4-fast, label: Grok 4 Fast }
+        - { event: 2025-11-19-xai-grok-4-1-fast-agent-tools, label: Grok 4.1 Fast }
+    - id: code
+      name: { zh: 编码分支, en: Coding branch }
+      nodes:
+        - { event: 2025-08-28-xai-grok-code-fast-1, label: Grok Code Fast 1 }
+        - { event: 2026-05-19-xai-grok-build-0-1, label: Grok Build 0.1 }
+    - id: voice
+      name: { zh: 语音分支, en: Voice branch }
+      nodes:
+        - { event: 2026-04-23-xai-grok-voice-1, label: Grok Voice 1.0 }
+        - { event: 2026-07-29-xai-grok-voice-2, label: Grok Voice 2.0 }
+        - { event: 2026-10-14-xai-grok-voice-3, label: Grok Voice 3.0 }
+    - id: imagine
+      name: { zh: Imagine 多媒体分支, en: Imagine media branch }
+      nodes:
+        - { event: 2025-08-04-xai-grok-imagine, label: Grok Imagine }
+        - { event: 2025-10-07-xai-imagine-v0-9, label: Imagine v0.9 }
+        - { event: 2026-02-02-grok-imagine-1-0, label: Imagine 1.0 }
+        - { event: 2026-07-31-xai-grok-imagine-video-1-5, label: Imagine Video 1.5 }
+        - { event: 2026-08-07-xai-grok-imagine-image-2-0, label: Imagine Image 2.0 }
+
+- id: alibaba-qwen
+  name: { zh: 阿里通义千问 Qwen, en: Alibaba Qwen }
+  org: Alibaba Cloud
+  summary:
+    zh: 从通义千问到 Qwen4 的通用主线，并另列 Coder / Omni / Flash 等专项分支与图像生成分支。
+    en: The general Qwen line from Tongyi Qianwen to Qwen4, plus specialised Coder / Omni / Flash branches and an image-generation branch.
+  tracks:
+    - id: main
+      name: { zh: Qwen 主线, en: Qwen mainline }
+      nodes:
+        - { event: 2023-04-11-alibaba-tongyi-qianwen, label: 通义千问 }
+        - { event: 2023-08-03-alibaba-qwen-7b, label: Qwen-7B }
+        - { event: 2023-12-01-alibaba-qwen-72b, label: Qwen-72B }
+        - { event: 2024-06-07-qwen2-open-source, label: Qwen2 }
+        - { event: 2024-09-19-qwen2-5-open-source, label: Qwen2.5 }
+        - { event: 2025-04-29-qwen3-open-source, label: Qwen3 }
+        - { event: 2025-09-24-alibaba-qwen3-max, label: Qwen3-Max }
+        - { event: 2026-02-16-alibaba-qwen-3-5-open-source, label: Qwen3.5 }
+        - { event: 2026-04-01-alibaba-qwen3-6-plus, label: Qwen3.6-Plus }
+        - { event: 2026-05-20-alibaba-qwen3-7-max, label: Qwen3.7-Max }
+        - { event: 2026-08-03-alibaba-qwen3-8-max, label: Qwen3.8-Max }
+        - { event: 2026-11-16-alibaba-qwen4-max, label: Qwen4-Max }
+        - { event: 2026-12-04-alibaba-qwen4-35b-a3b, label: Qwen4-35B-A3B }
+    - id: specialised
+      name: { zh: 专项与开源分支, en: Specialised & open branches }
+      note:
+        zh: 并行的编程、全模态、轻量模型分支，按发布时间排列。
+        en: Parallel coding, omni-modal and lightweight branches, listed in release order.
+      nodes:
+        - { event: 2025-07-22-alibaba-qwen3-coder, label: Qwen3-Coder }
+        - { event: 2025-09-11-alibaba-qwen3-next, label: Qwen3-Next }
+        - { event: 2025-09-22-alibaba-qwen3-omni, label: Qwen3-Omni }
+        - { event: 2026-03-30-alibaba-qwen-3-5-omni, label: Qwen3.5-Omni }
+        - { event: 2026-08-26-alibaba-qwen3-8-flash-next, label: Qwen3.8-Flash-Next }
+    - id: image
+      name: { zh: Qwen 图像生成分支, en: Qwen image branch }
+      nodes:
+        - { event: 2025-08-04-alibaba-qwen-image, label: Qwen-Image }
+        - { event: 2025-11-26-alibaba-z-image-turbo, label: Z-Image }
+
+- id: alibaba-wan
+  name: { zh: 阿里通义万相 Wan 视频模型, en: Alibaba Wan video models }
+  org: Alibaba Cloud
+  tracks:
+    - id: main
+      name: { zh: Wan 主线, en: Wan mainline }
+      nodes:
+        - { event: 2025-02-25-alibaba-wan-2-1, label: Wan 2.1 }
+        - { event: 2025-07-28-alibaba-wan-2-2, label: Wan 2.2 }
+        - { event: 2025-09-24-alibaba-wan-2-5-preview, label: Wan 2.5 Preview }
+        - { event: 2025-12-16-alibaba-wan-2-6, label: Wan 2.6 }
+        - { event: 2026-08-24-alibaba-wan-3-0, label: Wan 3.0 }
+
+- id: bytedance-seedance
+  name: { zh: 字节跳动 Seedance 视频模型, en: ByteDance Seedance video models }
+  org: ByteDance
+  tracks:
+    - id: main
+      name: { zh: Seedance 主线, en: Seedance mainline }
+      nodes:
+        - { event: 2025-06-11-bytedance-seedance-1-0, label: Seedance 1.0 }
+        - { event: 2026-02-12-bytedance-seedance-2-0, label: Seedance 2.0 }
+        - { event: 2026-07-31-bytedance-seedance-2-5, label: Seedance 2.5 }
+
+- id: bytedance-seedream
+  name: { zh: 字节跳动 Seedream 图像模型, en: ByteDance Seedream image models }
+  org: ByteDance
+  tracks:
+    - id: main
+      name: { zh: Seedream 主线, en: Seedream mainline }
+      nodes:
+        - { event: 2025-09-09-bytedance-seedream-4-0, label: Seedream 4.0 }
+        - { event: 2026-02-13-bytedance-seedream-5-0-lite, label: Seedream 5.0 Lite }
+        - { event: 2026-07-08-bytedance-seedream-5-0-pro, label: Seedream 5.0 Pro }
+        - { event: 2026-11-09-bytedance-seedream-5-5, label: Seedream 5.5 }
+
+- id: bytedance-doubao
+  name: { zh: 字节跳动豆包大模型, en: ByteDance Doubao models }
+  org: ByteDance
+  tracks:
+    - id: main
+      name: { zh: 豆包主线, en: Doubao mainline }
+      nodes:
+        - { event: 2024-05-15-doubao-price-war, label: 豆包大模型 }
+        - { event: 2025-06-11-doubao-1-6-seed, label: 豆包 1.6 (Seed 1.6) }
+        - { event: 2026-02-14-bytedance-doubao-seed-2-0, label: 豆包 Seed 2.0 }
+
+- id: tencent-hunyuan
+  name: { zh: 腾讯混元 Hunyuan / Hy, en: Tencent Hunyuan / Hy }
+  org: Tencent
+  summary:
+    zh: 混元通用主线从混元到 Hy4 Flash，另设视频 / 图像 / 3D 多媒体分支。
+    en: The general Hunyuan line from Hunyuan to Hy4 Flash, with a parallel video / image / 3D media branch.
+  tracks:
+    - id: main
+      name: { zh: 混元通用主线, en: Hunyuan general mainline }
+      nodes:
+        - { event: 2023-09-07-tencent-hunyuan, label: 混元 }
+        - { event: 2024-11-05-hunyuan-large-open-source, label: Hunyuan-Large }
+        - { event: 2025-02-27-tencent-hunyuan-turbo-s, label: Hunyuan Turbo S }
+        - { event: 2025-03-21-tencent-hunyuan-t1, label: Hunyuan T1 }
+        - { event: 2025-06-27-hunyuan-a13b, label: Hunyuan-A13B }
+        - { event: 2026-04-23-tencent-hy3-preview, label: Hy3 preview }
+        - { event: 2026-07-06-tencent-hunyuan-hy3, label: Hy3 }
+        - { event: 2026-08-28-tencent-hy4-preview, label: Hy4 preview }
+        - { event: 2026-11-04-tencent-hy4, label: Hy4 }
+        - { event: 2026-11-16-tencent-hy4-flash, label: Hy4 Flash }
+    - id: media
+      name: { zh: 视频 / 图像 / 3D 分支, en: Video / image / 3D branch }
+      note:
+        zh: 并行的多媒体生成模型，按发布时间排列。
+        en: Parallel media-generation models listed in release order.
+      nodes:
+        - { event: 2024-12-03-tencent-hunyuanvideo, label: HunyuanVideo }
+        - { event: 2025-06-13-tencent-hunyuan3d-2-1, label: Hunyuan3D 2.1 }
+        - { event: 2025-07-27-tencent-hunyuanworld-1-0, label: HunyuanWorld 1.0 }
+        - { event: 2025-09-28-tencent-hunyuanimage-3-0, label: HunyuanImage 3.0 }
+        - { event: 2025-11-20-tencent-hunyuanvideo-1-5, label: HunyuanVideo 1.5 }
+
+- id: zhipu-glm
+  name: { zh: 智谱 GLM 系列, en: Zhipu GLM series }
+  org: Zhipu AI
+  summary:
+    zh: GLM 主线从 ChatGLM3 到 GLM-5.4，另有视觉与 Flash 轻量分支。
+    en: The GLM mainline from ChatGLM3 to GLM-5.4, plus vision and Flash lightweight branches.
+  tracks:
+    - id: main
+      name: { zh: GLM 主线, en: GLM mainline }
+      nodes:
+        - { event: 2023-10-27-chatglm3-open-source, label: ChatGLM3 }
+        - { event: 2024-01-16-zhipu-glm4, label: GLM-4 }
+        - { event: 2025-04-14-zhipu-glm-4-32b-z1-open-source, label: GLM-4-32B / Z1 }
+        - { event: 2025-07-28-glm-4-5, label: GLM-4.5 }
+        - { event: 2025-09-30-glm-4-6, label: GLM-4.6 }
+        - { event: 2025-12-22-zhipu-glm-4-7, label: GLM-4.7 }
+        - { event: 2026-02-11-zhipu-glm-5-open-source, label: GLM-5 }
+        - { event: 2026-04-07-zhipu-glm-5-1, label: GLM-5.1 }
+        - { event: 2026-06-16-zhipu-glm-5-2, label: GLM-5.2 }
+        - { event: 2026-08-14-zhipu-glm-5-3, label: GLM-5.3 }
+        - { event: 2026-11-23-zhipu-glm-5-4, label: GLM-5.4 }
+    - id: vision
+      name: { zh: 视觉推理分支, en: Vision reasoning branch }
+      nodes:
+        - { event: 2025-08-11-zhipu-glm-4-5v, label: GLM-4.5V }
+        - { event: 2025-12-08-zhipu-glm-4-6v-open-source, label: GLM-4.6V }
+    - id: flash
+      name: { zh: Flash 轻量分支, en: Flash lightweight branch }
+      nodes:
+        - { event: 2026-08-26-zhipu-glm-5-3-flash, label: GLM-5.3-Flash }
+
+- id: moonshot-kimi
+  name: { zh: 月之暗面 Kimi 系列, en: Moonshot Kimi series }
+  org: Moonshot AI
+  tracks:
+    - id: main
+      name: { zh: Kimi 主线, en: Kimi mainline }
+      nodes:
+        - { event: 2023-10-09-moonshot-kimi-chat, label: Kimi Chat }
+        - { event: 2025-01-20-moonshot-kimi-k1-5, label: Kimi k1.5 }
+        - { event: 2025-07-11-kimi-k2, label: Kimi K2 }
+        - { event: 2025-11-06-moonshot-kimi-k2-thinking, label: Kimi K2 Thinking }
+        - { event: 2026-01-27-moonshot-kimi-k2-5, label: Kimi K2.5 }
+        - { event: 2026-04-20-moonshot-kimi-k2-6, label: Kimi K2.6 }
+        - { event: 2026-06-12-moonshot-kimi-k2-7-code, label: Kimi K2.7 Code }
+        - { event: 2026-07-17-moonshot-kimi-k3-open-weights, label: Kimi K3 }
+        - { event: 2026-10-23-moonshot-kimi-k3-1-pro, label: Kimi K3.1 Pro }
 
 - id: minimax
-  name:
-    zh: MiniMax M 系列
-    en: MiniMax M series
+  name: { zh: MiniMax M 系列与视频模型, en: MiniMax M series & video models }
   org: MiniMax
-  nodes:
-    - { event: 2025-01-15-minimax-01-open-source, label: MiniMax-01 }
-    - { event: 2025-06-16-minimax-m1, label: MiniMax M1 }
-    - { event: 2025-10-27-minimax-m2, label: MiniMax M2 }
-    - { event: 2025-12-23-minimax-m2-1, label: MiniMax M2.1 }
-    - { event: 2026-02-12-minimax-m2-5, label: MiniMax M2.5 }
-    - { event: 2026-03-18-minimax-m2-7, label: MiniMax M2.7 }
-    - { event: 2026-06-01-minimax-m3-open-source, label: MiniMax M3 }
-    - { event: 2026-10-19-minimax-m3-1-flash, label: MiniMax M3.1 Flash }
-    - { event: 2026-12-03-minimax-m4, label: MiniMax M4 }
+  summary:
+    zh: MiniMax M 文本主线从 MiniMax-01 到 M4，另列 video-01 → Hailuo 02 → H3 视频分支。
+    en: The MiniMax M text mainline from MiniMax-01 to M4, plus the video-01 → Hailuo 02 → H3 video branch.
+  tracks:
+    - id: main
+      name: { zh: M 系列主线, en: M-series mainline }
+      nodes:
+        - { event: 2025-01-15-minimax-01-open-source, label: MiniMax-01 }
+        - { event: 2025-06-16-minimax-m1, label: MiniMax M1 }
+        - { event: 2025-10-27-minimax-m2, label: MiniMax M2 }
+        - { event: 2025-12-23-minimax-m2-1, label: M2.1 }
+        - { event: 2026-02-12-minimax-m2-5, label: M2.5 }
+        - { event: 2026-03-18-minimax-m2-7, label: M2.7 }
+        - { event: 2026-06-01-minimax-m3-open-source, label: M3 }
+        - { event: 2026-10-19-minimax-m3-1-flash, label: M3.1 Flash }
+        - { event: 2026-12-03-minimax-m4, label: M4 }
+    - id: video
+      name: { zh: 视频分支, en: Video branch }
+      nodes:
+        - { event: 2024-08-31-minimax-video-01, label: video-01 }
+        - { event: 2025-06-18-minimax-hailuo-02, label: Hailuo 02 }
+        - { event: 2026-07-31-minimax-h3, label: H3 }
 
 - id: xiaomi-mimo
-  name:
-    zh: 小米 MiMo
-    en: Xiaomi MiMo
+  name: { zh: 小米 MiMo 系列, en: Xiaomi MiMo series }
   org: Xiaomi
-  nodes:
-    - { event: 2025-04-30-xiaomi-mimo-7b, label: MiMo-7B }
-    - { event: 2025-12-16-xiaomi-mimo-v2-flash, label: MiMo-V2-Flash }
-    - { event: 2026-03-18-xiaomi-mimo-v2-pro-omni, label: MiMo-V2-Pro }
-    - { event: 2026-04-22-xiaomi-mimo-v2-5, label: MiMo-V2.5 }
-    - { event: 2026-04-27-xiaomi-mimo-v2-5-pro, label: MiMo-V2.5-Pro }
-    - { event: 2026-09-22-xiaomi-mimo-v2-6, label: MiMo-V2.6 }
+  summary:
+    zh: MiMo 通用模型从 7B 到 V2.6，另设视觉、音频与具身专项分支。
+    en: The general MiMo line from 7B to V2.6, with parallel vision, audio and embodied branches.
+  tracks:
+    - id: main
+      name: { zh: MiMo 主线, en: MiMo mainline }
+      nodes:
+        - { event: 2025-04-30-xiaomi-mimo-7b, label: MiMo-7B }
+        - { event: 2025-12-16-xiaomi-mimo-v2-flash, label: MiMo-V2-Flash }
+        - { event: 2026-03-18-xiaomi-mimo-v2-pro-omni, label: MiMo-V2-Pro / Omni }
+        - { event: 2026-04-22-xiaomi-mimo-v2-5, label: MiMo-V2.5 }
+        - { event: 2026-04-27-xiaomi-mimo-v2-5-pro, label: MiMo-V2.5-Pro }
+        - { event: 2026-09-22-xiaomi-mimo-v2-6, label: MiMo-V2.6 }
+    - id: modality
+      name: { zh: 视觉 / 音频 / 具身分支, en: Vision / audio / embodied branch }
+      note:
+        zh: 并行的多模态与具身专项模型，按发布时间排列。
+        en: Parallel multimodal and embodied models listed in release order.
+      nodes:
+        - { event: 2025-05-30-xiaomi-mimo-vl-7b, label: MiMo-VL-7B }
+        - { event: 2025-09-19-xiaomi-mimo-audio-7b, label: MiMo-Audio-7B }
+        - { event: 2025-11-21-xiaomi-mimo-embodied-7b, label: MiMo-Embodied-7B }
 
 - id: baidu-ernie
-  name:
-    zh: 百度文心 ERNIE 4 → 5.5
-    en: Baidu ERNIE 4 → 5.5
+  name: { zh: 百度文心 ERNIE 系列, en: Baidu ERNIE series }
   org: Baidu
-  nodes:
-    - { event: 2023-10-17-baidu-ernie-4, label: 文心 4.0 }
-    - { event: 2025-03-16-ernie-4-5-and-x1, label: 文心 4.5 }
-    - { event: 2025-11-13-ernie-5-0, label: 文心 5.0 }
-    - { event: 2026-01-22-baidu-ernie-5-official, label: 文心 5.0 正式版 }
-    - { event: 2026-05-09-baidu-ernie-5-1, label: 文心 5.1 }
-    - { event: 2026-11-11-baidu-ernie-5-5-flash-preview, label: 文心 5.5 Flash }
+  summary:
+    zh: 文心主线从文心一言 / 4.0 到 5.5 Flash，另列 X1 推理与开源分支。
+    en: The ERNIE mainline from ERNIE Bot / 4.0 to 5.5 Flash, plus the X1 reasoning and open-source branches.
+  tracks:
+    - id: main
+      name: { zh: 文心主线, en: ERNIE mainline }
+      nodes:
+        - { event: 2023-03-16-baidu-ernie-bot, label: 文心一言 }
+        - { event: 2023-10-17-baidu-ernie-4, label: 文心 4.0 }
+        - { event: 2025-03-16-ernie-4-5-and-x1, label: 文心 4.5 }
+        - { event: 2025-11-13-ernie-5-0, label: 文心 5.0 }
+        - { event: 2026-01-22-baidu-ernie-5-official, label: 文心 5.0 正式版 }
+        - { event: 2026-05-09-baidu-ernie-5-1, label: 文心 5.1 }
+        - { event: 2026-11-11-baidu-ernie-5-5-flash-preview, label: 文心 5.5 Flash Preview }
+    - id: x1
+      name: { zh: X1 推理分支, en: X1 reasoning branch }
+      nodes:
+        - { event: 2025-03-16-ernie-4-5-and-x1, label: 文心 X1 }
+        - { event: 2025-09-09-baidu-ernie-x1-1-thinking, label: 文心 X1.1 }
+    - id: open
+      name: { zh: 开源分支, en: Open-source branch }
+      nodes:
+        - { event: 2025-06-30-baidu-ernie-4-5-open-source, label: ERNIE 4.5 开源 }
+        - { event: 2025-11-11-baidu-ernie-4-5-vl-thinking, label: ERNIE-4.5-VL-28B-Thinking }
+        - { event: 2026-11-05-baidu-ernie-5-5-flash-base, label: ERNIE 5.5 Flash Base }
 
 - id: kuaishou-kling
-  name:
-    zh: 快手可灵 Kling
-    en: Kuaishou Kling
+  name: { zh: 快手可灵 Kling 视频模型, en: Kuaishou Kling video models }
   org: Kuaishou
-  nodes:
-    - { event: 2024-06-06-kling-video-model, label: 可灵 1.0 }
-    - { event: 2025-04-15-kling-2-0, label: 可灵 2.0 }
-    - { event: 2025-12-03-kuaishou-kling-2-6, label: 可灵 2.6 }
-    - { event: 2026-02-05-kuaishou-kling-3, label: 可灵 3.0 }
-    - { event: 2026-10-15-kuaishou-kling-4-0, label: 可灵 4.0 }
+  tracks:
+    - id: main
+      name: { zh: 可灵主线, en: Kling mainline }
+      nodes:
+        - { event: 2024-06-06-kling-video-model, label: 可灵 1.0 }
+        - { event: 2025-04-15-kling-2-0, label: 可灵 2.0 }
+        - { event: 2025-12-03-kuaishou-kling-2-6, label: 可灵 2.6 }
+        - { event: 2026-02-05-kuaishou-kling-3, label: 可灵 3.0 }
+        - { event: 2026-10-15-kuaishou-kling-4-0, label: 可灵 4.0 }
+
+- id: mistral
+  name: { zh: Mistral AI 模型系列, en: Mistral AI models }
+  org: Mistral AI
+  tracks:
+    - id: open
+      name: { zh: 开源模型分支, en: Open-weights branch }
+      nodes:
+        - { event: 2023-09-27-mistral-7b, label: Mistral 7B }
+        - { event: 2023-12-11-mistral-mixtral-8x7b, label: Mixtral 8x7B }
+    - id: flagship
+      name: { zh: Large 旗舰分支, en: Large flagship branch }
+      nodes:
+        - { event: 2024-07-24-mistral-large-2, label: Mistral Large 2 }
+        - { event: 2026-10-29-mistral-large-4-open-weights, label: Mistral Large 4 }
+
+- id: midjourney
+  name: { zh: Midjourney 图像模型, en: Midjourney image models }
+  org: Midjourney
+  tracks:
+    - id: main
+      name: { zh: Midjourney 主线, en: Midjourney mainline }
+      nodes:
+        - { event: 2023-12-20-midjourney-v6, label: V6 }
+        - { event: 2025-04-03-midjourney-v7, label: V7 }
+        - { event: 2026-03-17-midjourney-v8-alpha, label: V8 Alpha }
+        - { event: 2026-07-24-midjourney-v8-2, label: V8.2 }

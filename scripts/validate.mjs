@@ -322,6 +322,7 @@ for (const file of files) {
 
 // Validate event lineage relationships (src/data/lineage.yaml)
 let lineageNodes = 0;
+let lineageTracks = 0;
 let lineageFamilies = 0;
 try {
   const lineage = parse(readFileSync(join(root, 'src/data/lineage.yaml'), 'utf8'));
@@ -330,6 +331,8 @@ try {
   } else {
     lineageFamilies = lineage.length;
     const familyIds = new Set();
+    const isLocalized = (v) =>
+      v && typeof v === 'object' && ['zh', 'en'].every((l) => typeof v[l] === 'string' && v[l].trim());
     for (const family of lineage) {
       if (!family || typeof family !== 'object') {
         errors.push('src/data/lineage.yaml: family must be an object');
@@ -344,42 +347,72 @@ try {
       } else {
         familyIds.add(fid);
       }
-      if (!family.name || typeof family.name !== 'object' || !['zh', 'en'].every((l) => typeof family.name[l] === 'string' && family.name[l].trim())) {
+      if (!isLocalized(family.name)) {
         errors.push(`${label}: name.zh and name.en are required`);
       }
       if (typeof family.org !== 'string' || !family.org.trim()) {
         errors.push(`${label}: org is required`);
       }
-      if (!Array.isArray(family.nodes) || family.nodes.length === 0) {
-        errors.push(`${label}: nodes must be a non-empty list`);
+      if (family.summary !== undefined && !isLocalized(family.summary)) {
+        errors.push(`${label}: summary must provide zh and en`);
+      }
+      if (!Array.isArray(family.tracks) || family.tracks.length === 0) {
+        errors.push(`${label}: tracks must be a non-empty list`);
         continue;
       }
-      const seenNodes = new Set();
-      let prev = '';
-      family.nodes.forEach((node, ni) => {
-        const nlabel = `${label}.nodes[${ni}]`;
-        if (!node || typeof node !== 'object') {
-          errors.push(`${nlabel}: node must be an object`);
+      const trackIds = new Set();
+      family.tracks.forEach((track, ti) => {
+        const tlabel = `${label}.tracks[${ti}]`;
+        if (!track || typeof track !== 'object') {
+          errors.push(`${tlabel}: track must be an object`);
           return;
         }
-        const eventId = node.event;
-        if (typeof eventId !== 'string' || !seenIds.has(eventId)) {
-          errors.push(`${nlabel}: unknown event id "${eventId}"`);
+        const tid = track.id;
+        if (typeof tid !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(tid)) {
+          errors.push(`${tlabel}: track id must be lowercase letters, digits and hyphens`);
+        } else if (trackIds.has(tid)) {
+          errors.push(`${tlabel}: duplicate track id "${tid}" in family`);
+        } else {
+          trackIds.add(tid);
+        }
+        if (!isLocalized(track.name)) {
+          errors.push(`${tlabel}: name.zh and name.en are required`);
+        }
+        if (track.note !== undefined && !isLocalized(track.note)) {
+          errors.push(`${tlabel}: note must provide zh and en`);
+        }
+        if (!Array.isArray(track.nodes) || track.nodes.length === 0) {
+          errors.push(`${tlabel}: nodes must be a non-empty list`);
           return;
         }
-        if (seenNodes.has(eventId)) {
-          errors.push(`${nlabel}: duplicate event id "${eventId}" in family`);
-        }
-        seenNodes.add(eventId);
-        if (typeof node.label !== 'string' || !node.label.trim()) {
-          errors.push(`${nlabel}: label is required`);
-        }
-        const date = eventDates.get(eventId) || '';
-        if (prev && date < prev) {
-          errors.push(`${nlabel}: node date ${date} is earlier than previous node (${prev})`);
-        }
-        prev = date;
-        lineageNodes++;
+        lineageTracks++;
+        const seenNodes = new Set();
+        let prev = '';
+        track.nodes.forEach((node, ni) => {
+          const nlabel = `${tlabel}.nodes[${ni}]`;
+          if (!node || typeof node !== 'object') {
+            errors.push(`${nlabel}: node must be an object`);
+            return;
+          }
+          const eventId = node.event;
+          if (typeof eventId !== 'string' || !seenIds.has(eventId)) {
+            errors.push(`${nlabel}: unknown event id "${eventId}"`);
+            return;
+          }
+          if (seenNodes.has(eventId)) {
+            errors.push(`${nlabel}: duplicate event id "${eventId}" in track`);
+          }
+          seenNodes.add(eventId);
+          if (typeof node.label !== 'string' || !node.label.trim()) {
+            errors.push(`${nlabel}: label is required`);
+          }
+          const date = eventDates.get(eventId) || '';
+          if (prev && date < prev) {
+            errors.push(`${nlabel}: node date ${date} is earlier than previous node (${prev})`);
+          }
+          prev = date;
+          lineageNodes++;
+        });
       });
     }
   }
@@ -391,7 +424,7 @@ if (!quiet) {
   console.log(`\nValidated ${total} events in ${files.length} files.`);
   console.log('By category:', catCount);
   console.log('By region:', regionCount);
-  console.log(`Validated ${lineageNodes} lineage nodes in ${lineageFamilies} families.`);
+  console.log(`Validated ${lineageNodes} lineage nodes in ${lineageTracks} tracks across ${lineageFamilies} families.`);
   if (warnings.length) {
     console.log(`\n${warnings.length} warning(s):`);
     for (const w of warnings) console.log('  ⚠ ' + w);
