@@ -1022,6 +1022,33 @@
     - type: news
       title: "Cline Supply Chain Attack Detected: cline@2.3.0 Silently Installs OpenClaw (StepSecurity)"
       url: https://www.stepsecurity.io/blog/cline-supply-chain-attack-detected-cline-2-3-0-silently-installs-openclaw
+- id: 2026-02-17-tesla-cybercab-production
+  date: 2026-02-17
+  category: model
+  importance: 4
+  region: us
+  org: Tesla
+  tags:
+    - Tesla
+    - Cybercab
+    - Robotaxi
+    - 自动驾驶
+  title:
+    zh: 特斯拉首台量产 Cybercab 下线
+    en: Tesla builds its first Cybercab at Gigafactory Texas
+  summary:
+    zh: 2026 年 2 月 17 日，特斯拉宣布首台量产版 Cybercab 在得州 Gigafactory Texas 下线；该车为双座、无方向盘与踏板的全自动驾驶出租车，计划接入 Robotaxi 网络。4 月 22 日发布的 Q1 2026 更新将 Cybercab 状态列为“试生产”，并称年内启动量产；马斯克在电话会上确认已开始生产，但初期产量会“非常缓慢”，Robotaxi 付费里程在一季度环比接近翻倍。
+    en: On February 17, 2026, Tesla said the first production Cybercab rolled off the line at Gigafactory Texas. The two-seat robotaxi has no steering wheel or pedals and is intended for Tesla’s Robotaxi network. Tesla’s April 22 Q1 2026 update listed Cybercab as in pilot production with volume production expected in 2026; Musk confirmed production had started but would ramp “very slowly,” while paid Robotaxi miles nearly doubled sequentially in Q1.
+  sources:
+    - type: filing
+      title: Tesla Q1 2026 Update (SEC Exhibit 99.1)
+      url: https://www.sec.gov/Archives/edgar/data/1318605/000162828026026551/exhibit991.htm
+    - type: filing
+      title: Tesla Q1 2026 Update (Tesla IR PDF)
+      url: https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q1-2026-Update.pdf
+    - type: news
+      title: Tesla Begins Cybercab Production. Now Comes The Hard Part (InsideEVs)
+      url: https://insideevs.com/news/787560/tesla-cybercab-robotaxi-giga-texas-production/
 - id: 2026-02-18-moonshot-700m-funding
   date: 2026-02-18
   category: business
@@ -2238,6 +2265,30 @@
     - type: gov
       title: 《人工智能拟人化互动服务管理暂行办法》答记者问（中央网信办）
       url: https://www.cac.gov.cn/2026-04/10/c_1777558395284407.htm
+- id: 2026-04-13-stanford-ai-index-2026
+  date: 2026-04-13
+  category: research
+  importance: 4
+  region: us
+  org: Stanford HAI
+  tags:
+    - AI Index
+    - 斯坦福
+    - 投资
+    - 行业报告
+  title:
+    zh: 斯坦福《AI 指数 2026》：企业投资 5817 亿
+    en: "Stanford AI Index 2026: corporate AI investment reaches $581.7B as US–China gap narrows"
+  summary:
+    zh: 2026 年 4 月 13 日，斯坦福 HAI 发布《AI Index 2026》：2025 年全球企业 AI 投资达 5,817 亿美元（同比 +130%），私人 AI 投资 3,447 亿美元（+127.5%）；中美顶尖模型性能差距已基本消失，截至 2026 年 3 月领先模型差距仅 2.7 个百分点；报告还指出 AI 网络安全 Agent 任务成功率从 2024 年的 15% 升至 93%，但模型在读取模拟时钟等基础任务上仍只有约 50% 正确率。
+    en: "On April 13, 2026, Stanford HAI published the AI Index 2026: global corporate AI investment reached $581.7 billion in 2025 (up 130%) and private AI investment $344.7 billion (+127.5%). The US–China frontier-model performance gap had effectively closed, with a 2.7 percentage-point lead as of March 2026; cybersecurity agents solved 93% of tasks versus 15% in 2024, while models still read analog clocks correctly only about 50% of the time."
+  sources:
+    - type: official
+      title: The 2026 AI Index Report (Stanford HAI)
+      url: https://hai.stanford.edu/ai-index/2026-ai-index-report
+    - type: official
+      title: "AI Index 2026: State of AI in 10 Charts (Stanford HAI)"
+      url: https://hai.stanford.edu/news/ai-index-2026-state-of-ai-in-10-charts
 - id: 2026-04-14-deepmind-gemini-robotics-er-1-6
   date: 2026-04-14
   category: model
@@ -2922,6 +2973,30 @@
     - type: news
       title: 我国提出加快人工智能健康发展立法 专家建议（中国新闻网/法治日报）
       url: https://www.chinanews.com.cn/gn/2026/07-03/10651809.shtml
+- id: 2026-05-12-isomorphic-labs-series-b
+  date: 2026-05-12
+  category: business
+  importance: 4
+  region: uk
+  org: Isomorphic Labs
+  tags:
+    - Isomorphic Labs
+    - AI 制药
+    - 融资
+    - Series B
+  title:
+    zh: Isomorphic Labs 完成 21 亿美元 B 轮
+    en: Isomorphic Labs raises $2.1B Series B to scale its AI drug design engine
+  summary:
+    zh: 2026 年 5 月 12 日，Isomorphic Labs 宣布完成 21 亿美元 B 轮融资，由 Thrive Capital 领投，Alphabet、GV 与 MGX、Temasek、CapitalG、英国主权 AI 基金等参投；资金将用于继续开发其 AI 药物设计引擎 IsoDDE、把治疗项目管线推向临床并扩充临床与工程团队，公司同时披露与 Novartis、礼来、强生的合作及内部候选药物进展。
+    en: On May 12, 2026, Isomorphic Labs raised $2.1 billion in Series B funding led by Thrive Capital with Alphabet, GV, MGX, Temasek, CapitalG and the UK Sovereign AI Fund participating. The capital will develop its IsoDDE AI drug design engine, advance therapeutic programs toward the clinic and expand clinical and engineering hiring; the company also cited partnerships with Novartis, Eli Lilly and Johnson & Johnson and progress on internal candidates.
+  sources:
+    - type: official
+      title: Isomorphic Labs secures $2.1 Billion funding to scale its AI drug design engine (Isomorphic Labs)
+      url: https://www.isomorphiclabs.com/press/isomorphic-labs-funding
+    - type: official
+      title: Isomorphic Labs $2.1 Billion Series B press release (PDF)
+      url: https://storage.googleapis.com/isomorphiclabs-website-public-artifacts/ISOMORPHIC_LABS_FUNDING_12-05-26.pdf
 - id: 2026-05-15-roo-code-sunset
   date: 2026-05-15
   category: business
@@ -6977,6 +7052,30 @@
     - type: news
       title: Meta acquires AI coding startup Conductor (TechCrunch)
       url: https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/
+- id: 2026-11-04-agility-robotics-nasdaq
+  date: 2026-11-04
+  category: business
+  importance: 4
+  region: us
+  org: Agility Robotics, Churchill Capital Corp XI
+  tags:
+    - Agility Robotics
+    - Digit
+    - 人形机器人
+    - 上市
+  title:
+    zh: Agility Robotics 完成 SPAC 登陆纳斯达克
+    en: Agility Robotics completes SPAC merger and lists on Nasdaq as AGLT
+  summary:
+    zh: 2026 年 11 月 4 日，人形机器人公司 Agility Robotics 与 Churchill Capital Corp XI 完成业务合并，11 月 5 日起在纳斯达克以代码 AGLT 交易，成为首家在美上市的纯人形机器人公司；交易对 Agility 的股权估值约 25 亿美元，合并及配套融资预计带来约 4.65 亿美元总资金，用于扩产 Digit 5 人形机器人并推进物流与制造业部署。
+    en: On November 4, 2026, humanoid robotics company Agility Robotics completed its business combination with Churchill Capital Corp XI and began trading on Nasdaq as AGLT on November 5, becoming the first US-listed pure-play humanoid robot company. The deal valued Agility at about $2.5 billion and was expected to raise roughly $465 million in gross capital to scale production of the Digit 5 humanoid and expand logistics and manufacturing deployments.
+  sources:
+    - type: official
+      title: Agility Robotics and Churchill Capital Corp XI Complete Business Combination (GlobeNewswire)
+      url: https://www.globenewswire.com/news-release/2026/11/04/3395899/0/en/agility-robotics-and-churchill-capital-corp-xi-complete-business-combination.html
+    - type: news
+      title: Agility Robotics begins trading on Nasdaq (Material Handling & Logistics)
+      url: https://www.mmh.com/article/agility_robotics_begins_trading_on_nasdaq
 - id: 2026-11-05-google-gemini-omni-1-2-flash
   date: 2026-11-05
   category: model
@@ -7487,6 +7586,30 @@
     - type: official
       title: NVIDIA Announces Financial Results for Third Quarter Fiscal 2027
       url: https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027
+- id: 2026-11-17-isomorphic-labs-series-c
+  date: 2026-11-17
+  category: business
+  importance: 4
+  region: uk
+  org: Isomorphic Labs
+  tags:
+    - Isomorphic Labs
+    - AI 制药
+    - 融资
+    - Series C
+  title:
+    zh: Isomorphic Labs 完成 50 亿美元 C 轮
+    en: Isomorphic Labs raises $5B Series C to push AI-designed drugs toward clinical trials
+  summary:
+    zh: 2026 年 11 月 17 日，Isomorphic Labs 宣布完成 50 亿美元 C 轮融资，由 Greenoaks 与 Sequoia Capital 共同领投，a16z 等新投资方参与，Alphabet 继续大额投资，Thrive、MGX、GV、CapitalG、Temasek 与英国主权 AI 基金等老股东跟投；这被称为生物技术领域规模最大的风险融资之一，资金将用于扩展 IsoDDE 引擎与 AI 设计药物管线，公司首个 AI 设计药物的人体临床试验预计于 2026 年底前后启动。
+    en: On November 17, 2026, Isomorphic Labs announced a $5 billion Series C co-led by Greenoaks and Sequoia Capital, with new investors including a16z, continued significant investment from Alphabet and participation from Thrive, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund. Described as one of biotech’s largest venture rounds, it will scale the IsoDDE engine and AI-designed drug pipeline; the company’s first AI-designed drug was expected to enter human trials around the end of 2026.
+  sources:
+    - type: official
+      title: Isomorphic Labs announces Series C investment round (Isomorphic Labs)
+      url: https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round
+    - type: official
+      title: Isomorphic Labs announces $5 Billion Series C funding (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html
 - id: 2026-11-18-anthropic-ipo
   date: 2026-11-18
   category: business

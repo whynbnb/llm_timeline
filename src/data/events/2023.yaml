@@ -20,6 +20,30 @@
     - type: gov
       title: 互联网信息服务深度合成管理规定（中国政府网）
       url: http://www.gov.cn/zhengce/zhengceku/2022-12/12/content_5731431.htm
+- id: 2023-01-17-getty-sues-stability-ai
+  date: 2023-01-17
+  category: policy
+  importance: 4
+  region: uk
+  org: Getty Images, Stability AI
+  tags:
+    - Getty Images
+    - Stability AI
+    - 版权诉讼
+    - AIGC 版权
+  title:
+    zh: Getty Images 在英国起诉 Stability AI
+    en: Getty Images sues Stability AI in the UK High Court over image training
+  summary:
+    zh: 2023 年 1 月 17 日，Getty Images 宣布已在伦敦高等法院对 Stability AI 提起法律程序，指控其未经许可复制并处理 Getty 拥有或代表的数百万张受版权保护图片及元数据，用于训练 Stable Diffusion 并生成带 Getty 水印的竞争性图像，主张版权与商标侵权；该案成为英国首例生成式 AI 版权诉讼之一，2025 年 6 月 Getty 放弃主要版权侵权主张，仅保留商标等诉求。
+    en: On January 17, 2023, Getty Images said it had commenced proceedings in London’s High Court against Stability AI, alleging it copied and processed millions of copyrighted images and associated metadata owned or represented by Getty without a license to train Stable Diffusion and produce competing images bearing Getty watermarks. The case became one of the UK’s first generative-AI copyright lawsuits; Getty dropped its primary copyright claim in June 2025, leaving trademark and other claims.
+  sources:
+    - type: official
+      title: Getty Images Statement (Getty Images Newsroom)
+      url: https://newsroom.gettyimages.com/en/getty-images/getty-images-statement
+    - type: news
+      title: "Getty Images v Stability AI: UK High Court judgment (Judiciary of England and Wales)"
+      url: https://www.judiciary.uk/wp-content/uploads/2025/11/Getty-Images-v-Stability-AI.pdf
 - id: 2023-01-23-microsoft-openai-multibillion-investment
   date: 2023-01-23
   category: business
@@ -490,6 +514,30 @@
     - type: official
       title: "Google’s AI updates: Google DeepMind (Google)"
       url: https://blog.google/technology/ai/april-ai-update/
+- id: 2023-05-03-lmsys-chatbot-arena
+  date: 2023-05-03
+  category: research
+  importance: 4
+  region: us
+  org: LMSYS, UC Berkeley
+  tags:
+    - Chatbot Arena
+    - LMArena
+    - 评测
+    - Elo
+  title:
+    zh: LMSYS 推出 Chatbot Arena 盲测榜单
+    en: LMSYS launches Chatbot Arena, a crowdsourced blind LLM leaderboard
+  summary:
+    zh: 2023 年 5 月 3 日，加州大学伯克利分校 LMSYS 团队推出 Chatbot Arena：用户输入问题后由两个匿名模型回答并投票，再以 Elo 等级分生成排行榜；首个榜单中 Vicuna-13B 以 1169 分居首，Koala-13B 1082 分、Dolly-V2 12B 944 分。平台后来发展为最受关注的大模型人类偏好评测之一，并更名为 LMArena。
+    en: "On May 3, 2023, UC Berkeley’s LMSYS team launched Chatbot Arena: users prompt two anonymous models, vote on the better response and a leaderboard is computed with Elo ratings. The first leaderboard had Vicuna-13B first at 1169, Koala-13B at 1082 and Dolly-V2 12B at 944. The platform became one of the most closely watched human-preference LLM evaluations and was later renamed LMArena."
+  sources:
+    - type: official
+      title: "Chatbot Arena: Benchmarking LLMs in the Wild with Elo Ratings (LMSYS)"
+      url: https://lmsys.org/blog/2023-05-03-arena/
+    - type: paper
+      title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena (arXiv:2306.05685)
+      url: https://arxiv.org/abs/2306.05685
 - id: 2023-05-06-iflytek-spark-v1
   date: 2023-05-06
   category: model
@@ -1553,6 +1601,30 @@
     - type: official
       title: "Google Bard September update: App extensions and new features"
       url: https://blog.google/products-and-platforms/products/gemini/google-bard-new-features-update-sept-2023/
+- id: 2023-09-19-authors-guild-openai-lawsuit
+  date: 2023-09-19
+  category: policy
+  importance: 4
+  region: us
+  org: Authors Guild, OpenAI
+  tags:
+    - Authors Guild
+    - OpenAI
+    - 版权诉讼
+    - 作家
+  title:
+    zh: 美国作家协会与 17 位作家起诉 OpenAI
+    en: Authors Guild and 17 authors file class action against OpenAI
+  summary:
+    zh: 2023 年 9 月 19 日，美国作家协会与 17 位作家在纽约南区联邦法院对 OpenAI 提起集体诉讼，指控其未经授权使用受版权保护的小说训练 GPT-3.5/GPT-4 并生成衍生文本，原告包括乔治·R·R·马丁、约翰·格里沙姆、朱迪·皮考特、乔纳森·弗兰岑等；该案于 2025 年 4 月被并入针对 OpenAI 与微软的合并诉讼（In re OpenAI），与《纽约时报》等新闻机构的案件共同推进。
+    en: On September 19, 2023, the Authors Guild and 17 authors filed a class action against OpenAI in the Southern District of New York, alleging unauthorized use of copyrighted fiction to train GPT-3.5 and GPT-4 and generate derivative text; plaintiffs included George R.R. Martin, John Grisham, Jodi Picoult and Jonathan Franzen. In April 2025 the suit was centralized in the consolidated In re OpenAI litigation against OpenAI and Microsoft alongside cases including The New York Times.
+  sources:
+    - type: official
+      title: Authors Guild and 17 authors file class-action suit against OpenAI (Authors Guild)
+      url: https://authorsguild.org/news/ag-and-authors-file-class-action-suit-against-openai/
+    - type: official
+      title: "Authors Guild v. OpenAI: Latest News and Developments (Authors Guild)"
+      url: https://authorsguild.org/advocacy/artificial-intelligence/authors-guild-v-openai/
 - id: 2023-09-20-huawei-atlas-900-supercluster
   date: 2023-09-20
   category: compute
@@ -1965,6 +2037,30 @@
     - type: gov
       title: Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence (Executive Order 14110, 88 FR 75191)
       url: https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence
+- id: 2023-10-30-g7-hiroshima-ai-code
+  date: 2023-10-30
+  category: policy
+  importance: 3
+  region: global
+  org: G7
+  tags:
+    - G7
+    - 广岛进程
+    - AI 治理
+    - 行为准则
+  title:
+    zh: G7 发布广岛进程 AI 国际行为准则
+    en: G7 leaders issue Hiroshima Process AI guiding principles and code of conduct
+  summary:
+    zh: 2023 年 10 月 30 日，G7 领导人就广岛 AI 进程发表联合声明，发布面向所有 AI 参与者的 11 项国际指导原则，以及面向开发先进 AI 系统组织的 11 项国际行为准则，覆盖风险识别与缓解、透明报告、安全事件披露、红队测试与内容溯源等；该准则为自愿性框架，是 G7 国家协调前沿 AI 治理的首份共同规则。
+    en: On October 30, 2023, G7 leaders issued a statement on the Hiroshima AI Process releasing 11 international guiding principles for all AI actors and an 11-point International Code of Conduct for organizations developing advanced AI systems, covering risk identification and mitigation, transparency reporting, security incident disclosure, red-teaming and content provenance. The voluntary framework was the G7’s first shared set of rules for frontier AI governance.
+  sources:
+    - type: gov
+      title: Hiroshima Process International Guiding Principles for Advanced AI System (European Commission)
+      url: https://digital-strategy.ec.europa.eu/en/library/hiroshima-process-international-guiding-principles-advanced-ai-system
+    - type: gov
+      title: "Hiroshima AI Process: Code of Conduct reporting framework (OECD.AI)"
+      url: https://oecd.ai/en/dashboards/policy-initiatives/hiroshima-artificial-intelligence-process-code-conduct-reporting-framework-1820
 - id: 2023-11-01-bletchley-declaration
   date: 2023-11-01
   category: policy
@@ -2022,6 +2118,30 @@
     - type: news
       title: 量化巨头发布第一代大模型：免费商用，完全开源（澎湃新闻）
       url: https://www.thepaper.cn/newsDetail_forward_25168992
+- id: 2023-11-02-uk-ai-safety-institute
+  date: 2023-11-02
+  category: policy
+  importance: 4
+  region: uk
+  org: UK Government
+  tags:
+    - AI Safety Institute
+    - 英国
+    - AI 安全
+    - 治理
+  title:
+    zh: 英国成立全球首个 AI 安全研究所
+    en: UK launches the world’s first government AI Safety Institute
+  summary:
+    zh: 2023 年 11 月 2 日，英国在布莱切利 AI 安全峰会期间宣布成立全球首个由政府设立的 AI 安全研究所（AISI），由前沿 AI 工作组升级而来，首任主席为 Ian Hogarth，并依托前沿 AI 工作组获得的 1 亿英镑初始投入，职责是对前沿模型开展安全测试与研究、建设公共部门评测能力并推动国际 AI 安全研究所网络；该机构于 2025 年 2 月更名为 AI Security Institute。
+    en: On November 2, 2023, during the Bletchley Park AI Safety Summit, the UK announced the world’s first government AI Safety Institute (AISI), succeeding the Frontier AI Taskforce under chair Ian Hogarth and drawing on the taskforce’s initial £100 million investment. Its mandate covered safety testing and research on frontier models, public-sector evaluation capacity and an international network of AI safety institutes; it was renamed the AI Security Institute in February 2025.
+  sources:
+    - type: gov
+      title: Introducing the AI Safety Institute (GOV.UK)
+      url: https://www.gov.uk/government/publications/ai-safety-institute-overview/introducing-the-ai-safety-institute
+    - type: gov
+      title: AI Security Institute (AISI)
+      url: https://www.aisi.gov.uk/
 - id: 2023-11-03-xai-grok-1-announcement
   date: 2023-11-03
   category: model
@@ -2096,6 +2216,33 @@
     - type: official
       title: GPT-4 Turbo model page (OpenAI API docs)
       url: https://developers.openai.com/api/docs/models/gpt-4-turbo
+- id: 2023-11-14-deepmind-graphcast-science
+  date: 2023-11-14
+  category: research
+  importance: 4
+  region: uk
+  org: Google DeepMind
+  tags:
+    - GraphCast
+    - 天气预报
+    - AI for Science
+    - DeepMind
+  title:
+    zh: DeepMind 发表 GraphCast：1 分钟预测 10 天天气
+    en: DeepMind’s GraphCast forecasts 10 days of global weather in under a minute
+  summary:
+    zh: 2023 年 11 月 14 日，Google DeepMind 的 GraphCast 天气模型在《科学》发表：基于 1979–2017 年 ERA5 再分析数据训练，可在单台 TPU v4 上不到 1 分钟生成 10 天、0.25° 分辨率的全球预报，在 1,380 项验证指标中有 90% 优于欧洲中期天气预报中心运行的 HRES 高分辨率物理模式，在台风路径预测上也更准确；模型代码随后在 GitHub 开放。
+    en: "On November 14, 2023, Google DeepMind’s GraphCast was published in Science: trained on 1979–2017 ERA5 reanalysis data, it produces a 10-day global forecast at 0.25° resolution in under a minute on a single TPU v4, outperforming ECMWF’s operational HRES physical model on 90% of 1,380 verification targets and also improving typhoon track forecasts; the code was subsequently released on GitHub."
+  sources:
+    - type: official
+      title: "GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)"
+      url: https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/
+    - type: paper
+      title: Accurate medium-range global weather forecasting with 3D neural networks (Science)
+      url: https://www.science.org/doi/10.1126/science.adi2336
+    - type: paper
+      title: Learning skillful medium-range global weather forecasting (arXiv:2212.14578)
+      url: https://arxiv.org/abs/2212.14578
 - id: 2023-11-15-microsoft-maia-100-cobalt-100
   date: 2023-11-15
   category: compute
@@ -2170,6 +2317,30 @@
     - type: official
       title: Sam Altman returns as CEO, OpenAI has a new initial board
       url: https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/
+- id: 2023-11-20-gpqa-benchmark
+  date: 2023-11-20
+  category: research
+  importance: 4
+  region: us
+  org: NYU, Anthropic, Cohere
+  tags:
+    - GPQA
+    - 评测基准
+    - 推理
+    - PhD 级
+  title:
+    zh: GPQA 基准发布：博士级 Google 难搜题
+    en: GPQA benchmark introduces 448 PhD-level, “Google-proof” science questions
+  summary:
+    zh: 2023 年 11 月 20 日，纽约大学、Anthropic、Cohere 等机构研究者发布 GPQA（Graduate-Level Google-Proof Q&A）：448 道由生物学、物理学与化学博士级专家编写的四选一难题，要求受试者即使可自由上网也难以搜索到答案；博士专家平均正确率 65%（排除明确失误后 74%），可上网的高水平非专家仅 34%，其中 198 题的 GPQA Diamond 子集后来成为前沿模型常用评测基准。
+    en: On November 20, 2023, researchers from NYU, Anthropic, Cohere and others released GPQA (Graduate-Level Google-Proof Q&A), 448 four-answer questions written by PhD-level experts in biology, physics and chemistry and designed to be hard to answer even with unrestricted web access. PhD experts averaged 65% accuracy (74% excluding clear mistakes), while skilled non-experts with web access reached only 34%; the 198-question GPQA Diamond subset became a standard frontier-model benchmark.
+  sources:
+    - type: paper
+      title: "GPQA: A Graduate-Level Google-Proof Q&A Benchmark (arXiv:2311.12022)"
+      url: https://arxiv.org/abs/2311.12022
+    - type: paper
+      title: GPQA paper (PDF, arXiv:2311.12022)
+      url: https://arxiv.org/pdf/2311.12022
 - id: 2023-11-21-anthropic-claude-2-1
   date: 2023-11-21
   category: model

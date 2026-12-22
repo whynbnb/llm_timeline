@@ -337,6 +337,30 @@
     - type: paper
       title: "Gemma: Open Models Based on Gemini Research and Technology (arXiv:2403.08295)"
       url: https://arxiv.org/abs/2403.08295
+- id: 2024-02-26-micron-hbm3e-production
+  date: 2024-02-26
+  category: compute
+  importance: 3
+  region: us
+  org: Micron
+  tags:
+    - Micron
+    - HBM3E
+    - HBM
+    - 存储
+  title:
+    zh: 美光量产 HBM3E，供货英伟达 H200
+    en: Micron starts volume production of 24GB HBM3E for NVIDIA’s H200
+  summary:
+    zh: 2024 年 2 月 26 日，美光宣布开始量产 24GB 8 层堆叠 HBM3E 高带宽显存，引脚速度超过 9.2Gb/s、带宽超过 1.2TB/s，相比竞争产品功耗降低约 30%；该产品将用于 2024 年第二季度起出货的英伟达 H200 Tensor Core GPU，美光同时宣布将于 3 月开始送样 36GB 12 层 HBM3E。
+    en: On February 26, 2024, Micron said it had begun volume production of its 24GB 8-high HBM3E memory, with pin speeds above 9.2Gb/s, over 1.2TB/s of bandwidth and about 30% lower power than competing HBM3E offerings. The memory is used in NVIDIA’s H200 Tensor Core GPUs shipping from the second quarter of 2024, and Micron said it would sample 36GB 12-high HBM3E in March.
+  sources:
+    - type: official
+      title: Micron Commences Volume Production of Industry-Leading HBM3E Solution (Micron)
+      url: https://investors.micron.com/news/press-release/2024/Micron-Commences-Volume-Production-of-Industry-Leading-HBM3E-Solution-to-Accelerate-the-Growth-of-AI-02-26-2024/default.aspx
+    - type: news
+      title: Micron starts mass production of memory chips for use in Nvidia’s AI semiconductors (Reuters)
+      url: https://www.reuters.com/technology/micron-starts-mass-production-its-memory-chips-use-nvidias-ai-semiconductors-2024-02-26/
 - id: 2024-02-29-figure-675m-series-b
   date: 2024-02-29
   category: business
@@ -612,6 +636,33 @@
     - type: news
       title: Microsoft agreed to pay Inflection $650 mln while hiring its staff (Reuters)
       url: https://www.reuters.com/technology/microsoft-agreed-pay-inflection-650-mln-while-hiring-its-staff-information-2024-03-21/
+- id: 2024-03-19-sk-hynix-hbm3e-production
+  date: 2024-03-19
+  category: compute
+  importance: 4
+  region: kr
+  org: SK hynix
+  tags:
+    - SK 海力士
+    - HBM3E
+    - HBM
+    - 存储
+  title:
+    zh: SK 海力士量产全球首款 HBM3E
+    en: SK hynix begins mass production of the industry’s first HBM3E
+  summary:
+    zh: 2024 年 3 月 19 日，SK 海力士宣布开始量产全球首款 HBM3E 高带宽显存，并从 3 月底起向客户供货（客户普遍认为是英伟达）：单颗带宽最高 1.18TB/s，采用 MR-MUF 封装使散热性能较上一代提升 10%，距离其公布 HBM3E 研发成功仅 7 个月；公司同年 9 月又率先量产 36GB 12 层 HBM3E。
+    en: On March 19, 2024, SK hynix began mass production of the industry’s first HBM3E memory, shipping to a customer—widely reported to be NVIDIA—from late March. The chip offers up to 1.18TB/s of bandwidth and 10% better heat dissipation than the prior generation via MR-MUF packaging, seven months after development was announced; in September 2024 SK hynix also became the first to mass-produce 36GB 12-layer HBM3E.
+  sources:
+    - type: official
+      title: SK hynix Begins Volume Production of Industry’s First HBM3E (SK hynix Newsroom)
+      url: https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-industry-first-hbm3e/
+    - type: official
+      title: SK hynix Begins Volume Production of the World’s First 12-Layer HBM3E (SK hynix Newsroom)
+      url: https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-the-world-first-12-layer-hbm3e/
+    - type: news
+      title: Nvidia supplier SK Hynix begins mass production of next generation memory chip (Reuters)
+      url: https://www.reuters.com/technology/nvidia-supplier-sk-hynix-begins-mass-production-next-generation-memory-chip-2024-03-19/
 - id: 2024-03-21-un-general-assembly-ai-resolution
   date: 2024-03-21
   category: policy
@@ -663,6 +714,30 @@
     - type: news
       title: 中国移动2024年资本开支1730亿元，占收比降至20%以下（C114通信网）
       url: https://www.c114.com.cn/news/118/a1257942.html
+- id: 2024-03-21-suno-v3
+  date: 2024-03-21
+  category: model
+  importance: 3
+  region: us
+  org: Suno
+  tags:
+    - Suno
+    - AI 音乐
+    - 音乐生成
+    - v3
+  title:
+    zh: Suno 发布 v3：两分钟电台级歌曲
+    en: Suno releases v3, generating full two-minute radio-quality songs
+  summary:
+    zh: 2024 年 3 月 21 日，AI 音乐公司 Suno 推出 v3 模型并面向所有用户开放，称其为首个能生成“电台级质量”音乐的版本，可凭简短文字提示在数秒内生成完整的两分钟歌曲（含人声与伴奏）；相比 v3 Alpha，新版本改善了音质、风格覆盖与提示词遵循度，减少幻觉并改进歌曲结尾，Pro 与 Premier 订阅用户参与了此前测试。
+    en: "On March 21, 2024, AI music company Suno released v3 to all users, calling it its first model capable of producing radio-quality music: short text prompts generate complete two-minute songs with vocals and instrumentation in seconds. Compared with v3 Alpha, the release improved audio quality, style coverage and prompt adherence with fewer hallucinations and cleaner endings; Pro and Premier subscribers had tested the alpha."
+  sources:
+    - type: official
+      title: Introducing v3 (Suno Blog)
+      url: https://suno.com/blog/v3
+    - type: official
+      title: Suno Release Notes
+      url: https://suno.com/release-notes
 - id: 2024-03-28-xai-grok-1-5
   date: 2024-03-28
   category: model
@@ -785,6 +860,33 @@
     - type: official
       title: What's new in Azure OpenAI Service (Microsoft Learn)
       url: https://learn.microsoft.com/en-us/azure/ai-services/openai/whats-new
+- id: 2024-04-10-udio-launch
+  date: 2024-04-10
+  category: model
+  importance: 3
+  region: us
+  org: Udio
+  tags:
+    - Udio
+    - AI 音乐
+    - 音乐生成
+    - a16z
+  title:
+    zh: AI 音乐应用 Udio 公测上线
+    en: AI music app Udio launches publicly with $10M seed round
+  summary:
+    zh: 2024 年 4 月 10 日，由前 Google DeepMind 研究者创立的 Udio 结束封闭测试并开放公测：用户输入风格描述与歌词后，应用可在不到 40 秒内生成完整混音歌曲，并支持扩展与 remix 编辑；公司同时披露由 a16z 领投的 1,000 万美元种子轮，天使投资人包括 will.i.am、Common、Mike Krieger 与 Oriol Vinyals，测试期间免费用户每月最多可生成 1,200 首歌。
+    en: "On April 10, 2024, Udio, founded by former Google DeepMind researchers, opened its public beta: users enter a style description and lyrics, and the app produces fully mastered tracks in under 40 seconds with extend and remix editing. The company disclosed a $10 million seed round led by a16z with angels including will.i.am, Common, Mike Krieger and Oriol Vinyals; during beta, free users could generate up to 1,200 songs per month."
+  sources:
+    - type: official
+      title: Former Google DeepMind researchers launch Udio, an AI-powered music app (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/former-google-deepmind-researchers-assemble-luminaries-across-music-and-tech-to-launch-udio-a-new-ai-powered-app-that-allows-anyone-to-create-extraordinary-music-in-an-instant-302113166.html
+    - type: news
+      title: New AI-powered “instant” music-making app Udio raises $10m; launches with backing from will.i.am, Common, UnitedMasters, a16z (Music Business Worldwide)
+      url: https://www.musicbusinessworldwide.com/new-ai-powered-instant-music-making-app-udio-raises-10m-launches-with-backing-from-will-i-am-common-unitedmasters-a16z/
+    - type: news
+      title: New AI music generator Udio synthesizes realistic music on demand (Ars Technica)
+      url: https://arstechnica.com/information-technology/2024/04/new-ai-music-generator-udio-synthesizes-realistic-music-on-demand/
 - id: 2024-04-12-xai-grok-1-5v
   date: 2024-04-12
   category: model
@@ -1554,6 +1656,30 @@
     - type: news
       title: Paris-based AI startup Mistral AI raises $640M (TechCrunch)
       url: https://techcrunch.com/2024/06/11/paris-based-ai-startup-mistral-ai-raises-640-million/
+- id: 2024-06-11-arc-prize-launch
+  date: 2024-06-11
+  category: research
+  importance: 4
+  region: us
+  org: ARC Prize Foundation
+  tags:
+    - ARC Prize
+    - ARC-AGI
+    - AGI
+    - 评测
+  title:
+    zh: ARC Prize 启动：100 万美元挑战 ARC-AGI
+    en: ARC Prize launches a $1M+ competition to beat ARC-AGI
+  summary:
+    zh: 2024 年 6 月 11 日，François Chollet 与 Mike Knoop 发起 ARC Prize：在 Kaggle 上设立 100 万美元以上奖金池，公开征集能解决并开源 ARC-AGI 抽象推理基准的方案，要求以最少计算成本实现最高通过率；2024 年赛事未产生大奖（最高分不足 60%），但把 ARC-AGI 推向主流视野，OpenAI o3 等前沿模型随后将其作为公开评测指标。
+    en: "On June 11, 2024, François Chollet and Mike Knoop launched ARC Prize: a $1 million-plus Kaggle competition seeking open-source solutions to the ARC-AGI abstraction-and-reasoning benchmark, rewarding the highest score at the lowest compute cost. No grand prize was awarded in 2024 (the top score was under 60%), but the contest brought ARC-AGI into the mainstream and OpenAI’s o3 and other frontier models later reported scores on it."
+  sources:
+    - type: official
+      title: Announcing ARC Prize (ARC Prize Foundation)
+      url: https://arcprize.org/blog/launch
+    - type: paper
+      title: "ARC Prize 2024: Technical Report (arXiv:2412.04604)"
+      url: https://arxiv.org/abs/2412.04604
 - id: 2024-06-12-luma-dream-machine
   date: 2024-06-12
   category: model
@@ -1750,6 +1876,33 @@
     - type: gov
       title: Complaint, UMG Recordings et al. v. Suno, D. Mass. (filed 06/24/2024)
       url: https://www.riaa.com/wp-content/uploads/2024/06/Suno-complaint-file-stamped20.pdf
+- id: 2024-06-25-evolutionaryscale-esm3
+  date: 2024-06-25
+  category: research
+  importance: 4
+  region: us
+  org: EvolutionaryScale
+  tags:
+    - ESM3
+    - 蛋白质设计
+    - AI for Science
+    - 生成模型
+  title:
+    zh: EvolutionaryScale 发布 98B 蛋白质模型 ESM3
+    en: EvolutionaryScale releases ESM3, a 98B-parameter generative model for proteins
+  summary:
+    zh: 2024 年 6 月 25 日，由前 Meta 蛋白质团队创立的 EvolutionaryScale 发布 ESM3：首个同时以序列、结构、功能三种模态为输入输出的生成式蛋白质语言模型，最大版本 98B 参数，在 27.8 亿个天然蛋白质、7,710 亿 token 上训练，训练算力约 1.07×10²⁴ FLOPs；它生成了与已知荧光蛋白序列一致性仅 58% 的 esmGFP，相当于跨越约 5 亿年进化，公司同时开放 1.4B 参数的 ESM3-open，论文于 2025 年 1 月登上《科学》。
+    en: On June 25, 2024, EvolutionaryScale, founded by Meta’s former protein team, released ESM3—the first generative protein language model reasoning jointly over sequence, structure and function. The largest model has 98 billion parameters, trained on 2.78 billion natural proteins and 771 billion tokens with about 1.07×10²⁴ FLOPs; it generated esmGFP, only 58% identical to the closest known fluorescent protein, equivalent to roughly 500 million years of evolution. The 1.4B ESM3-open was released alongside it, and the paper appeared in Science in January 2025.
+  sources:
+    - type: official
+      title: "ESM3: Simulating 500 million years of evolution with a language model (EvolutionaryScale)"
+      url: https://www.evolutionaryscale.ai/blog/esm3-release
+    - type: paper
+      title: Simulating 500 million years of evolution with a language model (Science)
+      url: https://www.science.org/doi/10.1126/science.ads0018
+    - type: paper
+      title: ESM3 preprint (bioRxiv)
+      url: https://www.biorxiv.org/content/10.1101/2024.07.01.600583v1
 - id: 2024-06-27-google-gemini-1-5-pro-2m
   date: 2024-06-27
   category: model
@@ -2243,6 +2396,30 @@
     - type: news
       title: 大模型“烧钱战”升级：月之暗面被指再获3亿美元融资，估值超200亿元领跑“六小龙”（每日经济新闻）
       url: https://www.nbd.com.cn/articles/2024-08-06/3494728.html
+- id: 2024-08-05-groq-series-d
+  date: 2024-08-05
+  category: business
+  importance: 3
+  region: us
+  org: Groq
+  tags:
+    - Groq
+    - LPU
+    - 推理芯片
+    - 融资
+  title:
+    zh: Groq 完成 6.4 亿美元 D 轮：估值 28 亿
+    en: Groq raises $640M Series D at a $2.8B valuation for LPU inference cloud
+  summary:
+    zh: 2024 年 8 月 5 日，AI 推理芯片公司 Groq 宣布完成 6.4 亿美元 D 轮融资，投后估值 28 亿美元，由 BlackRock Private Equity Partners 管理的基金领投，Neuberger Berman、Type One Ventures、Cisco Investments、KDDI 与三星 Catalyst Fund 等参投；资金将用于扩充基于 LPU 的 tokens-as-a-service 推理云，公司计划到 2025 年第一季度新增部署超过 10.8 万颗 LPU，当时 GroqCloud 开发者已超过 36 万。
+    en: On August 5, 2024, AI inference chip company Groq raised a $640 million Series D at a $2.8 billion valuation, led by funds managed by BlackRock Private Equity Partners with Neuberger Berman, Type One Ventures, Cisco Investments, KDDI and Samsung Catalyst Fund participating. The funds scale its LPU-based tokens-as-a-service cloud; Groq planned to deploy over 108,000 additional LPUs by the end of Q1 2025 and had more than 360,000 developers on GroqCloud.
+  sources:
+    - type: official
+      title: Groq raises $640M to meet soaring demand for fast AI inference (PR Newswire)
+      url: https://www.prnewswire.com/news-releases/groq-raises-640m-to-meet-soaring-demand-for-fast-ai-inference-302214097.html
+    - type: news
+      title: AI chip startup Groq valued at $2.8 bln after latest funding round (Reuters)
+      url: https://www.reuters.com/technology/artificial-intelligence/ai-chip-startup-groq-valued-28-bln-after-latest-funding-round-2024-08-05/
 - id: 2024-08-06-openai-structured-outputs
   date: 2024-08-06
   category: model
@@ -2701,6 +2878,57 @@
     - type: official
       title: 阿里云推出全新AI模型并焕新AI计算基础设施（阿里云新闻稿）
       url: https://www.alibabacloud.com/zh/press-room/alibaba-cloud-unveils-new-ai-models-and-revamped
+- id: 2024-09-20-microsoft-three-mile-island
+  date: 2024-09-20
+  category: compute
+  importance: 4
+  region: us
+  org: Constellation, Microsoft
+  tags:
+    - 微软
+    - Constellation
+    - 核电
+    - 数据中心
+  title:
+    zh: 微软签 20 年核电协议重启三哩岛
+    en: Microsoft signs 20-year nuclear deal to restart Three Mile Island Unit 1
+  summary:
+    zh: 2024 年 9 月 20 日，Constellation 与微软签署 20 年购电协议，将重启宾夕法尼亚州三哩岛核电站 1 号机组（更名为 Crane Clean Energy Center），为微软数据中心提供约 835 兆瓦无碳电力；机组预计 2028 年重新并网，Constellation 计划投资约 16 亿美元，创造 3,400 个直接与间接岗位，并申请将运营许可延长至 2054 年。
+    en: On September 20, 2024, Constellation and Microsoft signed a 20-year power purchase agreement to restart Three Mile Island Unit 1 in Pennsylvania—renamed the Crane Clean Energy Center—providing about 835 MW of carbon-free power for Microsoft data centers. The unit is targeted to return to service in 2028 with roughly $1.6 billion of investment, 3,400 direct and indirect jobs, and a license extension to 2054.
+  sources:
+    - type: official
+      title: Constellation to Launch Crane Clean Energy Center, Restoring Jobs and Carbon-Free Power to The Grid (Constellation)
+      url: https://www.constellationenergy.com/news/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid.html
+    - type: gov
+      title: Crane Restart (U.S. Department of Energy)
+      url: https://www.energy.gov/edf/crane-restart
+    - type: news
+      title: Constellation plans 2028 restart of Three Mile Island unit 1, spurred by Microsoft PPA (Utility Dive)
+      url: https://www.utilitydive.com/news/constellation-three-mile-island-nuclear-power-plant-microsoft-data-center-ppa/727652/
+- id: 2024-09-22-un-global-digital-compact
+  date: 2024-09-22
+  category: policy
+  importance: 4
+  region: global
+  org: United Nations
+  tags:
+    - 联合国
+    - 全球数字契约
+    - AI 治理
+    - 数字合作
+  title:
+    zh: 联合国通过《全球数字契约》
+    en: UN adopts the Global Digital Compact with commitments on AI governance
+  summary:
+    zh: 2024 年 9 月 22 日，联合国未来峰会通过《未来契约》及其附件《全球数字契约》（GDC），193 个会员国承诺弥合数字鸿沟、推进包容性数字治理；在 AI 领域，契约要求设立独立国际 AI 科学小组与全球 AI 治理对话，促进 AI 能力建设、数据治理与数字公共基础设施，并保护人权与儿童在线安全。
+    en: On September 22, 2024, the UN Summit of the Future adopted the Pact for the Future including its Global Digital Compact (GDC), with 193 member states committing to close digital divides and advance inclusive digital governance. On AI, the Compact called for an independent international scientific panel on AI and a global dialogue on AI governance, alongside AI capacity-building, data governance, digital public infrastructure and protection of human rights and children online.
+  sources:
+    - type: gov
+      title: Global Digital Compact (United Nations)
+      url: https://www.un.org/digital-emerging-technologies/global-digital-compact
+    - type: gov
+      title: Global Digital Compact — adopted text (PDF, United Nations)
+      url: https://www.un.org/global-digital-compact/sites/default/files/2024-09/Global%20Digital%20Compact%20-%20English_0.pdf
 - id: 2024-09-24-google-gemini-1-5-002
   date: 2024-09-24
   category: model
@@ -2977,6 +3205,54 @@
     - type: official
       title: "Press release: The Nobel Prize in Chemistry 2024"
       url: https://www.nobelprize.org/prizes/chemistry/2024/press-release/
+- id: 2024-10-14-google-kairos-smr
+  date: 2024-10-14
+  category: compute
+  importance: 4
+  region: us
+  org: Google, Kairos Power
+  tags:
+    - Google
+    - Kairos Power
+    - SMR
+    - 核电
+  title:
+    zh: 谷歌向 Kairos 订购最多 500MW 小型核电
+    en: Google signs first corporate deal to buy power from Kairos Power’s SMR fleet
+  summary:
+    zh: 2024 年 10 月 14 日，Google 与 Kairos Power 签署企业购电协议，从后者开发的小型模块化反应堆（SMR）机组群购买核电：首座 50MW 机组力争 2030 年投运，到 2035 年形成最多 500MW 装机，采用熔盐冷却的 KP-FHR 技术；这是全球首份企业从多座 SMR 机组购电的协议，电力将用于 Google 数据中心。
+    en: "On October 14, 2024, Google signed a corporate power purchase agreement with Kairos Power for electricity from a fleet of small modular reactors (SMRs): a first 50 MW unit targeted online by 2030 and up to 500 MW by 2035 using Kairos’s molten-salt-cooled KP-FHR design. It was the first corporate agreement to buy power from multiple SMR units, intended to supply Google data centers."
+  sources:
+    - type: official
+      title: New nuclear clean energy agreement with Kairos Power (Google)
+      url: https://blog.google/outreach-initiatives/sustainability/google-kairos-power-nuclear-energy-agreement/
+    - type: official
+      title: Google and Kairos Power partner to deploy 500 MW of clean electricity generation (Kairos Power)
+      url: https://kairospower.com/external_updates/google-and-kairos-power-partner-to-deploy-500-mw-of-clean-electricity-generation/
+- id: 2024-10-16-amazon-x-energy-smr
+  date: 2024-10-16
+  category: compute
+  importance: 4
+  region: us
+  org: Amazon, X-energy
+  tags:
+    - 亚马逊
+    - X-energy
+    - SMR
+    - 核电
+  title:
+    zh: 亚马逊领投 X-energy 5 亿美元融资
+    en: Amazon anchors $500M X-energy round and targets 5 GW of SMRs by 2039
+  summary:
+    zh: 2024 年 10 月 16 日，Amazon 宣布领投 X-energy 约 5 亿美元 C-1 轮融资，并合作到 2039 年在美国部署超过 5GW 的 Xe-100 小型模块化核反应堆，为数据中心供电；Amazon 同时向 Energy Northwest 项目投入早期开发资金，并与 Dominion Energy 签署谅解备忘录探索在弗吉尼亚部署 SMR，这是当时规模最大的 SMR 商业化部署目标。
+    en: On October 16, 2024, Amazon anchored an approximately $500 million Series C-1 round in X-energy and agreed to collaborate on bringing more than 5 GW of Xe-100 small modular reactors online in the US by 2039 to power data centers. Amazon also committed direct investment to the Energy Northwest project and signed an MOU with Dominion Energy to explore SMRs in Virginia—the largest commercial SMR deployment target announced to date.
+  sources:
+    - type: official
+      title: Amazon signs agreements for innovative nuclear energy projects (About Amazon)
+      url: https://www.aboutamazon.com/news/sustainability/amazon-nuclear-small-modular-reactor-net-carbon-zero
+    - type: official
+      title: Amazon Invests in X-energy to Support Advanced Small Modular Nuclear Reactors (X-energy)
+      url: https://x-energy.com/news/amazon-invests-in-x-energy-to-support-advanced-small-modular-nuclear-reactors-and-expand-carbon-free-power/
 - id: 2024-10-17-janus
   date: 2024-10-17
   category: research
@@ -3004,6 +3280,33 @@
     - type: repo
       title: deepseek-ai/Janus-1.3B（Hugging Face 模型卡）
       url: https://huggingface.co/deepseek-ai/Janus-1.3B
+- id: 2024-10-17-tsmc-cowos-capacity
+  date: 2024-10-17
+  category: compute
+  importance: 4
+  region: global
+  org: TSMC
+  tags:
+    - 台积电
+    - CoWoS
+    - 先进封装
+    - AI 芯片
+  title:
+    zh: 台积电：CoWoS 产能 2024–2025 连年翻倍
+    en: TSMC says CoWoS advanced packaging capacity will double in 2024 and 2025
+  summary:
+    zh: 2024 年 10 月 17 日，台积电在第三季度法说会上表示，其 CoWoS 先进封装产能将在 2024 年与 2025 年连续两年翻倍，但客户需求仍持续超过供给；当时先进封装约占台积电营收 7%–9%，据 TrendForce 估算，CoWoS 月产能从 2024 年的约 3.5 万–4 万片提升至 2025 年的约 8 万片。CoWoS 是 NVIDIA H100、B200 等 AI 加速器整合 HBM 的关键封装工艺。
+    en: On October 17, 2024, TSMC said on its Q3 earnings call that CoWoS advanced packaging capacity would double in both 2024 and 2025, while demand would still outstrip supply. Advanced packaging was then about 7–9% of TSMC revenue, and TrendForce estimated CoWoS monthly capacity rising from roughly 35,000–40,000 wafers in 2024 to about 80,000 in 2025. CoWoS is the key packaging process integrating HBM with AI accelerators such as NVIDIA’s H100 and B200.
+  sources:
+    - type: official
+      title: TSMC 3Q24 Earnings Call Transcript (TSMC Investor Relations)
+      url: https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2024-10/b474da862d1c24b1aa0c635a9f771261d93d3154/TSMC%203Q24%20Transcript.pdf
+    - type: official
+      title: TSMC Reports Third Quarter EPS of NT$12.54 (TSMC)
+      url: https://pr.tsmc.com/english/news/3180
+    - type: news
+      title: TSMC’s CoWoS Capacity Doubles for Two Years, Still Insufficient (TrendForce)
+      url: https://www.trendforce.com/news/2024/10/21/news-cowos-capacity-doubles-for-two-years-still-insufficient-positive-outlook-for-suppliers/
 - id: 2024-10-22-anthropic-claude-3-5-sonnet-computer-use
   date: 2024-10-22
   category: model
@@ -3316,6 +3619,30 @@
     - type: paper
       title: "Hunyuan-Large: An Open-Source MoE Model with 52 Billion Activated Parameters by Tencent（arXiv:2411.02265）"
       url: https://arxiv.org/abs/2411.02265
+- id: 2024-11-08-frontiermath
+  date: 2024-11-08
+  category: research
+  importance: 4
+  region: us
+  org: Epoch AI
+  tags:
+    - FrontierMath
+    - Epoch AI
+    - 数学推理
+    - 评测
+  title:
+    zh: Epoch AI 发布 FrontierMath 数学基准
+    en: Epoch AI releases FrontierMath, a benchmark of unpublished research-level math problems
+  summary:
+    zh: 2024 年 11 月 8 日，研究机构 Epoch AI 发布 FrontierMath：由 60 多位数学家编写、尚未公开的数百道原创数学题，覆盖数论、代数几何、组合学、分析等从高年级本科到研究前沿的领域，答案可程序化验证；发布时主流模型解题率不足 2%，OpenAI 随后公布的 o3 在早期版本上达到 25.2%，基准后来扩展出更难的 Tier 4。
+    en: "On November 8, 2024, research nonprofit Epoch AI released FrontierMath: hundreds of unpublished original problems written by more than 60 mathematicians across number theory, algebraic geometry, combinatorics and analysis, from advanced undergraduate to research level, with programmatically verifiable answers. Leading models solved under 2% at launch; OpenAI later reported 25.2% for o3 on an early version, and the benchmark later added a harder Tier 4."
+  sources:
+    - type: official
+      title: "FrontierMath: Benchmarking AI against advanced mathematical research (Epoch AI)"
+      url: https://epoch.ai/frontiermath
+    - type: paper
+      title: "FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI (arXiv:2411.04872)"
+      url: https://arxiv.org/abs/2411.04872
 - id: 2024-11-12-baidu-world-2024
   date: 2024-11-12
   category: model

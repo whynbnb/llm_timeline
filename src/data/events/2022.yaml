@@ -246,6 +246,33 @@
     - type: repo
       title: CompVis/stable-diffusion (GitHub)
       url: https://github.com/CompVis/stable-diffusion
+- id: 2022-09-21-openai-whisper
+  date: 2022-09-21
+  category: opensource
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - Whisper
+    - 语音识别
+    - 开源
+    - ASR
+  title:
+    zh: OpenAI 开源 Whisper 语音识别模型
+    en: OpenAI open-sources Whisper, a multilingual speech recognition model
+  summary:
+    zh: 2022 年 9 月 21 日，OpenAI 开源 Whisper 自动语音识别模型与推理代码：模型在 68 万小时多语言、多任务网络音频上训练，其中约三分之一为非英语（11.7 万小时覆盖 96 种其他语言），采用编码器-解码器 Transformer 处理 30 秒音频块，可完成转写、语种识别、时间戳与英译；零样本评测中相比专门模型错误率降低约 50%，代码与权重以 MIT 许可发布。
+    en: On September 21, 2022, OpenAI open-sourced Whisper, an automatic speech recognition model and inference code trained on 680,000 hours of multilingual, multitask web audio—about a third non-English, including 117,000 hours across 96 other languages. An encoder-decoder Transformer processes 30-second audio chunks for transcription, language identification, timestamps and translation into English; in zero-shot evaluations it made roughly 50% fewer errors than specialized models, with code and weights released under the MIT license.
+  sources:
+    - type: official
+      title: Introducing Whisper (OpenAI)
+      url: https://openai.com/index/whisper/
+    - type: repo
+      title: "openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision (GitHub)"
+      url: https://github.com/openai/whisper
+    - type: paper
+      title: Robust Speech Recognition via Large-Scale Weak Supervision (OpenAI)
+      url: https://cdn.openai.com/papers/whisper.pdf
 - id: 2022-09-29-meta-make-a-video
   date: 2022-09-29
   category: research
@@ -360,6 +387,33 @@
     - type: repo
       title: langchain-ai/langchain (GitHub)
       url: https://github.com/langchain-ai/langchain
+- id: 2022-11-01-meta-esmfold-atlas
+  date: 2022-11-01
+  category: research
+  importance: 4
+  region: us
+  org: Meta AI
+  tags:
+    - ESMFold
+    - 蛋白质折叠
+    - ESM Atlas
+    - AI for Science
+  title:
+    zh: Meta 发布 ESMFold 与 6.17 亿蛋白结构图谱
+    en: Meta releases ESMFold and a 617-million-protein metagenomic structure atlas
+  summary:
+    zh: 2022 年 11 月 1 日，Meta AI 发布基于 ESM-2 语言模型的 ESMFold 蛋白质结构预测模型与 ESM 宏基因组图谱：预测了 6.17 亿个宏基因组蛋白质序列的结构，其中超过 2.25 亿个为高置信度；ESMFold 无需多序列比对，推理速度最高比 AlphaFold2 快约 60 倍，相关论文于 2023 年 3 月发表于《科学》。
+    en: "On November 1, 2022, Meta AI released ESMFold, a protein-structure prediction model built on the ESM-2 language model, and the ESM Metagenomic Atlas: structures for 617 million metagenomic protein sequences, more than 225 million predicted with high confidence. ESMFold needs no multiple sequence alignment and runs up to about 60x faster than AlphaFold2; the work was published in Science in March 2023."
+  sources:
+    - type: official
+      title: "ESM Metagenomic Atlas: The first view of the “dark matter” of the protein universe (Meta AI)"
+      url: https://ai.meta.com/blog/protein-folding-esmfold-metagenomics/
+    - type: paper
+      title: Evolutionary-scale prediction of atomic-level protein structure with a language model (Science)
+      url: https://www.science.org/doi/10.1126/science.ade2574
+    - type: news
+      title: AlphaFold’s new rival? Meta AI predicts shape of 600 million proteins (Nature)
+      url: https://www.nature.com/articles/d41586-022-03539-1
 - id: 2022-11-30-chatgpt
   date: 2022-11-30
   category: model
