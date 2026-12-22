@@ -367,6 +367,36 @@
       verified: 2026-12-22
       archive: https://web.archive.org/web/2026/https://www.reuters.com/technology/micron-starts-mass-production-its-memory-chips-use-nvidias-ai-semiconductors-2024-02-26/
       status: blocked
+- id: 2024-02-27-samsung-hbm3e-12h
+  date: 2024-02-27
+  category: compute
+  importance: 3
+  region: kr
+  org: Samsung Electronics
+  tags:
+    - 三星
+    - HBM3E
+    - HBM
+    - 存储
+  title:
+    zh: 三星开发全球首款 36GB HBM3E 12H
+    en: Samsung develops the industry’s first 36GB 12-high HBM3E
+  summary:
+    zh: 2024 年 2 月 27 日，三星宣布开发出全球首款 12 层堆叠 HBM3E 12H：容量 36GB、带宽最高 1,280GB/s，均较 HBM3 8H 提升 50% 以上；采用先进 TC NCF 封装技术使 12 层产品保持与 8 层相同的高度，芯片间隙缩至 7μm、垂直密度提升逾 20%，并已向客户送样、计划 2024 年上半年量产。三星内部模拟显示，相比 HBM3 8H，AI 训练平均速度可提升 34%，推理并发用户数可扩大 11.5 倍以上。
+    en: On February 27, 2024, Samsung announced the industry’s first 12-stack HBM3E (HBM3E 12H), with 36GB capacity and up to 1,280GB/s bandwidth—both over 50% higher than HBM3 8H. Its advanced TC NCF packaging keeps 12 layers at the same height as 8-layer packages with a 7μm die gap and over 20% higher vertical density; sampling began with mass production slated for the first half of 2024. Samsung’s internal simulations estimated 34% faster average AI training and more than 11.5x as many concurrent inference users versus HBM3 8H.
+  sources:
+    - type: official
+      title: Samsung Develops Industry-First 36GB HBM3E 12H DRAM (Samsung Semiconductor Newsroom)
+      url: https://news.samsungsemiconductor.com/global/samsung-develops-industry-first-36gb-hbm3e-12h-dram/
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://news.samsungsemiconductor.com/global/samsung-develops-industry-first-36gb-hbm3e-12h-dram/
+      status: ok
+    - type: official
+      title: Samsung Develops Industry-First 36GB HBM3E 12H DRAM (Samsung Global Newsroom)
+      url: https://news.samsung.com/global/samsung-develops-industry-first-36gb-hbm3e-12h-dram
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://news.samsung.com/global/samsung-develops-industry-first-36gb-hbm3e-12h-dram
+      status: ok
 - id: 2024-02-29-figure-675m-series-b
   date: 2024-02-29
   category: business

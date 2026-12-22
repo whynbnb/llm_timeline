@@ -1207,6 +1207,48 @@
     - type: official
       title: "Google DeepMind: Gemini 3.1 Pro Model Card"
       url: https://deepmind.google/models/model-cards/gemini-3-1-pro/
+- id: 2026-02-19-india-ai-impact-summit
+  date: 2026-02-19
+  category: policy
+  importance: 4
+  region: in
+  org: Government of India
+  tags:
+    - 印度
+    - AI 治理
+    - 全球南方
+    - 新德里宣言
+  title:
+    zh: 印度 AI 影响力峰会通过《新德里宣言》
+    en: India AI Impact Summit adopts the New Delhi Declaration on AI Impact
+  summary:
+    zh: 2026 年 2 月 16–21 日，首届在“全球南方”举办的 AI 影响力峰会在新德里 Bharat Mandapam 举行，100 多个国家、22 位国家元首或政府首脑及约 10 个国际组织参会；2 月 19 日通过的《新德里宣言》获 92 个国家和国际组织背书，围绕民主化 AI 资源、经济增长与社会公益、可信 AI、AI for Science、社会赋权、人力资本、韧性高效 AI 七项支柱提出自愿性合作框架，13 家主要模型厂商签署 New Delhi Frontier AI Impact Commitments，并宣布 Trusted AI Commons、AI for Science 机构网络等举措。
+    en: From February 16–21, 2026, the first AI summit held in the Global South took place at Bharat Mandapam in New Delhi, drawing more than 100 countries, 22 heads of state or government and about 10 international organizations. The New Delhi Declaration on AI Impact, adopted on February 19 and endorsed by 92 countries and international organizations, set out a voluntary framework across seven pillars—democratizing AI resources, economic growth and social good, secure and trusted AI, AI for science, access for social empowerment, human capital, and resilient and efficient AI. Thirteen leading model providers signed the New Delhi Frontier AI Impact Commitments, alongside initiatives such as the Trusted AI Commons and an International Network of AI for Science Institutions.
+  sources:
+    - type: gov
+      title: AI Impact Summit 2026 concludes with adoption of New Delhi Declaration (PIB)
+      url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+      status: ok
+    - type: gov
+      title: "India – AI Impact Summit 2026: outcomes and initiatives (PIB)"
+      url: https://pib.gov.in/PressReleasePage.aspx?PRID=2238195
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://pib.gov.in/PressReleasePage.aspx?PRID=2238195
+      status: ok
+    - type: gov
+      title: AI Impact Summit Declaration, New Delhi, February 18–19, 2026 (Ministry of External Affairs)
+      url: https://www.mea.gov.in/bilateral-documents.htm?dtl%2F40809%2FAI_Impact_Summit_Declaration_New_Delhi_February_18__19_2026=
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.mea.gov.in/bilateral-documents.htm?dtl%2F40809%2FAI_Impact_Summit_Declaration_New_Delhi_February_18__19_2026=
+      status: blocked
+  details:
+    policy:
+      jurisdiction: India / Global (92 endorsing countries and organizations)
+      status: voluntary
+      effectiveDate: 2026-02-19
+      note: 《新德里宣言》不具约束力，围绕七项支柱提出自愿合作框架；13 家模型厂商签署 New Delhi Frontier AI Impact Commitments
 - id: 2026-02-23-openai-gpt-realtime-1-5
   date: 2026-02-23
   category: model
@@ -4186,6 +4228,46 @@
     - type: repo
       title: Tencent-Hunyuan/Hy3 (GitHub)
       url: https://github.com/Tencent-Hunyuan/Hy3
+- id: 2026-07-06-un-global-dialogue-ai-governance
+  date: 2026-07-06
+  category: policy
+  importance: 4
+  region: global
+  org: United Nations
+  tags:
+    - 联合国
+    - AI 治理
+    - 全球对话
+    - 科学小组
+  title:
+    zh: 首届联合国全球 AI 治理对话在日内瓦举行
+    en: First UN Global Dialogue on AI Governance convenes in Geneva
+  summary:
+    zh: 2026 年 7 月 6–7 日，首届联合国全球 AI 治理对话在日内瓦举行，由萨尔瓦多与爱沙尼亚常驻代表共同主持，吸引 163 个国家代表团、6 位国家元首或政府首脑、60 多位部长和 1,000 多个利益相关方实体、共 3,000 多名参与者；独立国际 AI 科学小组在会上首次公开呈报初步报告，指出能力、风险与治理方面的证据缺口，并计划发布环境、儿童安全、治理工具有效性等专题简报，第二届对话将于 2027 年 5 月在纽约举行。
+    en: On July 6–7, 2026, the inaugural UN Global Dialogue on AI Governance met in Geneva, co-chaired by the permanent representatives of El Salvador and Estonia, with delegations from 163 countries, six heads of state or government, more than 60 ministers and over 1,000 stakeholder entities—over 3,000 participants in total. The Independent International Scientific Panel on AI presented its first public preliminary report, identifying evidence gaps on capabilities, risks and governance and planning thematic briefs on the environment, child safety and governance effectiveness; the second Dialogue will be held in New York in May 2027.
+  sources:
+    - type: gov
+      title: Co-Chairs’ summary of the inaugural UN Global Dialogue on AI Governance (PDF, United Nations)
+      url: https://www.un.org/global-dialogue-ai-governance/sites/default/files/2026-09/ai_dialogue_co-chairs_summary.pdf
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.un.org/global-dialogue-ai-governance/sites/default/files/2026-09/ai_dialogue_co-chairs_summary.pdf
+      status: ok
+    - type: gov
+      title: Preliminary Report of the Independent International Scientific Panel on AI (United Nations)
+      url: https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report
+      status: ok
+    - type: gov
+      title: Secretary-General, at First Global Dialogue on Artificial Intelligence, Stresses Safety, Human Rights, Transparency (UN Meetings Coverage)
+      url: https://press.un.org/en/2026/sgsm23211.doc.htm
+      verified: 2026-12-22
+      archive: https://web.archive.org/web/2026/https://press.un.org/en/2026/sgsm23211.doc.htm
+      status: blocked
+  details:
+    policy:
+      jurisdiction: Global (United Nations)
+      note: 依据 A/RES/79/325 设立的年度对话；首届在日内瓦举行，科学小组初步报告首次公开呈报
 - id: 2026-07-07-meta-muse-image-video
   date: 2026-07-07
   category: model

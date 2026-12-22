@@ -13,12 +13,12 @@
 
 ## 数据概览
 
-**1029 条事件 · 2112 条来源链接 · 85% 为一手资料**（截至 2026-12-22）
+**1032 条事件 · 2120 条来源链接 · 85% 为一手资料**（截至 2026-12-22）
 
-- **年份：** 2023（122）· 2024（186）· 2025（279）· 2026（347）· 1986–2022 历史奠基（95）
-- **分类：** 模型与产品 427 · 研究与论文 145 · 开源与工具 186 · 融资与商业 127 · 政策与安全 92 · 算力与硬件 52
-- **地区：** 美国 598 · 中国 322 · 英国 51 · 欧盟 27 · 全球 16 · 加拿大 8 · 韩国 3 · 日本 2 · 印度 2
-- **来源：** 官方博客/公告 1136 · 论文 230 · 代码仓库 279 · 媒体报道 313 · 政府与监管文件 113 · 交易所文件 41
+- **年份：** 2023（122）· 2024（187）· 2025（279）· 2026（349）· 1986–2022 历史奠基（95）
+- **分类：** 模型与产品 427 · 研究与论文 145 · 开源与工具 186 · 融资与商业 127 · 政策与安全 94 · 算力与硬件 53
+- **地区：** 美国 598 · 中国 322 · 英国 51 · 欧盟 27 · 全球 17 · 加拿大 8 · 韩国 4 · 印度 3 · 日本 2
+- **来源：** 官方博客/公告 1138 · 论文 230 · 代码仓库 279 · 媒体报道 313 · 政府与监管文件 119 · 交易所文件 41
 - **重点覆盖：** Google / DeepMind、OpenAI、Anthropic、Meta、DeepSeek、xAI（Grok）、月之暗面（Kimi）、MiniMax、智谱（GLM）、小米（MiMo）、阿里（Qwen 通义千问）、腾讯（混元 Hy）、百度（文心 ERNIE），以及 Cohere、Perplexity、Thinking Machines Lab、Sakana AI、Sarvam AI、Scale AI 与视频和图像生成（Sora、Veo、Midjourney、FLUX、Runway、Seedance、Seedream、Kling、Wan、Vidu）—— 2023–2026 全部模型版本与关键事件
 - **编码 Agent 与 IDE：** 官方里程碑覆盖 OpenAI、Anthropic、Google、GitHub、AWS、JetBrains 与 Replit（Operator、deep research、ChatGPT agent、Agents SDK、MCP、Claude Code 及网页版/Agent Teams、Codex CLI、Symphony、GitHub Copilot CLI / coding agent / Agent HQ、Cursor 2.0 / 3 / CLI、Kiro、Junie、Replit Agent 3、Antigravity 2.0 / CLI、A2A），第三方工具收录 Aider、LangChain、AutoGPT、Cline、OpenHands、Goose、Devin 2.0、Windsurf、Warp、Roo Code、Kilo Code、Continue、Conductor、Dify、Coze、OpenCode、Orca、T3 Code、Pi、Amp、Crush、Mistral Vibe、Herdr、Trae 2.0 / SOLO、Qoder、Kimi CLI / Kimi Code、Factory Droid 等，并覆盖 ACP 协议/注册表、编码 Agent 安全事件（Claude Code npm 源码泄漏、Cline CLI 与 Tensorlake npm 攻击）以及 ChatGPT / Claude 桌面端、Open WebUI、LobeChat、Cherry Studio、Chatbox 等 Chat 客户端
 - **个人与办公 Agent：** 腾讯 WorkBuddy（上线、全球化、企业版、Buddy One 与 90 亿次任务）、QClaw（全量公测与停运）、Marvis（操作系统级助手与四大 AI 管家），阿里 QoderWork、千问办公 2.0 与千问 Personal Agent，字节跳动豆包工作（发布、日活 800 万 / 企业 ARR 20 亿元、日活 1200 万 / 飞书与豆包工作 ARR 65 亿元）、百度搭子，智谱 AutoGLM 1.0 / 2.0 / 开源，Kimi OK Computer 与 Kimi Work，以及扣子空间、OpenClaw 转入基金会与 Peter Steinberger 加入 OpenAI
@@ -26,10 +26,10 @@
 - **AI 搜索、浏览器与消费级助手：** 微软新 Bing / Bing Chat 与 Prometheus、Google AI Overviews 与 Project Astra、OpenAI SearchGPT 与 ChatGPT Atlas、ChatGPT Plus / iOS 应用 / 企业版 / GPT Store、亚马逊 Alexa+、Apple Intelligence 上线、苹果与 Google 的 Gemini 合作、Siri AI 发布与测试，以及 QuestMobile 统计的豆包、DeepSeek、腾讯元宝、千问、Kimi 等中国 AI 应用里程碑
 - **具身智能、机器人与自动驾驶：** RT-2、Physical Intelligence π0、Figure Helix、Gemini Robotics、Figure 超 10 亿美元 C 轮与 Figure 03 进驻宝马工厂、特斯拉奥斯汀 Robotaxi 与 Optimus 量产、Waymo 160 亿美元融资与每周 50 万次付费出行、百度萝卜快跑迪拜全无人商业化，以及 World Labs Marble
 - **企业与垂直 Agent：** Salesforce Agentforce、Glean（72 亿美元）、Harvey（50 亿美元法律 AI）、Sierra（100 亿美元客服 Agent）与 Abridge（53 亿美元医疗记录 AI），以及 OpenAI Instant Checkout 与 Agentic Commerce Protocol
-- **AI 治理、安全与国际规则：** 欧盟 AI 法案草案与通用 AI 行为准则 / 义务、白宫《AI 权利法案》蓝图、NIST AI 风险管理框架 1.0、AI 灭绝风险声明、Frontier Model Forum、联合国大会首份 AI 决议、《全球数字契约》与独立国际 AI 科学小组 / 全球 AI 治理对话、英国 AI 安全研究所、G7 广岛进程行为准则、日本《AI 推进法》、印度 AI 治理准则、Getty Images 诉 Stability AI 与 Authors Guild 诉 OpenAI、AI 首尔峰会前沿安全承诺、欧洲委员会 AI 框架公约、《国际 AI 安全报告》、美国 EO 14179、OpenAI GPT-4o 谄媚更新回滚，以及 Anthropic 披露首例 AI 编排网络间谍行动
+- **AI 治理、安全与国际规则：** 欧盟 AI 法案草案与通用 AI 行为准则 / 义务、白宫《AI 权利法案》蓝图、NIST AI 风险管理框架 1.0、AI 灭绝风险声明、Frontier Model Forum、联合国大会首份 AI 决议、《全球数字契约》、独立国际 AI 科学小组与首届联合国全球 AI 治理对话、印度 AI 影响力峰会与《新德里宣言》、英国 AI 安全研究所、G7 广岛进程行为准则、日本《AI 推进法》、印度 AI 治理准则、Getty Images 诉 Stability AI 与 Authors Guild 诉 OpenAI、AI 首尔峰会前沿安全承诺、欧洲委员会 AI 框架公约、《国际 AI 安全报告》、美国 EO 14179、OpenAI GPT-4o 谄媚更新回滚，以及 Anthropic 披露首例 AI 编排网络间谍行动
 - **AI 音频、音乐与可穿戴硬件：** OpenAI Whisper、Suno v3 与 54 亿美元融资 / 华纳音乐和解、Udio 上线、ElevenLabs 33 亿美元估值融资、Meta Ray-Ban Display、小米 AI 眼镜与阿里夸克 AI 眼镜
 - **AI for Science：** Meta 的 ESMFold 与 6.17 亿蛋白宏基因组图谱、DeepMind 的 GraphCast、EvolutionaryScale 的 ESM3、AlphaFold 3、GNoME 与 Co-Scientist，以及 Isomorphic Labs 的 6 亿、21 亿与 50 亿美元融资与 AI 制药管线
-- **算力供应链与能源：** 美光与 SK 海力士 HBM3E 量产、台积电 CoWoS 产能连续翻倍、微软与 Constellation 重启三哩岛、Google 与 Kairos Power、Amazon 与 X-energy 的 SMR 协议、Meta 与 Constellation 的 1,121 MW 核电协议、博通 100 亿美元定制 XPU 订单、Groq 6.4 亿美元融资、特斯拉 Cybercab 投产与 Agility Robotics 纳斯达克上市
+- **算力供应链与能源：** 美光、SK 海力士与三星 HBM3E 显存、台积电 CoWoS 产能连续翻倍、微软与 Constellation 重启三哩岛、Google 与 Kairos Power、Amazon 与 X-energy 的 SMR 协议、Meta 与 Constellation 的 1,121 MW 核电协议、博通 100 亿美元定制 XPU 订单、Groq 6.4 亿美元融资、特斯拉 Cybercab 投产与 Agility Robotics 纳斯达克上市
 - **评测与基准：** GPQA、Epoch AI 的 FrontierMath、LMSYS Chatbot Arena / LMArena、ARC Prize、METR 任务时界论文，以及斯坦福 HAI《AI 指数 2025》与《AI 指数 2026》
 - **历史脉络（1986–2022，95 条）：** 反向传播、LSTM、LeNet、CUDA 与 GPU 通用计算、ImageNet、AlexNet、ResNet、Transformer（Attention Is All You Need）、BERT、GPT-1/2/3、Chinchilla、InstructGPT、ChatGPT、Stable Diffusion、LangChain、Google 收购 DeepMind、AlphaGo Zero、AlphaFold 赢得 CASP13、LaMDA、Anthropic 1.24 亿美元成立、悟道 2.0、欧盟 AI 法案草案等，70 条来源为论文
 
@@ -47,7 +47,7 @@
 - **时间线与卡片视图**（`/`、`/en/`）：年/月分组（1986–2026）、里程碑卡片横跨两列、详情弹层展示全部来源、全文搜索（标题、公司、标签、来源链接与结构化字段，支持 `/` 与 `⌘/Ctrl+K`）、多选筛选（分类、地区、年份、重要度、来源类型与“仅一手”）、热门主题与公司快捷筛选、可点击 `#标签` 与机构名、动态统计、深/浅色主题。
 - **结构化字段与来源追溯**：详情视图会展示可选的结构化信息——模型参数（总参数 / 激活参数）、上下文长度、模态、许可证、权重是否开放、API 价格、版本阶段；基准分数；融资 / 交易条款（轮次、金额、投前 / 投后估值、投资方、股权比例）；政策适用辖区、法律状态与生效日期；来源核验日期与 Wayback 存档链接；以及更新 / 纠错日志。同样字段会随 JSON 导出，并在 CSV 的 `details_json` 列中提供。
 - **分享与导出**：详情支持 `#event-<id>` 深链与复制链接；时间线搜索、筛选、视图与排序状态写入 URL；提供 JSON/CSV 导出（`/data/events.json`、`/data/events.csv`）与中英文 RSS（`/feed.xml`、`/en/feed.xml`），并包含 favicon、Open Graph、sitemap 与 robots。
-- **可缩放时间轴**（`/axis/`、`/en/axis/`）：Canvas 绘制 1029 个事件点，默认打开最近十年（2017–2026）视野，支持平滑缩放/平移、自适应刻度（5 年 → 小时）、缩略图、悬停提示、支持深链、复制链接与结构化信息的详情面板、**分类泳道 / 混合**点位模式、简化筛选栏，以及 1986 → 2026 正序「快速定位」；「全览」可查看 1986 年以来的完整跨度。
+- **可缩放时间轴**（`/axis/`、`/en/axis/`）：Canvas 绘制 1032 个事件点，默认打开最近十年（2017–2026）视野，支持平滑缩放/平移、自适应刻度（5 年 → 小时）、缩略图、悬停提示、支持深链、复制链接与结构化信息的详情面板、**分类泳道 / 混合**点位模式、简化筛选栏，以及 1986 → 2026 正序「快速定位」；「全览」可查看 1986 年以来的完整跨度。
 - **全局“今天”**：在顶栏设定“今天”是哪一天，全站只显示该日期及之前的事件与事件点，之后的内容全部隐藏；时间轴会画出截止线并自动定位，统计与筛选计数同步更新。设置会记住并跨页面 / 语言保留（也可用 `?asof=YYYY-MM-DD` 打开归档快照）。
 - **离线可用**：构建后直接双击 `dist/index.html` 即可打开 —— CSS 全部内联，站内链接均为相对路径。
 
