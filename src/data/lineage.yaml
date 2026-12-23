@@ -39,6 +39,7 @@
         - { event: 2026-10-26-openai-gpt-6-1-terra, label: GPT-6.1 Terra }
         - { event: 2026-11-17-gpt-6-2-astra-sol, label: GPT-6.2 Astra / Sol }
         - { event: 2026-12-11-gpt-6-3-astra, label: GPT-6.3 Astra }
+        - { event: 2026-12-21-openai-voyager-gpt-ada, label: GPT-Ada (Voyager) }
     - id: reasoning
       name: { zh: o 系列推理模型, en: o-series reasoning models }
       note:
@@ -75,6 +76,7 @@
         - { event: 2026-08-10-openai-gpt-5-6-cyber, label: GPT-5.6-Cyber }
         - { event: 2026-11-05-openai-gpt-6-cyber, label: GPT-6 Cyber }
         - { event: 2026-12-01-openai-gpt-6-2-cyber, label: GPT-6.2 Cyber }
+        - { event: 2026-12-21-openai-gpt-6-2-cyber-release, label: GPT-6.2 Cyber (Daybreak) }
     - id: rosalind
       name: { zh: Rosalind 生命科学分支, en: Rosalind life-science branch }
       note:
@@ -144,6 +146,7 @@
         - { event: 2026-07-08-openai-gpt-live, label: GPT-Live }
         - { event: 2026-07-28-openai-gpt-transcribe, label: GPT-Transcribe }
         - { event: 2026-10-15-openai-gpt-live-1-1, label: GPT-Live 1.1 }
+        - { event: 2026-12-18-openai-gpt-live-1-2, label: GPT-Live 1.2 }
 
 - id: anthropic-claude
   name: { zh: Anthropic Claude 各系列, en: Anthropic Claude series }
@@ -175,6 +178,7 @@
         - { event: 2026-05-28-claude-opus-4-8, label: Claude Opus 4.8 }
         - { event: 2026-07-24-claude-opus-5, label: Claude Opus 5 }
         - { event: 2026-09-22-claude-opus-5-5, label: Claude Opus 5.5 }
+        - { event: 2026-12-21-anthropic-claude-opus-5-6-sonnet-5-6, label: Claude Opus 5.6 }
     - id: sonnet
       name: { zh: Sonnet 均衡分支, en: Sonnet balanced branch }
       nodes:
@@ -187,6 +191,7 @@
         - { event: 2026-02-17-claude-sonnet-4-6, label: Claude Sonnet 4.6 }
         - { event: 2026-06-30-claude-sonnet-5, label: Claude Sonnet 5 }
         - { event: 2026-09-28-claude-sonnet-5-5, label: Claude Sonnet 5.5 }
+        - { event: 2026-12-21-anthropic-claude-opus-5-6-sonnet-5-6, label: Claude Sonnet 5.6 }
     - id: haiku
       name: { zh: Haiku 轻量分支, en: Haiku lightweight branch }
       nodes:
@@ -250,14 +255,15 @@
     - id: gemini-4
       name: { zh: Gemini 4 代际, en: Gemini 4 generation }
       note:
-        zh: Gemini 4 代际内定位不同的模型（Argon / Carbon / Hydrogen / Neon / Titanium），按发布时间排列。
-        en: Distinct Gemini 4 models positioned for different workloads (Argon, Carbon, Hydrogen, Neon, Titanium), listed in release order.
+        zh: Gemini 4 代际内定位不同的模型（Argon / Carbon / Hydrogen / Neon / Titanium / Helium），按发布时间排列。
+        en: Distinct Gemini 4 models positioned for different workloads (Argon, Carbon, Hydrogen, Neon, Titanium, Helium), listed in release order.
       nodes:
         - { event: 2026-10-13-gemini-4-argon, label: Gemini 4 Argon }
         - { event: 2026-10-28-google-gemini-4-carbon, label: Gemini 4 Carbon }
         - { event: 2026-11-12-google-gemini-4-hydrogen, label: Gemini 4 Hydrogen }
         - { event: 2026-11-18-google-gemini-4-neon, label: Gemini 4 Neon }
         - { event: 2026-12-16-google-gemini-titanium, label: Gemini Titanium }
+        - { event: 2026-12-18-google-gemini-helium, label: Gemini Helium }
     - id: live-voice
       name: { zh: Live / TTS / Transcribe 语音分支, en: Live / TTS / Transcribe voice branch }
       note:
@@ -478,6 +484,7 @@
       nodes:
         - { event: 2026-08-10-muse-glimmer, label: Muse Glimmer (30B) }
         - { event: 2026-10-15-meta-muse-spark-open, label: Muse Spark Open (816B) }
+        - { event: 2026-12-18-meta-muse-glimmer-1-5, label: Muse Glimmer 1.5 }
     - id: media
       name: { zh: Muse 图像与视频, en: Muse image & video }
       nodes:
@@ -492,6 +499,7 @@
         - { event: 2026-09-01-muse-voice-transcribe, label: Muse Voice Transcribe }
         - { event: 2026-09-23-muse-realtime-avatar, label: Muse Realtime Avatar }
         - { event: 2026-11-05-muse-voice-avatars, label: Muse Voice Avatars }
+        - { event: 2026-12-17-meta-muse-realtime-voice, label: Muse Realtime Voice }
 
 - id: meta-sam
   name: { zh: Meta SAM 分割模型, en: Meta SAM segmentation models }
@@ -781,6 +789,8 @@
         - { event: 2025-07-27-tencent-hunyuanworld-1-0, label: HunyuanWorld 1.0 }
         - { event: 2025-09-28-tencent-hunyuanimage-3-0, label: HunyuanImage 3.0 }
         - { event: 2025-11-20-tencent-hunyuanvideo-1-5, label: HunyuanVideo 1.5 }
+        - { event: 2026-12-17-tencent-hunyuan-image-3-5, label: Hy Image 3.5 }
+        - { event: 2026-12-22-tencent-hunyuan-hy-world-3, label: Hy World 3 }
 
 - id: zhipu-glm
   name: { zh: 智谱 GLM 系列, en: Zhipu GLM series }
@@ -834,6 +844,7 @@
         - { event: 2026-06-12-moonshot-kimi-k2-7-code, label: Kimi K2.7 Code }
         - { event: 2026-07-17-moonshot-kimi-k3-open-weights, label: Kimi K3 }
         - { event: 2026-10-23-moonshot-kimi-k3-1-pro, label: Kimi K3.1 Pro }
+        - { event: 2026-12-22-moonshot-kimi-k3-2-flash, label: Kimi K3.2 Flash }
     - id: linear
       name: { zh: Kimi Linear 架构分支, en: Kimi Linear architecture branch }
       nodes:
@@ -951,6 +962,13 @@
       nodes:
         - { event: 2024-07-24-mistral-large-2, label: Mistral Large 2 }
         - { event: 2026-10-29-mistral-large-4-open-weights, label: Mistral Large 4 }
+    - id: mistral-5
+      name: { zh: Mistral 5 系列, en: Mistral 5 series }
+      note:
+        zh: 与 NVIDIA 联合预训练的 Mistral 5 开放权重预览系列（NemoChonks）。
+        en: Mistral 5 open-weight preview series (the NemoChonks) co-pretrained with NVIDIA.
+      nodes:
+        - { event: 2026-12-17-mistral-5-flash-nano, label: Mistral 5 Flash / Nano }
 
 - id: midjourney
   name: { zh: Midjourney 图像模型, en: Midjourney image models }
@@ -1052,3 +1070,16 @@
       nodes:
         - { event: 2025-07-31-step-3-open-source, label: Step 3 }
         - { event: 2026-12-08-stepx-neo-wechat-a2a, label: STEPX Neo }
+- id: thinking-machines
+  name:
+    zh: Thinking Machines Inkling
+    en: Thinking Machines Inkling
+  org: Thinking Machines Lab
+  summary:
+    zh: Inkling 实时交互模型系列，主打持续感知、并行输出与实时协作。
+    en: The Inkling real-time interaction model series for continuous perception, parallel output and live collaboration.
+  tracks:
+    - id: interaction
+      name: { zh: Inkling Interaction 分支, en: Inkling Interaction branch }
+      nodes:
+        - { event: 2026-12-17-thinking-machines-inkling-interaction, label: Inkling Interaction }
