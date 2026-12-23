@@ -432,7 +432,10 @@ const clientI18n = {
         })
         .sort((a, b) => a.t - b.t);
       const TOTAL = events.length;
-      const MILESTONES = events.filter((e) => e.importance === 5);
+      // Two reference landmarks: Transformer (2017-06-12) and ChatGPT (2022-11-30).
+      const KEY_TIMES = ['2017-06-12', '2022-11-30']
+        .map((date) => ({ date, t: Date.UTC(+date.slice(0, 4), +date.slice(5, 7) - 1, +date.slice(8, 10)) }))
+        .sort((a, b) => a.t - b.t);
 
       const firstYear = new Date(events[0].t).getUTCFullYear();
       const lastYear = new Date(events[events.length - 1].t).getUTCFullYear();
@@ -937,33 +940,23 @@ const clientI18n = {
           }
         }
 
-        // milestone reference lines: one vertical guide per visible level-5 date
+        // reference lines for the two key time points
         const milestoneMarks = [];
-        {
-          const seenDates = new Set();
-          for (const e of MILESTONES) {
-            if (!isVisible(e)) continue;
-            if (seenDates.has(e.date)) continue;
-            seenDates.add(e.date);
-            if (e.t < vs || e.t > ve) continue;
-            const x = xOf(e.t);
-            if (x < plotL || x > plotR) continue;
-            milestoneMarks.push({ x, date: e.date });
-          }
+        for (const k of KEY_TIMES) {
+          if (state.asOf && k.date > state.asOf) continue;
+          if (k.t < vs || k.t > ve) continue;
+          const x = xOf(k.t);
+          if (x < plotL || x > plotR) continue;
+          milestoneMarks.push({ x, date: k.date });
         }
         if (milestoneMarks.length) {
-          const avgGap = plotW / milestoneMarks.length;
-          const fade = avgGap >= 36 ? 1 : avgGap >= 18 ? 0.72 : 0.42;
           ctx.save();
           ctx.strokeStyle = p.ref;
-          ctx.globalAlpha = fade;
+          ctx.globalAlpha = 0.9;
           ctx.lineWidth = 1;
           ctx.setLineDash([2, 5]);
-          let lastMx = -Infinity;
           for (const m of milestoneMarks) {
             const mx = Math.round(m.x) + 0.5;
-            if (mx - lastMx < 5) continue;
-            lastMx = mx;
             ctx.beginPath();
             ctx.moveTo(mx, plotT);
             ctx.lineTo(mx, plotB + 4);
@@ -1083,8 +1076,8 @@ const clientI18n = {
           }
         }
 
-        // milestone date labels along the top edge (only when there is room)
-        if (milestoneMarks.length && milestoneMarks.length <= 16) {
+        // date labels for the key time points along the top edge
+        if (milestoneMarks.length) {
           const placed = [];
           if (asOfLabelRect) placed.push(asOfLabelRect);
           ctx.save();
