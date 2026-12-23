@@ -2304,8 +2304,8 @@ html[data-theme='light'] .srctype.type-repo {
 .axis-legend-line {
   width: 16px;
   height: 0;
-  border-top: 1px dashed var(--text-faint);
-  opacity: 0.7;
+  border-top: 2px solid var(--accent);
+  opacity: 0.75;
 }
 
 .axis-tooltip {

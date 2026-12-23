@@ -595,7 +595,6 @@ const clientI18n = {
           grid: dark ? 'rgba(235,228,216,0.06)' : 'rgba(34,37,42,0.06)',
           laneA: dark ? 'rgba(235,228,216,0.022)' : 'rgba(34,37,42,0.022)',
           axisLine: dark ? 'rgba(235,228,216,0.32)' : 'rgba(34,37,42,0.32)',
-          ref: dark ? 'rgba(235,228,216,0.24)' : 'rgba(34,37,42,0.2)',
           ring: dark ? 'rgba(235,228,216,0.4)' : 'rgba(34,37,42,0.35)',
           cat: { model: '#5f86bd', opensource: '#4f9880', research: '#8879bd', compute: '#bd8f45', policy: '#bf6464', business: '#b06f90' },
         };
@@ -951,10 +950,9 @@ const clientI18n = {
         }
         if (milestoneMarks.length) {
           ctx.save();
-          ctx.strokeStyle = p.ref;
-          ctx.globalAlpha = 0.9;
-          ctx.lineWidth = 1;
-          ctx.setLineDash([2, 5]);
+          ctx.strokeStyle = p.accent;
+          ctx.globalAlpha = 0.68;
+          ctx.lineWidth = 1.35;
           for (const m of milestoneMarks) {
             const mx = Math.round(m.x) + 0.5;
             ctx.beginPath();
@@ -1081,7 +1079,7 @@ const clientI18n = {
           const placed = [];
           if (asOfLabelRect) placed.push(asOfLabelRect);
           ctx.save();
-          ctx.font = '600 9.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
+          ctx.font = '700 10px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
           ctx.textBaseline = 'top';
           for (const m of milestoneMarks) {
             const tw = ctx.measureText(m.date).width;
@@ -1107,7 +1105,7 @@ const clientI18n = {
             ctx.lineJoin = 'round';
             ctx.strokeStyle = p.cardSolid;
             ctx.strokeText(m.date, lx, plotT + 1);
-            ctx.fillStyle = p.faint;
+            ctx.fillStyle = p.accent;
             ctx.fillText(m.date, lx, plotT + 1);
           }
           ctx.restore();
