@@ -309,13 +309,13 @@ const clientI18n = {
             <div class="axis-range" id="axis-range"></div>
             <div class="axis-subbar-right">
               <div class="axis-zoom-btns">
-                <button class="icon-btn axis-zoom-btn" id="axis-zoom-out" type="button" title={t.axisZoomOut} aria-label={t.axisZoomOut}>
+                <button class="icon-btn axis-zoom-btn" id="axis-zoom-out" type="button" title={`${t.axisZoomOut} (-)`} aria-label={t.axisZoomOut} aria-keyshortcuts="-">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
                 </button>
-                <button class="icon-btn axis-zoom-btn" id="axis-zoom-in" type="button" title={t.axisZoomIn} aria-label={t.axisZoomIn}>
+                <button class="icon-btn axis-zoom-btn" id="axis-zoom-in" type="button" title={`${t.axisZoomIn} (+)`} aria-label={t.axisZoomIn} aria-keyshortcuts="+">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
                 </button>
-                <button class="chip axis-fit" id="axis-fit" type="button">{t.axisFit}</button>
+                <button class="chip axis-fit" id="axis-fit" type="button" title={`${t.axisFit} (0)`} aria-keyshortcuts="0">{t.axisFit}</button>
               </div>
               <div class="axis-width">
                 <span class="axis-jumps-label">{t.axisWindowLabel}</span>
@@ -333,7 +333,7 @@ const clientI18n = {
               <div class="axis-jumps">
                 <span class="axis-jumps-label">{t.axisJumpLabel}</span>
                 {jumpYears.map((y) => (
-                  <button class="chip axis-jump" type="button" data-year={y}>{y}</button>
+                  <button class="chip axis-jump" type="button" data-year={y} aria-pressed="false">{y}</button>
                 ))}
               </div>
             </div>
@@ -578,15 +578,42 @@ const clientI18n = {
         if (savedMode === 'lanes' || savedMode === 'mixed') state.mode = savedMode;
       } catch (e) {}
       const widthGroup = document.querySelector('.axis-width-opts');
-      function syncWindowWidthUI() {
-        if (!widthGroup) return;
-        Array.from(widthGroup.querySelectorAll('.axis-window-btn')).forEach((btn) => {
-          const on = Number(btn.dataset.window) === state.windowWidth;
-          btn.classList.toggle('is-active', on);
-          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-        });
+      const widthBtns = widthGroup ? Array.from(widthGroup.querySelectorAll('.axis-window-btn')) : [];
+      const jumpBtns = Array.from(document.querySelectorAll('.axis-jump'));
+      let activeWidthChip = null;
+      let activeYearChip = null;
+      function syncViewControls() {
+        const span = ve - vs;
+        let widthMatch = null;
+        for (const y of WINDOW_YEARS) {
+          const target = y * 365.25 * DAY;
+          if (Math.abs(span - target) <= target * 0.02) {
+            widthMatch = y;
+            break;
+          }
+        }
+        if (activeWidthChip !== widthMatch) {
+          activeWidthChip = widthMatch;
+          widthBtns.forEach((btn) => {
+            const on = Number(btn.dataset.window) === widthMatch;
+            btn.classList.toggle('is-active', on);
+            btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+        }
+        let yearMatch = null;
+        if (span <= 400 * DAY) {
+          const cy = String(new Date(vs + span / 2).getUTCFullYear());
+          if (jumpBtns.some((btn) => btn.dataset.year === cy)) yearMatch = cy;
+        }
+        if (activeYearChip !== yearMatch) {
+          activeYearChip = yearMatch;
+          jumpBtns.forEach((btn) => {
+            const on = btn.dataset.year === yearMatch;
+            btn.classList.toggle('is-active', on);
+            btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+        }
       }
-      syncWindowWidthUI();
       if (widthGroup) {
         widthGroup.addEventListener('click', (ev) => {
           const btn = ev.target.closest('.axis-window-btn');
@@ -597,7 +624,6 @@ const clientI18n = {
           try {
             localStorage.setItem('ai-timeline-axis-width', String(years));
           } catch (e) {}
-          syncWindowWidthUI();
           const rightEdge = new Date(ve);
           const whole = Math.floor(years);
           const months = Math.round((years - whole) * 12);
@@ -788,6 +814,7 @@ const clientI18n = {
       }
 
       function updateRange() {
+        syncViewControls();
         if (!rangeEl) return;
         const zoom = DOMAIN / (ve - vs);
         const zTxt = zoom >= 10 ? zoom.toFixed(0) : zoom.toFixed(1);
@@ -1921,6 +1948,10 @@ const clientI18n = {
       window.addEventListener('asofchange', (ev) => applyAsOfState(ev.detail || ''));
 
       function refresh() {
+        if (selectedId) {
+          const sel = events.find((e) => e.id === selectedId);
+          if (!sel || !isVisible(sel)) closePanel();
+        }
         updateCount();
         draw();
       }
@@ -2137,6 +2168,7 @@ const clientI18n = {
           return;
         }
         if (ev.key === 'Escape') { closePanel(); return; }
+        if (panel.classList.contains('is-open') && (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight')) return;
         if (ev.key === '/') {
           ev.preventDefault();
           searchInput.focus();
