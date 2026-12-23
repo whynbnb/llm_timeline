@@ -1,0 +1,15 @@
+---
+import OrgProfilePage from '../../components/OrgProfilePage.astro';
+import { orgProfiles } from '../../lib/orgs';
+
+export function getStaticPaths() {
+  return orgProfiles.map((profile) => ({
+    params: { slug: profile.slug },
+    props: { profile },
+  }));
+}
+
+const { profile } = Astro.props;
+---
+
+<OrgProfilePage locale="zh" profile={profile} />

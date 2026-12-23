@@ -6,10 +6,10 @@
 
 **在线站点：** https://whynbnb.github.io/llm_timeline/
 
-| | 时间线 / 卡片 | 可缩放时间轴 | 版本关系 |
-| --- | --- | --- | --- |
-| 中文 | [/](https://whynbnb.github.io/llm_timeline/) | [/axis/](https://whynbnb.github.io/llm_timeline/axis/) | [/lineage/](https://whynbnb.github.io/llm_timeline/lineage/) |
-| English | [/en/](https://whynbnb.github.io/llm_timeline/en/) | [/en/axis/](https://whynbnb.github.io/llm_timeline/en/axis/) | [/en/lineage/](https://whynbnb.github.io/llm_timeline/en/lineage/) |
+| | 时间线 / 卡片 | 可缩放时间轴 | 版本关系 | 机构档案 | 数据统计 |
+| --- | --- | --- | --- | --- | --- |
+| 中文 | [/](https://whynbnb.github.io/llm_timeline/) | [/axis/](https://whynbnb.github.io/llm_timeline/axis/) | [/lineage/](https://whynbnb.github.io/llm_timeline/lineage/) | [/orgs/](https://whynbnb.github.io/llm_timeline/orgs/) | [/stats/](https://whynbnb.github.io/llm_timeline/stats/) |
+| English | [/en/](https://whynbnb.github.io/llm_timeline/en/) | [/en/axis/](https://whynbnb.github.io/llm_timeline/en/axis/) | [/en/lineage/](https://whynbnb.github.io/llm_timeline/en/lineage/) | [/en/orgs/](https://whynbnb.github.io/llm_timeline/en/orgs/) | [/en/stats/](https://whynbnb.github.io/llm_timeline/en/stats/) |
 
 ## 数据概览
 
@@ -50,8 +50,10 @@
 - **结构化字段与来源追溯**：详情视图会展示可选的结构化信息——模型参数（总参数 / 激活参数）、上下文长度、模态、许可证、权重是否开放、API 价格、版本阶段；基准分数；融资 / 交易条款（轮次、金额、投前 / 投后估值、投资方、股权比例）；政策适用辖区、法律状态与生效日期；来源健康状态（可访问 / 站点限制 / 已失效）、核验日期与 Wayback 存档或查询链接；以及更新 / 纠错日志。同样字段会随 JSON 导出，并在 CSV 的 `details_json` 列中提供。
 - **分享、卡片图片与导出**：详情支持 `#event-<id>` 深链与复制链接；可从详情弹层、时间轴面板或版本关系面板生成 1200×630（2× 输出）事件分享卡片 PNG，预览后可下载、复制图片或调用系统分享；时间线搜索、筛选、视图与排序状态写入 URL；提供 JSON/CSV 导出（`/data/events.json`、`/data/events.csv`）与中英文 RSS（`/feed.xml`、`/en/feed.xml`），并包含 favicon、Open Graph、sitemap 与 robots。
 - **可缩放时间轴**（`/axis/`、`/en/axis/`）：Canvas 绘制 1058 个事件点，默认打开最近十年（2017–2026）视野，支持平滑缩放/平移、自适应刻度（5 年 → 小时）、缩略图、悬停提示、贯穿画布的关键时间点彩色参考线（标记 Transformer 2017-06-12 与 ChatGPT 2022-11-30）、支持深链、复制链接与结构化信息的详情面板、**分类泳道 / 混合**点位模式、简化筛选栏、2022 → 2026「快速定位」以及「窗口宽度」选择（半年、1 年、2 年、3 年、5 年、10 年，按钮高亮会随实际缩放范围同步）；支持键盘快捷键（`+` / `-` 缩放、`←` / `→` 平移、`0` 全览、`/` 搜索）；「全览」可查看 1986 年以来的完整跨度。
-- **全局“今天”**：在顶栏设定“今天”是哪一天，全站只显示该日期及之前的事件、事件点与版本节点，之后的内容全部隐藏；时间轴会画出截止线并自动定位，版本关系页的全景图、目录与快速导航也同步过滤，统计与筛选计数同步更新。设置会记住并跨页面 / 语言保留（也可用 `?asof=YYYY-MM-DD` 打开归档快照）。
-- **离线可用与 PWA**：构建后直接双击 `dist/index.html` 即可打开 —— CSS 全部内联，站内链接均为相对路径；通过 HTTP(S) 访问时还会注册 Service Worker（`/sw.js`）与 Web App Manifest，首次访问后即可离线打开时间线、时间轴、版本关系页、JSON/CSV 与中英文 RSS，支持安装为桌面 / 移动应用。
+- **机构档案**（`/orgs/`、`/en/orgs/`、`/org/<slug>/`、`/en/org/<slug>/`）：为收录至少 3 条事件或拥有模型家族的公司、实验室与监管机构生成 64 个双语档案页——OpenAI、Google DeepMind、Anthropic、Meta、DeepSeek、阿里、xAI、腾讯、字节跳动、NVIDIA、智谱、月之暗面、监管机构与高校等。团队与子品牌按规范机构名归并（Google / DeepMind 各团队、Alibaba / Qwen Team、Tencent Cloud、ByteDance / Volcengine、Commerce / BIS、CAC），并在页面展示合并记录；每个档案包含按年份排列的事件时间线（可跳转主时间线详情）、分类与地区分布、来源统计及关联模型家族，列表页支持即时搜索。
+- **数据统计**（`/stats/`、`/en/stats/`）：按年份堆叠展示六个分类的事件分布，以及分类、地区、来源类型、重要度、来源健康（可访问 / 站点限制 / 已失效 / 已核验 / 已存档）、头部机构（可跳转机构档案）和版本关系家族 / 分支 / 节点总数；全部来自同一份 YAML 数据，并在浏览器中随“今天”设置实时重算。
+- **全局“今天”**：在顶栏设定“今天”是哪一天，全站只显示该日期及之前的事件、事件点、版本节点与统计数据，之后的内容全部隐藏；时间轴会画出截止线并自动定位，版本关系页的全景图、目录与快速导航也同步过滤，机构档案、统计与筛选计数同步更新。设置会记住并跨页面 / 语言保留（也可用 `?asof=YYYY-MM-DD` 打开归档快照）。
+- **离线可用与 PWA**：构建后直接双击 `dist/index.html` 即可打开 —— CSS 全部内联，站内链接均为相对路径；通过 HTTP(S) 访问时还会注册 Service Worker（`/sw.js`）与 Web App Manifest，首次访问后即可离线打开时间线、时间轴、版本关系页、机构列表、统计页、JSON/CSV 与中英文 RSS（浏览过的机构档案也会随访问缓存），支持安装为桌面 / 移动应用。
 
 ## 技术栈
 

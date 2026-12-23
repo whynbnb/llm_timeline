@@ -1,0 +1,344 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TodayControl from './TodayControl.astro';
+import { events, computeStats } from '../lib/events';
+import { getUI } from '../lib/i18n';
+import { CATEGORY_KEYS } from '../lib/schema';
+import { orgProfiles, type OrgProfile } from '../lib/orgs';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getUI(locale);
+const isZh = locale === 'zh';
+const stats = computeStats(events);
+
+const catColor: Record<string, string> = {
+  model: '#5f86bd',
+  opensource: '#4f9880',
+  research: '#8879bd',
+  compute: '#bd8f45',
+  policy: '#bf6464',
+  business: '#b06f90',
+};
+
+const eventMap = new Map(events.map((e) => [e.id, e]));
+
+function familyNodeDates(profile: OrgProfile) {
+  return profile.families.map((family) => {
+    const dates = family.tracks
+      .flatMap((track) => track.nodes.map((node) => eventMap.get(node.eventId)?.date || ''))
+      .filter(Boolean)
+      .sort();
+    return dates[0] || '';
+  });
+}
+
+const rows = orgProfiles.map((profile) => {
+  const categories: Record<string, number> = {};
+  const regions: Record<string, number> = {};
+  let sources = 0;
+  let primary = 0;
+  for (const e of profile.events) {
+    categories[e.category] = (categories[e.category] || 0) + 1;
+    regions[e.region] = (regions[e.region] || 0) + 1;
+    for (const s of e.sources) {
+      sources++;
+      if (s.type !== 'news') primary++;
+    }
+  }
+  const topRegion = Object.entries(regions).sort((a, b) => b[1] - a[1])[0]?.[0] || 'global';
+  const familyFirstDates = familyNodeDates(profile);
+  const visibleCategories = CATEGORY_KEYS.filter((k) => (categories[k] || 0) > 0);
+  return {
+    profile,
+    categories,
+    regions,
+    sources,
+    primaryShare: sources ? Math.round((primary / sources) * 100) : 0,
+    topRegion,
+    familyFirstDates,
+    visibleCategories,
+  };
+});
+
+const totalEvents = rows.reduce((n, r) => n + r.profile.events.length, 0);
+const indexData = rows.map((r) => ({
+  s: r.profile.slug,
+  e: r.profile.events.map((e) => [
+    e.date,
+    e.category,
+    e.region,
+    e.sources.length,
+    e.sources.filter((s) => s.type !== 'news').length,
+  ]),
+  f: r.familyFirstDates,
+}));
+const dataJson = JSON.stringify(indexData).replace(/</g, '\\u003c');
+
+const homeHref = '../index.html';
+const axisHref = '../axis/index.html';
+const lineageHref = '../lineage/index.html';
+const statsHref = '../stats/index.html';
+const langHref = isZh ? '../en/orgs/index.html' : '../../orgs/index.html';
+
+const clientI18n = {
+  locale,
+  isZh,
+  cats: CATEGORY_KEYS,
+  catColors: catColor,
+  regions: t.regions,
+  text: {
+    showing: t.showing,
+    of: t.of,
+    countUnit: t.orgsCountUnit,
+    eventsUnit: t.orgsEventsUnit,
+    familiesUnit: t.orgsFamiliesUnit,
+    aliasesLabel: t.orgsAliasesLabel,
+    primary: t.orgsStatsPrimary,
+    empty: t.orgsEmpty,
+    emptyAsOf: t.orgsEmptyAsOf,
+    regionLabels: t.regions,
+  },
+};
+---
+
+<BaseLayout locale={locale} title={`${t.orgsTitle} · ${t.siteName}`} description={t.orgsSubtitle}>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href={homeHref}>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v5l3 2"></path>
+          </svg>
+        </span>
+        <span class="brand-name">{t.siteName}</span>
+      </a>
+      <nav class="topnav" aria-label="Primary">
+        <a href={homeHref}>{t.axisNavTimeline}</a>
+        <a href={`${homeHref}?view=cards`}>{t.axisNavCards}</a>
+        <a href={axisHref}>{t.axisNavAxis}</a>
+        <a href={lineageHref}>{t.axisNavLineage}</a>
+        <a class="is-current" href="./index.html" aria-current="page">{t.navOrgs}</a>
+        <a href={statsHref}>{t.navStats}</a>
+        <a href={`${homeHref}#about`}>{t.axisNavAbout}</a>
+      </nav>
+      <div class="topbar-actions">
+        <TodayControl locale={locale} />
+        <a class="lang-switch" href={langHref}>{t.langSwitch}</a>
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle} data-label-dark={t.themeToDark} data-label-light={t.themeToLight}>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero orgs-hero">
+      <div class="container">
+        <p class="eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          {t.orgsEyebrow}
+        </p>
+        <h1 class="hero-title">{t.orgsTitle}</h1>
+        <p class="hero-sub">{t.orgsSubtitle}</p>
+
+        <div class="orgs-toolbar">
+          <label class="search-box orgs-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5"></path>
+            </svg>
+            <input id="orgs-search" type="search" placeholder={t.orgsSearchPlaceholder} autocomplete="off" spellcheck="false" />
+          </label>
+          <span class="orgs-count" id="orgs-count" aria-live="polite">
+            {rows.length} {t.orgsCountUnit}
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="container orgs-section">
+      <div class="orgs-grid" id="orgs-grid">
+        {rows.map(({ profile, categories, primaryShare, topRegion, familyFirstDates, visibleCategories }) => (
+          <a
+            class="org-card"
+            href={`../org/${profile.slug}/index.html`}
+            data-slug={profile.slug}
+            data-search={[profile.name, ...profile.aliases].join(' ').toLowerCase()}
+          >
+            <span class="org-card-top">
+              <span class="org-card-name">{profile.name}</span>
+              <span class="org-card-arrow" aria-hidden="true">→</span>
+            </span>
+            {profile.aliases.length > 0 && (
+              <span class="org-card-aliases">{t.orgsAliasesLabel}: {profile.aliases.join(' · ')}</span>
+            )}
+            <span class="org-card-stats">
+              <span><b data-role="events">{profile.events.length}</b> {t.orgsEventsUnit}</span>
+              <span data-role="range">{profile.firstDate} — {profile.lastDate}</span>
+              {profile.families.length > 0 && (
+                <span><b data-role="families">{profile.families.length}</b> {t.orgsFamiliesUnit}</span>
+              )}
+            </span>
+            <span class="org-card-bar" data-role="bar" aria-hidden="true">
+              {CATEGORY_KEYS.map((k) => {
+                const n = categories[k] || 0;
+                return (
+                  <i
+                    data-cat={k}
+                    style={`width:${profile.events.length ? ((n / profile.events.length) * 100).toFixed(2) : 0}%;background:${catColor[k]}`}
+                  ></i>
+                );
+              })}
+            </span>
+            <span class="org-card-meta">
+              <span data-role="region">{t.regions[topRegion]}</span>
+              <span aria-hidden="true">·</span>
+              <span data-role="primary">{primaryShare}% {t.orgsStatsPrimary}</span>
+            </span>
+          </a>
+        ))}
+      </div>
+      <div class="empty-state" id="orgs-empty" hidden>
+        <p>{t.orgsEmpty}</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>{t.siteName} · {t.orgsTitle}</span>
+      <span>{stats.firstDate} — {stats.lastDate} · {rows.length} {t.orgsCountUnit}</span>
+    </div>
+  </footer>
+
+  <script type="application/json" id="orgs-data" set:html={dataJson}></script>
+  <script is:inline define:vars={{ I18N: clientI18n }}>
+    (function () {
+      const DATA = {};
+      for (const item of JSON.parse(document.getElementById('orgs-data').textContent || '[]')) {
+        DATA[item.s] = item;
+      }
+      const $ = (sel) => document.querySelector(sel);
+      const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+      const cards = $$('.org-card');
+      const input = $('#orgs-search');
+      const countEl = $('#orgs-count');
+      const emptyEl = $('#orgs-empty');
+      const state = {
+        q: '',
+        asOf: window.__getAsOf ? window.__getAsOf() : '',
+      };
+
+      function apply() {
+        let visibleProfiles = 0;
+        let visibleEvents = 0;
+        for (const card of cards) {
+          const info = DATA[card.dataset.slug];
+          if (!info) continue;
+          const evs = state.asOf ? info.e.filter((ev) => ev[0] <= state.asOf) : info.e;
+          const families = state.asOf ? info.f.filter((d) => !d || d <= state.asOf) : info.f;
+          const match = !state.q || (card.dataset.search || '').includes(state.q);
+          const show = match && evs.length > 0;
+          card.classList.toggle('is-hidden', !show);
+          if (!show) continue;
+          visibleProfiles++;
+          visibleEvents += evs.length;
+
+          const dates = evs.map((ev) => ev[0]).sort();
+          const cats = {};
+          const regions = {};
+          let sources = 0;
+          let primary = 0;
+          for (const ev of evs) {
+            cats[ev[1]] = (cats[ev[1]] || 0) + 1;
+            regions[ev[2]] = (regions[ev[2]] || 0) + 1;
+            sources += ev[3];
+            primary += ev[4];
+          }
+          const topRegion = Object.entries(regions).sort((a, b) => b[1] - a[1])[0]?.[0] || 'global';
+          const eventsEl = card.querySelector('[data-role="events"]');
+          if (eventsEl) eventsEl.textContent = String(evs.length);
+          const rangeEl = card.querySelector('[data-role="range"]');
+          if (rangeEl) rangeEl.textContent = dates[0] + ' — ' + dates[dates.length - 1];
+          const famEl = card.querySelector('[data-role="families"]');
+          if (famEl) {
+            famEl.textContent = String(families.length);
+            if (famEl.parentElement) famEl.parentElement.classList.toggle('is-hidden', families.length === 0);
+          }
+          const bar = card.querySelector('[data-role="bar"]');
+          if (bar) {
+            for (const seg of bar.querySelectorAll('i[data-cat]')) {
+              const n = cats[seg.dataset.cat] || 0;
+              seg.style.width = (evs.length ? (n / evs.length) * 100 : 0).toFixed(2) + '%';
+            }
+          }
+          const regionEl = card.querySelector('[data-role="region"]');
+          if (regionEl) regionEl.textContent = I18N.regions[topRegion] || topRegion;
+          const primaryEl = card.querySelector('[data-role="primary"]');
+          if (primaryEl) {
+            const pct = sources ? Math.round((primary / sources) * 100) : 0;
+            primaryEl.textContent = pct + '% ' + I18N.text.primary;
+          }
+        }
+        if (countEl) {
+          countEl.textContent = state.q
+            ? I18N.text.showing + ' ' + visibleProfiles + ' ' + I18N.text.of + ' ' + cards.length + ' ' + I18N.text.countUnit
+            : visibleProfiles + ' ' + I18N.text.countUnit;
+          countEl.dataset.total = String(visibleEvents);
+        }
+        if (emptyEl) {
+          emptyEl.hidden = visibleProfiles > 0;
+          const p = emptyEl.querySelector('p');
+          if (p) p.textContent = state.asOf && !state.q ? I18N.text.emptyAsOf : I18N.text.empty;
+        }
+      }
+
+      if (input) {
+        input.addEventListener('input', () => {
+          state.q = input.value.trim().toLowerCase();
+          apply();
+        });
+        input.addEventListener('keydown', (ev) => {
+          if (ev.key === 'Escape') {
+            input.value = '';
+            state.q = '';
+            apply();
+            input.blur();
+          }
+        });
+      }
+
+      const themeBtn = $('#theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          window.__setTheme(window.__getTheme() === 'light' ? 'dark' : 'light');
+        });
+      }
+
+      window.addEventListener('asofchange', (ev) => {
+        state.asOf = ev.detail || '';
+        apply();
+      });
+      document.addEventListener('keydown', (ev) => {
+        if (ev.key === '/' && document.activeElement !== input && !/input|textarea/i.test((document.activeElement && document.activeElement.tagName) || '')) {
+          ev.preventDefault();
+          if (input) input.focus();
+        }
+      });
+
+      apply();
+    })();
+  </script>
+</BaseLayout>

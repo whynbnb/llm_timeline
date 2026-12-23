@@ -1,0 +1,468 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TodayControl from './TodayControl.astro';
+import { events } from '../lib/events';
+import { getUI } from '../lib/i18n';
+import { CATEGORY_KEYS, REGION_KEYS, CATEGORIES } from '../lib/schema';
+import { canonicalOrgsForEvent, type OrgProfile } from '../lib/orgs';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  profile: OrgProfile;
+}
+
+const { locale, profile } = Astro.props;
+const t = getUI(locale);
+const isZh = locale === 'zh';
+
+const catColor: Record<string, string> = {
+  model: '#5f86bd',
+  opensource: '#4f9880',
+  research: '#8879bd',
+  compute: '#bd8f45',
+  policy: '#bf6464',
+  business: '#b06f90',
+};
+
+const eventMap = new Map(events.map((e) => [e.id, e]));
+
+const categories: Record<string, number> = {};
+const regions: Record<string, number> = {};
+let sourcesTotal = 0;
+let primarySources = 0;
+for (const e of profile.events) {
+  categories[e.category] = (categories[e.category] || 0) + 1;
+  regions[e.region] = (regions[e.region] || 0) + 1;
+  for (const s of e.sources) {
+    sourcesTotal++;
+    if (s.type !== 'news') primarySources++;
+  }
+}
+const primaryShare = sourcesTotal ? Math.round((primarySources / sourcesTotal) * 100) : 0;
+const years = [...new Set(profile.events.map((e) => e.date.slice(0, 4)))].sort();
+const visibleCategories = CATEGORY_KEYS.filter((k) => (categories[k] || 0) > 0);
+const visibleRegions = REGION_KEYS.filter((k) => (regions[k] || 0) > 0);
+const maxCategory = Math.max(1, ...visibleCategories.map((k) => categories[k] || 0));
+const maxRegion = Math.max(1, ...visibleRegions.map((k) => regions[k] || 0));
+
+const eventsDesc = [...profile.events].reverse();
+const yearMap = new Map<string, typeof profile.events>();
+for (const e of eventsDesc) {
+  const y = e.date.slice(0, 4);
+  if (!yearMap.has(y)) yearMap.set(y, []);
+  yearMap.get(y)!.push(e);
+}
+const yearGroups = [...yearMap.entries()].map(([year, list]) => ({ year, events: list }));
+
+const families = profile.families.map((family) => {
+  const nodeDates = family.tracks
+    .flatMap((track) => track.nodes.map((node) => eventMap.get(node.eventId)?.date || ''))
+    .filter(Boolean)
+    .sort();
+  const nodeCount = family.tracks.reduce((n, track) => n + track.nodes.length, 0);
+  const name = family.name[locale] || family.name.zh || family.name.en || family.id;
+  const summary = family.summary ? family.summary[locale] || family.summary.zh || family.summary.en || '' : '';
+  return {
+    id: family.id,
+    name,
+    summary,
+    trackCount: family.tracks.length,
+    nodeCount,
+    nodeDates,
+    firstDate: nodeDates[0] || '',
+    lastDate: nodeDates[nodeDates.length - 1] || '',
+  };
+});
+
+const homeHref = '../../index.html';
+const axisHref = '../../axis/index.html';
+const lineageHref = '../../lineage/index.html';
+const orgsHref = '../../orgs/index.html';
+const statsHref = '../../stats/index.html';
+const langHref = isZh
+  ? `../../en/org/${profile.slug}/index.html`
+  : `../../../org/${profile.slug}/index.html`;
+
+const clientI18n = {
+  locale,
+  isZh,
+  eventsUnit: t.orgsEventsUnit,
+  sourcesLabel: t.sourcesLabel,
+  familiesUnit: t.orgsFamiliesUnit,
+  versionsUnit: t.lineageVersionsUnit,
+  showing: t.showing,
+  of: t.of,
+  emptyAsOf: t.orgsEmptyAsOf,
+  primary: t.orgsStatsPrimary,
+  yearsLabel: t.orgsStatsYears,
+  cats: CATEGORY_KEYS,
+  regions: t.regions,
+};
+---
+
+<BaseLayout locale={locale} title={`${profile.name} · ${t.siteName}`} description={t.orgsSubtitle}>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href={homeHref}>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v5l3 2"></path>
+          </svg>
+        </span>
+        <span class="brand-name">{t.siteName}</span>
+      </a>
+      <nav class="topnav" aria-label="Primary">
+        <a href={homeHref}>{t.axisNavTimeline}</a>
+        <a href={`${homeHref}?view=cards`}>{t.axisNavCards}</a>
+        <a href={axisHref}>{t.axisNavAxis}</a>
+        <a href={lineageHref}>{t.axisNavLineage}</a>
+        <a class="is-current" href={orgsHref} aria-current="page">{t.navOrgs}</a>
+        <a href={statsHref}>{t.navStats}</a>
+        <a href={`${homeHref}#about`}>{t.axisNavAbout}</a>
+      </nav>
+      <div class="topbar-actions">
+        <TodayControl locale={locale} />
+        <a class="lang-switch" href={langHref}>{t.langSwitch}</a>
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle} data-label-dark={t.themeToDark} data-label-light={t.themeToLight}>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero org-profile-hero">
+      <div class="container">
+        <nav class="org-breadcrumb" aria-label="Breadcrumb">
+          <a href="./index.html">{t.orgsTitle}</a>
+          <span aria-hidden="true">/</span>
+          <span>{profile.name}</span>
+        </nav>
+        <p class="eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          {t.orgsEyebrow}
+        </p>
+        <h1 class="hero-title">{profile.name}</h1>
+        <p class="hero-sub">
+          {isZh
+            ? '按时间顺序汇总该机构在时间线中的事件，并关联其模型家族；点击任意事件可在主时间线中查看详情与来源。'
+            : 'Events for this organisation collected from the timeline and linked to its model families. Open any event in the main timeline for details and sources.'}
+        </p>
+        {profile.aliases.length > 0 && (
+          <p class="org-alias-line">
+            <span>{t.orgsAliasesLabel}:</span>
+            {profile.aliases.map((alias) => (
+              <span class="org-alias-chip">{alias}</span>
+            ))}
+          </p>
+        )}
+
+        <div class="entity-stats">
+          <div class="entity-stat">
+            <b data-org-stat="events">{profile.events.length}</b>
+            <span>{t.orgsStatsEvents}</span>
+          </div>
+          <div class="entity-stat">
+            <b data-org-stat="sources">{sourcesTotal}</b>
+            <span>{t.orgsStatsSources}</span>
+          </div>
+          <div class="entity-stat">
+            <b data-org-stat="primary">{primaryShare}%</b>
+            <span>{t.orgsStatsPrimary}</span>
+          </div>
+          <div class="entity-stat">
+            <b data-org-stat="years">{years.length}</b>
+            <span>{t.orgsStatsYears}</span>
+            <small data-org-range>{years[0] ?? ''}–{years[years.length - 1] ?? ''}</small>
+          </div>
+          {families.length > 0 && (
+            <div class="entity-stat">
+              <b data-org-stat="families">{families.length}</b>
+              <span>{t.orgsStatsFamilies}</span>
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+
+    <section class="container entity-overview">
+      <div class="stat-panel">
+        <h2 class="stat-panel-title">{t.orgsCategoryLabel}</h2>
+        <div class="stat-bar-list">
+          {visibleCategories.map((k) => (
+            <div class="stat-bar-row" data-cat={k}>
+              <span class="stat-bar-label">
+                <i style={`background:${catColor[k]}`}></i>
+                {t.categories[k]}
+              </span>
+              <span class="stat-bar-track">
+                <i
+                  class="stat-bar-fill"
+                  data-cat-fill={k}
+                  style={`width:${((categories[k] || 0) / maxCategory) * 100}%;background:${catColor[k]}`}
+                ></i>
+              </span>
+              <b data-cat-count={k}>{categories[k] || 0}</b>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div class="stat-panel">
+        <h2 class="stat-panel-title">{t.orgsRegionLabel}</h2>
+        <div class="stat-bar-list">
+          {visibleRegions.map((r) => (
+            <div class="stat-bar-row" data-region={r}>
+              <span class="stat-bar-label">{t.regions[r]}</span>
+              <span class="stat-bar-track">
+                <i
+                  class="stat-bar-fill"
+                  data-region-fill={r}
+                  style={`width:${((regions[r] || 0) / maxRegion) * 100}%`}
+                ></i>
+              </span>
+              <b data-region-count={r}>{regions[r] || 0}</b>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    {families.length > 0 && (
+      <section class="container entity-section" id="org-families-section">
+        <div class="entity-section-head">
+          <h2 class="section-title">{t.orgsFamilyLabel}</h2>
+          <span class="entity-section-count">
+            <b data-families-visible>{families.length}</b> {t.orgsFamiliesUnit}
+          </span>
+        </div>
+        <div class="org-family-grid">
+          {families.map((f) => (
+            <a
+              class="org-family-card"
+              href={`${lineageHref}#family-${f.id}`}
+              data-family-card
+              data-node-dates={f.nodeDates.join(',')}
+            >
+              <header class="org-family-head">
+                <h3>{f.name}</h3>
+                <span class="org-family-count">
+                  <b data-family-nodes>{f.nodeCount}</b> {t.lineageVersionsUnit}
+                </span>
+              </header>
+              {f.summary && <p class="org-family-summary">{f.summary}</p>}
+              <footer class="org-family-foot">
+                <span>{f.trackCount} {t.lineageTracksUnit}</span>
+                <span>{f.firstDate} — {f.lastDate}</span>
+                <span class="org-family-link">{t.orgsOpenFamily} →</span>
+              </footer>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <section class="container entity-section org-timeline-section">
+      <div class="entity-section-head">
+        <h2 class="section-title">{t.orgsTimelineTitle}</h2>
+        <span class="entity-section-count" id="org-event-count" aria-live="polite">
+          {profile.events.length} {t.orgsEventsUnit}
+        </span>
+      </div>
+      <div class="org-timeline" id="org-timeline">
+        {yearGroups.map((yg) => (
+          <section class="org-year" data-year={yg.year}>
+            <div class="org-year-head">
+              <h3>{isZh ? `${yg.year} 年` : yg.year}</h3>
+              <span data-year-count>{yg.events.length} {t.orgsEventsUnit}</span>
+            </div>
+            <div class="org-events">
+              {yg.events.map((e) => {
+                const coOrgs = canonicalOrgsForEvent(e).filter((o) => o !== profile.name);
+                const hasCoOrgs = coOrgs.length > 0;
+                return (
+                  <article
+                    class="org-event"
+                    data-date={e.date}
+                    data-category={e.category}
+                    data-region={e.region}
+                    data-sources={e.sources.length}
+                    data-primary-sources={e.sources.filter((s) => s.type !== 'news').length}
+                    style={`--cat:${catColor[e.category]}`}
+                  >
+                    <span class="org-event-marker" aria-hidden="true"></span>
+                    <div class="org-event-card">
+                      <div class="org-event-top">
+                        <time class="org-event-date" datetime={e.date}>{e.date}</time>
+                        <span class="org-event-cat">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d={CATEGORIES[e.category]?.icon ?? ''}></path>
+                          </svg>
+                          {t.categories[e.category]}
+                        </span>
+                        <span class="imp" title={`${t.importanceUnit} ${e.importance}/5`} aria-label={`${t.importanceUnit} ${e.importance}/5`}>
+                          {[1, 2, 3, 4, 5].map((i) => (
+                            <i class={i <= e.importance ? 'on' : ''}>◆</i>
+                          ))}
+                        </span>
+                        <span class="org-event-region">{t.regions[e.region]}</span>
+                      </div>
+                      <h4 class="org-event-title">{e.title[locale]}</h4>
+                      <p class="org-event-summary">{e.summary[locale]}</p>
+                      <div class="org-event-foot">
+                        {hasCoOrgs && <span class="org-event-orgs">{e.org}</span>}
+                        <span class="org-event-sources">{e.sources.length} {t.sourcesLabel}</span>
+                        {e.tags.length > 0 && (
+                          <span class="org-event-tags">
+                            {e.tags.map((tag) => (
+                              <span>#{tag}</span>
+                            ))}
+                          </span>
+                        )}
+                        <a class="org-event-more" href={`${homeHref}#event-${e.id}`}>
+                          {t.orgsOpenEvent}
+                          <span aria-hidden="true">→</span>
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          </section>
+        ))}
+      </div>
+      <div class="empty-state" id="org-events-empty" hidden>
+        <p>{t.orgsEmptyAsOf}</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>{t.siteName} · {t.orgsTitle}</span>
+      <span>{profile.firstDate} — {profile.lastDate} · {profile.events.length} {t.orgsEventsUnit}</span>
+    </div>
+  </footer>
+
+  <script is:inline define:vars={{ I18N: clientI18n }}>
+    (function () {
+      const $ = (sel) => document.querySelector(sel);
+      const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+      const state = {
+        asOf: window.__getAsOf ? window.__getAsOf() : '',
+      };
+      const events = $$('.org-event');
+      const totalEvents = events.length;
+
+      function apply() {
+        const asOf = state.asOf;
+        let total = 0;
+        let sources = 0;
+        let primary = 0;
+        const cats = {};
+        const regions = {};
+        const years = new Set();
+
+        for (const el of events) {
+          const visible = !asOf || el.dataset.date <= asOf;
+          el.classList.toggle('is-hidden', !visible);
+          if (!visible) continue;
+          total++;
+          sources += Number(el.dataset.sources) || 0;
+          primary += Number(el.dataset.primarySources) || 0;
+          cats[el.dataset.category] = (cats[el.dataset.category] || 0) + 1;
+          regions[el.dataset.region] = (regions[el.dataset.region] || 0) + 1;
+          years.add(el.dataset.date.slice(0, 4));
+        }
+
+        for (const yearEl of $$('.org-year')) {
+          const visibleCount = Array.from(yearEl.querySelectorAll('.org-event')).filter(
+            (el) => !el.classList.contains('is-hidden')
+          ).length;
+          yearEl.classList.toggle('is-hidden', visibleCount === 0);
+          const countEl = yearEl.querySelector('[data-year-count]');
+          if (countEl) countEl.textContent = visibleCount + ' ' + I18N.eventsUnit;
+        }
+
+        const setStat = (name, value) => {
+          const el = document.querySelector('[data-org-stat="' + name + '"]');
+          if (el) el.textContent = String(value);
+        };
+        setStat('events', total);
+        setStat('sources', sources);
+        setStat('primary', (sources ? Math.round((primary / sources) * 100) : 0) + '%');
+        setStat('years', years.size);
+        const yearList = Array.from(years).sort();
+        const rangeEl = document.querySelector('[data-org-range]');
+        if (rangeEl) rangeEl.textContent = yearList.length ? yearList[0] + '–' + yearList[yearList.length - 1] : '';
+
+        const maxCat = Math.max(1, ...Object.values(cats));
+        for (const row of $$('.stat-bar-row[data-cat]')) {
+          const k = row.dataset.cat;
+          const n = cats[k] || 0;
+          const countEl = row.querySelector('[data-cat-count]');
+          if (countEl) countEl.textContent = String(n);
+          const fillEl = row.querySelector('[data-cat-fill]');
+          if (fillEl) fillEl.style.width = (n / maxCat) * 100 + '%';
+          row.classList.toggle('is-hidden', n === 0);
+        }
+        const maxReg = Math.max(1, ...Object.values(regions));
+        for (const row of $$('.stat-bar-row[data-region]')) {
+          const r = row.dataset.region;
+          const n = regions[r] || 0;
+          const countEl = row.querySelector('[data-region-count]');
+          if (countEl) countEl.textContent = String(n);
+          const fillEl = row.querySelector('[data-region-fill]');
+          if (fillEl) fillEl.style.width = (n / maxReg) * 100 + '%';
+          row.classList.toggle('is-hidden', n === 0);
+        }
+
+        let visibleFamilies = 0;
+        for (const card of $$('[data-family-card]')) {
+          const dates = (card.dataset.nodeDates || '').split(',').filter(Boolean);
+          const visibleDates = asOf ? dates.filter((d) => d <= asOf) : dates;
+          const countEl = card.querySelector('[data-family-nodes]');
+          if (countEl) countEl.textContent = String(visibleDates.length);
+          card.classList.toggle('is-hidden', visibleDates.length === 0);
+          if (visibleDates.length > 0) visibleFamilies++;
+        }
+        setStat('families', visibleFamilies);
+        const familiesCount = document.querySelector('[data-families-visible]');
+        if (familiesCount) familiesCount.textContent = String(visibleFamilies);
+        const familiesSection = $('#org-families-section');
+        if (familiesSection) familiesSection.classList.toggle('is-hidden', visibleFamilies === 0);
+
+        const countEl = $('#org-event-count');
+        if (countEl) {
+          countEl.textContent = asOf
+            ? I18N.showing + ' ' + total + ' ' + I18N.of + ' ' + totalEvents + ' ' + I18N.eventsUnit
+            : total + ' ' + I18N.eventsUnit;
+        }
+        const emptyEl = $('#org-events-empty');
+        if (emptyEl) emptyEl.hidden = total > 0;
+      }
+
+      const themeBtn = $('#theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          window.__setTheme(window.__getTheme() === 'light' ? 'dark' : 'light');
+        });
+      }
+
+      window.addEventListener('asofchange', (ev) => {
+        state.asOf = ev.detail || '';
+        apply();
+      });
+
+      apply();
+    })();
+  </script>
+</BaseLayout>

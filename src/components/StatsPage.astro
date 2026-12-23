@@ -1,0 +1,629 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TodayControl from './TodayControl.astro';
+import { events, computeStats } from '../lib/events';
+import { getUI } from '../lib/i18n';
+import { CATEGORY_KEYS, REGION_KEYS, SOURCE_TYPES } from '../lib/schema';
+import { lineageFamilies } from '../lib/lineage';
+import { orgProfiles, canonicalOrgsForEvent } from '../lib/orgs';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getUI(locale);
+const isZh = locale === 'zh';
+const stats = computeStats(events);
+const eventMap = new Map(events.map((e) => [e.id, e]));
+
+const catColor: Record<string, string> = {
+  model: '#5f86bd',
+  opensource: '#4f9880',
+  research: '#8879bd',
+  compute: '#bd8f45',
+  policy: '#bf6464',
+  business: '#b06f90',
+};
+const sourceColor: Record<string, string> = {
+  official: '#5f86bd',
+  paper: '#8879bd',
+  gov: '#bf6464',
+  filing: '#bd8f45',
+  repo: '#4f9880',
+  news: '#8d949e',
+};
+const sourceTypeKeys = Object.keys(SOURCE_TYPES);
+
+const totalTracks = lineageFamilies.reduce((n, f) => n + f.tracks.length, 0);
+const totalNodes = lineageFamilies.reduce(
+  (n, f) => n + f.tracks.reduce((m, tr) => m + tr.nodes.length, 0),
+  0
+);
+
+const eventData = events.map((e) => {
+  const typeCounts: Record<string, number> = {};
+  const health = [0, 0, 0, 0, 0];
+  for (const s of e.sources) {
+    typeCounts[s.type] = (typeCounts[s.type] || 0) + 1;
+    if (s.status === 'ok') health[0]++;
+    else if (s.status === 'blocked') health[1]++;
+    else if (s.status === 'dead') health[2]++;
+    if (s.verified) health[3]++;
+    if (s.archive) health[4]++;
+  }
+  return {
+    d: e.date,
+    c: e.category,
+    r: e.region,
+    i: e.importance,
+    o: canonicalOrgsForEvent(e),
+    n: e.sources.length,
+    p: e.sources.filter((s) => s.type !== 'news').length,
+    t: typeCounts,
+    h: health,
+  };
+});
+
+const lineageData = lineageFamilies.map((family) =>
+  family.tracks.map((track) =>
+    track.nodes.map((node) => eventMap.get(node.eventId)?.date || '')
+  )
+);
+const orgLinks = Object.fromEntries(orgProfiles.map((p) => [p.name, p.slug]));
+const dataJson = JSON.stringify({ events: eventData, lineage: lineageData, orgLinks }).replace(/</g, '\\u003c');
+
+const homeHref = '../index.html';
+const axisHref = '../axis/index.html';
+const lineageHref = '../lineage/index.html';
+const orgsHref = '../orgs/index.html';
+const langHref = isZh ? '../en/stats/index.html' : '../../stats/index.html';
+const dataBase = isZh ? '../' : '../../';
+
+const clientI18n = {
+  locale,
+  isZh,
+  cats: CATEGORY_KEYS,
+  catLabels: t.categories,
+  catColors: catColor,
+  regions: REGION_KEYS,
+  regionLabels: t.regions,
+  sourceKeys: sourceTypeKeys,
+  sourceLabels: t.sourceTypes,
+  sourceColors: sourceColor,
+  importanceLabels: { 5: t.levelMilestone, 4: t.levelMajor, 3: t.levelNotable },
+  sourceHealthLabels: t.facts.sourceStatuses,
+  text: {
+    yearsLabel: t.statYears,
+    eventsUnit: t.statsEventsUnit,
+    sourcesUnit: t.statsSourcesUnit,
+    primary: t.statPrimary,
+    byCategory: t.statsByCategoryTitle,
+    byRegion: t.statsByRegionTitle,
+    bySource: t.statsBySourceTitle,
+    importance: t.statsImportanceTitle,
+    health: {
+      ok: t.statsStatusOk,
+      blocked: t.statsStatusBlocked,
+      dead: t.statsStatusDead,
+      verified: t.statsVerified,
+      archived: t.statsArchived,
+    },
+    topOrgs: t.statsTopOrgsTitle,
+    families: t.statsFamilies,
+    tracks: t.statsTracks,
+    nodes: t.statsNodes,
+    asOfPrefix: isZh ? '当前显示截至' : 'Showing data as of',
+    noData: t.statsNoData,
+    events: t.statsEventsUnit,
+    yearTooltip: isZh ? '年' : '',
+  },
+};
+---
+
+<BaseLayout locale={locale} title={`${t.statsTitle} · ${t.siteName}`} description={t.statsSubtitle}>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href={homeHref}>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v5l3 2"></path>
+          </svg>
+        </span>
+        <span class="brand-name">{t.siteName}</span>
+      </a>
+      <nav class="topnav" aria-label="Primary">
+        <a href={homeHref}>{t.axisNavTimeline}</a>
+        <a href={`${homeHref}?view=cards`}>{t.axisNavCards}</a>
+        <a href={axisHref}>{t.axisNavAxis}</a>
+        <a href={lineageHref}>{t.axisNavLineage}</a>
+        <a href={orgsHref}>{t.navOrgs}</a>
+        <a class="is-current" href="./index.html" aria-current="page">{t.navStats}</a>
+        <a href={`${homeHref}#about`}>{t.axisNavAbout}</a>
+      </nav>
+      <div class="topbar-actions">
+        <TodayControl locale={locale} />
+        <a class="lang-switch" href={langHref}>{t.langSwitch}</a>
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle} data-label-dark={t.themeToDark} data-label-light={t.themeToLight}>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero stats-hero">
+      <div class="container">
+        <p class="eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          {t.statsEyebrow}
+        </p>
+        <h1 class="hero-title">{t.statsTitle}</h1>
+        <p class="hero-sub">{t.statsSubtitle}</p>
+        <p class="stats-asof" id="stats-asof" hidden></p>
+
+        <div class="stats">
+          <div class="stat-card">
+            <span class="stat-value" id="stats-total-events">{stats.total}</span>
+            <span class="stat-label">{t.statEvents}</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stats-total-sources">{stats.sources}</span>
+            <span class="stat-label">{t.statSources}</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stats-primary-share">{stats.primaryShare}%</span>
+            <span class="stat-label">{t.statPrimary}</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stats-years">{stats.years.length}</span>
+            <span class="stat-label" id="stats-years-label">{t.statYears} · {stats.years[0]}–{stats.years[stats.years.length - 1]}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container stats-body">
+      <p class="stats-empty" id="stats-empty" hidden>{t.statsNoData}</p>
+
+      <article class="stats-panel stats-panel-wide">
+        <header class="stats-panel-head">
+          <h2>{t.statsByYearTitle}</h2>
+          <p>{t.statsByYearNote}</p>
+        </header>
+        <div class="year-chart-scroll">
+          <div class="year-chart" id="chart-years" role="img" aria-label={t.statsByYearTitle}></div>
+        </div>
+        <div class="chart-legend" id="chart-years-legend">
+          {CATEGORY_KEYS.map((k) => (
+            <span class="chart-legend-item"><i style={`background:${catColor[k]}`}></i>{t.categories[k]}</span>
+          ))}
+        </div>
+      </article>
+
+      <div class="stats-grid-2">
+        <article class="stats-panel">
+          <header class="stats-panel-head">
+            <h2>{t.statsByCategoryTitle}</h2>
+          </header>
+          <div class="hbar-list" id="chart-categories"></div>
+        </article>
+
+        <article class="stats-panel">
+          <header class="stats-panel-head">
+            <h2>{t.statsByRegionTitle}</h2>
+          </header>
+          <div class="hbar-list" id="chart-regions"></div>
+        </article>
+      </div>
+
+      <div class="stats-grid-2">
+        <article class="stats-panel">
+          <header class="stats-panel-head">
+            <h2>{t.statsBySourceTitle}</h2>
+          </header>
+          <div class="hbar-list" id="chart-sources"></div>
+        </article>
+
+        <article class="stats-panel">
+          <header class="stats-panel-head">
+            <h2>{t.statsImportanceTitle}</h2>
+          </header>
+          <div class="hbar-list" id="chart-importance"></div>
+        </article>
+      </div>
+
+      <article class="stats-panel">
+        <header class="stats-panel-head">
+          <h2>{t.statsSourceHealthTitle}</h2>
+          <p>{t.statsSourceHealthNote}</p>
+        </header>
+        <div id="stats-health"></div>
+      </article>
+
+      <article class="stats-panel stats-panel-wide">
+        <header class="stats-panel-head">
+          <h2>{t.statsTopOrgsTitle}</h2>
+          <p>{t.statsTopOrgsNote}</p>
+        </header>
+        <div class="hbar-list hbar-list-2col" id="chart-orgs"></div>
+        <p class="stats-panel-link">
+          <a href={orgsHref}>{t.statsAllOrgs} →</a>
+        </p>
+      </article>
+
+      <article class="stats-panel stats-panel-wide">
+        <header class="stats-panel-head">
+          <h2>{t.statsLineageTitle}</h2>
+          <p>{t.statsLineageNote}</p>
+        </header>
+        <div class="lineage-summary-grid">
+          <div class="lineage-summary-item">
+            <b data-lineage-stat="families">{lineageFamilies.length}</b>
+            <span>{t.statsFamilies}</span>
+          </div>
+          <div class="lineage-summary-item">
+            <b data-lineage-stat="tracks">{totalTracks}</b>
+            <span>{t.statsTracks}</span>
+          </div>
+          <div class="lineage-summary-item">
+            <b data-lineage-stat="nodes">{totalNodes}</b>
+            <span>{t.statsNodes}</span>
+          </div>
+        </div>
+        <p class="stats-panel-link">
+          <a href={lineageHref}>{t.axisNavLineage} →</a>
+        </p>
+      </article>
+    </div>
+
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title">{t.statsAboutTitle}</h2>
+          <ul class="method-list">
+            {t.statsAbout.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3>{isZh ? '数据与导出' : 'Data & exports'}</h3>
+          <div class="stats-links">
+            <a href={`${dataBase}data/events.json`}>JSON</a>
+            <a href={`${dataBase}data/events.csv`}>CSV</a>
+            <a href={isZh ? `${dataBase}feed.xml` : `${dataBase}en/feed.xml`}>RSS</a>
+            <a href={orgsHref}>{t.orgsTitle}</a>
+            <a href={lineageHref}>{t.lineageTitle}</a>
+          </div>
+          <p class="about-note">
+            {isZh
+              ? '页面中的数字由构建时的 YAML 数据直接汇总，并在浏览器内随“今天”设置实时更新。'
+              : 'Every number is aggregated from the YAML data at build time and recalculated in the browser when “Today” changes.'}
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>{t.siteName} · {t.statsTitle}</span>
+      <span>{stats.firstDate} — {stats.lastDate} · {stats.total} {t.eventsUnit}</span>
+    </div>
+  </footer>
+
+  <script type="application/json" id="stats-data" set:html={dataJson}></script>
+  <script is:inline define:vars={{ I18N: clientI18n }}>
+    (function () {
+      const RAW = JSON.parse(document.getElementById('stats-data').textContent || '{}');
+      const ALL_EVENTS = Array.isArray(RAW.events) ? RAW.events : [];
+      const LINEAGE = Array.isArray(RAW.lineage) ? RAW.lineage : [];
+      const ORG_LINKS = RAW.orgLinks || {};
+      const $ = (sel) => document.querySelector(sel);
+      const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+      const state = {
+        asOf: window.__getAsOf ? window.__getAsOf() : '',
+      };
+
+      function el(tag, className, text) {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text !== undefined) node.textContent = text;
+        return node;
+      }
+
+      function renderBars(container, rows, options) {
+        if (!container) return;
+        container.replaceChildren();
+        const max = Math.max(1, ...rows.map((r) => r.value));
+        const total = rows.reduce((n, r) => n + r.value, 0);
+        for (const row of rows) {
+          const item = row.href ? el('a', 'hbar-row') : el('div', 'hbar-row');
+          if (row.href) item.href = row.href;
+          const head = el('div', 'hbar-head');
+          const label = el('span', 'hbar-label');
+          if (row.color) {
+            const dot = el('i', 'hbar-dot');
+            dot.style.background = row.color;
+            label.appendChild(dot);
+          }
+          label.appendChild(document.createTextNode(row.label));
+          head.appendChild(label);
+          const value = el('span', 'hbar-value');
+          value.textContent = String(row.value);
+          if (row.sub !== undefined) {
+            const sub = el('em', 'hbar-sub', row.sub);
+            value.appendChild(sub);
+          }
+          head.appendChild(value);
+          item.appendChild(head);
+          const track = el('span', 'hbar-track');
+          const fill = el('i', 'hbar-fill');
+          fill.style.width = (row.value / max) * 100 + '%';
+          if (row.color) fill.style.background = row.color;
+          track.appendChild(fill);
+          item.appendChild(track);
+          container.appendChild(item);
+        }
+      }
+
+      function renderYears(visible) {
+        const container = $('#chart-years');
+        if (!container) return;
+        container.replaceChildren();
+        if (!visible.length) return;
+        const maxYear = Number(visible[visible.length - 1].d.slice(0, 4));
+        const minYear = Number(visible[0].d.slice(0, 4));
+        const byYear = new Map();
+        for (const ev of visible) {
+          const y = ev.d.slice(0, 4);
+          if (!byYear.has(y)) byYear.set(y, {});
+          const map = byYear.get(y);
+          map[ev.c] = (map[ev.c] || 0) + 1;
+        }
+        let maxTotal = 1;
+        for (const map of byYear.values()) {
+          const total = Object.values(map).reduce((n, v) => n + v, 0);
+          if (total > maxTotal) maxTotal = total;
+        }
+        const inner = el('div', 'year-chart-inner');
+        const plot = el('div', 'year-plot');
+        const cols = el('div', 'year-cols');
+        const labels = el('div', 'year-labels');
+        const lastYear = maxYear;
+        for (let y = minYear; y <= maxYear; y++) {
+          const key = String(y);
+          const map = byYear.get(key) || {};
+          const total = Object.values(map).reduce((n, v) => n + v, 0);
+          const col = el('div', 'year-col');
+          col.title = key + ' · ' + total + ' ' + I18N.text.events +
+            (total
+              ? ' — ' + I18N.cats.filter((c) => map[c]).map((c) => I18N.catLabels[c] + ' ' + map[c]).join(' · ')
+              : '');
+          const bar = el('div', 'year-bar');
+          bar.style.height = (total / maxTotal) * 100 + '%';
+          if (total > 0) {
+            for (const c of I18N.cats) {
+              const n = map[c] || 0;
+              if (!n) continue;
+              const seg = el('span', 'year-seg');
+              seg.style.height = (n / total) * 100 + '%';
+              seg.style.background = I18N.catColors[c];
+              bar.appendChild(seg);
+            }
+          }
+          col.appendChild(bar);
+          cols.appendChild(col);
+
+          const lab = el('span', 'year-label');
+          const prevGap = lastYear - y;
+          const showLabel = y === minYear || y === lastYear || (y % 5 === 0 && prevGap >= 2);
+          lab.textContent = showLabel ? key : '';
+          labels.appendChild(lab);
+        }
+        plot.appendChild(cols);
+        inner.appendChild(plot);
+        inner.appendChild(labels);
+        container.appendChild(inner);
+      }
+
+      function renderHealth(visible) {
+        const container = $('#stats-health');
+        if (!container) return;
+        container.replaceChildren();
+        const health = [0, 0, 0, 0, 0];
+        for (const ev of visible) {
+          for (let i = 0; i < 5; i++) health[i] += ev.h[i] || 0;
+        }
+        const known = health[0] + health[1] + health[2];
+        const bar = el('div', 'health-bar');
+        const widths = known ? [health[0] / known, health[1] / known, health[2] / known] : [0, 0, 0];
+        const colors = ['#4f9880', '#bd8f45', '#bf6464'];
+        widths.forEach((w, i) => {
+          if (!w) return;
+          const seg = el('span', 'health-seg');
+          seg.style.width = w * 100 + '%';
+          seg.style.background = colors[i];
+          seg.title = [I18N.text.health.ok, I18N.text.health.blocked, I18N.text.health.dead][i] + ' ' + health[i];
+          bar.appendChild(seg);
+        });
+        container.appendChild(bar);
+        const grid = el('div', 'health-grid');
+        const items = [
+          [I18N.text.health.ok, health[0], colors[0]],
+          [I18N.text.health.blocked, health[1], colors[1]],
+          [I18N.text.health.dead, health[2], colors[2]],
+          [I18N.text.health.verified, health[3]],
+          [I18N.text.health.archived, health[4]],
+        ];
+        for (const [label, value, color] of items) {
+          const item = el('div', 'health-item');
+          const head = el('span', 'health-label');
+          if (color) {
+            const dot = el('i', 'hbar-dot');
+            dot.style.background = color;
+            head.appendChild(dot);
+          }
+          head.appendChild(document.createTextNode(label));
+          item.appendChild(head);
+          item.appendChild(el('b', '', String(value)));
+          grid.appendChild(item);
+        }
+        container.appendChild(grid);
+      }
+
+      function renderLineage() {
+        let families = 0;
+        let tracks = 0;
+        let nodes = 0;
+        for (const family of LINEAGE) {
+          let famVisible = false;
+          for (const track of family) {
+            let trackVisible = false;
+            for (const date of track) {
+              if (!state.asOf || !date || date <= state.asOf) {
+                nodes++;
+                trackVisible = true;
+                famVisible = true;
+              }
+            }
+            if (trackVisible) tracks++;
+          }
+          if (famVisible) families++;
+        }
+        const set = (name, value) => {
+          const node = document.querySelector('[data-lineage-stat="' + name + '"]');
+          if (node) node.textContent = String(value);
+        };
+        set('families', families);
+        set('tracks', tracks);
+        set('nodes', nodes);
+      }
+
+      function apply() {
+        const visible = state.asOf
+          ? ALL_EVENTS.filter((ev) => ev.d <= state.asOf)
+          : ALL_EVENTS;
+
+        let sources = 0;
+        let primary = 0;
+        const years = new Set();
+        const cats = {};
+        const regions = {};
+        const sourcesByType = {};
+        const orgs = {};
+        const importance = {};
+        for (const ev of visible) {
+          sources += ev.n || 0;
+          primary += ev.p || 0;
+          years.add(ev.d.slice(0, 4));
+          cats[ev.c] = (cats[ev.c] || 0) + 1;
+          regions[ev.r] = (regions[ev.r] || 0) + 1;
+          for (const [type, n] of Object.entries(ev.t || {})) {
+            sourcesByType[type] = (sourcesByType[type] || 0) + n;
+          }
+          for (const org of ev.o || []) orgs[org] = (orgs[org] || 0) + 1;
+          importance[ev.i] = (importance[ev.i] || 0) + 1;
+        }
+
+        const setText = (id, value) => {
+          const node = document.getElementById(id);
+          if (node) node.textContent = String(value);
+        };
+        setText('stats-total-events', visible.length);
+        setText('stats-total-sources', sources);
+        setText('stats-primary-share', (sources ? Math.round((primary / sources) * 100) : 0) + '%');
+        setText('stats-years', years.size);
+        const yearList = Array.from(years).sort();
+        const yearsLabel = document.getElementById('stats-years-label');
+        if (yearsLabel) {
+          yearsLabel.textContent = I18N.text.yearsLabel + (yearList.length ? ' · ' + yearList[0] + '–' + yearList[yearList.length - 1] : '');
+        }
+        const empty = $('#stats-empty');
+        if (empty) empty.hidden = visible.length > 0;
+        const asOfEl = $('#stats-asof');
+        if (asOfEl) {
+          asOfEl.hidden = !state.asOf;
+          asOfEl.textContent = state.asOf ? I18N.text.asOfPrefix + ' ' + state.asOf : '';
+        }
+
+        renderYears(visible);
+
+        const catTotal = visible.length;
+        renderBars(
+          $('#chart-categories'),
+          I18N.cats.map((k) => ({
+            label: I18N.catLabels[k],
+            value: cats[k] || 0,
+            color: I18N.catColors[k],
+            sub: catTotal ? Math.round(((cats[k] || 0) / catTotal) * 100) + '%' : '0%',
+          })).filter((row) => row.value > 0)
+        );
+        renderBars(
+          $('#chart-regions'),
+          I18N.regions.map((k) => ({
+            label: I18N.regionLabels[k],
+            value: regions[k] || 0,
+            sub: catTotal ? Math.round(((regions[k] || 0) / catTotal) * 100) + '%' : '0%',
+          })).filter((row) => row.value > 0)
+        );
+        const sourceTotal = Object.values(sourcesByType).reduce((n, v) => n + v, 0);
+        renderBars(
+          $('#chart-sources'),
+          I18N.sourceKeys.map((k) => ({
+            label: I18N.sourceLabels[k],
+            value: sourcesByType[k] || 0,
+            color: I18N.sourceColors[k],
+            sub: sourceTotal ? Math.round(((sourcesByType[k] || 0) / sourceTotal) * 100) + '%' : '0%',
+          })).filter((row) => row.value > 0)
+        );
+        const impMax = visible.length;
+        renderBars(
+          $('#chart-importance'),
+          [5, 4, 3].map((level) => ({
+            label: I18N.importanceLabels[level] || String(level),
+            value: importance[level] || 0,
+            color: level === 5 ? 'var(--accent)' : level === 4 ? '#bd8f45' : '#5f86bd',
+            sub: impMax ? Math.round(((importance[level] || 0) / impMax) * 100) + '%' : '0%',
+          }))
+        );
+
+        renderHealth(visible);
+        renderLineage();
+
+        const topOrgs = Object.entries(orgs)
+          .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+          .slice(0, 16)
+          .map(([name, count]) => ({
+            label: name,
+            value: count,
+            href: ORG_LINKS[name] ? '../org/' + ORG_LINKS[name] + '/index.html' : undefined,
+          }));
+        renderBars($('#chart-orgs'), topOrgs);
+      }
+
+      const themeBtn = $('#theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          window.__setTheme(window.__getTheme() === 'light' ? 'dark' : 'light');
+        });
+      }
+
+      window.addEventListener('asofchange', (ev) => {
+        state.asOf = ev.detail || '';
+        apply();
+      });
+
+      apply();
+    })();
+  </script>
+</BaseLayout>
