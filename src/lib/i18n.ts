@@ -101,6 +101,7 @@ export const UI = {
     axisSubtitle:
       '把 1986 年以来的全部事件放在一条可以缩放的时间轴上。滚轮或双指放大到月、周甚至小时，点击任意圆点查看摘要与来源。',
     axisHint: '滚轮 / 双指缩放 · 拖拽平移 · 双击放大 · 点击事件点查看详情',
+    axisMilestoneLegend: '5 级里程碑参考线',
     axisZoomIn: '放大',
     axisZoomOut: '缩小',
     axisFit: '全览',
@@ -114,7 +115,7 @@ export const UI = {
     axisAboutTitle: '关于时间轴视图',
     axisAbout: [
       '横轴是时间（1986 年 1 月至 2026 年 12 月），纵轴按六个分类分为泳道，每个圆点代表一条事件。',
-      '圆点越大表示越重要（3–5 级）；放大后会显示里程碑事件的标题，刻度从年自动细分到月、周、日、小时。',
+      '圆点越大表示越重要（3–5 级）；5 级里程碑会用贯穿画布的虚线参考线标记时间点，放大后显示里程碑标题与日期，刻度从年自动细分到月、周、日、小时。',
       '工具栏可以切换泳道与混合两种排布。混合模式不分泳道，所有事件点按时间散落在同一张画布上，颜色仍对应分类。',
       '在顶栏设置“今天”后只保留该日期及之前的事件点，画布会画出截止线；若日期不在当前视野，会自动定位到截止日期附近。',
       '底部的缩略图显示整体分布和当前视野，可以点击或拖动。所有数据与主站共用同一份 YAML。',
@@ -393,6 +394,7 @@ export const UI = {
     axisSubtitle:
       'Every event since 1986 on a single zoomable time axis. Scroll or pinch to zoom down to months, weeks or hours, and click any dot to read the summary and sources.',
     axisHint: 'Scroll / pinch to zoom · drag to pan · double-click to zoom in · click a dot for details',
+    axisMilestoneLegend: 'Level-5 milestone guides',
     axisZoomIn: 'Zoom in',
     axisZoomOut: 'Zoom out',
     axisFit: 'Fit all',
@@ -406,7 +408,7 @@ export const UI = {
     axisAboutTitle: 'About the time axis',
     axisAbout: [
       'The horizontal axis is time (January 1986 – December 2026); the vertical axis splits into six category lanes, with one dot per event.',
-      'Larger dots mark more important events (levels 3–5). Zoom in to reveal milestone titles; ticks refine from years down to months, weeks, days and hours.',
+      'Larger dots mark more important events (levels 3–5). Level-5 milestones get a dashed guide line across the plot to mark the date, with titles and dates revealed on zoom; ticks refine from years down to months, weeks, days and hours.',
       'The toolbar switches between lane and mixed layouts. Mixed mode drops the lanes and scatters every dot across the canvas in time order, still coloured by category.',
       'Setting “Today” in the header keeps only dots on or before that day and draws a cut-off line; if the date is outside the current window, the axis jumps to the period ending there.',
       'The minimap below shows overall density and the current window — click or drag it to move around. All data comes from the same YAML files as the main site.',

@@ -332,6 +332,10 @@ const clientI18n = {
           <path d="M20 20l-3.5-3.5"></path>
         </svg>
         <span>{t.axisHint}</span>
+        <span class="axis-legend">
+          <span class="axis-legend-line" aria-hidden="true"></span>
+          {t.axisMilestoneLegend}
+        </span>
       </div>
     </section>
 
@@ -428,6 +432,7 @@ const clientI18n = {
         })
         .sort((a, b) => a.t - b.t);
       const TOTAL = events.length;
+      const MILESTONES = events.filter((e) => e.importance === 5);
 
       const firstYear = new Date(events[0].t).getUTCFullYear();
       const lastYear = new Date(events[events.length - 1].t).getUTCFullYear();
@@ -587,6 +592,7 @@ const clientI18n = {
           grid: dark ? 'rgba(235,228,216,0.06)' : 'rgba(34,37,42,0.06)',
           laneA: dark ? 'rgba(235,228,216,0.022)' : 'rgba(34,37,42,0.022)',
           axisLine: dark ? 'rgba(235,228,216,0.32)' : 'rgba(34,37,42,0.32)',
+          ref: dark ? 'rgba(235,228,216,0.24)' : 'rgba(34,37,42,0.2)',
           ring: dark ? 'rgba(235,228,216,0.4)' : 'rgba(34,37,42,0.35)',
           cat: { model: '#5f86bd', opensource: '#4f9880', research: '#8879bd', compute: '#bd8f45', policy: '#bf6464', business: '#b06f90' },
         };
@@ -918,6 +924,7 @@ const clientI18n = {
           t = nextTick(t, cfg);
         }
 
+        let asOfLabelRect = null;
         // shade the region after the "as of" cut-off
         if (state.asOf) {
           const cut = cutoffEndTs();
@@ -928,6 +935,41 @@ const clientI18n = {
               ctx.fillRect(cx, plotT, plotR - cx, plotH);
             }
           }
+        }
+
+        // milestone reference lines: one vertical guide per visible level-5 date
+        const milestoneMarks = [];
+        {
+          const seenDates = new Set();
+          for (const e of MILESTONES) {
+            if (!isVisible(e)) continue;
+            if (seenDates.has(e.date)) continue;
+            seenDates.add(e.date);
+            if (e.t < vs || e.t > ve) continue;
+            const x = xOf(e.t);
+            if (x < plotL || x > plotR) continue;
+            milestoneMarks.push({ x, date: e.date });
+          }
+        }
+        if (milestoneMarks.length) {
+          const avgGap = plotW / milestoneMarks.length;
+          const fade = avgGap >= 36 ? 1 : avgGap >= 18 ? 0.72 : 0.42;
+          ctx.save();
+          ctx.strokeStyle = p.ref;
+          ctx.globalAlpha = fade;
+          ctx.lineWidth = 1;
+          ctx.setLineDash([2, 5]);
+          let lastMx = -Infinity;
+          for (const m of milestoneMarks) {
+            const mx = Math.round(m.x) + 0.5;
+            if (mx - lastMx < 5) continue;
+            lastMx = mx;
+            ctx.beginPath();
+            ctx.moveTo(mx, plotT);
+            ctx.lineTo(mx, plotB + 4);
+            ctx.stroke();
+          }
+          ctx.restore();
         }
 
         // points
@@ -1036,8 +1078,46 @@ const clientI18n = {
               ctx.textAlign = 'center';
               ctx.textBaseline = 'middle';
               ctx.fillText(cLabel, bx + cw / 2, by + 8.5);
+              asOfLabelRect = { x: bx - 3, y: by - 2, w: cw + 6, h: 21 };
             }
           }
+        }
+
+        // milestone date labels along the top edge (only when there is room)
+        if (milestoneMarks.length && milestoneMarks.length <= 16) {
+          const placed = [];
+          if (asOfLabelRect) placed.push(asOfLabelRect);
+          ctx.save();
+          ctx.font = '600 9.5px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif';
+          ctx.textBaseline = 'top';
+          for (const m of milestoneMarks) {
+            const tw = ctx.measureText(m.date).width;
+            let lx = m.x + 4;
+            let align = 'left';
+            if (lx + tw > plotR - 2) {
+              lx = m.x - 4;
+              align = 'right';
+            }
+            const rx = align === 'left' ? lx - 2 : lx - tw - 2;
+            const rect = { x: rx, y: plotT, w: tw + 8, h: 13 };
+            let clash = false;
+            for (const rct of placed) {
+              if (!(rect.x + rect.w < rct.x || rect.x > rct.x + rct.w || rect.y + rect.h < rct.y || rect.y > rct.y + rct.h)) {
+                clash = true;
+                break;
+              }
+            }
+            if (clash) continue;
+            placed.push(rect);
+            ctx.textAlign = align;
+            ctx.lineWidth = 3;
+            ctx.lineJoin = 'round';
+            ctx.strokeStyle = p.cardSolid;
+            ctx.strokeText(m.date, lx, plotT + 1);
+            ctx.fillStyle = p.faint;
+            ctx.fillText(m.date, lx, plotT + 1);
+          }
+          ctx.restore();
         }
 
         // hover / selected rings + guide
