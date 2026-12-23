@@ -73,6 +73,17 @@ const yearFilterChips = [
   ...recentYearsDesc.map((y) => ({ value: y, label: y, count: yearCount(y) })),
   ...(olderYearCount > 0 ? [{ value: OTHER_YEAR, label: t.yearOther, count: olderYearCount }] : []),
 ];
+// Quick jump only lists 2022 onwards; older history is reachable via Fit all, dragging or the year filter.
+const jumpYears = yearsAsc.filter((y) => Number(y) >= Number(RECENT_FROM));
+const windowOptions = [
+  { value: 0.5, label: isZh ? '半年' : '6 months' },
+  { value: 1, label: isZh ? '1 年' : '1 year' },
+  { value: 2, label: isZh ? '2 年' : '2 years' },
+  { value: 3, label: isZh ? '3 年' : '3 years' },
+  { value: 5, label: isZh ? '5 年' : '5 years' },
+  { value: 10, label: isZh ? '10 年' : '10 years' },
+];
+const DEFAULT_WINDOW_YEARS = 10;
 
 const clientI18n = {
   locale,
@@ -306,9 +317,22 @@ const clientI18n = {
                 </button>
                 <button class="chip axis-fit" id="axis-fit" type="button">{t.axisFit}</button>
               </div>
+              <div class="axis-width">
+                <span class="axis-jumps-label">{t.axisWindowLabel}</span>
+                <div class="axis-width-opts" role="group" aria-label={t.axisWindowLabel}>
+                  {windowOptions.map((o) => (
+                    <button
+                      class={`chip axis-window-btn${o.value === DEFAULT_WINDOW_YEARS ? ' is-active' : ''}`}
+                      type="button"
+                      data-window={o.value}
+                      aria-pressed={o.value === DEFAULT_WINDOW_YEARS ? 'true' : 'false'}
+                    >{o.label}</button>
+                  ))}
+                </div>
+              </div>
               <div class="axis-jumps">
                 <span class="axis-jumps-label">{t.axisJumpLabel}</span>
-                {yearsAsc.map((y) => (
+                {jumpYears.map((y) => (
                   <button class="chip axis-jump" type="button" data-year={y}>{y}</button>
                 ))}
               </div>
@@ -445,15 +469,30 @@ const clientI18n = {
       const DAY = 86400000;
       const HOUR = 3600000;
       const MIN_SPAN = 12 * HOUR;
-      const INITIAL_YEARS = 10;
+      const WINDOW_YEARS = [0.5, 1, 2, 3, 5, 10];
+      const DEFAULT_WINDOW_YEARS = 10;
 
-      // Open on the most recent decade; "Fit all" and the year chips reach earlier history.
-      let vs = domainStart;
-      let ve = domainEnd;
-      if (lastYear - firstYear + 1 > INITIAL_YEARS) {
-        vs = Math.max(domainStart, Date.UTC(lastYear - INITIAL_YEARS + 1, 0, 1));
-        ve = domainEnd;
+      let savedWindowYears = DEFAULT_WINDOW_YEARS;
+      try {
+        const sw = Number(localStorage.getItem('ai-timeline-axis-width'));
+        if (WINDOW_YEARS.includes(sw)) savedWindowYears = sw;
+      } catch (e) {}
+
+      function widthStartFromEnd(years) {
+        const whole = Math.floor(years);
+        const months = Math.round((years - whole) * 12);
+        return Date.UTC(lastYear + 1 - whole, -months, 1);
       }
+      function widthEndFromStart(startT, years) {
+        const d = new Date(startT);
+        const whole = Math.floor(years);
+        const months = Math.round((years - whole) * 12);
+        return Date.UTC(d.getUTCFullYear() + whole, d.getUTCMonth() + months, d.getUTCDate());
+      }
+
+      // Open on the recent window (10 years by default); "Fit all" reaches the full span.
+      let vs = Math.max(domainStart, widthStartFromEnd(savedWindowYears));
+      let ve = domainEnd;
       let animId = 0;
       let hoverId = null;
       let selectedId = null;
@@ -470,6 +509,7 @@ const clientI18n = {
         asOf: '',
         favorites: new Set(),
         favOnly: false,
+        windowWidth: savedWindowYears,
       };
       const FAV_KEY = 'ai-timeline-favorites';
       const STAR_SVG =
@@ -537,6 +577,39 @@ const clientI18n = {
         const savedMode = localStorage.getItem('ai-timeline-axis-mode');
         if (savedMode === 'lanes' || savedMode === 'mixed') state.mode = savedMode;
       } catch (e) {}
+      const widthGroup = document.querySelector('.axis-width-opts');
+      function syncWindowWidthUI() {
+        if (!widthGroup) return;
+        Array.from(widthGroup.querySelectorAll('.axis-window-btn')).forEach((btn) => {
+          const on = Number(btn.dataset.window) === state.windowWidth;
+          btn.classList.toggle('is-active', on);
+          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      }
+      syncWindowWidthUI();
+      if (widthGroup) {
+        widthGroup.addEventListener('click', (ev) => {
+          const btn = ev.target.closest('.axis-window-btn');
+          if (!btn) return;
+          const years = Number(btn.dataset.window);
+          if (!WINDOW_YEARS.includes(years)) return;
+          state.windowWidth = years;
+          try {
+            localStorage.setItem('ai-timeline-axis-width', String(years));
+          } catch (e) {}
+          syncWindowWidthUI();
+          const rightEdge = new Date(ve);
+          const whole = Math.floor(years);
+          const months = Math.round((years - whole) * 12);
+          const startT = Date.UTC(
+            rightEdge.getUTCFullYear() - whole,
+            rightEdge.getUTCMonth() - months,
+            rightEdge.getUTCDate()
+          );
+          const c = clampView(startT, ve);
+          animateTo(c[0], c[1]);
+        });
+      }
 
       const stage = document.getElementById('axis-stage');
       const canvas = document.getElementById('axis-canvas');
@@ -2016,8 +2089,9 @@ const clientI18n = {
         btn.addEventListener('click', () => {
           const y = Number(btn.dataset.year);
           const s = Date.UTC(y, 0, 1);
-          const e = Math.min(domainEnd, Date.UTC(y + 1, 0, 1));
-          animateTo(s, e);
+          const e = widthEndFromStart(s, state.windowWidth);
+          const c = clampView(s, e);
+          animateTo(c[0], c[1]);
         });
       });
 

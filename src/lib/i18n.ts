@@ -111,6 +111,7 @@ export const UI = {
     axisZoomLabel: '缩放',
     axisMajorOnly: '仅 ≥4 重大',
     axisJumpLabel: '快速定位',
+    axisWindowLabel: '窗口宽度',
     axisDetailHint: '点击事件点查看详情',
     axisAboutTitle: '关于时间轴视图',
     axisAbout: [
@@ -118,7 +119,7 @@ export const UI = {
       '圆点越大表示越重要（3–5 级）；2017 年 Transformer 论文与 2022 年 ChatGPT 发布两个关键时间点用贯穿画布的彩色参考线标记并显示日期，刻度从年自动细分到月、周、日、小时。',
       '工具栏可以切换泳道与混合两种排布。混合模式不分泳道，所有事件点按时间散落在同一张画布上，颜色仍对应分类。',
       '在顶栏设置“今天”后只保留该日期及之前的事件点，画布会画出截止线；若日期不在当前视野，会自动定位到截止日期附近。',
-      '底部的缩略图显示整体分布和当前视野，可以点击或拖动。所有数据与主站共用同一份 YAML。',
+      '「快速定位」只列出 2022 年以来的年份，配合「窗口宽度」可选择半年、1 年、2 年、3 年、5 年或 10 年的视野。底部的缩略图显示整体分布和当前视野，可以点击或拖动。所有数据与主站共用同一份 YAML。',
     ],
     axisPoints: '个事件点',
     axisModeLabel: '点位模式',
@@ -404,6 +405,7 @@ export const UI = {
     axisZoomLabel: 'Zoom',
     axisMajorOnly: 'Major only (≥4)',
     axisJumpLabel: 'Jump to',
+    axisWindowLabel: 'Window width',
     axisDetailHint: 'Click a dot for details',
     axisAboutTitle: 'About the time axis',
     axisAbout: [
@@ -411,7 +413,7 @@ export const UI = {
       'Larger dots mark more important events (levels 3–5). Two key moments — the Transformer paper (2017) and the ChatGPT launch (2022) — get a coloured guide line across the plot with their dates; ticks refine from years down to months, weeks, days and hours.',
       'The toolbar switches between lane and mixed layouts. Mixed mode drops the lanes and scatters every dot across the canvas in time order, still coloured by category.',
       'Setting “Today” in the header keeps only dots on or before that day and draws a cut-off line; if the date is outside the current window, the axis jumps to the period ending there.',
-      'The minimap below shows overall density and the current window — click or drag it to move around. All data comes from the same YAML files as the main site.',
+      'Quick jump lists 2022 onwards only; pair it with Window width to show 6 months, 1, 2, 3, 5 or 10 years at a time. The minimap below shows overall density and the current window — click or drag it to move around. All data comes from the same YAML files as the main site.',
     ],
     axisPoints: 'event dots',
     axisModeLabel: 'Dot layout',

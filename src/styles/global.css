@@ -2206,6 +2206,24 @@ html[data-theme='light'] .srctype.type-repo {
   font-size: 0.74rem;
 }
 
+.axis-width {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.axis-width-opts {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.axis-window-btn {
+  padding: 3px 9px;
+}
+
 .axis-jumps {
   display: flex;
   align-items: center;
@@ -3637,9 +3655,21 @@ html[data-theme='light'] .ecard:hover {
     display: none;
   }
 
+  .axis-jumps {
+    gap: 4px;
+  }
+
   .axis-jumps-label,
   .axis-jump {
     flex: none;
+  }
+
+  .axis-jump {
+    padding: 3px 7px;
+  }
+
+  .axis-jumps .axis-jumps-label {
+    letter-spacing: 0;
   }
 }
 
