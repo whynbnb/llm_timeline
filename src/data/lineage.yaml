@@ -7,8 +7,8 @@
     en: OpenAI GPT mainline & specialised branches
   org: OpenAI
   summary:
-    zh: 从 GPT-1 到 GPT-6.3 的通用模型主线，以及推理、Codex 编程、网络安全、生命科学、轻量与开放权重分支。
-    en: The general-purpose GPT line from GPT-1 to GPT-6.3, plus reasoning, Codex coding, cybersecurity, life-science, lightweight and open-weights branches.
+    zh: 从 GPT-1 到 GPT-6.3 与 GPT-Ada 的通用模型主线，以及推理、Codex 编程、网络安全、生命科学、轻量与开放权重分支。
+    en: The general-purpose GPT line from GPT-1 to GPT-6.3 and GPT-Ada, plus reasoning, Codex coding, cybersecurity, life-science, lightweight and open-weights branches.
   tracks:
     - id: main
       name: { zh: GPT 主线, en: GPT mainline }
@@ -498,8 +498,8 @@
   name: { zh: Meta Muse 系列, en: Meta Muse series }
   org: Meta
   summary:
-    zh: Meta 超级智能实验室的 Muse 系列，包含 Spark 主线、Ember 轻量线、开源权重与媒体生成分支。
-    en: Meta Superintelligence Labs' Muse series, including the Spark mainline, Ember lightweight line, open weights and media generation.
+    zh: Meta 超级智能实验室的 Muse 系列，包含 Spark 主线、Ember 轻量线、开源权重、媒体生成与语音分支。
+    en: Meta Superintelligence Labs' Muse series, including the Spark mainline, Ember lightweight line, open weights, media generation and voice.
   tracks:
     - id: spark
       name: { zh: Muse Spark 主线, en: Muse Spark mainline }
@@ -859,8 +859,8 @@
   name: { zh: 智谱 GLM 系列, en: Zhipu GLM series }
   org: Zhipu AI
   summary:
-    zh: GLM 主线从 ChatGLM3 到 GLM-5.4，另有视觉与 Flash 轻量分支。
-    en: The GLM mainline from ChatGLM3 to GLM-5.4, plus vision and Flash lightweight branches.
+    zh: GLM 主线从 ChatGLM3 到 GLM-5.4，另有视觉推理、Flash 轻量与 CogVideoX 视频分支。
+    en: The GLM mainline from ChatGLM3 to GLM-5.4, plus vision-reasoning, Flash lightweight and CogVideoX video branches.
   tracks:
     - id: main
       name: { zh: GLM 主线, en: GLM mainline }
@@ -973,8 +973,8 @@
   name: { zh: 百度文心 ERNIE 系列, en: Baidu ERNIE series }
   org: Baidu
   summary:
-    zh: 文心主线从文心一言 / 4.0 到 5.5 Flash，另列 X1 推理与开源分支。
-    en: The ERNIE mainline from ERNIE Bot / 4.0 to 5.5 Flash, plus the X1 reasoning and open-source branches.
+    zh: 文心主线从文心一言 / 4.0 到 5.5 Flash，另列 X1 推理、开源与图像生成分支。
+    en: The ERNIE mainline from ERNIE Bot / 4.0 to 5.5 Flash, plus the X1 reasoning, open-source and image-generation branches.
   tracks:
     - id: main
       name: { zh: 文心主线, en: ERNIE mainline }

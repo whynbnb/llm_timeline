@@ -87,8 +87,11 @@ export function getEventFacts(e: TimelineEvent, locale: Locale): FactGroup[] {
       if (p.input != null) parts.push(locale === 'zh' ? `输入 $${p.input}` : `$${p.input} input`);
       if (p.output != null) parts.push(locale === 'zh' ? `输出 $${p.output}` : `$${p.output} output`);
       const unit = p.unit || (locale === 'zh' ? '每百万 token' : 'per 1M tokens');
-      const value = [parts.join(locale === 'zh' ? ' · ' : ' / '), unit].filter(Boolean).join(locale === 'zh' ? ' · ' : ' · ');
-      if (p.note) rows.push({ label: f.apiPrice, value: `${value} (${p.note})` });
+      const value = parts.length
+        ? [parts.join(locale === 'zh' ? ' · ' : ' / '), unit].filter(Boolean).join(' · ')
+        : '';
+      if (p.note && value) rows.push({ label: f.apiPrice, value: `${value} (${p.note})` });
+      else if (p.note) rows.push({ label: f.apiPrice, value: p.note });
       else if (value) rows.push({ label: f.apiPrice, value });
     }
     if (m.inferenceCost) rows.push({ label: f.inferenceCost, value: m.inferenceCost });

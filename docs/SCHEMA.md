@@ -79,7 +79,7 @@
       status: ok
 ```
 
-当前已有 76 条事件填写了 `details`，本轮新增的 41 条事件共 97 条来源带有 `verified` / `archive` / `status` 元数据；其余事件仍保持最小字段，后续可按同一规范逐步补齐。
+当前已有 75 条事件填写了 `details`，共 97 条来源带有 `verified` / `archive` / `status` 元数据；其余事件仍保持最小字段，后续可按同一规范逐步补齐。
 
 ## 版本关系（`src/data/lineage.yaml`）
 

@@ -206,6 +206,11 @@ for (const file of files) {
             for (const k of ['totalParameters', 'activeParameters', 'license', 'inferenceCost', 'trainingCost', 'note']) {
               if (m[k] !== undefined && typeof m[k] !== 'string') err(file, id, `details.model.${k} must be a string`);
             }
+            for (const k of Object.keys(m)) {
+              if (!['totalParameters', 'activeParameters', 'contextWindow', 'modalities', 'license', 'openWeights', 'apiPrice', 'inferenceCost', 'trainingCost', 'version', 'note'].includes(k)) {
+                err(file, id, `details.model.${k} is not a recognized key`);
+              }
+            }
             if (m.contextWindow !== undefined && (!Number.isInteger(m.contextWindow) || m.contextWindow <= 0)) {
               err(file, id, 'details.model.contextWindow must be a positive integer');
             }
@@ -228,6 +233,11 @@ for (const file of files) {
                 for (const k of ['unit', 'note']) {
                   if (p[k] !== undefined && typeof p[k] !== 'string') err(file, id, `details.model.apiPrice.${k} must be a string`);
                 }
+                for (const k of Object.keys(p)) {
+                  if (!['input', 'output', 'cachedInput', 'unit', 'note'].includes(k)) {
+                    err(file, id, `details.model.apiPrice.${k} is not a recognized key`);
+                  }
+                }
               }
             }
             if (m.version !== undefined) {
@@ -240,6 +250,11 @@ for (const file of files) {
                 }
                 for (const k of ['previous', 'successor', 'note']) {
                   if (v[k] !== undefined && typeof v[k] !== 'string') err(file, id, `details.model.version.${k} must be a string`);
+                }
+                for (const k of Object.keys(v)) {
+                  if (!['stage', 'previous', 'successor', 'note'].includes(k)) {
+                    err(file, id, `details.model.version.${k} is not a recognized key`);
+                  }
                 }
               }
             }
@@ -281,6 +296,11 @@ for (const file of files) {
             if (b.investors !== undefined && (!Array.isArray(b.investors) || b.investors.some((x) => !nonEmpty(x)))) {
               err(file, id, 'details.business.investors must be an array of non-empty strings');
             }
+            for (const k of Object.keys(b)) {
+              if (!['type', 'round', 'amount', 'currency', 'amountUsd', 'preMoneyUsd', 'postMoneyUsd', 'valuationUsd', 'stakePct', 'counterparty', 'investors', 'note'].includes(k)) {
+                err(file, id, `details.business.${k} is not a recognized key`);
+              }
+            }
           }
         }
         if (d.policy !== undefined) {
@@ -296,6 +316,11 @@ for (const file of files) {
             }
             if (p.effectiveDate !== undefined && (typeof p.effectiveDate !== 'string' || !isValidDate(p.effectiveDate))) {
               err(file, id, 'details.policy.effectiveDate must be a valid YYYY-MM-DD date');
+            }
+            for (const k of Object.keys(p)) {
+              if (!['jurisdiction', 'status', 'effectiveDate', 'note'].includes(k)) {
+                err(file, id, `details.policy.${k} is not a recognized key`);
+              }
             }
           }
         }
