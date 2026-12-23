@@ -71,7 +71,7 @@
   category: research
   importance: 4
   region: cn
-  org: "清华大学, 北京智源人工智能研究院"
+  org: Tsinghua University, BAAI
   tags:
     - 论文
     - GLM
@@ -116,7 +116,7 @@
   category: research
   importance: 4
   region: cn
-  org: 华为
+  org: Huawei
   tags:
     - 论文
     - PanGu-α
@@ -182,7 +182,7 @@
   category: research
   importance: 5
   region: cn
-  org: 北京智源人工智能研究院 (BAAI)
+  org: BAAI
   tags:
     - 悟道 2.0
     - 大模型
@@ -230,7 +230,7 @@
   org: "GitHub, OpenAI"
   tags:
     - GitHub Copilot
-    - AI编程
+    - AI 编程
     - Codex
     - 开发者工具
   title:

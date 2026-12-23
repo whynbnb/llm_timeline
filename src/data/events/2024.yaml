@@ -53,9 +53,9 @@
   category: model
   importance: 4
   region: cn
-  org: 智谱AI
+  org: Zhipu AI
   tags:
-    - 智谱
+    - Zhipu AI
     - GLM-4
     - 大模型
     - 智能体
@@ -202,7 +202,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini Advanced
     - Gemini 1.0 Ultra
@@ -225,7 +225,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini
     - 长上下文
@@ -295,9 +295,9 @@
   category: business
   importance: 4
   region: cn
-  org: 月之暗面
+  org: Moonshot AI
   tags:
-    - 月之暗面
+    - Moonshot AI
     - Kimi
     - 融资
     - 估值
@@ -374,7 +374,7 @@
   region: kr
   org: Samsung Electronics
   tags:
-    - 三星
+    - Samsung
     - HBM3E
     - HBM
     - 存储
@@ -446,7 +446,7 @@
   category: policy
   importance: 4
   region: cn
-  org: 国务院
+  org: State Council
   tags:
     - 政府工作报告
     - 人工智能+
@@ -518,7 +518,7 @@
   region: us
   org: Cognition
   tags:
-    - AI编程
+    - AI 编程
     - Agent
     - Devin
   title:
@@ -609,11 +609,11 @@
   category: model
   importance: 4
   region: cn
-  org: 月之暗面
+  org: Moonshot AI
   tags:
     - Kimi
     - 长上下文
-    - 月之暗面
+    - Moonshot AI
   title:
     zh: Kimi 智能助手上线 200 万字无损上下文内测
     en: Moonshot's Kimi opens beta for 2 million-character lossless context
@@ -656,7 +656,7 @@
   org: Microsoft, Inflection AI
   tags:
     - Inflection AI
-    - 微软
+    - Microsoft
     - 授权
     - 人才收购
   title:
@@ -740,7 +740,7 @@
   category: compute
   importance: 3
   region: cn
-  org: 中国移动
+  org: China Mobile
   tags:
     - 中国移动
     - 算力投资
@@ -826,9 +826,9 @@
   category: policy
   importance: 3
   region: cn
-  org: 国家互联网信息办公室
+  org: Cyberspace Administration of China
   tags:
-    - 生成式AI
+    - 生成式 AI
     - 备案
     - 网信办
     - 监管
@@ -1085,7 +1085,7 @@
   category: research
   importance: 3
   region: cn
-  org: 清华大学, 生数科技
+  org: Tsinghua University, ShengShu Technology
   tags:
     - Vidu
     - 文生视频
@@ -1297,7 +1297,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini 1.5 Flash
     - Gemini 1.5 Pro
@@ -1348,7 +1348,7 @@
   category: model
   importance: 3
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - LearnLM
     - 教育模型
@@ -1437,12 +1437,12 @@
   category: model
   importance: 4
   region: cn
-  org: 字节跳动, 火山引擎
+  org: ByteDance, Volcengine
   tags:
-    - 豆包
-    - 字节跳动
+    - Doubao
+    - ByteDance
     - 价格战
-    - 火山引擎
+    - Volcengine
   title:
     zh: 字节发布豆包大模型，主力模型定价 0.0008 元/千 tokens
     en: ByteDance launches Doubao models with cut-rate pricing
@@ -1490,7 +1490,7 @@
   region: us
   org: State of Colorado
   tags:
-    - AI立法
+    - AI 立法
     - 算法歧视
     - 州级监管
   title:
@@ -1577,7 +1577,7 @@
   category: compute
   importance: 4
   region: cn
-  org: 财政部, 国家集成电路产业投资基金
+  org: Ministry of Finance, China Integrated Circuit Industry Investment Fund
   tags:
     - 大基金三期
     - 集成电路
@@ -1645,9 +1645,9 @@
   category: model
   importance: 4
   region: cn
-  org: 快手
+  org: Kuaishou
   tags:
-    - 可灵
+    - Kling
     - 文生视频
     - 快手
     - DiT
@@ -1672,12 +1672,12 @@
   category: opensource
   importance: 4
   region: cn
-  org: 阿里巴巴, 阿里云
+  org: Alibaba, Alibaba Cloud
   tags:
     - Qwen2
-    - 通义千问
+    - Qwen
     - 开源
-    - 阿里云
+    - Alibaba Cloud
   title:
     zh: 阿里云开源 Qwen2 系列，72B 模型超越 Llama-3-70B
     en: Alibaba Cloud open-sources Qwen2, with 72B model beating Llama-3-70B
@@ -1699,7 +1699,7 @@
   org: Apple
   tags:
     - Apple Intelligence
-    - 端侧AI
+    - 端侧 AI
     - WWDC
     - Siri
   title:
@@ -1744,7 +1744,7 @@
   tags:
     - Mistral
     - 融资
-    - 欧洲AI
+    - 欧洲 AI
   title:
     zh: 法国 Mistral AI 完成 6 亿欧元 B 轮融资
     en: France's Mistral AI raises €600 million in Series B
@@ -1926,7 +1926,7 @@
   tags:
     - Claude
     - Artifacts
-    - AI编程
+    - AI 编程
   title:
     zh: Anthropic 发布 3.5 Sonnet 与 Artifacts
     en: Anthropic launches Claude 3.5 Sonnet and Artifacts
@@ -2041,7 +2041,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini 1.5 Pro
     - 长上下文
@@ -2084,7 +2084,7 @@
   category: policy
   importance: 4
   region: cn
-  org: 外交部, 上海市
+  org: Ministry of Foreign Affairs, Shanghai Municipality
   tags:
     - 全球治理
     - 上海宣言
@@ -2272,7 +2272,7 @@
   category: business
   importance: 4
   region: cn
-  org: 百川智能
+  org: Baichuan Intelligence
   tags:
     - 百川智能
     - 融资
@@ -2444,7 +2444,7 @@
   region: eu
   org: European Union
   tags:
-    - 欧盟AI法案
+    - 欧盟 AI 法案
     - 监管
     - 风险分级
   title:
@@ -2510,11 +2510,11 @@
   category: business
   importance: 4
   region: cn
-  org: 月之暗面, 腾讯
+  org: Moonshot AI, Tencent
   tags:
-    - 月之暗面
+    - Moonshot AI
     - 融资
-    - 腾讯
+    - Tencent
     - 估值
   title:
     zh: 月之暗面再融超 3 亿美元，估值升至 33 亿美元
@@ -2607,7 +2607,7 @@
   org: Zhipu AI, Tsinghua University
   tags:
     - CogVideoX
-    - 智谱
+    - Zhipu AI
     - 开源模型
     - 视频生成
   title:
@@ -2816,9 +2816,9 @@
   category: policy
   importance: 4
   region: cn
-  org: 全国网络安全标准化技术委员会
+  org: TC260
   tags:
-    - AI安全
+    - AI 安全
     - 治理框架
     - 网安标委
   title:
@@ -2943,7 +2943,7 @@
   category: policy
   importance: 3
   region: cn
-  org: 国家互联网信息办公室
+  org: Cyberspace Administration of China
   tags:
     - AI标识
     - 内容标识
@@ -3011,12 +3011,12 @@
   category: opensource
   importance: 4
   region: cn
-  org: 阿里巴巴, 阿里云
+  org: Alibaba, Alibaba Cloud
   tags:
     - Qwen2.5
-    - 通义千问
+    - Qwen
     - 开源
-    - 阿里云
+    - Alibaba Cloud
   title:
     zh: 阿里云开源 Qwen2.5 系列，累计上架逾 100 个模型
     en: Alibaba Cloud open-sources Qwen2.5, with over 100 models released
@@ -3037,7 +3037,7 @@
   region: us
   org: Constellation, Microsoft
   tags:
-    - 微软
+    - Microsoft
     - Constellation
     - 核电
     - 数据中心
@@ -3115,7 +3115,7 @@
   category: model
   importance: 3
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini 1.5 Pro
     - Gemini 1.5 Flash
@@ -3195,7 +3195,7 @@
   org: State of California
   tags:
     - SB 1047
-    - AI安全
+    - AI 安全
     - 州级立法
     - 否决
   title:
@@ -3263,7 +3263,7 @@
   category: model
   importance: 3
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini 1.5 Flash-8B
     - 轻量模型
@@ -3428,7 +3428,7 @@
   region: us
   org: Amazon, X-energy
   tags:
-    - 亚马逊
+    - Amazon
     - X-energy
     - SMR
     - 核电
@@ -3493,7 +3493,7 @@
   region: global
   org: TSMC
   tags:
-    - 台积电
+    - TSMC
     - CoWoS
     - 先进封装
     - AI 芯片
@@ -3574,11 +3574,11 @@
   category: compute
   importance: 3
   region: cn
-  org: 科大讯飞, 华为
+  org: iFlytek, Huawei
   tags:
     - 飞星二号
     - 国产算力
-    - 华为
+    - Huawei
     - 智算中心
   title:
     zh: 科大讯飞联合华为启动国产智算平台“飞星二号”
@@ -3598,10 +3598,10 @@
   category: model
   importance: 3
   region: cn
-  org: 科大讯飞
+  org: iFlytek
   tags:
     - 讯飞星火
-    - 科大讯飞
+    - iFlytek
     - 大模型
     - 国产算力
   title:
@@ -3646,10 +3646,10 @@
   category: model
   importance: 4
   region: cn
-  org: 智谱 AI (Zhipu AI)
+  org: Zhipu AI
   tags:
     - AutoGLM
-    - 智谱
+    - Zhipu AI
     - Phone Use
     - Agent
   title:
@@ -3815,10 +3815,10 @@
   category: opensource
   importance: 3
   region: cn
-  org: 腾讯
+  org: Tencent
   tags:
     - 混元Large
-    - 腾讯
+    - Tencent
     - MoE
     - 开源
   title:
@@ -3877,9 +3877,9 @@
   category: model
   importance: 3
   region: cn
-  org: 百度
+  org: Baidu
   tags:
-    - 百度
+    - Baidu
     - 文心大模型
     - iRAG
     - 智能体
@@ -3928,9 +3928,9 @@
   category: compute
   importance: 3
   region: cn
-  org: 腾讯
+  org: Tencent
   tags:
-    - 腾讯
+    - Tencent
     - 资本开支
     - GPU
     - AI基础设施
@@ -4071,7 +4071,7 @@
   category: policy
   importance: 3
   region: cn
-  org: 中央网信办, 工业和信息化部, 公安部, 市场监管总局
+  org: CAC, MIIT, MPS, SAMR
   tags:
     - 清朗
     - 算法治理
@@ -4116,7 +4116,7 @@
   category: policy
   importance: 4
   region: us
-  org: U.S. Department of Commerce, Bureau of Industry and Security (BIS)
+  org: U.S. Department of Commerce, BIS
   tags:
     - 出口管制
     - 芯片
@@ -4160,7 +4160,7 @@
   org: Tencent
   tags:
     - HunyuanVideo
-    - 腾讯混元
+    - Hunyuan
     - 开源模型
     - 视频生成
   title:
@@ -4370,7 +4370,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini
     - 智能体
@@ -4444,7 +4444,7 @@
   category: model
   importance: 4
   region: us
-  org: Google DeepMind, Google
+  org: Google DeepMind
   tags:
     - Veo 2
     - Imagen 3
@@ -4465,7 +4465,7 @@
   category: model
   importance: 3
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini Exp-1206
     - 实验模型
@@ -4515,9 +4515,9 @@
   category: business
   importance: 4
   region: cn
-  org: 智谱AI
+  org: Zhipu AI
   tags:
-    - 智谱
+    - Zhipu AI
     - 融资
     - GLM
     - 估值
@@ -4539,11 +4539,11 @@
   category: model
   importance: 3
   region: cn
-  org: 字节跳动, 火山引擎
+  org: ByteDance, Volcengine
   tags:
-    - 豆包
+    - Doubao
     - 视觉理解
-    - 火山引擎
+    - Volcengine
     - 多模态
   title:
     zh: 火山引擎发布豆包视觉理解模型，定价 0.003 元/千 tokens
@@ -4563,7 +4563,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini 2.0 Flash
     - 推理模型

@@ -157,7 +157,7 @@
   category: policy
   importance: 4
   region: us
-  org: White House
+  org: The White House
   tags:
     - 行政令
     - EO 14179
@@ -184,7 +184,7 @@
   org: DeepSeek, NVIDIA
   tags:
     - DeepSeek冲击
-    - 英伟达
+    - NVIDIA
     - 美股
   title:
     zh: DeepSeek 登顶美区免费榜，英伟达单日市值蒸发近 6000 亿美元
@@ -427,7 +427,7 @@
   org: France, India, European Commission
   tags:
     - 巴黎AI行动峰会
-    - AI治理
+    - AI 治理
     - 国际合作
   title:
     zh: 巴黎 AI 行动峰会举行，63 国签署包容与可持续 AI 声明
@@ -513,7 +513,7 @@
   tags:
     - AI基础设施
     - 资本开支
-    - 阿里云
+    - Alibaba Cloud
   title:
     zh: 阿里巴巴宣布三年投入至少 3800 亿元建设云和 AI 基础设施
     en: Alibaba to invest at least RMB 380 billion in cloud and AI infrastructure over three years
@@ -617,7 +617,7 @@
   region: us
   org: NVIDIA
   tags:
-    - 英伟达
+    - NVIDIA
     - Blackwell
     - 数据中心
     - 财报
@@ -644,7 +644,7 @@
     - Alexa+
     - 语音助手
     - Agent
-    - 亚马逊
+    - Amazon
   title:
     zh: 亚马逊发布 Alexa+：生成式 AI 重构语音助手
     en: Amazon launches Alexa+, a generative-AI rebuild of its assistant
@@ -827,7 +827,7 @@
   region: eu
   org: European Commission, European AI Office
   tags:
-    - 欧盟AI法案
+    - 欧盟 AI 法案
     - GPAI
     - 行为准则
   title:
@@ -1094,7 +1094,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini 2.5 Pro
     - 思考模型
@@ -1144,8 +1144,8 @@
   tags:
     - CoreWeave
     - IPO
-    - AI云
-    - 英伟达
+    - AI 云
+    - NVIDIA
   title:
     zh: CoreWeave 纳斯达克上市，IPO 募资 15 亿美元
     en: AI Cloud Provider CoreWeave Prices IPO at $40 per Share, Raising $1.5 Billion
@@ -1187,7 +1187,7 @@
     - OpenAI
     - 融资
     - 估值
-    - 软银
+    - SoftBank
   title:
     zh: OpenAI 完成 400 亿美元融资，投后估值 3000 亿美元
     en: OpenAI Raises $40 Billion at $300 Billion Post-Money Valuation
@@ -1499,7 +1499,7 @@
   category: opensource
   importance: 4
   region: cn
-  org: Zhipu AI (Z.ai), Tsinghua University
+  org: Zhipu AI, Tsinghua University
   tags:
     - GLM-4-32B
     - GLM-Z1
@@ -1577,7 +1577,7 @@
   tags:
     - H20
     - 出口管制
-    - 英伟达
+    - NVIDIA
     - 许可证
   title:
     zh: 美方要求英伟达 H20 对华出口须许可证，英伟达计提约 55 亿美元
@@ -1645,11 +1645,11 @@
   category: model
   importance: 3
   region: cn
-  org: ByteDance (Coze)
+  org: ByteDance
   tags:
     - Coze Space
     - 扣子空间
-    - 字节跳动
+    - ByteDance
     - Agent
   title:
     zh: 字节跳动扣子空间开启内测：通用 Agent
@@ -1889,7 +1889,7 @@
   org: OpenAI
   tags:
     - Codex
-    - AI编程
+    - AI 编程
     - 软件工程智能体
   title:
     zh: OpenAI 发布云端编程智能体 Codex
@@ -1927,7 +1927,7 @@
   category: model
   importance: 3
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini 2.5
     - Deep Think
@@ -1954,7 +1954,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Veo 3
     - Imagen 4
@@ -1981,7 +1981,7 @@
   org: Google, Google Labs
   tags:
     - Jules
-    - AI编程
+    - AI 编程
     - 异步智能体
   title:
     zh: 谷歌异步编程智能体 Jules 进入公开测试
@@ -2176,7 +2176,7 @@
   org: Anysphere (Cursor)
   tags:
     - Cursor
-    - AI编程
+    - AI 编程
     - 融资
     - Agent
   title:
@@ -2247,7 +2247,7 @@
   org: ByteDance
   tags:
     - Seedance 1.0
-    - 字节跳动
+    - ByteDance
     - 文生视频
     - 视频生成
   title:
@@ -2270,7 +2270,7 @@
   region: cn
   org: ByteDance
   tags:
-    - 豆包
+    - Doubao
     - Seed 1.6
     - 多模态
     - 自适应思考
@@ -2414,7 +2414,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini 2.5 Pro
     - Gemini 2.5 Flash
@@ -2688,7 +2688,7 @@
   region: cn
   org: Tencent
   tags:
-    - 混元
+    - Hunyuan
     - Hunyuan-A13B
     - MoE
     - 开源模型
@@ -2787,7 +2787,7 @@
   tags:
     - Perplexity
     - Comet
-    - AI浏览器
+    - AI 浏览器
     - Agent
   title:
     zh: Perplexity 发布 AI 浏览器 Comet
@@ -2990,11 +2990,11 @@
   category: model
   importance: 4
   region: cn
-  org: ByteDance (TRAE)
+  org: ByteDance
   tags:
     - Trae
     - SOLO
-    - 字节跳动
+    - ByteDance
     - Agent
   title:
     zh: 字节跳动 TRAE 2.0 推出 SOLO 模式
@@ -3060,10 +3060,10 @@
   category: model
   importance: 4
   region: cn
-  org: 腾讯云 (Tencent Cloud)
+  org: Tencent Cloud
   tags:
     - CodeBuddy
-    - 腾讯云
+    - Tencent Cloud
     - AI IDE
     - Agent
   title:
@@ -3087,7 +3087,7 @@
   category: policy
   importance: 4
   region: us
-  org: White House
+  org: The White House
   tags:
     - AI Action Plan
     - 行政令
@@ -3113,7 +3113,7 @@
   org: Government of China
   tags:
     - 世界人工智能大会
-    - AI治理
+    - AI 治理
     - 世界人工智能合作组织
   title:
     zh: WAIC 发布全球 AI 治理行动计划，中国倡议成立世界 AI 合作组织
@@ -3184,7 +3184,7 @@
   category: opensource
   importance: 4
   region: cn
-  org: Zhipu AI (Z.ai)
+  org: Zhipu AI
   tags:
     - GLM-4.5
     - 开源模型
@@ -3238,7 +3238,7 @@
   org: CAC, NVIDIA
   tags:
     - 网信办
-    - 英伟达
+    - NVIDIA
     - H20
     - 网络安全
   title:
@@ -3310,7 +3310,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini 2.5 Deep Think
     - 推理模型
@@ -3366,7 +3366,7 @@
   org: Alibaba, Qwen Team
   tags:
     - Qwen-Image
-    - 阿里
+    - Alibaba
     - 开源模型
     - 图像生成
   title:
@@ -3522,7 +3522,7 @@
   category: opensource
   importance: 3
   region: cn
-  org: Zhipu AI (Z.ai), Tsinghua University
+  org: Zhipu AI, Tsinghua University
   tags:
     - GLM-4.5V
     - 视觉推理
@@ -3636,10 +3636,10 @@
   category: model
   importance: 4
   region: cn
-  org: 智谱 (Z.ai)
+  org: Zhipu AI
   tags:
     - AutoGLM
-    - 智谱
+    - Zhipu AI
     - 云手机
     - Agent
   title:
@@ -3690,10 +3690,10 @@
   category: model
   importance: 4
   region: cn
-  org: Alibaba (Qoder)
+  org: Alibaba
   tags:
     - Qoder
-    - 阿里
+    - Alibaba
     - Agent
     - AI IDE
   title:
@@ -3737,7 +3737,7 @@
   category: policy
   importance: 4
   region: cn
-  org: State Council of China
+  org: State Council
   tags:
     - 人工智能+
     - 国务院
@@ -4030,7 +4030,7 @@
   org: ByteDance
   tags:
     - Seedream 4.0
-    - 字节跳动
+    - ByteDance
     - 图像编辑
     - 图像生成
   title:
@@ -4128,7 +4128,7 @@
   org: OpenAI
   tags:
     - GPT-5-Codex
-    - AI编程
+    - AI 编程
     - Codex
   title:
     zh: OpenAI 发布 GPT-5-Codex，专攻智能体编程
@@ -4151,7 +4151,7 @@
   org: SAMR, NVIDIA
   tags:
     - 反垄断
-    - 英伟达
+    - NVIDIA
     - 市场监管总局
   title:
     zh: 市场监管总局认定英伟达违反反垄断法，决定实施进一步调查
@@ -4559,11 +4559,11 @@
   category: model
   importance: 4
   region: cn
-  org: 月之暗面 (Moonshot AI)
+  org: Moonshot AI
   tags:
     - Kimi
     - OK Computer
-    - 月之暗面
+    - Moonshot AI
     - Agent
   title:
     zh: Kimi 发布 Agent 模式 OK Computer
@@ -4713,7 +4713,7 @@
   category: opensource
   importance: 3
   region: cn
-  org: Zhipu AI (Z.ai)
+  org: Zhipu AI
   tags:
     - GLM-4.6
     - 开源模型
@@ -4784,7 +4784,7 @@
   tags:
     - Perplexity
     - Comet
-    - AI浏览器
+    - AI 浏览器
     - 免费
   title:
     zh: Perplexity 向全球用户免费开放 Comet 浏览器
@@ -5149,7 +5149,7 @@
   category: opensource
   importance: 3
   region: cn
-  org: 月之暗面 (Moonshot AI)
+  org: Moonshot AI
   tags:
     - Kimi CLI
     - Agent
@@ -5233,7 +5233,7 @@
   org: QuestMobile
   tags:
     - QuestMobile
-    - 豆包
+    - Doubao
     - DeepSeek
     - AI 应用
   title:
@@ -5744,7 +5744,7 @@
   category: model
   importance: 4
   region: us
-  org: AWS (Amazon)
+  org: Amazon
   tags:
     - Kiro
     - AWS
@@ -5828,7 +5828,7 @@
   org: Microsoft, NVIDIA, Anthropic
   tags:
     - Anthropic
-    - 微软
+    - Microsoft
     - NVIDIA
   title:
     zh: 微软与 NVIDIA 投资 Anthropic，承诺 300 亿美元 Azure
@@ -6145,10 +6145,10 @@
   category: opensource
   importance: 4
   region: cn
-  org: Alibaba, Tongyi MAI
+  org: Alibaba
   tags:
     - Z-Image
-    - 通义
+    - Qwen
     - 开源模型
     - 图像生成
   title:
@@ -6274,7 +6274,7 @@
   category: model
   importance: 4
   region: cn
-  org: ByteDance (Doubao), ZTE nubia
+  org: ByteDance, ZTE nubia
   tags:
     - 豆包手机
     - 豆包手机助手
@@ -6375,7 +6375,7 @@
   category: policy
   importance: 4
   region: cn
-  org: ByteDance (Doubao)
+  org: ByteDance
   tags:
     - 豆包手机
     - 微信
@@ -6408,7 +6408,7 @@
   category: opensource
   importance: 3
   region: cn
-  org: Zhipu AI (Z.ai), Tsinghua University
+  org: Zhipu AI, Tsinghua University
   tags:
     - GLM-4.6V
     - 多模态
@@ -6435,11 +6435,11 @@
   category: opensource
   importance: 3
   region: cn
-  org: 智谱 (Z.ai)
+  org: Zhipu AI
   tags:
     - AutoGLM
     - 开源
-    - 智谱
+    - Zhipu AI
     - Agent
   title:
     zh: 智谱开源 AutoGLM：模型 MIT、代码 Apache-2.0
@@ -6762,7 +6762,7 @@
   category: opensource
   importance: 4
   region: cn
-  org: Zhipu AI (Z.ai), Tsinghua University
+  org: Zhipu AI, Tsinghua University
   tags:
     - GLM-4.7
     - 开源模型
@@ -6793,7 +6793,7 @@
   tags:
     - IPO
     - 港交所
-    - 智谱
+    - Zhipu AI
     - MiniMax
   title:
     zh: 智谱、MiniMax 港股 IPO 获证监会备案，拟合计发行约 7660 万股
@@ -6896,7 +6896,7 @@
   region: cn
   org: Moonshot AI
   tags:
-    - 月之暗面
+    - Moonshot AI
     - Kimi
     - 融资
     - 估值

@@ -140,7 +140,7 @@
   category: opensource
   importance: 4
   region: us
-  org: Meta AI
+  org: Meta
   tags:
     - 论文
     - OPT-175B
@@ -161,7 +161,7 @@
   category: research
   importance: 4
   region: us
-  org: Google, Google Research
+  org: Google Research
   tags:
     - Imagen
     - 文生图
@@ -323,7 +323,7 @@
   category: policy
   importance: 4
   region: us
-  org: White House OSTP
+  org: The White House OSTP
   tags:
     - AI 权利法案
     - 美国
@@ -344,7 +344,7 @@
   category: research
   importance: 4
   region: us
-  org: Google, Google Research
+  org: Google Research
   tags:
     - Imagen Video
     - 文生视频
@@ -368,7 +368,7 @@
   category: policy
   importance: 4
   region: us
-  org: U.S. Bureau of Industry and Security (BIS)
+  org: U.S. Department of Commerce, BIS
   tags:
     - 出口管制
     - 美国
@@ -413,7 +413,7 @@
   category: research
   importance: 4
   region: us
-  org: Meta AI
+  org: Meta
   tags:
     - ESMFold
     - 蛋白质折叠

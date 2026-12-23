@@ -91,6 +91,12 @@ export const UI = {
     lineageNavHint: '点击家族跳转，点击模型打开详情。',
     lineageNote:
       '关系基于官方版本命名与发布日期整理：同一分支内按时间连接，并行系列（如 Opus / Sonnet / Haiku、Coder / Omni、Cyber / Rosalind）按分支分别展示，不强行连成单线。',
+    lineageAboutTitle: '关于版本关系图',
+    lineageAbout: [
+      '关系基于官方版本命名与发布日期整理：同一分支内按时间连接，并行系列（如 Opus / Sonnet / Haiku、Coder / Omni、Cyber / Rosalind）按分支分别展示，不强行连成单线。',
+      '家族按公司分组展示，每个家族分为主线与专项分支；同一次发布若同时覆盖多个分支（例如 Opus 与 Sonnet），会在相关分支中分别出现，节点标签沿用官方模型名称。',
+      '数据来自 src/data/lineage.yaml，节点通过事件 id 引用时间线事件；在顶栏设置“今天”后，该日期之后的版本节点与家族统计会一并隐藏。',
+    ],
     lineageOpen: '在版本关系图中查看',
     lineageInTimeline: '在时间线中查看',
     lineagePrev: '前一版本',
@@ -385,6 +391,12 @@ export const UI = {
     lineageNavHint: 'Click a family to jump, or a model to open its details.',
     lineageNote:
       'Relationships are curated from official naming and release dates: nodes are linked chronologically within a track, while parallel series (Opus / Sonnet / Haiku, Coder / Omni, Cyber / Rosalind) are shown as separate branches instead of one forced line.',
+    lineageAboutTitle: 'About the lineage view',
+    lineageAbout: [
+      'Relationships are curated from official naming and release dates: nodes are linked chronologically within a track, while parallel series (Opus / Sonnet / Haiku, Coder / Omni, Cyber / Rosalind) are shown as separate branches instead of one forced line.',
+      'Families are grouped by company and split into mainlines and specialised branches; a shared launch that covers several branches (for example Opus and Sonnet) appears in each relevant branch, with node labels following official model names.',
+      'Data lives in src/data/lineage.yaml, and each node references a timeline event by id. Setting “Today” in the header also hides version nodes and family counts after that date.',
+    ],
     lineageOpen: 'Open in lineage',
     lineageInTimeline: 'Open in timeline',
     lineagePrev: 'Previous',

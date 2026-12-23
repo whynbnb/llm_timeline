@@ -52,9 +52,9 @@
   region: cn
   org: Huawei
   tags:
-    - AI芯片
+    - AI 芯片
     - 昇腾910
-    - 华为
+    - Huawei
     - MindSpore
   title:
     zh: 华为发布昇腾 910：FP16 算力 256 TFLOPS、功耗 310W

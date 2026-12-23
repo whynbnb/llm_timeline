@@ -441,10 +441,11 @@ const clientI18n = {
     <section id="about" class="about">
       <div class="container about-grid">
         <div>
-          <h2 class="section-title">{t.axisAboutTitle}</h2>
+          <h2 class="section-title">{t.lineageAboutTitle}</h2>
           <ul class="method-list">
-            <li>{t.lineageNote}</li>
-            <li>{t.lineageSubtitle}</li>
+            {t.lineageAbout.map((item) => (
+              <li>{item}</li>
+            ))}
           </ul>
         </div>
         <div class="about-card axis-stats-card">

@@ -5,7 +5,7 @@
   category: policy
   importance: 3
   region: cn
-  org: 全国人大常委会
+  org: NPC Standing Committee
   tags:
     - 网络安全法
     - 人工智能立法
@@ -49,10 +49,10 @@
   category: business
   importance: 4
   region: cn
-  org: 智谱
+  org: Zhipu AI
   tags:
     - IPO
-    - 智谱
+    - Zhipu AI
     - 港交所
     - 大模型第一股
   title:
@@ -134,7 +134,7 @@
   category: research
   importance: 3
   region: cn
-  org: DeepSeek, 北京大学
+  org: DeepSeek, Peking University
   tags:
     - Engram
     - 条件记忆
@@ -182,7 +182,7 @@
   category: policy
   importance: 4
   region: us
-  org: US Department of Commerce, BIS
+  org: U.S. Department of Commerce, BIS
   tags:
     - 出口管制
     - H200
@@ -253,7 +253,7 @@
   category: model
   importance: 4
   region: cn
-  org: 百度
+  org: Baidu
   tags:
     - 文心5.0
     - ERNIE
@@ -279,7 +279,7 @@
   region: kr
   org: Ministry of Science and ICT (MSIT), Republic of Korea
   tags:
-    - AI立法
+    - AI 立法
     - 韩国
     - 透明度
     - 高风险AI
@@ -307,7 +307,7 @@
   category: business
   importance: 3
   region: cn
-  org: 阶跃星辰
+  org: StepFun
   tags:
     - 融资
     - 阶跃星辰
@@ -357,7 +357,7 @@
   category: model
   importance: 4
   region: cn
-  org: 月之暗面
+  org: Moonshot AI
   tags:
     - Kimi K2.5
     - 开源模型
@@ -509,7 +509,7 @@
   org: OpenAI
   tags:
     - Codex
-    - AI编程
+    - AI 编程
     - Agent
     - 开发者工具
   title:
@@ -644,7 +644,7 @@
   category: model
   importance: 3
   region: cn
-  org: 快手
+  org: Kuaishou
   tags:
     - 可灵3.0
     - 视频生成
@@ -770,7 +770,7 @@
   category: opensource
   importance: 4
   region: cn
-  org: 智谱
+  org: Zhipu AI
   tags:
     - GLM-5
     - 开源模型
@@ -854,7 +854,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Gemini 3 Deep Think
     - 推理模型
@@ -927,7 +927,7 @@
   org: ByteDance
   tags:
     - Seedance 2.0
-    - 字节跳动
+    - ByteDance
     - 音视频联合生成
     - 视频生成
   title:
@@ -948,10 +948,10 @@
   category: model
   importance: 4
   region: cn
-  org: Alibaba (Qoder)
+  org: Alibaba
   tags:
     - QoderWork
-    - 阿里
+    - Alibaba
     - 桌面 Agent
     - Agent
   title:
@@ -981,7 +981,7 @@
   org: ByteDance
   tags:
     - Seedream 5.0 Lite
-    - 字节跳动
+    - ByteDance
     - 联网检索
     - 图像生成
   title:
@@ -1005,9 +1005,9 @@
   category: model
   importance: 4
   region: cn
-  org: 字节跳动
+  org: ByteDance
   tags:
-    - 豆包
+    - Doubao
     - Seed 2.0
     - 多模态
     - Agent
@@ -1056,7 +1056,7 @@
   category: opensource
   importance: 4
   region: cn
-  org: 阿里巴巴, 阿里云
+  org: Alibaba, Alibaba Cloud
   tags:
     - Qwen3.5
     - 开源模型
@@ -1168,7 +1168,7 @@
   tags:
     - 融资
     - 估值
-    - 月之暗面
+    - Moonshot AI
     - Kimi
   title:
     zh: 月之暗面完成逾 7 亿美元融资，估值升至 100 亿美元
@@ -1325,7 +1325,7 @@
   category: model
   importance: 4
   region: us
-  org: Google, Google DeepMind
+  org: Google DeepMind
   tags:
     - Nano Banana 2
     - Gemini 3.1 Flash Image
@@ -1356,7 +1356,7 @@
     - 财报
     - AI 云
     - 文心一言
-    - 百度
+    - Baidu
   title:
     zh: 百度 2025 年 AI 业务营收 400 亿元，文心助手月活 2.02 亿
     en: Baidu 2025 AI-powered business revenue reaches RMB 40B; ERNIE Assistant hits 202M MAU
@@ -1525,7 +1525,7 @@
   org: Tencent
   tags:
     - WorkBuddy
-    - 腾讯
+    - Tencent
     - 桌面 Agent
     - Agent
   title:
@@ -1595,12 +1595,12 @@
   category: policy
   importance: 5
   region: cn
-  org: 全国人民代表大会, 国务院
+  org: NPC, State Council
   tags:
     - 十五五规划
     - 人工智能+
     - 算力
-    - AI治理
+    - AI 治理
   title:
     zh: 「十五五」规划纲要发布，全面实施「人工智能+」行动
     en: China's 15th Five-Year Plan sets out nationwide 'AI+' push
@@ -1810,7 +1810,7 @@
   category: compute
   importance: 4
   region: cn
-  org: 华为
+  org: Huawei
   tags:
     - 昇腾950PR
     - Atlas 350
@@ -1837,10 +1837,10 @@
   category: model
   importance: 4
   region: cn
-  org: Tencent (QClaw)
+  org: Tencent
   tags:
     - QClaw
-    - 腾讯
+    - Tencent
     - OpenClaw
     - Agent
   title:
@@ -1867,7 +1867,7 @@
   org: Baidu
   tags:
     - 百度搭子
-    - 百度
+    - Baidu
     - 办公 Agent
     - Agent
   title:
@@ -2085,7 +2085,7 @@
   category: model
   importance: 4
   region: cn
-  org: Baidu (Apollo Go), Dubai RTA, DTC
+  org: Baidu, Dubai RTA, DTC
   tags:
     - 萝卜快跑
     - Apollo Go
@@ -2176,11 +2176,11 @@
   category: business
   importance: 3
   region: cn
-  org: Zhipu AI (Z.ai)
+  org: Zhipu AI
   tags:
     - 财报
     - 营收
-    - 智谱
+    - Zhipu AI
     - 上市公司
   title:
     zh: 智谱上市后首份年报：2025 年营收 7.24 亿元，同比增长 131.9%
@@ -2200,11 +2200,11 @@
   category: model
   importance: 3
   region: cn
-  org: ByteDance (TRAE)
+  org: ByteDance
   tags:
     - Trae
     - SOLO
-    - 字节跳动
+    - ByteDance
     - Agent
   title:
     zh: 字节跳动 TRAE 推出独立 Agent 产品 SOLO
@@ -2343,7 +2343,7 @@
   region: us
   org: Anthropic
   tags:
-    - AI安全
+    - AI 安全
     - 网络安全
     - 零日漏洞
     - Claude
@@ -2362,7 +2362,7 @@
   category: opensource
   importance: 4
   region: cn
-  org: Zhipu AI (Z.ai), Tsinghua University
+  org: Zhipu AI, Tsinghua University
   tags:
     - GLM-5.1
     - 开源模型
@@ -2389,7 +2389,7 @@
   category: model
   importance: 4
   region: us
-  org: Meta Superintelligence Labs
+  org: Meta
   tags:
     - Meta
     - Muse Spark
@@ -2413,7 +2413,7 @@
   category: policy
   importance: 4
   region: cn
-  org: 国家网信办, 国家发展改革委, 工业和信息化部, 公安部, 市场监管总局
+  org: CAC, NDRC, MIIT, MPS, SAMR
   tags:
     - 情感AI
     - 未成年人保护
@@ -2811,7 +2811,7 @@
   org: Tencent
   tags:
     - Hy3 preview
-    - 混元
+    - Hunyuan
     - 开源模型
     - MoE
   title:
@@ -2839,7 +2839,7 @@
   tags:
     - DeepSeek-V4
     - 开源模型
-    - 1M上下文
+    - 1M 上下文
     - MoE
   title:
     zh: DeepSeek-V4 预览版上线并开源，标配百万上下文
@@ -3127,7 +3127,7 @@
   tags:
     - 融资
     - 估值
-    - 月之暗面
+    - Moonshot AI
     - 美团
   title:
     zh: 月之暗面完成约 20 亿美元融资，估值达 200 亿美元
@@ -3171,7 +3171,7 @@
   category: policy
   importance: 4
   region: cn
-  org: 国务院
+  org: State Council
   tags:
     - 人工智能立法
     - 国务院立法计划
@@ -3261,7 +3261,7 @@
   category: research
   importance: 3
   region: us
-  org: Google DeepMind, Google Research
+  org: Google DeepMind
   tags:
     - AI for Science
     - 多智能体
@@ -3432,10 +3432,10 @@
   category: model
   importance: 4
   region: cn
-  org: Tencent (Marvis)
+  org: Tencent
   tags:
     - Marvis
-    - 腾讯
+    - Tencent
     - 个人 Agent
     - Agent
   title:
@@ -3456,7 +3456,7 @@
   category: opensource
   importance: 3
   region: cn
-  org: 月之暗面 (Moonshot AI)
+  org: Moonshot AI
   tags:
     - Kimi Code
     - Agent
@@ -3546,7 +3546,7 @@
   org: Tencent Cloud
   tags:
     - WorkBuddy
-    - 腾讯云
+    - Tencent Cloud
     - 出海
     - Agent
   title:
@@ -3621,7 +3621,7 @@
   org: The White House
   tags:
     - 行政令
-    - AI安全
+    - AI 安全
     - 前沿模型
     - 网络安全
   title:
@@ -3682,10 +3682,10 @@
   category: model
   importance: 4
   region: cn
-  org: 月之暗面 (Moonshot AI)
+  org: Moonshot AI
   tags:
     - Kimi Work
-    - 月之暗面
+    - Moonshot AI
     - 本地 Agent
     - Agent
   title:
@@ -3736,7 +3736,7 @@
   category: model
   importance: 4
   region: cn
-  org: Tencent (WeChat), Honor, Huawei, Xiaomi, OPPO, vivo
+  org: Tencent, Honor, Huawei, Xiaomi, OPPO, vivo
   tags:
     - 微信
     - A2A
@@ -3769,7 +3769,7 @@
   org: Tencent Cloud
   tags:
     - WorkBuddy
-    - 腾讯云
+    - Tencent Cloud
     - CodeBuddy
     - Agent
   title:
@@ -3901,7 +3901,7 @@
   category: policy
   importance: 5
   region: us
-  org: US Department of Commerce, BIS, Anthropic
+  org: U.S. Department of Commerce, BIS, Anthropic
   tags:
     - 出口管制
     - 前沿模型
@@ -3996,7 +3996,7 @@
     - 并购
     - SpaceX
     - Cursor
-    - AI编程
+    - AI 编程
   title:
     zh: SpaceX 以 600 亿美元全股票交易收购 Cursor
     en: SpaceX to acquire Cursor in a $60 billion all-stock deal
@@ -4015,7 +4015,7 @@
   category: opensource
   importance: 4
   region: cn
-  org: Zhipu AI (Z.ai), Tsinghua University
+  org: Zhipu AI, Tsinghua University
   tags:
     - GLM-5.2
     - 开源模型
@@ -4209,7 +4209,7 @@
   category: model
   importance: 4
   region: cn
-  org: 腾讯
+  org: Tencent
   tags:
     - 混元Hy3
     - 开源模型
@@ -4323,7 +4323,7 @@
   org: ByteDance
   tags:
     - Seedream 5.0 Pro
-    - 字节跳动
+    - ByteDance
     - 图层分离
     - 图像生成
   title:
@@ -4400,7 +4400,7 @@
     - GPT-Red
     - 红队
     - 提示注入
-    - AI安全
+    - AI 安全
   title:
     zh: OpenAI 公开自动红队模型 GPT-Red，用于加固提示注入防御
     en: OpenAI details GPT-Red, an automated red-teamer for prompt-injection defense
@@ -4440,7 +4440,7 @@
   category: policy
   importance: 5
   region: cn
-  org: 外交部
+  org: Ministry of Foreign Affairs
   tags:
     - 世界人工智能合作组织
     - 全球治理
@@ -4488,7 +4488,7 @@
   category: opensource
   importance: 5
   region: cn
-  org: 月之暗面
+  org: Moonshot AI
   tags:
     - Kimi K3
     - 开源模型
@@ -4540,7 +4540,7 @@
   region: us
   org: OpenAI, Hugging Face
   tags:
-    - AI安全
+    - AI 安全
     - 智能体
     - 网络安全
     - Hugging Face
@@ -4727,10 +4727,10 @@
   category: business
   importance: 4
   region: cn
-  org: 月之暗面
+  org: Moonshot AI
   tags:
     - 融资
-    - 月之暗面
+    - Moonshot AI
     - 估值
     - Pre-IPO
   title:
@@ -4777,7 +4777,7 @@
   region: us
   org: Anthropic
   tags:
-    - AI安全
+    - AI 安全
     - Claude
     - 评测失控
     - 网络安全
@@ -4899,7 +4899,7 @@
   org: ByteDance
   tags:
     - Seedance 2.5
-    - 字节跳动
+    - ByteDance
     - 长叙事
     - 视频生成
   title:
@@ -4991,10 +4991,10 @@
   category: model
   importance: 4
   region: cn
-  org: Alibaba (QwenWork)
+  org: Alibaba Cloud
   tags:
     - 千问办公
-    - 阿里
+    - Alibaba
     - 办公 Agent
     - Agent
   title:
@@ -5041,11 +5041,11 @@
   category: compute
   importance: 3
   region: cn
-  org: 寒武纪
+  org: Cambricon
   tags:
     - 寒武纪
     - 财报
-    - AI芯片
+    - AI 芯片
     - 国产算力
   title:
     zh: 寒武纪上半年营收59.96亿元、净利23.11亿元
@@ -5190,7 +5190,7 @@
   category: opensource
   importance: 4
   region: cn
-  org: DeepSeek, 北京大学
+  org: DeepSeek, Peking University
   tags:
     - DeepSeek Harness
     - AI Agent
@@ -5270,12 +5270,12 @@
   category: model
   importance: 4
   region: cn
-  org: Zhipu AI (Z.ai), Tsinghua University
+  org: Zhipu AI, Tsinghua University
   tags:
     - GLM-5.3
     - 编程
     - 网络安全
-    - Z.ai
+    - Zhipu AI
   title:
     zh: 智谱发布 GLM-5.3：同基座纯后训练，编程提升 50% 并现网络安全能力
     en: Zhipu launches GLM-5.3, a post-training-only upgrade with emergent cyber capabilities
@@ -5301,7 +5301,7 @@
   tags:
     - 数据中心
     - 算力
-    - 英伟达
+    - NVIDIA
     - OpenAI
   title:
     zh: OpenAI 锁定俄亥俄 PORTS-Pike 8 GW 算力园区
@@ -5324,7 +5324,7 @@
   category: business
   importance: 4
   region: cn
-  org: 宇树科技
+  org: Unitree Robotics
   tags:
     - IPO
     - 宇树科技
@@ -5351,11 +5351,11 @@
   category: compute
   importance: 4
   region: cn
-  org: 阿里巴巴
+  org: Alibaba
   tags:
     - 资本开支
     - AI基础设施
-    - 阿里云
+    - Alibaba Cloud
     - ARR
   title:
     zh: 阿里单季资本开支676.78亿元，AI 年化收入超495亿元
@@ -5399,7 +5399,7 @@
   category: business
   importance: 3
   region: cn
-  org: 阿里巴巴
+  org: Alibaba
   tags:
     - 配售
     - 融资
@@ -5447,10 +5447,10 @@
   category: model
   importance: 4
   region: cn
-  org: ByteDance (Doubao Work)
+  org: ByteDance
   tags:
     - 豆包工作
-    - 字节跳动
+    - ByteDance
     - 飞书
     - Agent
   title:
@@ -5499,7 +5499,7 @@
   category: opensource
   importance: 4
   region: cn
-  org: Zhipu AI (Z.ai), Tsinghua University
+  org: Zhipu AI, Tsinghua University
   tags:
     - GLM-5.3-Flash
     - 开源模型
@@ -5606,7 +5606,7 @@
   org: Tencent
   tags:
     - Hy4 preview
-    - 混元
+    - Hunyuan
     - 开源模型
     - 770B
   title:
@@ -5630,11 +5630,11 @@
   category: business
   importance: 4
   region: cn
-  org: Zhipu AI (Z.ai)
+  org: Zhipu AI
   tags:
     - 财报
     - 营收
-    - 智谱
+    - Zhipu AI
     - API
   title:
     zh: 智谱上半年营收 9.54 亿元，同比增长近 400%
@@ -5657,7 +5657,7 @@
   org: Alibaba Cloud
   tags:
     - Qoder
-    - 阿里云
+    - Alibaba Cloud
     - Agent
     - 编程智能体
   title:
@@ -5820,7 +5820,7 @@
   org: NVIDIA, Hugging Face
   tags:
     - 并购
-    - 英伟达
+    - NVIDIA
     - Hugging Face
     - 开源生态
   title:
@@ -5855,7 +5855,7 @@
   tags:
     - IPO
     - 港交所
-    - 月之暗面
+    - Moonshot AI
     - Kimi
   title:
     zh: 月之暗面据报以保密方式提交港股 IPO 申请
@@ -5898,7 +5898,7 @@
   region: cn
   org: Huawei
   tags:
-    - 华为
+    - Huawei
     - HarmonyOS 7
     - 小艺
     - Agent
@@ -5999,7 +5999,7 @@
   category: model
   importance: 4
   region: cn
-  org: ByteDance (Doubao), ZTE nubia
+  org: ByteDance, ZTE nubia
   tags:
     - 豆包手机
     - 豆包手机助手
@@ -6121,7 +6121,7 @@
   category: model
   importance: 4
   region: cn
-  org: ZTE nubia, ByteDance (Doubao)
+  org: ZTE nubia, ByteDance
   tags:
     - 豆包手机
     - 努比亚
@@ -6283,11 +6283,11 @@
   category: model
   importance: 3
   region: cn
-  org: Alibaba (Qwen)
+  org: Alibaba
   tags:
     - 千问
     - Personal Agent
-    - 阿里
+    - Alibaba
     - Agent
   title:
     zh: 千问云栖大会宣布加速打造 Personal Agent
@@ -6382,10 +6382,10 @@
   category: business
   importance: 4
   region: cn
-  org: Tencent (QClaw)
+  org: Tencent
   tags:
     - QClaw
-    - 腾讯
+    - Tencent
     - OpenClaw
     - Agent
   title:
@@ -6409,10 +6409,10 @@
   category: model
   importance: 4
   region: cn
-  org: Tencent (Marvis)
+  org: Tencent
   tags:
     - Marvis
-    - 腾讯
+    - Tencent
     - 个人 Agent
     - Agent
   title:
@@ -6484,12 +6484,12 @@
   category: policy
   importance: 4
   region: us
-  org: White House, Google, Anthropic, Meta, OpenAI, xAI, NVIDIA
+  org: The White House, Google, Anthropic, Meta, OpenAI, xAI, NVIDIA
   tags:
-    - AI治理
+    - AI 治理
     - 白宫
     - 自愿承诺
-    - AI安全
+    - AI 安全
   title:
     zh: 白宫与六大 AI 公司签署《超级智能白宫协议》
     en: White House and six AI firms sign the White House Accord on Super Intelligence
@@ -6615,7 +6615,7 @@
     - 融资
     - 估值
     - IPO
-    - 月之暗面
+    - Moonshot AI
   title:
     zh: 月之暗面完成 Pre-IPO 轮融资，估值约 500 亿美元
     en: Moonshot AI closes pre-IPO round at about $50 billion valuation
@@ -6663,7 +6663,7 @@
     - 开源模型
     - Nemotron
     - IMO
-    - 英伟达
+    - NVIDIA
   title:
     zh: 英伟达开源 Nemotron 竞赛配方，IMO 达金牌线
     en: Nvidia open-sources Nemotron recipe for IMO gold and IOI record
@@ -6817,7 +6817,7 @@
   category: policy
   importance: 4
   region: cn
-  org: ByteDance (Doubao)
+  org: ByteDance
   tags:
     - 豆包手机
     - SAEP
@@ -6850,7 +6850,7 @@
   category: research
   importance: 4
   region: cn
-  org: 上海人工智能实验室, 大湾区大学, 北京大学
+  org: Shanghai AI Laboratory, Great Bay University, Peking University
   tags:
     - 书生-S2
     - AI4Math
@@ -7025,7 +7025,7 @@
   org: QuestMobile
   tags:
     - QuestMobile
-    - 豆包
+    - Doubao
     - AI 应用
     - 月活
   title:
@@ -7074,7 +7074,7 @@
   tags:
     - 融资
     - 估值
-    - 腾讯
+    - Tencent
     - 宁德时代
   title:
     zh: DeepSeek 完成第二轮融资约 1000 亿元，估值超 6000 亿元
@@ -7254,7 +7254,7 @@
   tags:
     - WorkBuddy
     - Buddy One
-    - 腾讯云
+    - Tencent Cloud
     - Agent
   title:
     zh: WorkBuddy 开放平台：Buddy One 与 90 亿次任务
@@ -7304,7 +7304,7 @@
   org: United States
   tags:
     - 美国中期选举
-    - AI政策
+    - AI 政策
     - 数据中心
     - 监管
   title:
@@ -7354,7 +7354,7 @@
   org: Tencent
   tags:
     - Hy4
-    - 混元
+    - Hunyuan
     - 开源权重
     - 视觉理解
   title:
@@ -7587,7 +7587,7 @@
   category: policy
   importance: 5
   region: cn
-  org: 工业和信息化部 (MIIT)
+  org: MIIT
   tags:
     - 工信部
     - 智能体终端
@@ -7617,11 +7617,11 @@
   category: model
   importance: 4
   region: cn
-  org: Alibaba Cloud (QwenWork)
+  org: Alibaba Cloud
   tags:
     - 千问办公
     - Team Agent
-    - 阿里
+    - Alibaba
     - Agent
   title:
     zh: 千问办公 2.0 上线：协作空间与数字员工
@@ -7694,7 +7694,7 @@
   org: ByteDance
   tags:
     - Seedream 5.5
-    - 字节跳动
+    - ByteDance
     - RGBA
     - 图像生成
   title:
@@ -7738,7 +7738,7 @@
   org: Baidu
   tags:
     - ERNIE 5.5 Flash Preview
-    - 文心
+    - ERNIE
     - 1M 上下文
     - Apache 2.0
   title:
@@ -7787,7 +7787,7 @@
   region: us
   org: NVIDIA
   tags:
-    - 英伟达
+    - NVIDIA
     - 公司治理
     - 黄仁勋
     - 人事变动
@@ -7836,7 +7836,7 @@
   category: model
   importance: 4
   region: cn
-  org: 阿里巴巴, 阿里云
+  org: Alibaba, Alibaba Cloud
   tags:
     - Qwen4-Max
     - 2.4万亿参数
@@ -7863,7 +7863,7 @@
   org: Tencent
   tags:
     - Hy4 flash
-    - 混元
+    - Hunyuan
     - 开源权重
     - 低成本
   title:
@@ -7934,7 +7934,7 @@
   region: us
   org: NVIDIA
   tags:
-    - 英伟达
+    - NVIDIA
     - 财报
     - Vera Rubin
     - 数据中心
@@ -8082,10 +8082,10 @@
   category: business
   importance: 4
   region: cn
-  org: ByteDance (Doubao Work)
+  org: ByteDance
   tags:
     - 豆包工作
-    - 字节跳动
+    - ByteDance
     - ARR
     - Agent
   title:
@@ -8159,9 +8159,9 @@
   region: us
   org: NVIDIA, Anthropic, Nasdaq
   tags:
-    - AI泡沫
+    - AI 泡沫
     - 美股
-    - 英伟达
+    - NVIDIA
     - Anthropic
   title:
     zh: AI 股大幅回调：标普 500 与道指进入修正区间
@@ -8208,7 +8208,7 @@
   category: model
   importance: 4
   region: cn
-  org: Zhipu AI (Z.ai), Tsinghua University
+  org: Zhipu AI, Tsinghua University
   tags:
     - GLM-5.4
     - Loop Transformer
@@ -8253,7 +8253,7 @@
   category: research
   importance: 3
   region: cn
-  org: 腾讯
+  org: Tencent
   tags:
     - AI4S
     - 多肽设计
@@ -8287,7 +8287,7 @@
     zh: DeepSeek 开源 DeepInfer 昇腾生产级推理代码
     en: DeepSeek open-sources production-grade DeepInfer code for Huawei Ascend
   summary:
-    zh: DeepSeek 开源 DeepInfer 面向华为昇腾平台的生产级推理优化代码，称其在昇腾上实现世界一流水平的低延迟与成本效率，并已在生产中承载 V4.1-Flash 的大规模用户流量。在昇腾 950DT-PC16 上，该实现实现首 token 中位延迟 277 毫秒、单卡输出 138 tokens/s、每卡每小时收入 118 元（约 17.7 美元）。
+    zh: DeepSeek 开源 DeepInfer 面向华为昇腾平台的生产级推理优化代码，称其在昇腾上实现世界一流水平的低延迟与成本效率，并已在生产中承载 V4.1-Flash 的大规模用户流量。在昇腾 950DT-PC16 上，该实现首 token 中位延迟 277 毫秒、单卡输出 138 tokens/s、每卡每小时收入 118 元（约 17.7 美元）。
     en: DeepSeek open-sourced production-grade DeepInfer inference optimizations for Huawei Ascend, claiming world-class low latency and cost efficiency on Ascend and that the code already carries large-scale V4.1-Flash production traffic. On Ascend 950DT-PC16 it reports a 277 ms median first-token latency, 138 output tokens/s and RMB 118 (about $17.7) revenue per card per hour.
   sources:
     - type: repo
@@ -8350,7 +8350,7 @@
   region: cn
   org: DeepSeek
   tags:
-    - AI安全
+    - AI 安全
     - 开源权重
     - 系统性风险
     - 治理
@@ -8375,7 +8375,7 @@
   org: Google Research, Google DeepMind
   tags:
     - MedGemma 2
-    - 医疗AI
+    - 医疗 AI
     - 开源模型
   title:
     zh: 谷歌发布医疗开源模型 MedGemma 2
@@ -8572,7 +8572,7 @@
   org: Alibaba
   tags:
     - HappyWan
-    - 阿里
+    - Alibaba
     - 45 秒视频
     - 视频生成
   title:
@@ -8596,7 +8596,7 @@
   category: model
   importance: 3
   region: cn
-  org: 阶跃星辰 (StepFun)
+  org: StepFun
   tags:
     - 阶跃星辰
     - STEPX Neo
@@ -8754,7 +8754,7 @@
   category: business
   importance: 4
   region: cn
-  org: ByteDance (Doubao), ZTE nubia
+  org: ByteDance, ZTE nubia
   tags:
     - 豆包手机
     - 豆包手机助手
@@ -8925,7 +8925,7 @@
   category: business
   importance: 4
   region: cn
-  org: ByteDance (Doubao Work)
+  org: ByteDance
   tags:
     - 豆包工作
     - 飞书
@@ -9097,7 +9097,7 @@
   category: "model"
   importance: 3
   region: "cn"
-  org: "Tencent (Hunyuan)"
+  org: Tencent
   tags:
     - "Hy Image 3.5"
     - "混元图像"
@@ -9135,7 +9135,7 @@
   region: "cn"
   org: "Alibaba"
   tags:
-    - "阿里云"
+    - Alibaba Cloud
     - "MaaS"
     - "ARR"
     - "HappyWan"
@@ -9420,7 +9420,7 @@
   category: "policy"
   importance: 4
   region: "cn"
-  org: "工业和信息化部等九部门"
+  org: MIIT, CAC, NDRC and six other departments
   tags:
     - "人形机器人"
     - "国家标准"
@@ -9804,7 +9804,7 @@
   category: "model"
   importance: 4
   region: "cn"
-  org: "Tencent (Hunyuan)"
+  org: Tencent
   tags:
     - "Hy World 3"
     - "3D 世界模型"

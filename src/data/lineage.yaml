@@ -48,6 +48,7 @@
       nodes:
         - { event: 2024-09-12-openai-o1-preview, label: o1-preview / o1-mini }
         - { event: 2024-12-05-openai-o1-chatgpt-pro, label: o1 }
+        - { event: 2024-12-20-openai-o3-o3-mini-preview, label: o3 / o3-mini (preview) }
         - { event: 2025-01-31-openai-o3-mini, label: o3-mini }
         - { event: 2025-03-19-openai-o1-pro, label: o1-pro }
         - { event: 2025-04-16-openai-o3-o4-mini, label: o3 / o4-mini }
@@ -102,6 +103,10 @@
 - id: openai-sora
   name: { zh: OpenAI Sora 视频模型, en: OpenAI Sora video models }
   org: OpenAI
+  summary:
+    zh: "从 Sora 研究预览到 Sora 正式版与 Sora 2 的视频生成主线，覆盖时长、音画同步与社交应用形态的迭代。"
+    en: "The Sora video line from research preview to public Sora and Sora 2, spanning duration, audio-video sync and social-app formats."
+
   tracks:
     - id: main
       name: { zh: Sora 主线, en: Sora mainline }
@@ -113,6 +118,10 @@
 - id: openai-image
   name: { zh: OpenAI 图像生成, en: OpenAI image generation }
   org: OpenAI
+  summary:
+    zh: "DALL·E 系列到 GPT-4o 原生图像、GPT Image 1.5 与 Images 2.x 的图像生成主线。"
+    en: "The image-generation mainline from DALL·E to native GPT-4o image generation, GPT Image 1.5 and Images 2.x."
+
   tracks:
     - id: main
       name: { zh: DALL·E → GPT Image, en: DALL·E → GPT Image }
@@ -229,6 +238,7 @@
         - { event: 2024-09-24-google-gemini-1-5-002, label: Gemini 1.5 Pro 002 }
         - { event: 2025-02-05-google-gemini-2-0-family, label: Gemini 2.0 Pro (实验) }
         - { event: 2025-03-25-google-gemini-2-5-pro, label: Gemini 2.5 Pro }
+        - { event: 2025-06-17-google-gemini-2-5-ga, label: Gemini 2.5 Pro / Flash (GA) }
         - { event: 2025-11-18-google-gemini-3, label: Gemini 3 Pro }
         - { event: 2026-02-19-gemini-3-1-pro, label: Gemini 3.1 Pro }
     - id: flash
@@ -239,6 +249,7 @@
         - { event: 2024-12-11-google-gemini-2-0, label: Gemini 2.0 Flash (首发) }
         - { event: 2025-02-05-google-gemini-2-0-family, label: Gemini 2.0 Flash (正式商用) }
         - { event: 2025-05-20-google-gemini-2-5-io-updates, label: Gemini 2.5 Flash }
+        - { event: 2025-06-17-google-gemini-2-5-ga, label: Gemini 2.5 Flash (GA) }
         - { event: 2025-07-22-google-gemini-2-5-flash-lite-ga, label: Gemini 2.5 Flash-Lite }
         - { event: 2026-03-03-google-gemini-3-1-flash-lite, label: Gemini 3.1 Flash-Lite }
         - { event: 2026-05-19-google-io-gemini-3-5-flash, label: Gemini 3.5 Flash }
@@ -305,6 +316,10 @@
 - id: google-gemma
   name: { zh: Google Gemma 开放模型, en: Google Gemma open models }
   org: Google DeepMind
+  summary:
+    zh: "Google 的开放权重模型家族，从 Gemma 主线到 PaliGemma 视觉分支及嵌入、函数调用、翻译与医疗等领域变体。"
+    en: "Google's open-weight family, from the Gemma mainline to PaliGemma vision and variants for embeddings, function calling, translation and medical use."
+
   tracks:
     - id: main
       name: { zh: Gemma 主线, en: Gemma mainline }
@@ -320,7 +335,7 @@
         - { event: 2024-05-14-google-gemma-2-paligemma, label: PaliGemma }
         - { event: 2024-12-05-google-paligemma-2, label: PaliGemma 2 }
     - id: variants
-      name: { zh: 尺寸、嵌入与领域变体, en: Size, embedding & domain variants }
+      name: { zh: 尺寸、嵌入与领域变体, en: "Size, embedding & domain variants" }
       note:
         zh: Gemma 家族的并行尺寸、视觉、嵌入、函数调用、翻译与领域变体，按发布时间排列。
         en: Parallel size, vision, embedding, function-calling, translation and domain variants of Gemma, listed in release order.
@@ -342,6 +357,10 @@
 - id: google-veo
   name: { zh: Google Veo 视频模型, en: Google Veo video models }
   org: Google DeepMind
+  summary:
+    zh: "从 Imagen Video 前身到 Veo、Veo 2、Veo 3 及 3.1 系列的视频生成主线。"
+    en: "The video-generation line from the Imagen Video predecessor to Veo, Veo 2, Veo 3 and 3.1."
+
   tracks:
     - id: legacy
       name: { zh: Imagen Video 前身, en: Imagen Video predecessor }
@@ -395,6 +414,10 @@
 - id: google-genie
   name: { zh: Google DeepMind Genie 世界模型, en: Google DeepMind Genie world models }
   org: Google DeepMind
+  summary:
+    zh: "面向可交互世界生成的 Genie 系列，从 Genie 2 到 Genie 4。"
+    en: "The Genie world-model series for interactive environments, from Genie 2 to Genie 4."
+
   tracks:
     - id: main
       name: { zh: Genie 主线, en: Genie mainline }
@@ -406,6 +429,10 @@
 - id: google-lyria
   name: { zh: Google 音乐生成 MusicLM / Lyria, en: Google MusicLM / Lyria music models }
   org: Google DeepMind
+  summary:
+    zh: "从 MusicLM 到 Lyria 4 的音乐生成主线，以及开源实时音乐分支 Magenta RealTime 3。"
+    en: "The music-generation line from MusicLM to Lyria 4, alongside the open realtime branch Magenta RealTime 3."
+
   tracks:
     - id: main
       name: { zh: MusicLM → Lyria 主线, en: MusicLM → Lyria mainline }
@@ -423,6 +450,10 @@
 - id: google-gemini-robotics
   name: { zh: Google Gemini Robotics 机器人模型, en: Google Gemini Robotics models }
   org: Google DeepMind
+  summary:
+    zh: "把 Gemini 多模态能力带入机器人的 Gemini Robotics 系列，包含 ER 具身推理分支。"
+    en: "The Gemini Robotics series bringing Gemini's multimodal capabilities to robots, including the ER embodied-reasoning models."
+
   tracks:
     - id: main
       name: { zh: Gemini Robotics 主线, en: Gemini Robotics mainline }
@@ -435,6 +466,10 @@
 - id: meta-llama
   name: { zh: Meta Llama 开源模型, en: Meta Llama open models }
   org: Meta
+  summary:
+    zh: "Meta 的开放权重 Llama 主线，以及 Code Llama 编程和 Llama Guard 安全分支。"
+    en: "Meta's open-weight Llama mainline, with Code Llama coding and Llama Guard safety branches."
+
   tracks:
     - id: main
       name: { zh: Llama 主线, en: Llama mainline }
@@ -504,6 +539,10 @@
 - id: meta-sam
   name: { zh: Meta SAM 分割模型, en: Meta SAM segmentation models }
   org: Meta
+  summary:
+    zh: "Segment Anything 图像与视频分割主线，以及 SAM Audio 音频分离分支。"
+    en: "The Segment Anything image and video segmentation line, plus the SAM Audio separation branch."
+
   tracks:
     - id: main
       name: { zh: SAM 主线, en: SAM mainline }
@@ -520,6 +559,10 @@
 - id: meta-dino
   name: { zh: Meta DINO 视觉基础模型, en: Meta DINO vision foundation models }
   org: Meta
+  summary:
+    zh: "DINO 自监督视觉基础模型系列，从 DINOv2 到 DINOv3。"
+    en: "The DINO self-supervised vision foundation-model series, from DINOv2 to DINOv3."
+
   tracks:
     - id: main
       name: { zh: DINO 主线, en: DINO mainline }
@@ -530,6 +573,10 @@
 - id: meta-seamless
   name: { zh: Meta Seamless 语音翻译模型, en: Meta Seamless speech translation }
   org: Meta
+  summary:
+    zh: "面向语音翻译与多语言语音识别的 Seamless 系列，以及 Omnilingual ASR 分支。"
+    en: "The Seamless speech-translation series and the multilingual ASR branch Omnilingual ASR."
+
   tracks:
     - id: main
       name: { zh: Seamless 主线, en: Seamless mainline }
@@ -711,6 +758,10 @@
 - id: alibaba-wan
   name: { zh: 阿里通义万相 Wan 视频模型, en: Alibaba Wan video models }
   org: Alibaba Cloud
+  summary:
+    zh: "阿里通义万相 Wan 视频生成主线，从 Wan 2.1 到 Wan 3.0 与 HappyWan。"
+    en: "Alibaba's Wan video-generation mainline, from Wan 2.1 to Wan 3.0 and HappyWan."
+
   tracks:
     - id: main
       name: { zh: Wan 主线, en: Wan mainline }
@@ -725,6 +776,10 @@
 - id: bytedance-seedance
   name: { zh: 字节跳动 Seedance 视频模型, en: ByteDance Seedance video models }
   org: ByteDance
+  summary:
+    zh: "字节跳动 Seedance 视频生成系列，从 1.0、2.0 到 2.5。"
+    en: "ByteDance's Seedance video-generation series, from 1.0 and 2.0 to 2.5."
+
   tracks:
     - id: main
       name: { zh: Seedance 主线, en: Seedance mainline }
@@ -736,6 +791,10 @@
 - id: bytedance-seedream
   name: { zh: 字节跳动 Seedream 图像模型, en: ByteDance Seedream image models }
   org: ByteDance
+  summary:
+    zh: "字节跳动 Seedream 图像生成系列，从 Seedream 4.0 到 5.5。"
+    en: "ByteDance's Seedream image-generation series, from Seedream 4.0 to 5.5."
+
   tracks:
     - id: main
       name: { zh: Seedream 主线, en: Seedream mainline }
@@ -748,6 +807,10 @@
 - id: bytedance-doubao
   name: { zh: 字节跳动豆包大模型, en: ByteDance Doubao models }
   org: ByteDance
+  summary:
+    zh: "字节跳动豆包大模型主线，从测试版、豆包视觉理解模型到豆包 Seed 2.0。"
+    en: "ByteDance's Doubao model mainline, from the beta and vision model to Doubao Seed 2.0."
+
   tracks:
     - id: main
       name: { zh: 豆包主线, en: Doubao mainline }
@@ -830,6 +893,10 @@
 - id: moonshot-kimi
   name: { zh: 月之暗面 Kimi 系列, en: Moonshot Kimi series }
   org: Moonshot AI
+  summary:
+    zh: "月之暗面 Kimi 主线从长上下文助手到 K2、K3 系列，另列 Kimi Linear 架构分支。"
+    en: "Moonshot's Kimi mainline from long-context assistant to K2 and K3, plus the Kimi Linear architecture branch."
+
   tracks:
     - id: main
       name: { zh: Kimi 主线, en: Kimi mainline }
@@ -938,6 +1005,10 @@
 - id: kuaishou-kling
   name: { zh: 快手可灵 Kling 视频模型, en: Kuaishou Kling video models }
   org: Kuaishou
+  summary:
+    zh: "快手可灵 Kling 视频生成主线，从 1.0 到 4.0。"
+    en: "Kuaishou's Kling video-generation mainline, from 1.0 to 4.0."
+
   tracks:
     - id: main
       name: { zh: 可灵主线, en: Kling mainline }
@@ -951,6 +1022,10 @@
 - id: mistral
   name: { zh: Mistral AI 模型系列, en: Mistral AI models }
   org: Mistral AI
+  summary:
+    zh: "Mistral AI 的开放权重模型、Large 旗舰系列，以及 2026 年与 NVIDIA 联合预训练的 Mistral 5 开放权重预览。"
+    en: "Mistral AI's open-weight models, Large flagship line and the Mistral 5 open-weight preview trained with NVIDIA in 2026."
+
   tracks:
     - id: open
       name: { zh: 开源模型分支, en: Open-weights branch }
@@ -973,6 +1048,10 @@
 - id: midjourney
   name: { zh: Midjourney 图像模型, en: Midjourney image models }
   org: Midjourney
+  summary:
+    zh: "Midjourney 图像生成主线，从 V6 到 V7、V8 Alpha 与 V8.2。"
+    en: "The Midjourney image-generation mainline, from V6 to V7, V8 Alpha and V8.2."
+
   tracks:
     - id: main
       name: { zh: Midjourney 主线, en: Midjourney mainline }
@@ -985,6 +1064,10 @@
 - id: apple-intelligence
   name: { zh: 苹果 Apple Intelligence / Siri AI, en: Apple Intelligence / Siri AI }
   org: Apple
+  summary:
+    zh: "苹果的 Apple Intelligence 与 Siri AI 主线，覆盖系统级发布、正式上线与新一代 Siri Beta。"
+    en: "Apple's Apple Intelligence and Siri AI line, covering the system launch, general availability and next-generation Siri beta."
+
   tracks:
     - id: main
       name: { zh: Apple Intelligence 主线, en: Apple Intelligence mainline }
@@ -997,6 +1080,10 @@
 - id: stability
   name: { zh: Stability AI 图像模型, en: Stability AI image models }
   org: Stability AI
+  summary:
+    zh: "Stable Diffusion 图像生成主线，从初代到 SDXL 1.0、SD 3 Medium 与 SD 3.5。"
+    en: "The Stable Diffusion image-generation mainline, from the original model to SDXL 1.0, SD 3 Medium and SD 3.5."
+
   tracks:
     - id: main
       name: { zh: Stable Diffusion 主线, en: Stable Diffusion mainline }
@@ -1009,6 +1096,10 @@
 - id: black-forest
   name: { zh: Black Forest Labs FLUX 图像模型, en: Black Forest Labs FLUX image models }
   org: Black Forest Labs
+  summary:
+    zh: "Black Forest Labs 的 FLUX 图像生成主线，从 FLUX.1 到 32B 的 FLUX.2。"
+    en: "Black Forest Labs' FLUX image-generation line, from FLUX.1 to the 32B FLUX.2."
+
   tracks:
     - id: main
       name: { zh: FLUX 主线, en: FLUX mainline }
@@ -1019,6 +1110,10 @@
 - id: runway
   name: { zh: Runway 视频模型, en: Runway video models }
   org: Runway
+  summary:
+    zh: "Runway 视频生成 Gen 系列，从 Gen-3 Alpha 到 Gen-4 与 Gen-4.5。"
+    en: "Runway's Gen video-generation series, from Gen-3 Alpha to Gen-4 and Gen-4.5."
+
   tracks:
     - id: main
       name: { zh: Gen 主线, en: Gen mainline }
@@ -1030,6 +1125,10 @@
 - id: vidu
   name: { zh: 生数科技 Vidu 视频模型, en: ShengShu Vidu video models }
   org: ShengShu Technology
+  summary:
+    zh: "生数科技 Vidu 视频模型主线，从 Vidu 到 Vidu Q3 与 Vidu S3。"
+    en: "ShengShu Technology's Vidu video-model line, from Vidu to Vidu Q3 and Vidu S3."
+
   tracks:
     - id: main
       name: { zh: Vidu 主线, en: Vidu mainline }
@@ -1041,6 +1140,10 @@
 - id: iflytek-spark
   name: { zh: 科大讯飞星火 Spark, en: iFlytek Spark }
   org: iFlytek
+  summary:
+    zh: "科大讯飞星火认知大模型主线，从星火 1.0 到星火 4.0 Turbo。"
+    en: "iFlytek's Spark large-model mainline, from Spark 1.0 to Spark 4.0 Turbo."
+
   tracks:
     - id: main
       name: { zh: 星火主线, en: Spark mainline }
@@ -1051,6 +1154,10 @@
 - id: huawei-pangu
   name: { zh: 华为盘古 PanGu, en: Huawei PanGu }
   org: Huawei
+  summary:
+    zh: "华为盘古大模型主线，从 PanGu-α 论文到盘古大模型 3.0。"
+    en: "Huawei's PanGu large-model line, from the PanGu-α paper to PanGu 3.0."
+
   tracks:
     - id: main
       name: { zh: 盘古主线, en: PanGu mainline }
@@ -1061,6 +1168,10 @@
 - id: stepfun
   name: { zh: 阶跃星辰 StepFun, en: StepFun }
   org: StepFun
+  summary:
+    zh: "阶跃星辰的多模态基座 Step 3 与终端 Agent 模型 STEPX Neo 主线。"
+    en: "StepFun's mainline from the Step 3 multimodal foundation model to the STEPX Neo on-device agent model."
+
   tracks:
     - id: main
       name: { zh: Step / STEPX 主线, en: Step / STEPX mainline }
