@@ -13,12 +13,12 @@
 
 ## 数据概览
 
-**1057 条事件 · 2167 条来源链接 · 85% 为一手资料**（截至 2026-12-23）
+**1058 条事件 · 2170 条来源链接 · 85% 为一手资料**（截至 2026-12-23）
 
 - **年份：** 2023（122）· 2024（187）· 2025（279）· 2026（349）· 1986–2022 历史奠基（95）
 - **分类：** 模型与产品 427 · 研究与论文 145 · 开源与工具 186 · 融资与商业 127 · 政策与安全 94 · 算力与硬件 53
 - **地区：** 美国 598 · 中国 322 · 英国 51 · 欧盟 27 · 全球 17 · 加拿大 8 · 韩国 4 · 印度 3 · 日本 2
-- **来源：** 官方博客/公告 1171 · 论文 232 · 代码仓库 281 · 媒体报道 320 · 政府与监管文件 122 · 交易所文件 41
+- **来源：** 官方博客/公告 1174 · 论文 232 · 代码仓库 281 · 媒体报道 320 · 政府与监管文件 122 · 交易所文件 41
 - **重点覆盖：** Google / DeepMind、OpenAI、Anthropic、Meta、DeepSeek、xAI（Grok）、月之暗面（Kimi）、MiniMax、智谱（GLM）、小米（MiMo）、阿里（Qwen 通义千问）、腾讯（混元 Hy）、百度（文心 ERNIE），以及 Cohere、Perplexity、Thinking Machines Lab、Sakana AI、Sarvam AI、Scale AI 与视频和图像生成（Sora、Veo、Midjourney、FLUX、Runway、Seedance、Seedream、Kling、Wan、Vidu）—— 2023–2026 全部模型版本与关键事件
 - **编码 Agent 与 IDE：** 官方里程碑覆盖 OpenAI、Anthropic、Google、GitHub、AWS、JetBrains 与 Replit（Operator、deep research、ChatGPT agent、Agents SDK、MCP、Claude Code 及网页版/Agent Teams、Codex CLI、Symphony、GitHub Copilot CLI / coding agent / Agent HQ、Cursor 2.0 / 3 / CLI、Kiro、Junie、Replit Agent 3、Antigravity 2.0 / CLI、A2A），第三方工具收录 Aider、LangChain、AutoGPT、Cline、OpenHands、Goose、Devin 2.0、Windsurf、Warp、Roo Code、Kilo Code、Continue、Conductor、Dify、Coze、OpenCode、Orca、T3 Code、Pi、Amp、Crush、Mistral Vibe、Herdr、Trae 2.0 / SOLO、Qoder、Kimi CLI / Kimi Code、Factory Droid 等，并覆盖 ACP 协议/注册表、编码 Agent 安全事件（Claude Code npm 源码泄漏、Cline CLI 与 Tensorlake npm 攻击）以及 ChatGPT / Claude 桌面端、Open WebUI、LobeChat、Cherry Studio、Chatbox 等 Chat 客户端
 - **个人与办公 Agent：** 腾讯 WorkBuddy（上线、全球化、企业版、Buddy One 与 90 亿次任务）、QClaw（全量公测与停运）、Marvis（操作系统级助手与四大 AI 管家），阿里 QoderWork、千问办公 2.0 与千问 Personal Agent，字节跳动豆包工作（发布、日活 800 万 / 企业 ARR 20 亿元、日活 1200 万 / 飞书与豆包工作 ARR 65 亿元）、百度搭子，智谱 AutoGLM 1.0 / 2.0 / 开源，Kimi OK Computer 与 Kimi Work，以及扣子空间、OpenClaw 转入基金会与 Peter Steinberger 加入 OpenAI
@@ -49,7 +49,7 @@
 - **版本关系图**（`/lineage/`、`/en/lineage/`）：42 个模型家族、101 条主线与专项分支、462 个版本节点（GPT-1 → GPT-6.3、Claude 1 / 2 / Opus / Sonnet / Haiku / Fable、Gemini / Imagen / Veo / Genie / Lyria / Gemini Robotics / Gemma、Qwen、DeepSeek V / R / Coder / VL、GLM、Grok、Kimi、Llama / SAM / DINO / Muse、Hunyuan、Seedance、Seedream、MiMo、ERNIE、Wan、Sora、Kling、Stability AI、FLUX、Runway、Vidu、Apple Intelligence 等）。页面顶部提供按公司分组的家族与模型全景图（圆点按发布时间定位、颜色对应分类，点击家族即可跳转）；列表上方有粘性快速导航栏（上一 / 下一家族与按公司分组的跳转下拉），并可从「目录」抽屉搜索全部家族与具体模型、直接打开详情；支持可折叠家族、按公司与关键词筛选（搜索会同时匹配家族、分支与版本节点）、收藏与分享卡片；点击版本查看摘要、参数、来源，并在同一分支内前后跳转。时间线与时间轴的事件详情内也会显示该事件所在家族 / 分支及前一版 / 后一版导航，并可直接深链到版本关系图。
 - **结构化字段与来源追溯**：详情视图会展示可选的结构化信息——模型参数（总参数 / 激活参数）、上下文长度、模态、许可证、权重是否开放、API 价格、版本阶段；基准分数；融资 / 交易条款（轮次、金额、投前 / 投后估值、投资方、股权比例）；政策适用辖区、法律状态与生效日期；来源健康状态（可访问 / 站点限制 / 已失效）、核验日期与 Wayback 存档或查询链接；以及更新 / 纠错日志。同样字段会随 JSON 导出，并在 CSV 的 `details_json` 列中提供。
 - **分享、卡片图片与导出**：详情支持 `#event-<id>` 深链与复制链接；可从详情弹层、时间轴面板或版本关系面板生成 1200×630（2× 输出）事件分享卡片 PNG，预览后可下载、复制图片或调用系统分享；时间线搜索、筛选、视图与排序状态写入 URL；提供 JSON/CSV 导出（`/data/events.json`、`/data/events.csv`）与中英文 RSS（`/feed.xml`、`/en/feed.xml`），并包含 favicon、Open Graph、sitemap 与 robots。
-- **可缩放时间轴**（`/axis/`、`/en/axis/`）：Canvas 绘制 1057 个事件点，默认打开最近十年（2017–2026）视野，支持平滑缩放/平移、自适应刻度（5 年 → 小时）、缩略图、悬停提示、支持深链、复制链接与结构化信息的详情面板、**分类泳道 / 混合**点位模式、简化筛选栏，以及 1986 → 2026 正序「快速定位」；「全览」可查看 1986 年以来的完整跨度。
+- **可缩放时间轴**（`/axis/`、`/en/axis/`）：Canvas 绘制 1058 个事件点，默认打开最近十年（2017–2026）视野，支持平滑缩放/平移、自适应刻度（5 年 → 小时）、缩略图、悬停提示、支持深链、复制链接与结构化信息的详情面板、**分类泳道 / 混合**点位模式、简化筛选栏，以及 1986 → 2026 正序「快速定位」；「全览」可查看 1986 年以来的完整跨度。
 - **全局“今天”**：在顶栏设定“今天”是哪一天，全站只显示该日期及之前的事件、事件点与版本节点，之后的内容全部隐藏；时间轴会画出截止线并自动定位，版本关系页的全景图、目录与快速导航也同步过滤，统计与筛选计数同步更新。设置会记住并跨页面 / 语言保留（也可用 `?asof=YYYY-MM-DD` 打开归档快照）。
 - **离线可用与 PWA**：构建后直接双击 `dist/index.html` 即可打开 —— CSS 全部内联，站内链接均为相对路径；通过 HTTP(S) 访问时还会注册 Service Worker（`/sw.js`）与 Web App Manifest，首次访问后即可离线打开时间线、时间轴、版本关系页、JSON/CSV 与中英文 RSS，支持安装为桌面 / 移动应用。
 

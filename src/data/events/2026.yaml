@@ -9253,6 +9253,33 @@
       benchmarks:
         - name: "ProactiveVideoQA (WEB+EGO)"
           score: "50.6%"
+- id: 2026-12-18-openai-skydive-windows-plus-promo
+  date: 2026-12-18
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - Skydive
+    - Windows
+    - ChatGPT Plus
+    - 假日促销
+  title:
+    zh: Skydive 登陆 Windows，Plus 限时每周免费用 1 小时
+    en: Skydive comes to Windows with a free hour a week for Plus users
+  summary:
+    zh: "OpenAI 将 12 月 14 日发布的实时电脑操作界面 Skydive 扩展到 Windows 版 ChatGPT 桌面应用，并推出假日促销：ChatGPT Plus（EEA、英国与瑞士以外）与 Business Standard 席位的用户在 Windows 和 Mac 上每周可免费使用 Skydive 最多 1 小时（60 分钟，Default 速度），免费额度从首次使用起每 7 天重置、不计入 Codex 用量，活动持续至太平洋时间 2027 年 1 月 2 日上午 10 点；Pro 与 Business Premium 的既有周额度保持不变。"
+    en: "OpenAI expanded Skydive, its real-time computer-use interface launched December 14, to the ChatGPT desktop app for Windows and added a holiday promotion: ChatGPT Plus users outside the EEA, UK and Switzerland and Business Standard seat users can try Skydive free for up to one hour (60 minutes) a week at Default speed on both Windows and Mac, with the free hour resetting every seven days from first use and not counting toward Codex usage, until January 2, 2027 at 10 a.m. PT; existing weekly allowances for Pro and Business Premium remain unchanged."
+  sources:
+    - type: official
+      title: "Meet Skydive (updated December 18, 2026)"
+      url: https://openai.com/index/meet-skydive/
+    - type: official
+      title: "OpenAI Help Center: Skydive holiday promo"
+      url: https://help.openai.com/en/articles/20001753-skydive-holiday-promo
+    - type: official
+      title: "OpenAI Help Center: Using Skydive on Mac and Windows"
+      url: https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows
 - id: "2026-12-18-anthropic-blocks-pretraining-research"
   date: "2026-12-18"
   category: "policy"
