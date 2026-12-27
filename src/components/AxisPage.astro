@@ -6,6 +6,7 @@ import { getUI } from '../lib/i18n';
 import { CATEGORIES, CATEGORY_KEYS, REGION_KEYS, SOURCE_TYPES } from '../lib/schema';
 import { getEventFacts } from '../lib/facts';
 import { getEventLineage } from '../lib/lineage';
+import { mathEntries, MATH_TYPES } from '../lib/math';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -22,6 +23,14 @@ const catColor: Record<string, string> = {
   compute: '#bd8f45',
   policy: '#bf6464',
   business: '#b06f90',
+};
+const mathTypeColor: Record<string, string> = {
+  discovery: '#8879bd',
+  formalization: '#4f9880',
+  competition: '#bd8f45',
+  benchmark: '#5f86bd',
+  system: '#b06f90',
+  ecosystem: '#8d949e',
 };
 
 const axisData = events.map((e) => ({
@@ -46,7 +55,39 @@ const axisData = events.map((e) => ({
   facts: getEventFacts(e, locale),
   lineage: getEventLineage(e.id, locale),
 }));
-const dataJson = JSON.stringify(axisData).replace(/</g, '\\u003c');
+const mathAxisData = mathEntries.map((m) => ({
+  id: `math-${m.id}`,
+  mathId: m.id,
+  date: m.date,
+  category: m.type,
+  importance: m.importance,
+  region: 'global',
+  tags: [t.mathModes[m.mode], t.mathVerifications[m.verification]],
+  title: m.title[locale],
+  summary: m.summary[locale],
+  searchText: [
+    m.title.zh,
+    m.title.en,
+    m.summary.zh,
+    m.summary.en,
+    m.org,
+    ...(m.models || []),
+    t.mathTypes[m.type],
+    t.mathModes[m.mode],
+    t.mathVerifications[m.verification],
+    ...m.sources.flatMap((s) => [s.title, s.url]),
+  ].join(' '),
+  sources: m.sources,
+  facts: [],
+  lineage: [],
+  org: m.org,
+  isMath: true,
+  mode: m.mode,
+  verification: m.verification,
+  models: m.models || [],
+  event: m.event || '',
+}));
+const dataJson = JSON.stringify({ events: axisData, math: mathAxisData }).replace(/</g, '\\u003c');
 
 const isZh = locale === 'zh';
 const homeHref = '../index.html';
@@ -91,8 +132,16 @@ const clientI18n = {
   otherYear: OTHER_YEAR,
   cats: CATEGORY_KEYS,
   catLabels: CATEGORY_KEYS.map((k) => t.categories[k]),
-  catColors: catColor,
-  catIcons: Object.fromEntries(CATEGORY_KEYS.map((k) => [k, CATEGORIES[k].icon])),
+  catColors: { ...catColor, ...mathTypeColor },
+  catIcons: {
+    ...Object.fromEntries(CATEGORY_KEYS.map((k) => [k, CATEGORIES[k].icon])),
+    ...Object.fromEntries(MATH_TYPES.map((k, i) => [k, CATEGORIES[CATEGORY_KEYS[i]].icon])),
+  },
+  mathCats: MATH_TYPES,
+  mathCatLabels: MATH_TYPES.map((k) => t.mathTypes[k]),
+  mathCatColors: mathTypeColor,
+  mathModeLabels: t.mathModes,
+  mathVerificationLabels: t.mathVerifications,
   regionLabels: Object.fromEntries(REGION_KEYS.map((k) => [k, t.regions[k]])),
   sourceLabels: SOURCE_TYPES,
   sourceTypeLabels: t.sourceTypes,
@@ -107,6 +156,9 @@ const clientI18n = {
     showing: t.showing,
     of: t.of,
     pointsUnit: isZh ? '个事件点' : 'event dots',
+    mathPointsUnit: isZh ? '条数学成果' : 'math entries',
+    mathOpenDetail: t.mathOpenDetail,
+    mathTimelineLink: t.mathTimelineLink,
     noMatch: t.axisNoMatch,
     copied: t.copied,
     sourceVerified: t.facts.sourceVerified,
@@ -213,20 +265,34 @@ const clientI18n = {
           </div>
 
           <div class="filter-row">
+            <span class="filter-label">{t.axisTopicLabel}</span>
+            <div class="chips" data-axis-group="topic">
+              <button class="chip is-active" type="button" data-topic="events" aria-pressed="true">
+                {t.axisTopicEvents}
+                <span class="chip-count">{stats.total}</span>
+              </button>
+              <button class="chip" type="button" data-topic="math" aria-pressed="false">
+                {t.axisTopicMath}
+                <span class="chip-count">{mathEntries.length}</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="filter-row">
             <span class="filter-label">{t.categoryLabel}</span>
             <div class="chips" data-axis-group="category">
               <button class="chip is-active" type="button" data-cat="all">{t.all}</button>
               {CATEGORY_KEYS.map((k) => (
                 <button class="chip chip-cat is-active" type="button" data-cat={k} style={`--chip-color:${catColor[k]}`}>
                   <i class="chip-dot"></i>
-                  {t.categories[k]}
+                  <span class="chip-label">{t.categories[k]}</span>
                   <span class="chip-count">{catCount(k)}</span>
                 </button>
               ))}
             </div>
           </div>
 
-          <div class="filter-row">
+          <div class="filter-row" data-axis-row="region">
             <span class="filter-label">{t.regionLabel}</span>
             <div class="chips" data-axis-group="region">
               <button class="chip is-active" type="button" data-region="all">{t.all}</button>
@@ -292,7 +358,7 @@ const clientI18n = {
             </div>
           </div>
 
-          <div class="filter-row">
+          <div class="filter-row" data-axis-row="quick">
             <span class="filter-label">{t.quickLabel}</span>
             <div class="chips" data-quick-topics>
               {t.quickTopics.map((topic) => (
@@ -383,8 +449,8 @@ const clientI18n = {
             <div><b id="axis-stat-sources">{stats.sources}</b><span>{t.statSources}</span></div>
             <div><b id="axis-stat-primary">{stats.primaryShare}%</b><span>{t.statPrimary}</span></div>
             <div><b id="axis-stat-range">{stats.firstDate} → {stats.lastDate}</b><span>{t.axisDateRange}</span></div>
-            <div><b>{stats.sourceHealth.verified}</b><span>{t.statVerifiedSources}</span></div>
-            <div><b>{stats.sourceHealth.archived}</b><span>{t.statArchivedSources}</span></div>
+            <div><b id="axis-stat-verified">{stats.sourceHealth.verified}</b><span>{t.statVerifiedSources}</span></div>
+            <div><b id="axis-stat-archived">{stats.sourceHealth.archived}</b><span>{t.statArchivedSources}</span></div>
           </div>
           <p class="about-note">{t.footerNote}</p>
           <div class="export-links">
@@ -426,8 +492,11 @@ const clientI18n = {
     (function () {
       const raw = JSON.parse(document.getElementById('axis-data').textContent);
       const CATS = I18N.cats;
+      const MATH_CATS = I18N.mathCats;
       const catIdx = {};
       CATS.forEach((c, i) => (catIdx[c] = i));
+      const mathCatIdx = {};
+      MATH_CATS.forEach((c, i) => (mathCatIdx[c] = i));
       const MONTHS = I18N.locale === 'zh'
         ? ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12']
         : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -442,23 +511,31 @@ const clientI18n = {
       }
       const norm = (s) => (s || '').toLowerCase().trim();
 
-      const events = raw
-        .map((e) => {
-          const t = Date.UTC(+e.date.slice(0, 4), +e.date.slice(5, 7) - 1, +e.date.slice(8, 10));
-          const search = [
-            e.id, e.date, e.org, e.tags.join(' '), e.title, e.summary, e.searchText || '',
-            I18N.catLabels[catIdx[e.category]] || '', I18N.regionLabels[e.region] || '',
-          ].join(' ').toLowerCase();
-          return Object.assign({}, e, {
-            t,
-            lane: catIdx[e.category],
-            scatter: 0.2 + 0.6 * hash01(e.id),
-            scatterY: 0.05 + 0.9 * hash01(e.id + '#y'),
-            search,
-          });
-        })
-        .sort((a, b) => a.t - b.t);
-      const TOTAL = events.length;
+      function prepare(rawItems, isMath) {
+        const idx = isMath ? mathCatIdx : catIdx;
+        const labels = isMath ? I18N.mathCatLabels : I18N.catLabels;
+        return rawItems
+          .map((e) => {
+            const t = Date.UTC(+e.date.slice(0, 4), +e.date.slice(5, 7) - 1, +e.date.slice(8, 10));
+            const search = [
+              e.id, e.date, e.org, (e.tags || []).join(' '), e.title, e.summary, e.searchText || '',
+              labels[idx[e.category]] || '', I18N.regionLabels[e.region] || '',
+            ].join(' ').toLowerCase();
+            return Object.assign({}, e, {
+              t,
+              lane: idx[e.category] || 0,
+              scatter: 0.2 + 0.6 * hash01(e.id),
+              scatterY: 0.05 + 0.9 * hash01(e.id + '#y'),
+              search,
+            });
+          })
+          .sort((a, b) => a.t - b.t);
+      }
+
+      const rawEvents = Array.isArray(raw) ? raw : raw.events || [];
+      const rawMath = Array.isArray(raw) ? [] : raw.math || [];
+      const events = prepare(rawEvents, false);
+      const mathItems = prepare(rawMath, true);
       // Two reference landmarks: Transformer (2017-06-12) and ChatGPT (2022-11-30).
       const KEY_TIMES = ['2017-06-12', '2022-11-30']
         .map((date) => ({ date, t: Date.UTC(+date.slice(0, 4), +date.slice(5, 7) - 1, +date.slice(8, 10)) }))
@@ -499,9 +576,11 @@ const clientI18n = {
       let animId = 0;
       let hoverId = null;
       let selectedId = null;
-      let visibleCount = TOTAL;
+      let visibleCount = events.length;
+      let mathPrevView = null;
 
       const state = {
+        topic: 'events',
         mode: 'lanes',
         hiddenCats: new Set(),
         regions: new Set(),
@@ -517,7 +596,15 @@ const clientI18n = {
       const FAV_KEY = 'ai-timeline-favorites';
       const STAR_SVG =
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z"></path></svg>';
-      const EVENT_IDS = new Set(events.map((e) => e.id));
+      const EVENT_IDS = new Set([...events, ...mathItems].map((e) => e.id));
+
+      const currentItems = () => (state.topic === 'math' ? mathItems : events);
+      const activeCats = () => (state.topic === 'math' ? MATH_CATS : CATS);
+      const activeCatLabels = () => (state.topic === 'math' ? I18N.mathCatLabels : I18N.catLabels);
+      const findItem = (id) => events.find((x) => x.id === id) || mathItems.find((x) => x.id === id);
+      const itemCatLabel = (e) =>
+        (e.isMath ? I18N.mathCatLabels[mathCatIdx[e.category]] : I18N.catLabels[catIdx[e.category]]) || '';
+      const itemCatColor = (e) => I18N.catColors[e.category] || '';
 
       function loadFavorites() {
         try {
@@ -538,7 +625,7 @@ const clientI18n = {
         const countEl = document.getElementById('axis-fav-count');
         if (!countEl) return;
         let n = 0;
-        for (const ev of events) {
+        for (const ev of currentItems()) {
           if (!state.favorites.has(ev.id)) continue;
           if (state.asOf && ev.date > state.asOf) continue;
           n++;
@@ -698,7 +785,10 @@ const clientI18n = {
           laneA: dark ? 'rgba(235,228,216,0.022)' : 'rgba(34,37,42,0.022)',
           axisLine: dark ? 'rgba(235,228,216,0.32)' : 'rgba(34,37,42,0.32)',
           ring: dark ? 'rgba(235,228,216,0.4)' : 'rgba(34,37,42,0.35)',
-          cat: { model: '#5f86bd', opensource: '#4f9880', research: '#8879bd', compute: '#bd8f45', policy: '#bf6464', business: '#b06f90' },
+          cat: {
+            model: '#5f86bd', opensource: '#4f9880', research: '#8879bd', compute: '#bd8f45', policy: '#bf6464', business: '#b06f90',
+            discovery: '#8879bd', formalization: '#4f9880', competition: '#bd8f45', benchmark: '#5f86bd', system: '#b06f90', ecosystem: '#8d949e',
+          },
         };
       }
 
@@ -713,7 +803,7 @@ const clientI18n = {
         plotT = 14;
         const axisH = 46;
         plotB = H - axisH;
-        laneH = (plotB - plotT) / CATS.length;
+        laneH = (plotB - plotT) / activeCats().length;
       }
 
       function resize() {
@@ -831,9 +921,12 @@ const clientI18n = {
         visibleCount = 0;
         let sources = 0;
         let primary = 0;
+        let verified = 0;
+        let archived = 0;
         let minDate = '';
         let maxDate = '';
-        for (const e of events) {
+        const list = currentItems();
+        for (const e of list) {
           if (!isVisible(e)) continue;
           visibleCount++;
           if (!minDate || e.date < minDate) minDate = e.date;
@@ -841,9 +934,12 @@ const clientI18n = {
           for (const s of e.sources) {
             sources++;
             if (s.type !== 'news') primary++;
+            if (s.verified) verified++;
+            if (s.archive) archived++;
           }
         }
-        countEl.innerHTML = I18N.text.showing + ' <b>' + visibleCount + '</b> ' + I18N.text.of + ' ' + TOTAL + ' ' + I18N.text.pointsUnit;
+        const unit = state.topic === 'math' ? I18N.text.mathPointsUnit : I18N.text.pointsUnit;
+        countEl.innerHTML = I18N.text.showing + ' <b>' + visibleCount + '</b> ' + I18N.text.of + ' ' + list.length + ' ' + unit;
         const statEvents = document.getElementById('axis-stat-events');
         if (statEvents) statEvents.textContent = String(visibleCount);
         const statSources = document.getElementById('axis-stat-sources');
@@ -852,6 +948,10 @@ const clientI18n = {
         if (statPrimary) statPrimary.textContent = (sources ? Math.round((primary / sources) * 100) : 0) + '%';
         const statRange = document.getElementById('axis-stat-range');
         if (statRange) statRange.textContent = minDate && maxDate ? minDate + ' → ' + maxDate : '—';
+        const statVerified = document.getElementById('axis-stat-verified');
+        if (statVerified) statVerified.textContent = String(verified);
+        const statArchived = document.getElementById('axis-stat-archived');
+        if (statArchived) statArchived.textContent = String(archived);
       }
 
       // ---------- ticks ----------
@@ -942,9 +1042,11 @@ const clientI18n = {
         // lane bands + labels (lanes mode only)
         ctx.textBaseline = 'middle';
         if (!mixed) {
-          for (let i = 0; i < CATS.length; i++) {
+          const lanes = activeCats();
+          const laneLabels = activeCatLabels();
+          for (let i = 0; i < lanes.length; i++) {
             const y0 = plotT + i * laneH;
-            const key = CATS[i];
+            const key = lanes[i];
             const hidden = state.hiddenCats.has(key);
             if (i % 2 === 0) {
               ctx.fillStyle = p.laneA;
@@ -968,7 +1070,7 @@ const clientI18n = {
             const fs = W < 640 ? 10.5 : 11.5;
             ctx.font = '600 ' + fs + 'px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif';
             ctx.textAlign = 'left';
-            let label = I18N.catLabels[i];
+            let label = laneLabels[i] || '';
             const maxLabelW = plotL - 28;
             if (ctx.measureText(label).width > maxLabelW) {
               const words = label.split(' ');
@@ -1071,7 +1173,7 @@ const clientI18n = {
         visibleCount = 0;
         const baseR = { 3: 3.1, 4: 4.3, 5: 5.9 };
         const labelRects = [];
-        for (const e of events) {
+        for (const e of currentItems()) {
           if (!isVisible(e)) continue;
           visibleCount++;
           if (e.t < vs || e.t > ve) continue;
@@ -1269,7 +1371,7 @@ const clientI18n = {
       const binCounts = new Array(BINS).fill(0);
       function recomputeBins() {
         binCounts.fill(0);
-        for (const e of events) {
+        for (const e of currentItems()) {
           if (state.asOf && e.date > state.asOf) continue;
           const b = Math.min(BINS - 1, Math.floor(((e.t - domainStart) / DOMAIN) * BINS));
           binCounts[b]++;
@@ -1362,8 +1464,8 @@ const clientI18n = {
         meta.appendChild(date);
         const badge = document.createElement('span');
         badge.className = 'axis-tip-badge';
-        badge.style.setProperty('--cat', I18N.catColors[e.category]);
-        badge.textContent = I18N.catLabels[catIdx[e.category]];
+        badge.style.setProperty('--cat', itemCatColor(e));
+        badge.textContent = itemCatLabel(e);
         meta.appendChild(badge);
         const lvl = document.createElement('span');
         lvl.className = 'axis-tip-level';
@@ -1638,19 +1740,141 @@ const clientI18n = {
         toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 1800);
       }
 
-      function openPanel(e) {
-        if (state.asOf && e.date > state.asOf) return;
+      function panelActions(e) {
+        const actions = el('div', 'detail-actions');
+        const favAction = el('button', 'detail-action fav-btn');
+        favAction.type = 'button';
+        favAction.dataset.fav = e.id;
+        favAction.innerHTML = STAR_SVG + '<span class="fav-btn-text"></span>';
+        actions.appendChild(favAction);
+        const shareAction = el('button', 'detail-action share-card-btn');
+        shareAction.type = 'button';
+        shareAction.innerHTML =
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><circle cx="8.5" cy="9.5" r="1.5"></circle><path d="M21 15l-5-4-8 7"></path></svg><span></span>';
+        const shareText = shareAction.querySelector('span');
+        if (shareText) shareText.textContent = I18N.text.shareCardGenerate;
+        actions.appendChild(shareAction);
+        return actions;
+      }
+
+      function buildSourceList(sources) {
+        const list = el('div', 'detail-sources-list');
+        for (const s of sources) {
+          const a = el('a', 'source detail-source type-' + s.type);
+          a.href = s.url;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.appendChild(el('span', 'source-type', I18N.sourceTypeLabels[s.type] || s.type));
+          a.appendChild(el('span', 'source-title', s.title));
+          let domain = '';
+          try { domain = new URL(s.url).hostname.replace(/^www\./, ''); } catch (err) {}
+          if (domain) a.appendChild(el('span', 'source-domain', domain));
+          const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          svg.setAttribute('viewBox', '0 0 24 24');
+          svg.setAttribute('fill', 'none');
+          svg.setAttribute('stroke', 'currentColor');
+          svg.setAttribute('stroke-width', '2');
+          svg.setAttribute('stroke-linecap', 'round');
+          svg.setAttribute('stroke-linejoin', 'round');
+          svg.setAttribute('aria-hidden', 'true');
+          const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          path.setAttribute('d', 'M7 17L17 7M9 7h8v8');
+          svg.appendChild(path);
+          a.appendChild(svg);
+          const wrap = el('div', 'detail-source-wrap');
+          wrap.appendChild(a);
+          const metaRow = el('div', 'detail-source-meta');
+          if (s.status) {
+            metaRow.appendChild(el('span', 'source-status status-' + s.status, I18N.text.sourceStatuses[s.status] || s.status));
+          }
+          if (s.verified) metaRow.appendChild(el('span', 'source-verified', I18N.text.sourceVerified + ' ' + s.verified));
+          const wayback = s.archive || 'https://web.archive.org/web/2026/' + s.url;
+          const archive = el('a', 'source-archive', s.archive ? I18N.text.sourceArchive : I18N.text.sourceWayback);
+          archive.href = wayback;
+          archive.target = '_blank';
+          archive.rel = 'noopener noreferrer';
+          metaRow.appendChild(archive);
+          wrap.appendChild(metaRow);
+          list.appendChild(wrap);
+        }
+        return list;
+      }
+
+      function beginPanel(e) {
+        if (state.asOf && e.date > state.asOf) return false;
         if (!panel.classList.contains('is-open')) lastPanelFocus = document.activeElement;
         selectedId = e.id;
         syncPanelHash(e.id);
         panelBody.replaceChildren();
-        const color = I18N.catColors[e.category];
+        return true;
+      }
+
+      function finishPanel() {
+        panel.classList.add('is-open');
+        panel.setAttribute('aria-hidden', 'false');
+        syncFavUI();
+        try {
+          panelClose.focus();
+        } catch (err) {}
+        draw();
+      }
+
+      function openMathPanel(e) {
+        if (!beginPanel(e)) return;
+        const meta = el('div', 'detail-meta');
+        meta.appendChild(el('time', 'event-date', e.date));
+        const cat = el('span', 'badge badge-cat');
+        cat.style.setProperty('--cat', itemCatColor(e));
+        cat.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + (I18N.catIcons[e.category] || '') + '"></path></svg>';
+        cat.appendChild(document.createTextNode(itemCatLabel(e)));
+        meta.appendChild(cat);
+        meta.appendChild(el('span', 'badge badge-region', I18N.mathModeLabels[e.mode] || e.mode));
+        meta.appendChild(el('span', 'badge badge-region', I18N.mathVerificationLabels[e.verification] || e.verification));
+        const imp = el('span', 'imp detail-imp');
+        for (let i = 1; i <= 5; i++) imp.appendChild(el('i', i <= e.importance ? 'on' : '', '◆'));
+        meta.appendChild(imp);
+        meta.appendChild(el('span', 'ecard-level lv-' + e.importance, I18N.levels[e.importance] || ''));
+        panelBody.appendChild(meta);
+
+        const h2 = el('h2', 'detail-title', e.title);
+        h2.id = 'axis-panel-title';
+        panelBody.appendChild(h2);
+        panelBody.appendChild(el('p', 'detail-org', e.org));
+        panelBody.appendChild(el('p', 'detail-summary', e.summary));
+        if (e.models && e.models.length) {
+          const tagWrap = el('div', 'detail-tags');
+          for (const model of e.models) tagWrap.appendChild(el('span', 'tag axis-tag', model));
+          panelBody.appendChild(tagWrap);
+        }
+        panelBody.appendChild(panelActions(e));
+        const links = el('div', 'axis-math-links');
+        const mathLink = el('a', '', I18N.text.mathOpenDetail + ' →');
+        mathLink.href = '../math/index.html#math-' + encodeURIComponent(e.mathId);
+        links.appendChild(mathLink);
+        if (e.event) {
+          const timelineLink = el('a', '', I18N.text.mathTimelineLink + ' →');
+          timelineLink.href = '../index.html#event-' + encodeURIComponent(e.event);
+          links.appendChild(timelineLink);
+        }
+        panelBody.appendChild(links);
+        panelBody.appendChild(el('div', 'detail-sources-title', I18N.text.sourcesLabel + ' · ' + e.sources.length));
+        panelBody.appendChild(buildSourceList(e.sources));
+        finishPanel();
+      }
+
+      function openPanel(e) {
+        if (e && e.isMath) {
+          openMathPanel(e);
+          return;
+        }
+        if (!beginPanel(e)) return;
+        const color = itemCatColor(e);
         const meta = el('div', 'detail-meta');
         meta.appendChild(el('time', 'event-date', e.date));
         const cat = el('span', 'badge badge-cat');
         cat.style.setProperty('--cat', color);
-        cat.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + I18N.catIcons[e.category] + '"></path></svg>';
-        cat.appendChild(document.createTextNode(I18N.catLabels[catIdx[e.category]]));
+        cat.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + (I18N.catIcons[e.category] || '') + '"></path></svg>';
+        cat.appendChild(document.createTextNode(itemCatLabel(e)));
         meta.appendChild(cat);
         meta.appendChild(el('span', 'badge badge-region', I18N.regionLabels[e.region] || e.region));
         const imp = el('span', 'imp detail-imp');
@@ -1669,20 +1893,7 @@ const clientI18n = {
           for (const tag of e.tags) tagWrap.appendChild(el('span', 'tag axis-tag', '#' + tag));
           panelBody.appendChild(tagWrap);
         }
-        const actions = el('div', 'detail-actions');
-        const favAction = el('button', 'detail-action fav-btn');
-        favAction.type = 'button';
-        favAction.dataset.fav = e.id;
-        favAction.innerHTML = STAR_SVG + '<span class="fav-btn-text"></span>';
-        actions.appendChild(favAction);
-        const shareAction = el('button', 'detail-action share-card-btn');
-        shareAction.type = 'button';
-        shareAction.innerHTML =
-          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><circle cx="8.5" cy="9.5" r="1.5"></circle><path d="M21 15l-5-4-8 7"></path></svg><span></span>';
-        const shareText = shareAction.querySelector('span');
-        if (shareText) shareText.textContent = I18N.text.shareCardGenerate;
-        actions.appendChild(shareAction);
-        panelBody.appendChild(actions);
+        panelBody.appendChild(panelActions(e));
         if (e.facts && e.facts.length) {
           const factsWrap = el('div', 'detail-facts-inner');
           for (const group of e.facts) {
@@ -1734,54 +1945,8 @@ const clientI18n = {
           panelBody.appendChild(lineageWrap);
         }
         panelBody.appendChild(el('div', 'detail-sources-title', I18N.text.sourcesLabel + ' · ' + e.sources.length));
-        const list = el('div', 'detail-sources-list');
-        for (const s of e.sources) {
-          const a = el('a', 'source detail-source type-' + s.type);
-          a.href = s.url;
-          a.target = '_blank';
-          a.rel = 'noopener noreferrer';
-          a.appendChild(el('span', 'source-type', I18N.sourceTypeLabels[s.type] || s.type));
-          a.appendChild(el('span', 'source-title', s.title));
-          let domain = '';
-          try { domain = new URL(s.url).hostname.replace(/^www\./, ''); } catch (err) {}
-          if (domain) a.appendChild(el('span', 'source-domain', domain));
-          const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-          svg.setAttribute('viewBox', '0 0 24 24');
-          svg.setAttribute('fill', 'none');
-          svg.setAttribute('stroke', 'currentColor');
-          svg.setAttribute('stroke-width', '2');
-          svg.setAttribute('stroke-linecap', 'round');
-          svg.setAttribute('stroke-linejoin', 'round');
-          svg.setAttribute('aria-hidden', 'true');
-          const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-          path.setAttribute('d', 'M7 17L17 7M9 7h8v8');
-          svg.appendChild(path);
-          a.appendChild(svg);
-          const wrap = el('div', 'detail-source-wrap');
-          wrap.appendChild(a);
-          const metaRow = el('div', 'detail-source-meta');
-          if (s.status) {
-            metaRow.appendChild(el('span', 'source-status status-' + s.status, I18N.text.sourceStatuses[s.status] || s.status));
-          }
-          if (s.verified) metaRow.appendChild(el('span', 'source-verified', I18N.text.sourceVerified + ' ' + s.verified));
-          const wayback = s.archive || 'https://web.archive.org/web/2026/' + s.url;
-          const archive = el('a', 'source-archive', s.archive ? I18N.text.sourceArchive : I18N.text.sourceWayback);
-          archive.href = wayback;
-          archive.target = '_blank';
-          archive.rel = 'noopener noreferrer';
-          metaRow.appendChild(archive);
-          wrap.appendChild(metaRow);
-          list.appendChild(wrap);
-        }
-        panelBody.appendChild(list);
-
-        panel.classList.add('is-open');
-        panel.setAttribute('aria-hidden', 'false');
-        syncFavUI();
-        try {
-          panelClose.focus();
-        } catch (err) {}
-        draw();
+        panelBody.appendChild(buildSourceList(e.sources));
+        finishPanel();
       }
 
       function closePanel() {
@@ -1809,22 +1974,27 @@ const clientI18n = {
         const shareBtn = ev.target.closest('.share-card-btn');
         if (shareBtn) {
           ev.preventDefault();
-          const evObj = events.find((x) => x.id === selectedId);
+          const evObj = findItem(selectedId);
           if (!evObj) return;
           const url = new URL(location.href);
           url.hash = 'event-' + evObj.id;
+          const isMath = !!evObj.isMath;
           window.__openShareCard({
             id: evObj.id,
             date: evObj.date,
             title: evObj.title,
             summary: evObj.summary,
             org: evObj.org,
-            categoryLabel: I18N.catLabels[catIdx[evObj.category]] || '',
-            categoryColor: I18N.catColors[evObj.category] || '',
-            regionLabel: I18N.regionLabels[evObj.region] || '',
+            categoryLabel: itemCatLabel(evObj),
+            categoryColor: itemCatColor(evObj),
+            regionLabel: isMath
+              ? I18N.mathModeLabels[evObj.mode] || ''
+              : I18N.regionLabels[evObj.region] || '',
             importance: evObj.importance,
             importanceLabel: I18N.levels[evObj.importance] || '',
-            tags: evObj.tags || [],
+            tags: isMath
+              ? [I18N.mathModeLabels[evObj.mode] || '', I18N.mathVerificationLabels[evObj.verification] || '', ...(evObj.models || [])].filter(Boolean)
+              : evObj.tags || [],
             sourceCount: evObj.sources ? evObj.sources.length : 0,
             url: url.href,
           });
@@ -1833,13 +2003,13 @@ const clientI18n = {
         const link = ev.target.closest('a[data-lineage-id]');
         if (!link) return;
         ev.preventDefault();
-        const evObj = events.find((x) => x.id === link.dataset.lineageId);
+        const evObj = findItem(link.dataset.lineageId);
         if (evObj && !(state.asOf && evObj.date > state.asOf)) openPanel(evObj);
       });
       window.addEventListener('hashchange', () => {
         const id = eventIdFromHash();
         if (id) {
-          const ev = events.find((e) => e.id === id);
+          const ev = findItem(id);
           if (ev && !(state.asOf && ev.date > state.asOf)) openPanel(ev);
         } else if (selectedId) {
           closePanel();
@@ -1847,6 +2017,7 @@ const clientI18n = {
       });
 
       // ---------- filters ----------
+      const topicGroup = document.querySelector('[data-axis-group="topic"]');
       const catGroup = document.querySelector('[data-axis-group="category"]');
       const regionGroup = document.querySelector('[data-axis-group="region"]');
       const yearGroup = document.querySelector('[data-axis-group="year"]');
@@ -1893,7 +2064,17 @@ const clientI18n = {
         const src = {};
         let other = 0;
         let primary = 0;
+        let eventsAfterAsOf = 0;
+        let mathAfterAsOf = 0;
         for (const e of events) {
+          if (state.asOf && e.date > state.asOf) continue;
+          eventsAfterAsOf++;
+        }
+        for (const e of mathItems) {
+          if (state.asOf && e.date > state.asOf) continue;
+          mathAfterAsOf++;
+        }
+        for (const e of currentItems()) {
           if (state.asOf && e.date > state.asOf) continue;
           cat[e.category] = (cat[e.category] || 0) + 1;
           reg[e.region] = (reg[e.region] || 0) + 1;
@@ -1904,6 +2085,13 @@ const clientI18n = {
           for (const st of new Set(e.sources.map((s) => s.type))) {
             src[st] = (src[st] || 0) + 1;
           }
+        }
+        const topicGroup = document.querySelector('[data-axis-group="topic"]');
+        if (topicGroup) {
+          const evCount = topicGroup.querySelector('[data-topic="events"] .chip-count');
+          if (evCount) evCount.textContent = String(eventsAfterAsOf);
+          const mathCount = topicGroup.querySelector('[data-topic="math"] .chip-count');
+          if (mathCount) mathCount.textContent = String(mathAfterAsOf);
         }
         catGroup.querySelectorAll('.chip[data-cat]').forEach((chip) => {
           const cnt = chip.querySelector('.chip-count');
@@ -1935,7 +2123,7 @@ const clientI18n = {
       function applyAsOfState(value) {
         state.asOf = value || '';
         if (selectedId) {
-          const sel = events.find((e) => e.id === selectedId);
+          const sel = findItem(selectedId);
           if (!sel || (state.asOf && sel.date > state.asOf)) closePanel();
         }
         hoverId = null;
@@ -1952,7 +2140,7 @@ const clientI18n = {
 
       function refresh() {
         if (selectedId) {
-          const sel = events.find((e) => e.id === selectedId);
+          const sel = findItem(selectedId);
           if (!sel || !isVisible(sel)) closePanel();
         }
         updateCount();
@@ -1965,6 +2153,108 @@ const clientI18n = {
           const on = v === 'all' ? state.hiddenCats.size === 0 : !state.hiddenCats.has(v);
           chip.classList.toggle('is-active', on);
           chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      }
+
+      function syncCategoryChipsForTopic() {
+        const isMath = state.topic === 'math';
+        const cats = isMath ? MATH_CATS : CATS;
+        const labels = isMath ? I18N.mathCatLabels : I18N.catLabels;
+        const colors = isMath ? I18N.mathCatColors : I18N.catColors;
+        const chips = Array.from(catGroup.querySelectorAll('.chip[data-cat]')).filter((chip) => chip.dataset.cat !== 'all');
+        chips.forEach((chip, i) => {
+          const key = cats[i];
+          if (!key) return;
+          chip.dataset.cat = key;
+          chip.style.setProperty('--chip-color', colors[key] || '');
+          const labelEl = chip.querySelector('.chip-label');
+          if (labelEl) labelEl.textContent = labels[i] || key;
+        });
+      }
+
+      function syncTopicChips() {
+        if (!topicGroup) return;
+        Array.from(topicGroup.querySelectorAll('.chip')).forEach((chip) => {
+          const on = chip.dataset.topic === state.topic;
+          chip.classList.toggle('is-active', on);
+          chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      }
+
+      function syncTopicParam() {
+        try {
+          const url = new URL(location.href);
+          if (state.topic === 'math') url.searchParams.set('topic', 'math');
+          else url.searchParams.delete('topic');
+          if (url.href !== location.href) history.replaceState(null, '', url.href);
+          const lang = document.querySelector('.lang-switch');
+          if (lang) {
+            const href = lang.getAttribute('data-base-href') || lang.getAttribute('href') || '';
+            const base = href.split(/[?#]/)[0];
+            if (base) {
+              lang.setAttribute('data-base-href', base);
+              lang.setAttribute('href', base + (state.topic === 'math' ? '?topic=math' : ''));
+            }
+          }
+        } catch (e) {}
+      }
+
+      function applyTopic(topic, animateView) {
+        const next = topic === 'math' ? 'math' : 'events';
+        if (next === state.topic) return;
+        if (selectedId) closePanel();
+        state.topic = next;
+        state.hiddenCats.clear();
+        state.regions.clear();
+        state.years.clear();
+        state.imp = 'all';
+        state.source = 'all';
+        state.favOnly = false;
+        state.query = '';
+        searchInput.value = '';
+        document.querySelectorAll('[data-axis-row="region"], [data-axis-row="quick"]').forEach((row) => {
+          row.classList.toggle('is-hidden', next === 'math');
+        });
+        syncCategoryChipsForTopic();
+        syncTopicChips();
+        syncCatChips();
+        syncFavoriteChips();
+        syncSetChips(regionGroup, state.regions, 'region');
+        syncSetChips(yearGroup, state.years, 'yfilter');
+        Array.from(impGroup.querySelectorAll('.chip')).forEach((c) => {
+          const on = c.dataset.imp === 'all';
+          c.classList.toggle('is-active', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        Array.from(sourceGroup.querySelectorAll('.chip')).forEach((c) => {
+          const on = c.dataset.source === 'all';
+          c.classList.toggle('is-active', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        syncQuickChips();
+        recomputeBins();
+        syncAxisChipCounts();
+        refresh();
+        drawMini();
+        updateRange();
+        syncTopicParam();
+        if (animateView) {
+          if (next === 'math') {
+            if (!mathPrevView) mathPrevView = [vs, ve];
+            const startT = Date.UTC(2022, 0, 1);
+            const c = clampView(startT, domainEnd);
+            setView(c[0], c[1]);
+          } else if (mathPrevView) {
+            setView(mathPrevView[0], mathPrevView[1]);
+            mathPrevView = null;
+          }
+        }
+      }
+      if (topicGroup) {
+        topicGroup.addEventListener('click', (ev) => {
+          const chip = ev.target.closest('.chip');
+          if (!chip) return;
+          applyTopic(chip.dataset.topic || 'events', true);
         });
       }
       catGroup.addEventListener('click', (ev) => {
@@ -2197,6 +2487,15 @@ const clientI18n = {
         new ResizeObserver(() => resize()).observe(stage);
       }
       window.addEventListener('resize', () => resize());
+      const initialTopic = (() => {
+        try {
+          return new URLSearchParams(location.search).get('topic') === 'math' ? 'math' : 'events';
+        } catch (e) {
+          return 'events';
+        }
+      })();
+      syncCategoryChipsForTopic();
+      syncTopicChips();
       syncCatChips();
       syncFavoriteChips();
       syncFavUI();
@@ -2211,9 +2510,10 @@ const clientI18n = {
       setMode(state.mode, false);
       updateCount();
       resize();
+      if (initialTopic === 'math') applyTopic('math', true);
       const initialEventId = eventIdFromHash();
       if (initialEventId) {
-        const ev = events.find((e) => e.id === initialEventId);
+        const ev = findItem(initialEventId);
         if (ev) openPanel(ev);
       }
     })();

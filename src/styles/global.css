@@ -6719,6 +6719,41 @@ a.hbar-row:hover .hbar-fill {
   line-height: 1.7;
 }
 
+.math-axis-link {
+  margin: 10px 0 0;
+}
+
+.math-axis-link a {
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px dotted color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.math-axis-link a:hover {
+  border-bottom-style: solid;
+}
+
+.axis-math-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 2px 0 14px;
+}
+
+.axis-math-links a {
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px dotted color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.axis-math-links a:hover {
+  border-bottom-style: solid;
+}
+
 .math-stats {
   margin-top: 24px;
 }
