@@ -531,6 +531,10 @@ const clientI18n = {
       <div class="axis-minimap-wrap">
         <canvas id="axis-minimap" aria-label={t.axisFit}></canvas>
       </div>
+      <div class="axis-legend-bar">
+        <span class="axis-legend-bar-title">{t.axisColorLabel}</span>
+        <div class="axis-color-legend" id="axis-legend-bar"></div>
+      </div>
       <div class="axis-hint" id="axis-hint">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="7"></circle>
@@ -2423,6 +2427,10 @@ const clientI18n = {
       }
 
       function colorLegendItems() {
+        if (state.topic === 'math') {
+          const map = isDarkTheme() ? I18N.mathCatColorsDark : I18N.mathCatColorsLight;
+          return MATH_CATS.map((k, i) => ({ label: I18N.mathCatLabels[i] || k, color: map[k] || '' }));
+        }
         const mode = colorMode();
         if (mode === 'vendor') {
           return VENDORS.map((v) => ({ label: v.name, color: vendorColor(v.key) }));
@@ -2439,13 +2447,12 @@ const clientI18n = {
             color: importanceColor(n),
           }));
         }
-        return [];
+        const map = isDarkTheme() ? I18N.catColorsDark : I18N.catColorsLight;
+        return CATS.map((k, i) => ({ label: I18N.catLabels[i] || k, color: map[k] || '' }));
       }
 
-      function syncColorLegend() {
-        const legend = document.getElementById('axis-color-legend');
+      function fillLegend(legend, items) {
         if (!legend) return;
-        const items = state.topic === 'math' ? [] : colorLegendItems();
         legend.replaceChildren();
         if (!items.length) {
           legend.hidden = true;
@@ -2461,6 +2468,13 @@ const clientI18n = {
           span.appendChild(document.createTextNode(item.label));
           legend.appendChild(span);
         }
+      }
+
+      function syncColorLegend() {
+        const items = colorLegendItems();
+        const compact = state.topic === 'math' || colorMode() === 'category' ? [] : items;
+        fillLegend(document.getElementById('axis-color-legend'), compact);
+        fillLegend(document.getElementById('axis-legend-bar'), items);
       }
 
       function syncGroupingRow() {

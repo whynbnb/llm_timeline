@@ -3553,6 +3553,33 @@ html[data-theme='light'] .ecard:hover {
   flex: none;
 }
 
+.axis-legend-bar {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--card-solid);
+}
+
+.axis-legend-bar-title {
+  flex: none;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.45;
+  color: var(--text-faint);
+  white-space: nowrap;
+}
+
+.axis-legend-bar .axis-color-legend {
+  flex: 1;
+  min-width: 0;
+  margin-top: 0;
+}
+
 /* Vendor grouping uses 20 major vendors, so give the lanes more room. */
 .axis-stage.has-vendor-lanes {
   height: clamp(700px, 84vh, 900px);
