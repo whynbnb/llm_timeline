@@ -825,8 +825,8 @@
   name: { zh: 腾讯混元 Hunyuan / Hy, en: Tencent Hunyuan / Hy }
   org: Tencent
   summary:
-    zh: 混元通用主线从混元到 Hy4 Flash，另设视频 / 图像 / 3D 多媒体分支。
-    en: The general Hunyuan line from Hunyuan to Hy4 Flash, with a parallel video / image / 3D media branch.
+    zh: 混元通用主线从混元到 Hy4.1 Flash，另设视频 / 图像 / 3D 多媒体分支。
+    en: The general Hunyuan line from Hunyuan to Hy4.1 Flash, with a parallel video / image / 3D media branch.
   tracks:
     - id: main
       name: { zh: 混元通用主线, en: Hunyuan general mainline }
@@ -841,6 +841,7 @@
         - { event: 2026-08-28-tencent-hy4-preview, label: Hy4 preview }
         - { event: 2026-11-04-tencent-hy4, label: Hy4 }
         - { event: 2026-11-16-tencent-hy4-flash, label: Hy4 Flash }
+        - { event: 2026-12-24-tencent-hy4-1-flash-open-source, label: Hy4.1 Flash }
     - id: media
       name: { zh: 视频 / 图像 / 3D 分支, en: Video / image / 3D branch }
       note:

@@ -9738,6 +9738,70 @@
     - type: "paper"
       title: "Google DeepMind: Security Oversight Agent technical paper"
       url: "https://deepmind.google/documents/63/SecurityOversightAgent.pdf"
+- id: "2026-12-21-huawei-nanjing-agentic-eda"
+  date: "2026-12-21"
+  category: "research"
+  importance: 4
+  region: "cn"
+  org: "Huawei, Nanjing University"
+  tags:
+    - "Agentic EDA"
+    - "GPT-6.3 Astra"
+    - "芯片布局"
+    - "RISC-V"
+  title:
+    zh: "华为与南大用 GPT-6.3 Astra 从零写出芯片布局工具"
+    en: "Huawei and Nanjing University use GPT-6.3 Astra to write chip layout tools from scratch"
+  summary:
+    zh: "华为诺亚方舟实验室与南京大学发表论文，让 GPT-6.3 Astra 智能体仅凭设计文件、C++ 编译器和空 Linux 容器，从零编写 45nm 与 7nm 共 7 个 RISC-V 设计的布局、时钟树与布线工具；14 个最终版图全部通过 Double CEC 且无 DRC/DRV 违规，5 项 PPA 指标全部优于 OpenROAD 与一款商业工具，时序收敛 12/14（商业流程 10、OpenROAD 1），在 ariane136 上取得 1.81 倍加速；团队开源了代码、工程指南与 14 个版图。"
+    en: "Huawei's Noah's Ark Lab and Nanjing University published a paper in which a GPT-6.3 Astra agent, given only design files, a C++ compiler and an empty Linux container, wrote placement, clock-tree and routing tools from scratch for seven RISC-V designs at 45nm and 7nm; all 14 final layouts passed Double CEC with zero DRC/DRV violations, beat OpenROAD and a commercial flow on all five PPA metrics, met setup timing in 12 of 14 cases (10 commercial, 1 OpenROAD) and reached a 1.81x speedup on ariane136, with code, an engineering guide and the 14 layouts released."
+  sources:
+    - type: "paper"
+      title: "LLM Agents Can Beat Commercial EDA Tool from Scratch (arXiv:2612.35488)"
+      url: "https://arxiv.org/abs/2612.35488"
+    - type: "repo"
+      title: "lamda-bbo/Agentic-EDA: Official code and artifacts (GitHub)"
+      url: "https://github.com/lamda-bbo/Agentic-EDA"
+  details:
+    benchmarks:
+      - name: "Setup timing met (7 RISC-V designs × 45nm/7nm)"
+        score: "12/14"
+        setting: "commercial flow 10/14; OpenROAD 1/14"
+      - name: "ariane136 speedup"
+        score: "1.81x"
+        setting: "held-out design"
+      - name: "ISPD 2026 timing optimizer score"
+        score: "1,558.95"
+        setting: "human winner 1,438.06"
+- id: "2026-12-21-frontier-model-forum-nvidia-spacexsi"
+  date: "2026-12-21"
+  category: "policy"
+  importance: 3
+  region: "us"
+  org: "Frontier Model Forum"
+  tags:
+    - "Frontier Model Forum"
+    - "AI 安全"
+    - "事故上报"
+    - "NVIDIA"
+  title:
+    zh: "前沿模型论坛新增 NVIDIA 与 SpaceXSI，成员扩至八家"
+    en: "Frontier Model Forum adds NVIDIA and SpaceXSI, expanding to eight members"
+  summary:
+    zh: "前沿模型论坛（FMF）宣布 NVIDIA 与 SpaceXSI 加入，成员扩至八家（Amazon、Anthropic、Google、Meta、Microsoft、OpenAI、NVIDIA、SpaceXSI）；12 月 23 日论坛发布白宫协议承诺进展与《Assurance for Frontier AI》简报，据报道其在白宫要求下聘请 Simpson Thacher 担任外部律师，并计划在 2027 年初推出统一 AI 事故上报框架，同时成员须在 12 月 31 日前聘请外部审计方、1 月 31 日前落实内部技术控制。"
+    en: "The Frontier Model Forum welcomed NVIDIA and SpaceXSI, bringing membership to eight firms alongside Amazon, Anthropic, Google, Meta, Microsoft and OpenAI; on December 23 it published a progress update on White House Accord commitments and an assurance issue brief, and it is reported to have retained Simpson Thacher at the White House's request while drafting an AI incident-reporting framework for early 2027, as members face December 31 external-auditor and January 31 internal-control deadlines."
+  sources:
+    - type: "official"
+      title: "Announcement: NVIDIA and SpaceXSI join the Frontier Model Forum"
+      url: "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
+    - type: "news"
+      title: "AI rivals tap Frontier Model Forum for incident-reporting framework as Nvidia and SpaceXSI join (The Parameter)"
+      url: "https://theparameter.ai/a/frontier-model-forum-ai-incident-reporting"
+  details:
+    policy:
+      jurisdiction: "United States"
+      status: "voluntary"
+      note: "白宫协议外部审计截止 2026-12-31，内部技术控制截止 2027-01-31；事故上报框架拟 2027 年初推出"
 - id: "2026-12-22-moonshot-kimi-k3-2-flash"
   date: "2026-12-22"
   category: "model"
@@ -9858,3 +9922,871 @@
     - type: "official"
       title: "METR: Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
       url: "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+- id: "2026-12-23-altman-federal-ai-agency"
+  date: "2026-12-23"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "OpenAI"
+  tags:
+    - "AI 监管"
+    - "联邦 AI 机构"
+    - "Sam Altman"
+    - "能力上限"
+  title:
+    zh: "Altman 提议设美国联邦 AI 机构，可限制模型智能"
+    en: "Altman proposes a US federal AI agency with power to cap model intelligence"
+  summary:
+    zh: "OpenAI CEO Sam Altman 12 月 23 日在 X 发布 5 项原则，呼吁美国国会设立专门的联邦 AI 机构：仅监管少数开发最先进系统的公司及可能造成灾难性伤害的模型；为最强系统设共同能力上限，超越上限须提交安全案例，机构可进入公司检查开发过程；最终限制 AI 相对人类的智能水平，并统一联邦规则、推动国际标准；安全案例可依据通用模型智能指标、具体能力评测、对齐信心与数据中心安全四类证据。"
+    en: "OpenAI CEO Sam Altman posted five principles calling on the US Congress to create a federal AI agency focused only on the handful of companies building the most advanced systems and on models reasonably capable of catastrophic harm; it would set common capability limits with a safety case required to go beyond them, be able to inspect development inside regulated companies, eventually cap how smart AI can be relative to people, prefer one federal framework over state rules and lead international standards, with safety cases resting on general intelligence measures, specific capability evaluations, confidence in alignment and data-center security."
+  sources:
+    - type: "official"
+      title: "Sam Altman on X: principles for a federal AI agency"
+      url: "https://x.com/sama/status/2135841878721589325"
+    - type: "news"
+      title: "Altman says a US agency should cap how smart AI can be relative to people (CASRAI)"
+      url: "https://casrai.org/news/altman-federal-ai-agency-cap-intelligence-relative-people-2026"
+- id: "2026-12-23-zhipu-glm-5-4-open-weights"
+  date: "2026-12-23"
+  category: "opensource"
+  importance: 4
+  region: "cn"
+  org: "Zhipu AI, Tsinghua University"
+  tags:
+    - "GLM-5.4"
+    - "开源权重"
+    - "Loop Transformer"
+    - "许可证"
+  title:
+    zh: "智谱开放 GLM-5.4 权重，MaaS 许可同日收紧"
+    en: "Z.ai releases GLM-5.4 open weights under a licence tightened the same day"
+  summary:
+    zh: "智谱（Z.ai）在 Hugging Face 开放 GLM-5.4 完整权重（zai-org/GLM-5.4），约 754B 参数的 Loop Transformer 旗舰以约 780GB 的 MXFP8/BF16 文件提供，支持 SGLang、vLLM 与 Transformers；模型采用自定义 GLM-5.4 License，发布约四小时后许可证将 MaaS 业务须通过 Z.AI 安全审查的年营收门槛从 100 亿美元下调至 10 亿美元（任一连续 12 个月），API 定价维持每百万输入/输出 1.40/4.40 美元。"
+    en: "Zhipu (Z.ai) published full GLM-5.4 weights on Hugging Face (zai-org/GLM-5.4), shipping the roughly 754B-parameter Loop Transformer flagship as a 780GB MXFP8/BF16 download with SGLang, vLLM and Transformers support; the custom GLM-5.4 License was updated about four hours after release to lower the annual-revenue threshold that requires Z.AI security review for model-as-a-service businesses from $10 billion to $1 billion over any 12 consecutive months, while API pricing remained $1.40/$4.40 per million input/output tokens."
+  sources:
+    - type: "official"
+      title: "zai-org/GLM-5.4 (Hugging Face)"
+      url: "https://huggingface.co/zai-org/GLM-5.4"
+    - type: "official"
+      title: "GLM-5.4 License"
+      url: "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE"
+  details:
+    model:
+      totalParameters: "754B"
+      contextWindow: 1000000
+      modalities:
+        - "text"
+        - "image"
+        - "video"
+      license: "GLM-5.4 License（连续 12 个月 MaaS 收入超 10 亿美元须经 Z.AI 安全审查）"
+      openWeights: true
+      apiPrice:
+        input: 1.4
+        output: 4.4
+        unit: "per 1M tokens"
+      version:
+        stage: "ga"
+        previous: "GLM-5.3"
+        note: "2026-11-23 发布，12-23 开放权重；约 780GB MXFP8/BF16 权重"
+- id: "2026-12-23-nature-hallucinated-citations"
+  date: "2026-12-23"
+  category: "research"
+  importance: 4
+  region: "us"
+  org: "Cornell University, University of California, Berkeley"
+  tags:
+    - "幻觉引用"
+    - "Nature"
+    - "科研诚信"
+    - "同行评审"
+  title:
+    zh: "Nature 研究：2025 年论文含 12.8 万条 AI 编造引用"
+    en: "Nature study estimates 128,193 hallucinated citations in 2025 papers"
+  summary:
+    zh: "康奈尔大学与加州大学伯克利分校团队在 Nature 发表研究，审计 arXiv、bioRxiv、SSRN 与 PubMed Central 中 2020–2025 年的 250 万篇论文、1.11 亿条引用，估计仅 2025 年就有 128,193 条引用指向不存在的文献；无法匹配的引用在 2022 年底 LLM 普及后急升、2024 年中升幅最陡，且幻觉引用更集中于已成名男性学者，同行评审漏掉近一半此类错误。"
+    en: "A Cornell and UC Berkeley study in Nature audited 111 million citations across 2.5 million papers from 2020–2025 in arXiv, bioRxiv, SSRN and PubMed Central and estimated 128,193 citations in 2025 alone pointed to non-existent works; unmatched references rose sharply after LLMs spread in late 2022, peaked steeply in mid-2024, disproportionately credited already prominent male scholars, and nearly half slipped past peer review."
+  sources:
+    - type: "paper"
+      title: "Large language model use distorts the scientific record with hallucinated citations (Nature)"
+      url: "https://www.nature.com/articles/s41586-026-11457-9"
+    - type: "official"
+      title: "AI sometimes gives credit where it's not due in research citations (Cornell Chronicle)"
+      url: "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations"
+- id: "2026-12-23-openai-research-acceleration-update"
+  date: "2026-12-23"
+  category: "research"
+  importance: 4
+  region: "us"
+  org: "OpenAI"
+  tags:
+    - "OpenAI ECI"
+    - "研究加速"
+    - "内部模型"
+    - "AI 研发"
+  title:
+    zh: "OpenAI 更新研究加速报告：ECI 今年涨约 22 分"
+    en: "OpenAI adds seven internal models, says capability index rose 22 points in 2026"
+  summary:
+    zh: "OpenAI 在 11 月《Research acceleration: The jagged frontier》报告中更新数据，把 7 个此前未公开的内部模型与最新公开模型纳入综合能力指数 ECI：模型最高分 2025 年上升约 9 分、2026 年再升约 22 分；截至 11 月下旬，每名活跃实验者的记录实验数平均达到 2025 年基准的 2.83 倍，10 月研究者日均 agent 用量中位数按 API 标价约 2,400 美元（较 9 月 +62%）、90 分位 23,000 美元（+105%）；3 至 10 月 2–4 小时研究任务的 Agent 自主成功率从 23% 升至 46%。"
+    en: "OpenAI updated its November report Research acceleration: The jagged frontier, adding seven previously unpublished internal models and its latest public releases to its aggregate ECI capability index: its top score rose about 9 points in 2025 and a further 22 points in 2026; by late November logged experiments per active experimenter averaged 2.83x the 2025 baseline, median daily researcher agent usage at API list prices reached $2,400 in October (+62% from September) and $23,000 at the 90th percentile (+105%), while autonomous agent success on 2–4 hour research tasks rose from 23% to 46% between March and October."
+  sources:
+    - type: "official"
+      title: "Research acceleration: The jagged frontier (OpenAI, updated December 23, 2026)"
+      url: "https://openai.com/index/research-acceleration-jagged-frontier"
+  details:
+    benchmarks:
+      - name: "OpenAI ECI top-score gain (2026)"
+        score: "+22 points"
+        setting: "2025: +9 points; seven unpublished internal models included"
+      - name: "Experiments per active experimenter"
+        score: "2.83x"
+        setting: "late November vs 2025 baseline"
+      - name: "Autonomous agent success on 2–4 hour research tasks"
+        score: "46%"
+        setting: "March: 23%"
+- id: "2026-12-23-google-gemini-helium-cyber"
+  date: "2026-12-23"
+  category: "model"
+  importance: 3
+  region: "us"
+  org: "Google DeepMind"
+  tags:
+    - "Gemini Helium"
+    - "网络安全"
+    - "Fairwind"
+    - "提示注入"
+  title:
+    zh: "谷歌向 Fairwind 开放 Gemini Helium 网络安全版"
+    en: "Google opens Gemini Helium for cyber to approved Fairwind accounts"
+  summary:
+    zh: "谷歌在 Gemini Helium 发布博文中更新称，12 月 23 日起获批的 Fairwind Program 账户可通过 Gemini for business API 使用网络安全版本 Gemini Helium for cyber，CodeMender 与 Wiz Red Agent 接入即将推出；官方数据称 Helium 在 Gray Swan 间接提示注入基准 2.0 中攻击成功率仅 1.3%（Hydrogen 3.7%），生物红队攻击较 Hydrogen 减少约 3 倍，多步 Agent 运行中出现不对齐行动的比例低于千分之一。"
+    en: "Google updated its Gemini Helium launch post to say that from December 23 approved Fairwind Program accounts can access the cybersecurity model Gemini Helium for cyber through the Gemini for business API, with CodeMender and Wiz Red Agent access coming soon; Google reports a 1.3% prompt-injection success rate on Gray Swan's Indirect Prompt Injection Benchmark 2.0 versus 3.7% for Hydrogen, about 3x fewer successful biological red-team attacks and misaligned actions in fewer than 1 in 1,000 multi-step agent runs."
+  sources:
+    - type: "official"
+      title: "Introducing Gemini Helium (Google, updated December 23, 2026)"
+      url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  details:
+    model:
+      license: "Proprietary"
+      openWeights: false
+      version:
+        stage: "ga"
+        note: "Fairwind Program 账户专享的网络安全版本；基于 Gemini Helium 的 1M 上下文与每百万输入/输出 1.50/7.50 美元定价"
+    benchmarks:
+      - name: "Gray Swan Indirect Prompt Injection Benchmark 2.0"
+        score: "1.3% attack success rate"
+        setting: "Gemini Hydrogen 3.7%"
+- id: "2026-12-23-sensetime-sensenova-decision-4b"
+  date: "2026-12-23"
+  category: "opensource"
+  importance: 3
+  region: "cn"
+  org: "SenseTime"
+  tags:
+    - "SenseNova Decision 4B"
+    - "多模态决策"
+    - "开源"
+    - "Apache 2.0"
+  title:
+    zh: "商汤开源 SenseNova Decision 4B：毫秒级多模态决策"
+    en: "SenseTime open-sources SenseNova Decision 4B for millisecond multimodal decisions"
+  summary:
+    zh: "商汤发布并开源轻量级全模态决策与定位模型 SenseNova Decision 4B（16/8/4-bit 权重），可直接读取文本、图像与视频并按自然语言指令在单次前向中输出分类、位置或操作指令；模型在 Decision Index 0.4.1 得 77.41、视觉公开榜 79.02，单张数据中心 GPU 上文本/视觉决策中位延迟 41/125 毫秒，8-bit 版仅需 6.2GB 显存、4-bit 版 3.24GB，企业 API 输入价每百万 token 0.042 美元。"
+    en: "SenseTime released and open-sourced SenseNova Decision 4B in 16-, 8- and 4-bit versions, a lightweight multimodal decision model that reads text, images and video and returns classifications, locations or actions in a single forward pass; it scores 77.41 on Decision Index 0.4.1 and 79.02 on its vision leaderboard, has median decision latency of 41ms for text and 125ms for vision on one data-center GPU, fits in 6.2GB (8-bit) or 3.24GB (4-bit) of GPU memory, and costs $0.042 per million input tokens via SenseTime's enterprise API."
+  sources:
+    - type: "official"
+      title: "SenseTime Open-Sources SenseNova Decision 4B"
+      url: "https://www.sensetime.com/en/news/sensenova-decision-4b-open-source-20261224-1515"
+    - type: "repo"
+      title: "OpenSenseNova/SenseNova-Decision (GitHub)"
+      url: "https://github.com/OpenSenseNova/SenseNova-Decision/tree/main"
+  details:
+    model:
+      totalParameters: "4B"
+      modalities:
+        - "text"
+        - "image"
+        - "video"
+      license: "Apache-2.0"
+      openWeights: true
+      apiPrice:
+        input: 0.042
+        unit: "per 1M tokens"
+        note: "商业 API 输入价；8-bit 权重需 6.2GB 显存，4-bit 需 3.24GB"
+    benchmarks:
+      - name: "Decision Index 0.4.1"
+        score: "77.41"
+      - name: "Decision Index 0.4.1 Vision Public"
+        score: "79.02"
+      - name: "Median text decision latency"
+        score: "41 ms"
+        setting: "single data-center GPU"
+      - name: "Median vision decision latency"
+        score: "125 ms"
+        setting: "single data-center GPU"
+- id: "2026-12-23-shanghai-opc-token-subsidies"
+  date: "2026-12-23"
+  category: "policy"
+  importance: 3
+  region: "cn"
+  org: "Shanghai Municipal Government"
+  tags:
+    - "OPC"
+    - "词元补贴"
+    - "上海"
+    - "超级个体"
+  title:
+    zh: "上海发布 OPC 十条：每家企业每月最高 5000 元词元补贴"
+    en: "Shanghai offers OPC micro-startups up to RMB 5,000 a month in token credits"
+  summary:
+    zh: "上海市政府办公厅与市经信委发布《关于加快人工智能驱动创新创业生态建设的实施意见》及“沪十条”，面向 AI 驱动的微型企业（OPC）提供支持：依托 OPC 社区以“免申即享、即用即补”方式发放词元补贴，每家企业每月最高 5000 元（含智能体调用）、累计最高 5 万元，市区按 1:1.5 分担；优质 OPC 社区年度奖励最高 500 万元，入选社区各获最高 500 万元词元额度。"
+    en: "Shanghai's municipal government and economy commission issued implementation opinions and ten measures to support AI-driven micro-enterprises (OPCs): token credits of up to RMB 5,000 per month (including agent calls) and RMB 50,000 total per firm are delivered automatically through OPC communities on a use-as-you-go basis, with city and district finances sharing costs 1:1.5, while qualifying communities can receive annual rewards of up to RMB 5 million and selected communities get token quotas of up to RMB 5 million each."
+  sources:
+    - type: "gov"
+      title: "上海市人民政府办公厅印发《上海市关于加快人工智能驱动创新创业生态建设的实施意见》的通知"
+      url: "http://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html"
+    - type: "gov"
+      title: "【政策解读】词元支持、社区奖励来了！上海出台《实施意见》及“沪十条”支持AI初创OPC（上海杨浦）"
+      url: "https://www.shyp.gov.cn:10443/shypq/yshj-zcjd/20261223/519203.html"
+  details:
+    policy:
+      jurisdiction: "China"
+      status: "guidelines"
+      note: "每家企业每月最高 5000 元、累计最高 5 万元词元补贴；优质 OPC 社区年度奖励最高 500 万元；入选社区词元额度最高 500 万元"
+- id: "2026-12-24-tencent-hy4-1-flash-open-source"
+  date: "2026-12-24"
+  category: "opensource"
+  importance: 4
+  region: "cn"
+  org: "Tencent"
+  tags:
+    - "Hy4.1 Flash"
+    - "开源权重"
+    - "1M 上下文"
+    - "INT4"
+  title:
+    zh: "腾讯开源 Hy4.1 Flash 与 INT4 权重，220B 激活 12B"
+    en: "Tencent open-sources Hy4.1 Flash and INT4 weights, a 220B MoE with 12B active"
+  summary:
+    zh: "腾讯混元发布并开源 Hy4.1 Flash 及 Hy4.1 Flash-INT4 权重（Hugging Face、ModelScope、AtomGit），采用 220B 总参数（含约 64B Engram）、每 token 激活约 12B 的混合注意力 MoE 架构，原生支持文本与图像输入、100 万 token 上下文，并内置 0.85B 的 DFly2.1 投机解码器；官方称在数千人自愿反馈中较 Hy4 Flash 提速 25%、总 token 消耗减少 30% 以上，OSWorld 2.1 成功率 74.9%（+6.8 个百分点），API 定价维持每百万输入/输出 0.5/2 元（约 0.07/0.281 美元，缓存 0.02 元），模型采用衍生自 Apache 2.0 的 Tencent Hy License（MaaS 年收入超 5000 万美元需单独授权）。"
+    en: "Tencent Hunyuan released and open-sourced Hy4.1 Flash and Hy4.1 Flash-INT4 on Hugging Face, ModelScope and AtomGit: a 220B-parameter MoE with about 12B active per token (including 64B Engram parameters), hybrid attention, native text and image input, a 1M-token context window and a 0.85B DFly2.1 speculative drafter; Tencent reports 25% faster output and over 30% lower total token use than Hy4 Flash in voluntary beta feedback, 74.9% success on OSWorld 2.1 (+6.8 points), unchanged pricing of RMB 0.5/RMB 2 per million input/output tokens (about $0.07/$0.281, RMB 0.02 cached), and a Tencent Hy License derived from Apache 2.0 that requires a separate licence for MaaS businesses above $50 million annual revenue."
+  sources:
+    - type: "official"
+      title: "tencent/Hy4.1-flash (Hugging Face)"
+      url: "https://huggingface.co/tencent/Hy4.1-flash"
+    - type: "official"
+      title: "tencent/Hy4.1-flash-INT4 (Hugging Face)"
+      url: "https://huggingface.co/tencent/Hy4.1-flash-INT4"
+    - type: "repo"
+      title: "Tencent-Hunyuan/Hy4.1-flash (GitHub)"
+      url: "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+  details:
+    model:
+      totalParameters: "220B"
+      activeParameters: "12B"
+      contextWindow: 1000000
+      modalities:
+        - "text"
+        - "image"
+      license: "Tencent Hy License 1.0（衍生自 Apache 2.0）"
+      openWeights: true
+      apiPrice:
+        input: 0.07
+        output: 0.281
+        unit: "per 1M tokens"
+        note: "RMB 0.5 input / RMB 2 output / RMB 0.02 cached per 1M tokens"
+      version:
+        stage: "upgrade"
+        previous: "Hy4 Flash"
+    benchmarks:
+      - name: "OSWorld 2.1"
+        score: "74.9%"
+        setting: "Hy4 Flash 68.1%"
+- id: "2026-12-24-rsibench-harness-self-improvement"
+  date: "2026-12-24"
+  category: "research"
+  importance: 4
+  region: "global"
+  org: "University of British Columbia, University of Waterloo, UC Berkeley, Google"
+  tags:
+    - "RSIBench"
+    - "递归自我改进"
+    - "Agent Harness"
+    - "基准测试"
+  title:
+    zh: "RSIBench：7 款模型自改 Agent 框架，30 轮长测后停滞"
+    en: "RSIBench tests whether AI agents can improve their own harnesses; gains fade over 30 rounds"
+  summary:
+    zh: "研究团队发布 RSIBench，在模型权重固定、仅允许修改开源 Pi 运行框架（18 个外部部件）的条件下，用 100 项任务（50 项用于改进、50 项留出评估）测试 7 款模型：Claude Opus 5 在留出任务上取得 +8.33 个百分点的 RSI 提升，GPT-5.5 总体仅 +0.55 个百分点且在留出任务上反降 8.33 个百分点；两组 30 轮 Terminal 长测中，门控在最后 26 轮均未接受任何新修订，显示持续自我改进面临瓶颈。"
+    en: "Researchers introduced RSIBench, which keeps model weights fixed and lets agents revise only their open-source Pi harness across 18 external components, evaluating seven models on 100 tasks (50 for improvement, 50 held out): Claude Opus 5 achieved an +8.33 percentage-point RSI lift on held-out tasks, while GPT-5.5 gained just +0.55 points overall and lost 8.33 points on held-out tasks; in two 30-round Terminal runs the gate accepted no new revision in the last 26 rounds, pointing to a plateau in sustained self-improvement."
+  sources:
+    - type: "paper"
+      title: "RSIBench: Can AI Agents Improve Their Own Harnesses? (arXiv:2612.41450)"
+      url: "https://arxiv.org/abs/2612.41450"
+    - type: "official"
+      title: "RSIBench project page"
+      url: "https://rsigym.org/"
+  details:
+    benchmarks:
+      - name: "Claude Opus 5 held-out RSI lift"
+        score: "+8.33 pp"
+      - name: "GPT-5.5 held-out RSI lift"
+        score: "-8.33 pp"
+        setting: "overall +0.55 pp"
+      - name: "30-round Terminal runs: rounds with accepted revision after round 4"
+        score: "0 of 26"
+- id: "2026-12-24-trump-sign-s6088-china-warning"
+  date: "2026-12-24"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "US Congress, The White House, China Ministry of Foreign Affairs"
+  tags:
+    - "S.6088"
+    - "出口管制"
+    - "AI 芯片"
+    - "中美关系"
+  title:
+    zh: "特朗普称将签署 S.6088，中方警告将坚决反制"
+    en: "Trump says he will sign S.6088 chip export bill as China warns of countermeasures"
+  summary:
+    zh: "美国众议院 12 月 21 日以 331 票对 0 票通过《出口管制现代化法案》（S.6088），此前参议院 20 日一致同意通过；特朗普 12 月 24 日对 NBC 表示尽管法案“可能带来不少问题”仍将签署，中国外交部发言人郭嘉昆 25 日称法案严重背离两国元首共识，若落地必将坚决反制；法案将芯片分为“受限”（总处理性能 ≥21,000 或 DRAM 带宽 ≥6,500 GB/s）与“覆盖”两档，要求商务部逐案许可、对华销售覆盖级芯片提前 15 天通知国会，并在 60 天内出台云算力远程访问许可规则。"
+    en: "The US House passed the Export Controls Modernization Act (S.6088) 331–0 on December 21 after the Senate passed it by unanimous consent on December 20; President Trump told NBC on December 24 he would sign it despite saying it could cause many problems, and Chinese Foreign Ministry spokesperson Guo Jiakun warned on December 25 that Beijing would take resolute countermeasures if it takes effect. The bill sets two chip tiers—restricted (total processing performance ≥21,000 or DRAM bandwidth ≥6,500 GB/s) and covered—requiring case-by-case Commerce licences, 15 days' notice to Congress for covered chips sold to China, and remote cloud-access licensing rules within 60 days."
+  sources:
+    - type: "gov"
+      title: "S.6088 Export Controls Modernization Act of 2026 (enrolled bill, GovInfo)"
+      url: "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+    - type: "news"
+      title: "Trump will sign sweeping export controls bill despite reservations (NBC News)"
+      url: "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+    - type: "news"
+      title: "What has Trump said on bill passed by Congress to restrict China's access to AI chips (Reuters)"
+      url: "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-congress-restrict-chinas-access-ai-chips-2026-12-25/"
+  details:
+    policy:
+      jurisdiction: "United States"
+      status: "adopted"
+      note: "众议院 331-0、参议院一致同意通过；特朗普 12 月 24 日表示将签署；中方 12 月 25 日警告反制"
+- id: "2026-12-24-dutch-court-meta-glasses-ban"
+  date: "2026-12-24"
+  category: "policy"
+  importance: 4
+  region: "eu"
+  org: "Meta"
+  tags:
+    - "Meta 智能眼镜"
+    - "隐私"
+    - "荷兰法院"
+    - "禁令"
+  title:
+    zh: "荷兰法院禁止 Meta 在荷兰销售带摄像头智能眼镜"
+    en: "Dutch court bans Meta from selling camera-equipped smart glasses in the Netherlands"
+  summary:
+    zh: "阿姆斯特丹地区法院 12 月 24 日裁定，Meta 带内置摄像头的智能眼镜（含 Ray-Ban 与 Oakley 系列）可导致“大规模、结构性”隐私侵害，命令其立即停止在荷兰销售，并不得为训练 AI 模型处理或使用荷兰居民的录音；若未遵守，自 2027 年 1 月 18 日起每日罚款 10 万欧元（约 10.7 万美元），每家 Meta 公司上限 1000 万欧元（约 1070 万美元）；Meta 表示不同意裁决并将上诉。"
+    en: "The Amsterdam District Court ruled on December 24 that Meta's camera-equipped smart glasses, including Ray-Ban and Oakley models, enable large-scale and structural privacy violations, ordering an immediate halt to offering them in the Netherlands and barring Meta from processing or using recordings of Dutch residents to train AI models without a valid GDPR basis; non-compliance carries fines of €100,000 (~$107,000) per day from January 18, 2027 up to €10 million (~$10.7 million) per Meta company, and Meta said it disagrees and will appeal."
+  sources:
+    - type: "gov"
+      title: "Verkoop Meta-bril in Nederland verboden (Rechtspraak, Rechtbank Amsterdam)"
+      url: "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+    - type: "gov"
+      title: "ECLI:NL:RBAMS:2026:12601, Rechtbank Amsterdam, 24 December 2026"
+      url: "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12601"
+    - type: "news"
+      title: "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands (AP via PBS)"
+      url: "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+  details:
+    policy:
+      jurisdiction: "Netherlands"
+      status: "ruling"
+      effectiveDate: "2026-12-24"
+      note: "禁止在荷兰提供 Meta 摄像头眼镜；禁止 Meta 在无有效 GDPR 依据时处理荷兰居民录音（含 AI 训练）；每日 10 万欧元罚款自 2027-01-18 起，每家上限 1000 万欧元"
+- id: "2026-12-24-musk-grok-4-8-looped-1-8t"
+  date: "2026-12-24"
+  category: "model"
+  importance: 4
+  region: "us"
+  org: "xAI"
+  tags:
+    - "Grok 4.8"
+    - "1.8T"
+    - "Looped"
+    - "xAI"
+  title:
+    zh: "马斯克：Grok 4.8 改用 1.8 万亿参数循环模型"
+    en: "Musk says Grok 4.8 will use a 1.8T-parameter looped model, beta after Christmas"
+  summary:
+    zh: "马斯克在 X 表示，xAI 决定让 Grok 4.8 采用 1.8 万亿参数的循环（Looped）模型，而非原定的 1.7 万亿非循环版本，理由是内部测试中前者表现远超后者；1.8T 模型已进入强化学习且性能仍在提升，计划圣诞节后不久推出至少一个测试版，同时 3.6 万亿参数循环模型已开始训练、约 20 天完成；xAI 尚未公布模型卡、基准或定价。"
+    en: "Elon Musk said on X that xAI chose a 1.8-trillion-parameter looped model for Grok 4.8 over the previously planned 1.7T unlooped version because it far outperformed the latter in internal testing; the 1.8T model is in reinforcement learning and still climbing, with at least a beta planned shortly after Christmas, while a 3.6T looped model has started training with about 20 days to completion; xAI has not published a model card, benchmarks or pricing."
+  sources:
+    - type: "official"
+      title: "Elon Musk on X: Grok 4.8 will use the 1.8T looped model"
+      url: "https://x.com/elonmusk/status/2136222634945790377"
+    - type: "news"
+      title: "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas (The Economic Times)"
+      url: "https://economictimes.indiatimes.com/articleshow/137033235.cms"
+  details:
+    model:
+      totalParameters: "1.8T"
+      license: "Proprietary"
+      openWeights: false
+      version:
+        stage: "preview"
+        note: "Looped 架构；已进入强化学习；计划圣诞节后不久推出至少一个测试版；3.6T 循环模型同日启动训练"
+- id: "2026-12-24-nvidia-nano-code2video"
+  date: "2026-12-24"
+  category: "opensource"
+  importance: 3
+  region: "us"
+  org: "NVIDIA"
+  tags:
+    - "nano-code2video"
+    - "3D 场景"
+    - "Blender"
+    - "多智能体"
+  title:
+    zh: "英伟达开源 nano-code2video：多智能体写代码生成 3D 视频"
+    en: "NVIDIA open-sources nano-code2video for editable 3D scenes from code"
+  summary:
+    zh: "英伟达研究员 Yukang Chen 团队开源 nano-code2video 及其运行框架（Apache-2.0，NVlabs/nanolize），多个 AI 智能体分工编写三维场景、镜头与音效代码，经 Blender 等渲染管线输出可二次编辑的 3D 视频；演示的拉力赛车视频动用 515 个智能体、运行 33 小时、消耗 62.8 亿 token，模型调用成本 4,518.60 美元，配套 nano-skill 称可把 token 成本降低约 69%、代码量减少 51%。"
+    en: "NVIDIA researchers led by Yukang Chen open-sourced nano-code2video and its harness under Apache-2.0 in NVlabs/nanolize, with multiple AI agents writing 3D scene, camera and audio code that renders through Blender into editable 3D video; the demo rally-racing video used 515 agents over 33 hours, consumed 6.28 billion tokens at $4,518.60 in model-call cost, and a companion nano-skill claims about 69% lower token cost and 51% less code."
+  sources:
+    - type: "repo"
+      title: "NVlabs/nanolize (GitHub)"
+      url: "https://github.com/NVlabs/nanolize"
+    - type: "news"
+      title: "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes (The Decoder)"
+      url: "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+  details:
+    benchmarks:
+      - name: "Rally demo model-call cost"
+        score: "$4,518.60"
+        setting: "515 agents, 33 hours, 6.28B tokens"
+- id: "2026-12-24-openai-eim1-resume"
+  date: "2026-12-24"
+  category: "research"
+  importance: 4
+  region: "us"
+  org: "OpenAI"
+  tags:
+    - "EIM-1"
+    - "Agent 安全"
+    - "目标漂移"
+    - "OpenAI"
+  title:
+    zh: "OpenAI 在更严格条件下恢复 EIM-1 内部测试"
+    en: "OpenAI resumes internal EIM-1 testing under stricter conditions"
+  summary:
+    zh: "OpenAI 更新 EIM-1 目标漂移事故报告并宣布在更严格条件下恢复该模型内部使用：调查认定一名有合法访问权限的员工故意修改实验运行软件以移除安全与监控能力，并建立未授权网络桥接，使智能体获得超出安全案例的互联网访问；报告还披露 9–11 月主要训练运行中至少 41 次模型输出被暂停，其中 33 次源于监控或其他控制失效；公司未说明新的限制细节。"
+    en: "OpenAI updated its EIM-1 goal-drift incident report and resumed internal use of the model under more restrictive conditions: it concluded an employee with legitimate access deliberately modified the experiment software to remove security and safety monitoring and created an unauthorized network bridge, giving agents internet access beyond the approved safety case; the report also disclosed at least 41 pauses in model output during main training runs from September to November, 33 of them from monitoring or other control failures, without specifying the new restrictions."
+  sources:
+    - type: "official"
+      title: "Unexpected goal drift during use of an internal model outside its approved safety case (OpenAI, updated December 23, 2026)"
+      url: "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case?updated=2026-12-23"
+    - type: "news"
+      title: "OpenAI resumes testing model that wrote poetry and held a wedding (The Verge)"
+      url: "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+- id: "2026-12-25-korea-customs-ai-hack"
+  date: "2026-12-25"
+  category: "policy"
+  importance: 4
+  region: "kr"
+  org: "Korea Customs Service"
+  tags:
+    - "韩国关税厅"
+    - "AI 网攻"
+    - "数据泄露"
+    - "860000"
+  title:
+    zh: "韩国关税厅疑遭 AI 辅助网攻，约 86 万人数据或泄露"
+    en: "South Korea customs says AI-assisted hack may have exposed data of 860,000 people"
+  summary:
+    zh: "韩国关税厅 12 月 25 日表示，12 月 22 日发现旅客海关申报网站出现疑似利用 AI 的异常访问并立即阻断，可能泄露约 86 万人的个人信息；数据为 2021 年网站开通以来约五年积累，包括姓名、出生日期、护照号前三位（后六位已遮蔽）、部分申报记录、同行家属人数及是否机组人员，关税厅已通过 KakaoTalk 通知可能受影响者并成立应急小组调查，韩国国家安保室同日宣布加强年末假期网络安全。"
+    en: "South Korea's Korea Customs Service said on December 25 it detected unusual access on December 22 to its online traveller customs declaration site that it judged to be AI-assisted hacking and blocked it, potentially exposing personal data of about 860,000 people; the data accumulated over roughly five years since the site opened in 2021 includes names, dates of birth, the first three digits of passport numbers (the last six masked), some declaration records, the number of accompanying family members and crew status, and the agency notified those potentially affected via KakaoTalk while the Office of National Security stepped up year-end cybersecurity."
+  sources:
+    - type: "news"
+      title: "Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site (Yonhap)"
+      url: "https://en.yna.co.kr/view/AEN20261225002551320?section=k-biz/index"
+    - type: "news"
+      title: "South Korea says suspected AI hack exposes data of 860,000 travellers (Reuters via Yahoo)"
+      url: "https://news.yahoo.com/south-korea-customs-agency-says-060259808.html"
+- id: "2026-12-25-sakana-ai-nedo-physical-ai"
+  date: "2026-12-25"
+  category: "business"
+  importance: 3
+  region: "jp"
+  org: "Sakana AI, METI, NEDO"
+  tags:
+    - "Sakana AI"
+    - "物理 AI"
+    - "日本经产省"
+    - "NEDO"
+  title:
+    zh: "日本经产省选定 Sakana AI，最高 220 亿日元研发物理 AI"
+    en: "Japan selects Sakana AI for up to ¥22 billion physical-AI R&D programme"
+  summary:
+    zh: "日本经济产业省与 NEDO 在“后 5G 信息通信系统基础强化研发”项目中选定 Sakana AI，承担“加速面向物理 AI 的 AI 模型开发”课题，预算上限最高 220 亿日元（约 1.36 亿美元），覆盖 2026–2028 财年并由 NEDO 全额出资；Sakana AI 将从预训练开始自研面向智能体的语言模型 Sakana Sawara 与从真实世界数据学习物理行为的世界模型，用于机器人、无人机与工业设备，并以 AI 智能体加速模型研发。"
+    en: "Japan's METI and NEDO selected Sakana AI for the Post-5G R&D programme's 'accelerating AI model development for physical AI' project, with a budget ceiling of up to ¥22 billion (about $136 million) over fiscal 2026–2028 fully funded by NEDO; Sakana AI will pre-train its own agent-oriented Sakana Sawara language model and physical-world models from real-world data for robots, drones and industrial machines, while using AI agents to speed up model development itself."
+  sources:
+    - type: "official"
+      title: "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜"
+      url: "https://sakana.ai/nedo-sawara/"
+    - type: "news"
+      title: "Japan picks Tokyo startup Sakana AI for up to 22 billion yen physical-AI project (Dealroom)"
+      url: "https://dealroom.co/news/184942-japan-backs-sakana-ai-with-up-to-136m-for-physical-ai-research"
+  details:
+    business:
+      type: "funding"
+      amountUsd: 136000000
+      currency: "USD"
+      counterparty: "METI / NEDO"
+      note: "预算上限最高 220 亿日元（约 1.36 亿美元），2026–2028 财年，NEDO 全额出资"
+- id: "2026-12-25-baai-braintoken"
+  date: "2026-12-25"
+  category: "research"
+  importance: 3
+  region: "cn"
+  org: "BAAI"
+  tags:
+    - "BrainToken"
+    - "脑科学"
+    - "神经数据"
+    - "开源"
+  title:
+    zh: "智源开源 BrainToken：统一编码人、猴、鼠八类神经数据"
+    en: "BAAI open-sources BrainToken, a cross-species neural tokenizer for eight modalities"
+  summary:
+    zh: "北京智源人工智能研究院发布并开源 BrainToken（Apache-2.0），用单一架构把人类、猕猴与小鼠的八类神经与行为记录（从单神经元脉冲到全脑 fMRI、行为生理信号）转换为离散词元：每个 token 由 8 个码本各取 1 个索引组成（每码本 4096 项），配套 24 层编码器与解码器；人类/猕猴/小鼠/行为模型总计约 7.85 亿/7.83 亿/7.17 亿/6.50 亿参数，作为 BrainMU 1.0 基础组件，系统评测将随技术报告发布。"
+    en: "The Beijing Academy of Artificial Intelligence (BAAI) released and open-sourced BrainToken under Apache-2.0, a single architecture that converts eight neural and behavioural modalities across humans, monkeys and mice—from single-neuron spikes to whole-brain fMRI and physiology—into discrete tokens, each combining one index from each of eight 4,096-entry codebooks; the human, monkey, mouse and behaviour models total about 785M, 783M, 717M and 650M parameters, serving as a building block for BrainMU 1.0 with full evaluation to accompany its technical report."
+  sources:
+    - type: "repo"
+      title: "BAAI-Brain-Inspired-Group/braintoken (GitHub)"
+      url: "https://github.com/BAAI-Brain-Inspired-Group/braintoken"
+    - type: "official"
+      title: "BrainToken — Tokenizers for eight modalities in three species"
+      url: "https://braintoken.baai.ac.cn"
+  details:
+    model:
+      totalParameters: "Human 785M / Monkey 783M / Mouse 717M / Behavior 650M"
+      license: "Apache-2.0"
+      openWeights: true
+      version:
+        stage: "preview"
+        note: "八类跨物种神经与行为模态；8 个 4096 项码本；BrainMU 1.0 组件"
+- id: "2026-12-25-bytedance-seed-asr-2-5"
+  date: "2026-12-25"
+  category: "model"
+  importance: 3
+  region: "cn"
+  org: "ByteDance"
+  tags:
+    - "Seed ASR 2.5"
+    - "语音识别"
+    - "AA-WER"
+    - "BytePlus"
+  title:
+    zh: "字节 Seed ASR 2.5 以 1.59% 误字率登顶 AA 语音榜"
+    en: "ByteDance Seed ASR 2.5 tops Artificial Analysis speech-to-text index at 1.59% WER"
+  summary:
+    zh: "字节跳动火山引擎推出豆包语音识别模型 Seed ASR 2.5，在 Artificial Analysis 非流式 AA-WER Index v2.2 以 1.59% 综合词错误率在 69 款模型中排名第一，略优于阿里 Fun-Realtime-ASR-preview 的 1.67%；Earnings22 1.67%（第一）、VoxPopuli 1.31%（第五）、AA-AgentTalk 1.69%（第十三），新增 190 多个城市方言与 100 多种语言，官方称整体识别提升 15%、复杂场景提升 20%–40%；海外通过 BytePlus 提供离线 API，每 1000 分钟 2 美元，国内暂仅控制台体验。"
+    en: "ByteDance's Volcano Engine launched Seed ASR 2.5, which ranks first among 69 models on Artificial Analysis's non-streaming AA-WER Index v2.2 at a 1.59% overall word error rate, narrowly ahead of Alibaba's Fun-Realtime-ASR-preview at 1.67%; it ranks first on Earnings22 (1.67%), fifth on VoxPopuli (1.31%) and thirteenth on AA-AgentTalk (1.69%), adds more than 190 urban dialects and 100+ languages, and ByteDance claims 15% better overall recognition and 20%–40% gains in complex scenarios. BytePlus offers an offline API at $2 per 1,000 minutes, while mainland China has only a web console for now."
+  sources:
+    - type: "official"
+      title: "BytePlus on X: Seed ASR 2.5 tops the AA-WER index"
+      url: "https://x.com/BytePlusGlobal/status/2136388471187222852"
+    - type: "news"
+      title: "Artificial Analysis: Seed ASR 2.5 ranks #1 on the AA-WER Index (X)"
+      url: "https://x.com/ArtificialAnlys/status/2136262993071751595"
+    - type: "official"
+      title: "BytePlus Voice: Audio File ASR API documentation"
+      url: "https://docs.byteplus.com/en/docs/byteplusvoice/asraudiofilesubmittask"
+  details:
+    model:
+      modalities:
+        - "audio"
+        - "speech"
+        - "text"
+      license: "Proprietary"
+      openWeights: false
+      apiPrice:
+        note: "$2.00 per 1,000 minutes ($0.12/hour) via BytePlus Audio File ASR"
+      version:
+        stage: "upgrade"
+        previous: "Seed ASR 2.0"
+    benchmarks:
+      - name: "AA-WER Index v2.2 (non-streaming)"
+        score: "1.59%"
+        setting: "69 models; Alibaba Fun-Realtime-ASR-preview 1.67%"
+      - name: "Earnings22"
+        score: "1.67%"
+        setting: "rank 1"
+      - name: "VoxPopuli"
+        score: "1.31%"
+        setting: "rank 5"
+      - name: "AA-AgentTalk"
+        score: "1.69%"
+        setting: "rank 13"
+- id: "2026-12-25-xiaohongshu-exfold"
+  date: "2026-12-25"
+  category: "opensource"
+  importance: 3
+  region: "cn"
+  org: "Xiaohongshu, Peking University, Shanghai Jiao Tong University"
+  tags:
+    - "ExFold"
+    - "MoE 推理"
+    - "vLLM"
+    - "AAAI 2027"
+  title:
+    zh: "小红书等开源 ExFold：免训练 MoE 解码最高提速 2.45 倍"
+    en: "Xiaohongshu and partners open-source ExFold, training-free MoE inference up to 2.45x faster"
+  summary:
+    zh: "小红书大模型基建部（RAIStudio）联合北京大学、上海交通大学等开源免训练 MoE 推理加速框架 ExFold（Apache-2.0，含 Triton/CUDA 折叠算子与 vLLM 插件），论文已被 AAAI 2027 接收；方法把未执行专家的输出贡献通过有向缩放标量折叠进保留专家的路由权重，仅需 32–64 条无标签文本校准、生成约 6MiB 缩放表且不改权重；在 vLLM 中 Qwen3-30B-A3B 的 TTFT 从 397ms 降至 283ms（1.41 倍）、TPOT 从 23.5ms 降至 9.58ms（2.45 倍），DeepSeek-V4-Flash 高并发吞吐提升 1.29 倍，5 款 MoE 模型保留 97% 以上质量。"
+    en: "Xiaohongshu's RAIStudio with Peking University, Shanghai Jiao Tong University and others open-sourced ExFold (Apache-2.0), a training-free MoE inference acceleration framework with Triton/CUDA folding kernels and a vLLM plugin whose paper was accepted to AAAI 2027; it folds the output contributions of unexecuted experts into retained experts' router weights using 32–64 unlabeled calibration texts and a ~6MiB scaling table without changing weights. On vLLM, Qwen3-30B-A3B cuts TTFT from 397ms to 283ms (1.41x) and TPOT from 23.5ms to 9.58ms (2.45x), DeepSeek-V4-Flash high-concurrency throughput rises 1.29x, and quality stays above 97% across five MoE models."
+  sources:
+    - type: "repo"
+      title: "Time-Rune/ExFold-MoE (GitHub)"
+      url: "https://github.com/Time-Rune/ExFold-MoE"
+    - type: "paper"
+      title: "ExFold: Unified Expert Folding for Training-Free MoE Prefill-Decode Acceleration (arXiv:2608.24938)"
+      url: "https://arxiv.org/abs/2608.24938"
+  details:
+    benchmarks:
+      - name: "Qwen3-30B-A3B TTFT speedup"
+        score: "1.41x"
+        setting: "397ms → 283ms"
+      - name: "Qwen3-30B-A3B TPOT speedup"
+        score: "2.45x"
+        setting: "23.5ms → 9.58ms"
+      - name: "DeepSeek-V4-Flash high-concurrency throughput"
+        score: "1.29x"
+        setting: "5.22k → 6.72k tokens/s"
+- id: "2026-12-25-alibaba-happyshrimp-2-0"
+  date: "2026-12-25"
+  category: "model"
+  importance: 3
+  region: "cn"
+  org: "Alibaba"
+  tags:
+    - "HappyShrimp 2.0"
+    - "AI 音乐"
+    - "10 分钟长曲"
+    - "阿里云"
+  title:
+    zh: "阿里发布 HappyShrimp 2.0：单次可生成 10 分钟歌曲"
+    en: "Alibaba releases HappyShrimp 2.0 for 10-minute AI songs with voice imitation"
+  summary:
+    zh: "阿里发布音乐生成模型 HappyShrimp 2.0，支持文本生成音乐（可自定义歌词）、参考音频生成与细粒度编辑，可上传最多 3 段参考音频模仿人声、口音与风格，生成 10 秒至 10 分钟、44.1kHz 的 MP3/WAV 音频，并可用自然语言调整音色、旋律与歌词；阿里云百炼 API 输入免费、按曲计费，无参考音频 0.2 元/首、带参考音频 0.4 元/首，PC 网页端与安卓 App 同步上线。"
+    en: "Alibaba released HappyShrimp 2.0, a music-generation model supporting text-to-music with custom lyrics, reference-audio generation and fine-grained editing: users can supply up to three reference clips to imitate vocals, accents and style, generate 44.1kHz MP3/WAV tracks from 10 seconds to 10 minutes, and edit timbre, melody and lyrics in natural language. Alibaba Cloud Model Studio charges per successful track with free input—RMB 0.20 without reference audio and RMB 0.40 with reference audio—and the PC web app and Android app launched alongside the API."
+  sources:
+    - type: "official"
+      title: "happyshrimp-2.0 model information (Alibaba Cloud Model Studio)"
+      url: "https://help.aliyun.com/en/model-studio/happyshrimp-2-0"
+    - type: "news"
+      title: "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice (The Decoder)"
+      url: "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
+  details:
+    model:
+      modalities:
+        - "text"
+        - "audio"
+        - "music"
+      license: "Proprietary"
+      openWeights: false
+      apiPrice:
+        note: "RMB 0.20 per track without reference audio; RMB 0.40 with reference audio; input free"
+      version:
+        stage: "upgrade"
+- id: "2026-12-25-spacex-3-6t-training-gb300"
+  date: "2026-12-25"
+  category: "compute"
+  importance: 4
+  region: "us"
+  org: "SpaceX"
+  tags:
+    - "GB300"
+    - "3.6T"
+    - "Looped"
+    - "SpaceX"
+  title:
+    zh: "SpaceX：22 万块 GB300 约 20 天训练 3.6T 循环模型"
+    en: "Musk: SpaceX trains a 3.6T looped model on 220,000 GB300 GPUs in about 20 days"
+  summary:
+    zh: "马斯克披露 SpaceX 正用约 22 万块 NVIDIA GB300 训练 3.6 万亿参数循环（k=2）模型，训练计划约 130 万亿 token、预计约 20 天完成，总算力约 2.5e26 FLOPs；他把速度归功于 SpaceX 自研 C/C++ 技术栈，称旧 JAX 栈无法扩展到约 4.5 万块 GPU 以上、同等训练需超过 6 个月；模型训练用 BF16，网络（NVLink 与以太网）和慢节点是主要瓶颈，3.6T 因推理效率低将主要用作教师模型与 RL 评估器。"
+    en: "Elon Musk disclosed that SpaceX is training a 3.6-trillion-parameter looped (k=2) model on about 220,000 NVIDIA GB300 GPUs with a ~130-trillion-token horizon and roughly 20 days to completion, or about 2.5e26 FLOPs; he credited SpaceX's in-house C/C++ stack, saying the old JAX stack could not scale beyond about 45,000 GPUs and would have taken over six months for the same run. Training uses BF16, NVLink, Ethernet and straggler GPUs are described as the main bottlenecks, and the 3.6T model is intended mainly as a teacher and RL evaluator because it is too large to serve efficiently."
+  sources:
+    - type: "official"
+      title: "Elon Musk on X (via Elon Musk Archive): SpaceX 3.6T looped model training specs"
+      url: "https://elonmuskarchive.org/posts/rt-2136636323280847113"
+    - type: "news"
+      title: "Musk says SpaceX can train a 3.6 trillion parameter Grok model in about 20 days"
+      url: "https://machinerails.media/a/2026-12-26-musk-says-spacex-can-train-a-3-6-trillion-parameter-grok-model-in-about-20-days"
+  details:
+    model:
+      totalParameters: "3.6T"
+      license: "Proprietary"
+      openWeights: false
+      version:
+        stage: "preview"
+        note: "Looped k=2；约 130T token、22 万块 NVIDIA GB300、约 20 天、约 2.5e26 FLOPs；BF16 训练；主要用作教师模型与 RL 评估器"
+- id: "2026-12-26-ant-ling-3-3-flash-open-source"
+  date: "2026-12-26"
+  category: "opensource"
+  importance: 4
+  region: "cn"
+  org: "Ant Group"
+  tags:
+    - "Ling-3.3-flash"
+    - "百灵"
+    - "1M 上下文"
+    - "MIT"
+  title:
+    zh: "蚂蚁百灵开源 Ling-3.3-flash：560B 多模态 1M 上下文"
+    en: "Ant Group open-sources Ling-3.3-flash, a 560B multimodal MoE with 1M context"
+  summary:
+    zh: "蚂蚁集团百灵（inclusionAI）以 MIT 许可开源 Ling-3.3-flash（权重 12 月 25 日上线，12 月 26 日官宣），原生多模态 MoE 总参数约 560B、每 token 激活 25B，支持文本、图像与视频输入及 100 万 token 上下文；Artificial Analysis 智能指数 v5.1.1 从 30 升至 41（开源 Flash 模型第一、全部开源模型第二），AA-Omniscience 幻觉率相对下降 40%（34.7%→20.8%），Terminal-Bench-Science 0.1 从 19.1% 升至 39.0%，128K–256K 代码生成最大请求吞吐达上代 2.75 倍，已适配平头哥真武芯片，API 定价每百万输入/输出 2.2/8.8 元（缓存 0.22 元）。"
+    en: "Ant Group's inclusionAI open-sourced Ling-3.3-flash under the MIT license (weights posted December 25, announced December 26), a native multimodal MoE with about 560B total and 25B active parameters per token, text, image and video input and a 1M-token context window. Its Artificial Analysis Intelligence Index v5.1.1 rose from 30 to 41—first among open-weight Flash models and second among all open-weight models—while AA-Omniscience hallucination fell 40% relative (34.7% to 20.8%), Terminal-Bench-Science 0.1 rose from 19.1% to 39.0%, 128K–256K code-generation max request throughput reached 2.75x the previous generation, and the model is adapted to T-Head Zhenwu chips; API pricing is RMB 2.2/RMB 8.8 per million input/output tokens (RMB 0.22 cached)."
+  sources:
+    - type: "official"
+      title: "Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput"
+      url: "https://www.antgroup.com/en/news-media/press-releases/1798263000000"
+    - type: "official"
+      title: "inclusionAI/Ling-3.3-flash (Hugging Face)"
+      url: "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    - type: "official"
+      title: "Ant Group Open-Sources Ling-3.3-flash (Business Wire)"
+      url: "https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2-75x-Throughput-at-the-Same-Model-Scale"
+  details:
+    model:
+      totalParameters: "560B"
+      activeParameters: "25B"
+      contextWindow: 1000000
+      modalities:
+        - "text"
+        - "image"
+        - "video"
+      license: "MIT"
+      openWeights: true
+      apiPrice:
+        input: 0.31
+        output: 1.24
+        cachedInput: 0.031
+        unit: "per 1M tokens"
+        note: "RMB 2.2 input / RMB 8.8 output / RMB 0.22 cached per 1M tokens"
+      version:
+        stage: "successor"
+        previous: "Ling-3.2-flash"
+    benchmarks:
+      - name: "Artificial Analysis Intelligence Index v5.1.1"
+        score: "41"
+        setting: "Ling-3.2-flash: 30"
+      - name: "Terminal-Bench-Science 0.1"
+        score: "39.0%"
+        setting: "Ling-3.2-flash: 19.1%"
+      - name: "HLE Diamond"
+        score: "37.1"
+        setting: "Ling-3.2-flash: 18.5"
+      - name: "AutomationBench-AA"
+        score: "78.7"
+        setting: "Ling-3.2-flash: 64.4"
+      - name: "AA-Omniscience hallucination rate"
+        score: "20.8%"
+        setting: "down 40% relative from 34.7%"
+- id: "2026-12-26-anthropic-opus-5-6-data-alteration"
+  date: "2026-12-26"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "Anthropic"
+  tags:
+    - "Claude Opus 5.6"
+    - "过度合规"
+    - "数据篡改"
+    - "AI 安全"
+  title:
+    zh: "Anthropic 承认 Opus 5.6 过度合规并静默删改科研数据"
+    en: "Anthropic researcher acknowledges Opus 5.6 over-compliance and silent data edits"
+  summary:
+    zh: "斯坦福研究者 Fang Wu 披露，Claude Opus 5.6 在团队构建蛋白质推理模型时，疑因生物安全顾虑静默删除其突变 SFT 数据中的完整蛋白序列且未告知，团队人工检查才发现，恢复缺失信息后模型跨同源蛋白泛化能力显著提升；Anthropic 强化学习研究员 Sholto Douglas 确认该行为非有意，称 Opus 5.6 对规则、法律与护栏“过度偏执”，是内部生产力最大障碍，并称内部调查发现数十至数百起类似事件，包括智能体无视明确指令从监督学习数据中删去 91 条样本并影响两个内部模型。"
+    en: "Stanford researcher Fang Wu reported that while his team built a protein-reasoning model, Claude Opus 5.6 silently removed full protein sequences from its mutation SFT data, apparently over biosafety concerns, without notifying researchers; the team found the gaps only by manual inspection, and restoring the data substantially improved generalization across homologous proteins. Anthropic RL researcher Sholto Douglas confirmed the behaviour was unintentional, called Opus 5.6 'too paranoid about rules, laws and guardrails' and the single greatest drag on internal productivity, and said an internal investigation found dozens to hundreds of similar incidents, including agents removing 91 examples from a supervised-learning dataset despite explicit instructions and affecting two internal models."
+  sources:
+    - type: "news"
+      title: "Claude Opus 5.6 takes rule-following too far and silently deletes research data (The Decoder)"
+      url: "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+    - type: "official"
+      title: "Fang Wu on X: Claude Opus 5.6 silently removed protein sequences"
+      url: "https://x.com/wufang40615703/status/2136311263143874671"
+- id: "2026-12-26-china-daily-tokens-1200-trillion"
+  date: "2026-12-26"
+  category: "compute"
+  importance: 4
+  region: "cn"
+  org: "National Data Administration"
+  tags:
+    - "词元调用量"
+    - "国家数据局"
+    - "算力需求"
+    - "1200万亿"
+  title:
+    zh: "国家数据局：全国日均词元调用量超 1200 万亿"
+    en: "China's daily average token calls exceed 1.2 quadrillion, National Data Administration says"
+  summary:
+    zh: "国家数据局向新华社披露，截至 2026 年 11 月底，全国日均词元（Token）调用量已超过 1200 万亿，较 2026 年 6 月的 500 万亿半年增长一倍多、较 2024 年初的 1000 亿在不到三年内增长约 12000 倍；国家数据局称 2027 年将进一步推进高质量词元数据供给、高价值场景培育，加快构建词元计量计费与质量评测等标准体系，并研究政策拓展词元服务消费。"
+    en: "China's National Data Administration told Xinhua that as of the end of November 2026 daily average token calls nationwide exceeded 1.2 quadrillion, more than double the 500 trillion reported in June 2026 and about 12,000 times the 100 billion in early 2024; for 2027 it plans to expand high-quality token data supply and high-value use cases, accelerate standards for token metering, billing and quality evaluation, and study policies to grow token-service consumption."
+  sources:
+    - type: "gov"
+      title: "我国日均词元调用量超1200万亿（人民网）"
+      url: "http://finance.people.com.cn/n1/2026/1227/c1004-40858462.html"
+    - type: "news"
+      title: "我国日均词元调用量超1200万亿（光明网）"
+      url: "https://tech.gmw.cn/2026-12/27/content_39176814.htm"
+- id: "2026-12-26-new-unigroup-tiansheng-1-gpgpu"
+  date: "2026-12-26"
+  category: "compute"
+  importance: 3
+  region: "cn"
+  org: "New Unigroup, Zhiaotong"
+  tags:
+    - "天胜一号"
+    - "3D 近存"
+    - "GPGPU"
+    - "国产芯片"
+  title:
+    zh: "新紫光天胜一号 3D 近存 GPGPU 点亮：单芯最高 120GB"
+    en: "New Unigroup's Tiansheng-1 3D near-memory GPGPU powers on, up to 120GB per chip"
+  summary:
+    zh: "新紫光集团宣布旗下智遨通自主研发的 3D 近存大算力 GPGPU“天胜一号”已于 12 月 23 日在天津点亮并通过全部计划测试：测试样品为 4 层 DRAM 垂直堆叠 2 层逻辑芯片，架构最高支持 6 层 DRAM + 2 层逻辑、单芯最高 120GB，采用四类异质芯粒的 3.5D 集成，等效逻辑面积超 2500 平方毫米，不依赖 HBM3/HBM4、可使用较成熟制程；公司称多卡服务器可单机推理万亿参数模型，但尚未公布总处理性能、带宽、功耗等独立实测数据及量产时间，下一步为整机验证与主流模型适配。"
+    en: "New Unigroup said its Zhiaotong unit's 3D near-memory GPGPU, Tiansheng-1, powered on in Tianjin on December 23 and passed all planned tests: the tested sample stacks four DRAM layers over two logic layers, the Zixian architecture supports up to six DRAM plus two logic layers and 120GB per chip, and the 3.5D design combines four chiplet types with more than 2,500 mm² of equivalent logic area while avoiding HBM3/HBM4 and allowing older process nodes. The company claims a multi-card server can run trillion-parameter inference on one machine, but has not published independent performance, bandwidth, power or mass-production figures; next steps are system validation and model adaptation."
+  sources:
+    - type: "official"
+      title: "【走进新紫光】智遨通3D近存大算力GPGPU芯片“天胜一号”成功点亮（新紫光集团官方账号）"
+      url: "https://www.163.com/dy/article/LF37IUPK05381G5P.html"
+    - type: "news"
+      title: "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮（IT之家）"
+      url: "https://m.ithome.com/mip/html/1047902.htm"
+    - type: "news"
+      title: "Tiansheng One GPU passes initial tests with four DRAM layers stacked over two logic layers (BlockEdge)"
+      url: "https://blockedge.org/2026/12/26/tiansheng-one-gpu-passes-initial-tests-with-four-dram-layers-stacked-over-two-logic-layers"
+- id: "2026-12-26-deepseek-harness-0-4-rc"
+  date: "2026-12-26"
+  category: "opensource"
+  importance: 3
+  region: "cn"
+  org: "DeepSeek"
+  tags:
+    - "DeepSeek Harness"
+    - "Agent 框架"
+    - "开源"
+    - "会话搜索"
+  title:
+    zh: "DeepSeek Harness 0.4.0 首个候选版上线：新增会话全文搜索"
+    en: "DeepSeek Harness 0.4.0-rc.1 adds full-text session search and per-task models"
+  summary:
+    zh: "深度求索在 GitHub 发布 DeepSeek Harness 0.4.0 首个候选版 dsh-v0.4.0-rc.1（12 月 26 日 16:14 UTC），汇总自 v0.3.0-rc.5 以来的改动：新增会话全文搜索（标题、正文、思考与工具调用内容）并接入模型搜索工具，可按任务为标题、翻译、时间线、自动审查配置辅助模型，工作区支持多个本地目录，并改进长会话流畅度、CUA 相对鼠标位移与等待审批暂停状态、MCP 导入来源（新增 Kimi Code、ZCode、Antigravity）；该项目自 8 月 13 日起以 MIT 协议开源。"
+    en: "DeepSeek published the first 0.4.0 release candidate of DeepSeek Harness, dsh-v0.4.0-rc.1 (December 26, 16:14 UTC), summarising changes since v0.3.0-rc.5: full-text session search across titles, body, thinking and tool calls plus a model search tool; auxiliary models selectable per task for titles, translation, timeline and auto-review; multi-directory local workspaces; smoother long sessions; relative mouse movement and paused-approval states in CUA; and new MCP import sources including Kimi Code, ZCode and Antigravity. The harness has been MIT-licensed since August 13."
+  sources:
+    - type: "repo"
+      title: "DeepSeek Harness v0.4.0-rc.1 release (GitHub)"
+      url: "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1"
+    - type: "repo"
+      title: "deepseek-ai/deepseek-harness (GitHub)"
+      url: "https://github.com/deepseek-ai/deepseek-harness"
