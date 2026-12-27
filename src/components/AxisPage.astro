@@ -65,6 +65,38 @@ const mathTypeColorLight: Record<string, string> = {
   system: '#ad5f90',
   ecosystem: '#7a818b',
 };
+const regionColorDark: Record<string, string> = {
+  cn: '#e86a6a',
+  us: '#6ea8fe',
+  ca: '#e0ad55',
+  eu: '#7f9cf5',
+  uk: '#b389f5',
+  jp: '#e98ab5',
+  kr: '#5cc8a4',
+  in: '#95cf6f',
+  global: '#9fb0c9',
+};
+const regionColorLight: Record<string, string> = {
+  cn: '#c05050',
+  us: '#2c65ba',
+  ca: '#a37d2e',
+  eu: '#3f5bb8',
+  uk: '#6e48c4',
+  jp: '#ad3d73',
+  kr: '#3f8f76',
+  in: '#5b8f3c',
+  global: '#5c6e8a',
+};
+const importanceColorDark: Record<string, string> = {
+  3: '#7f9bb8',
+  4: '#d6a04a',
+  5: '#e6685e',
+};
+const importanceColorLight: Record<string, string> = {
+  3: '#5c7a9c',
+  4: '#a3782b',
+  5: '#c04a40',
+};
 
 const axisData = events.map((e) => ({
   id: e.id,
@@ -172,6 +204,10 @@ const clientI18n = {
   vendors: VENDORS.map((v) => ({ key: v.key, name: v.name })),
   vendorColorsDark,
   vendorColorsLight,
+  regionColorsDark: regionColorDark,
+  regionColorsLight: regionColorLight,
+  importanceColorsDark: importanceColorDark,
+  importanceColorsLight: importanceColorLight,
   catIcons: {
     ...Object.fromEntries(CATEGORY_KEYS.map((k) => [k, CATEGORIES[k].icon])),
     ...Object.fromEntries(MATH_TYPES.map((k, i) => [k, CATEGORIES[CATEGORY_KEYS[i]].icon])),
@@ -330,6 +366,27 @@ const clientI18n = {
                 {t.axisGroupVendor}
               </button>
               <span class="axis-group-note" id="axis-group-note" hidden></span>
+            </div>
+          </div>
+
+          <div class="filter-row" data-axis-row="color">
+            <span class="filter-label">{t.axisColorLabel}</span>
+            <div class="axis-color-cell">
+              <div class="chips" data-axis-group="color">
+                <button class="chip is-active" type="button" data-color="category" aria-pressed="true">
+                  {t.axisColorCategory}
+                </button>
+                <button class="chip" type="button" data-color="vendor" aria-pressed="false">
+                  {t.axisColorVendor}
+                </button>
+                <button class="chip" type="button" data-color="region" aria-pressed="false">
+                  {t.axisColorRegion}
+                </button>
+                <button class="chip" type="button" data-color="importance" aria-pressed="false">
+                  {t.axisColorImportance}
+                </button>
+              </div>
+              <div class="axis-color-legend" id="axis-color-legend" hidden></div>
             </div>
           </div>
 
@@ -621,6 +678,12 @@ const clientI18n = {
         const sg = localStorage.getItem('ai-timeline-axis-group');
         if (sg === 'vendor' || sg === 'category') savedGroup = sg;
       } catch (e) {}
+      const COLOR_KEYS = ['category', 'vendor', 'region', 'importance'];
+      let savedColor = 'category';
+      try {
+        const sc = localStorage.getItem('ai-timeline-axis-color');
+        if (COLOR_KEYS.includes(sc)) savedColor = sc;
+      } catch (e) {}
 
       function widthStartFromEnd(years) {
         const whole = Math.floor(years);
@@ -647,6 +710,7 @@ const clientI18n = {
         topic: 'events',
         mode: 'lanes',
         group: savedGroup,
+        colorBy: savedColor,
         hiddenCats: new Set(),
         regions: new Set(),
         years: new Set(),
@@ -664,18 +728,21 @@ const clientI18n = {
       const EVENT_IDS = new Set([...events, ...mathItems].map((e) => e.id));
 
       const isDarkTheme = () => document.documentElement.getAttribute('data-theme') !== 'light';
-      const isVendorMode = () => state.topic === 'events' && state.group === 'vendor';
+      const isVendorGroup = () => state.topic === 'events' && state.group === 'vendor';
+      const colorMode = () => (state.topic === 'events' ? state.colorBy : 'category');
+      const isVendorColor = () => colorMode() === 'vendor';
+      const filtersByVendor = () => isVendorGroup() || isVendorColor();
       const currentItems = () => {
         if (state.topic === 'math') return mathItems;
-        return isVendorMode() ? vendorEvents : events;
+        return filtersByVendor() ? vendorEvents : events;
       };
       const activeLaneKeys = () => {
         if (state.topic === 'math') return MATH_CATS;
-        return isVendorMode() ? VENDORS.map((v) => v.key) : CATS;
+        return isVendorGroup() ? VENDORS.map((v) => v.key) : CATS;
       };
       const activeLaneLabels = () => {
         if (state.topic === 'math') return I18N.mathCatLabels;
-        return isVendorMode() ? VENDORS.map((v) => v.name) : I18N.catLabels;
+        return isVendorGroup() ? VENDORS.map((v) => v.name) : I18N.catLabels;
       };
       const findItem = (id) => events.find((x) => x.id === id) || mathItems.find((x) => x.id === id);
       const itemCatLabel = (e) =>
@@ -686,15 +753,27 @@ const clientI18n = {
       };
       const vendorColor = (key) =>
         (isDarkTheme() ? I18N.vendorColorsDark : I18N.vendorColorsLight)[key] || '';
+      const regionColor = (key) =>
+        (isDarkTheme() ? I18N.regionColorsDark : I18N.regionColorsLight)[key] || '';
+      const importanceColor = (level) =>
+        (isDarkTheme() ? I18N.importanceColorsDark : I18N.importanceColorsLight)[level] || '';
       const vendorName = (key) => (VENDORS.find((v) => v.key === key) || {}).name || '';
       const laneColor = (key) => {
         if (state.topic === 'math') {
           const map = isDarkTheme() ? I18N.mathCatColorsDark : I18N.mathCatColorsLight;
           return map[key] || '';
         }
-        if (isVendorMode()) return vendorColor(key);
+        if (isVendorGroup()) return vendorColor(key);
         const map = isDarkTheme() ? I18N.catColorsDark : I18N.catColorsLight;
         return map[key] || '';
+      };
+      const colorForItem = (e, p) => {
+        if (e.isMath) return p.cat[e.category] || '';
+        const mode = colorMode();
+        if (mode === 'vendor') return p.vendor[e.vendor] || p.cat[e.category] || '';
+        if (mode === 'region') return p.region[e.region] || p.region.global || '';
+        if (mode === 'importance') return p.imp[e.importance] || '';
+        return p.cat[e.category] || '';
       };
 
       function loadFavorites() {
@@ -834,7 +913,7 @@ const clientI18n = {
 
       function isVisible(e) {
         if (state.asOf && e.date > state.asOf) return false;
-        if (isVendorMode() && !(e.vendor && vendorIdx[e.vendor] !== undefined)) return false;
+        if (filtersByVendor() && !(e.vendor && vendorIdx[e.vendor] !== undefined)) return false;
         if (state.favOnly && !state.favorites.has(e.id)) return false;
         if (state.hiddenCats.has(e.category)) return false;
         if (state.regions.size && !state.regions.has(e.region)) return false;
@@ -879,6 +958,8 @@ const clientI18n = {
           ring: dark ? 'rgba(235,228,216,0.4)' : 'rgba(34,37,42,0.35)',
           cat: dark ? I18N.catColorsDark : I18N.catColorsLight,
           vendor: dark ? I18N.vendorColorsDark : I18N.vendorColorsLight,
+          region: dark ? I18N.regionColorsDark : I18N.regionColorsLight,
+          imp: dark ? I18N.importanceColorsDark : I18N.importanceColorsLight,
         };
       }
 
@@ -886,7 +967,7 @@ const clientI18n = {
         const mobile = W < 640;
         if (state.mode === 'mixed') {
           plotL = mobile ? 18 : 26;
-        } else if (isVendorMode()) {
+        } else if (isVendorGroup()) {
           plotL = mobile ? 88 : 118;
         } else {
           plotL = mobile ? 64 : 104;
@@ -1133,14 +1214,14 @@ const clientI18n = {
 
         // lane bands + labels (lanes mode only)
         ctx.textBaseline = 'middle';
-        const vendorMode = isVendorMode();
+        const vendorGroup = isVendorGroup();
         if (!mixed) {
           const lanes = activeLaneKeys();
           const laneLabels = activeLaneLabels();
           for (let i = 0; i < lanes.length; i++) {
             const y0 = plotT + i * laneH;
             const key = lanes[i];
-            const hidden = !vendorMode && state.hiddenCats.has(key);
+            const hidden = !vendorGroup && state.hiddenCats.has(key);
             if (i % 2 === 0) {
               ctx.fillStyle = p.laneA;
               ctx.fillRect(plotL, y0, plotW, laneH);
@@ -1160,7 +1241,7 @@ const clientI18n = {
             ctx.arc(14, cy, 4, 0, Math.PI * 2);
             ctx.fill();
             ctx.fillStyle = p.dim;
-            const fs = W < 640 ? (vendorMode ? 9.8 : 10.5) : vendorMode ? 11 : 11.5;
+            const fs = W < 640 ? (vendorGroup ? 9.8 : 10.5) : vendorGroup ? 11 : 11.5;
             ctx.font = '600 ' + fs + 'px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif';
             ctx.textAlign = 'left';
             let label = laneLabels[i] || '';
@@ -1276,11 +1357,11 @@ const clientI18n = {
           if (mixed) {
             y = plotT + 0.06 * plotH + e.scatterY * plotH * 0.88;
           } else {
-            const laneIdx = vendorMode ? vendorIdx[e.vendor] || 0 : e.lane;
+            const laneIdx = vendorGroup ? vendorIdx[e.vendor] || 0 : e.lane;
             y = plotT + laneIdx * laneH + e.scatter * laneH;
           }
           const r = (baseR[e.importance] || 3) * boost;
-          const color = vendorMode ? p.vendor[e.vendor] : p.cat[e.category];
+          const color = colorForItem(e, p);
           screenPoints.push({ e, x, y, r });
           ctx.beginPath();
           ctx.globalAlpha = 0.96;
@@ -1556,12 +1637,18 @@ const clientI18n = {
         date.className = 'axis-tip-date';
         date.textContent = e.date;
         meta.appendChild(date);
-        if (isVendorMode() && e.vendor) {
+        if ((isVendorGroup() || isVendorColor()) && e.vendor) {
           const vbadge = document.createElement('span');
           vbadge.className = 'axis-tip-badge';
           vbadge.style.setProperty('--cat', vendorColor(e.vendor));
           vbadge.textContent = vendorName(e.vendor);
           meta.appendChild(vbadge);
+        } else if (colorMode() === 'region') {
+          const rbadge = document.createElement('span');
+          rbadge.className = 'axis-tip-badge';
+          rbadge.style.setProperty('--cat', regionColor(e.region));
+          rbadge.textContent = I18N.regionLabels[e.region] || e.region;
+          meta.appendChild(rbadge);
         }
         const badge = document.createElement('span');
         badge.className = 'axis-tip-badge';
@@ -1570,6 +1657,7 @@ const clientI18n = {
         meta.appendChild(badge);
         const lvl = document.createElement('span');
         lvl.className = 'axis-tip-level';
+        if (colorMode() === 'importance') lvl.style.color = importanceColor(e.importance);
         lvl.textContent = I18N.levels[e.importance] || '';
         meta.appendChild(lvl);
         tooltip.appendChild(meta);
@@ -1972,7 +2060,7 @@ const clientI18n = {
         const color = itemCatColor(e);
         const meta = el('div', 'detail-meta');
         meta.appendChild(el('time', 'event-date', e.date));
-        if (isVendorMode() && e.vendor) {
+        if ((isVendorGroup() || isVendorColor()) && e.vendor) {
           const vbadge = el('span', 'badge badge-cat axis-vendor-badge', vendorName(e.vendor));
           vbadge.style.setProperty('--cat', vendorColor(e.vendor));
           meta.appendChild(vbadge);
@@ -2125,6 +2213,7 @@ const clientI18n = {
       // ---------- filters ----------
       const topicGroup = document.querySelector('[data-axis-group="topic"]');
       const groupingGroup = document.querySelector('[data-axis-group="grouping"]');
+      const colorGroup = document.querySelector('[data-axis-group="color"]');
       const catGroup = document.querySelector('[data-axis-group="category"]');
       const regionGroup = document.querySelector('[data-axis-group="region"]');
       const yearGroup = document.querySelector('[data-axis-group="year"]');
@@ -2162,6 +2251,8 @@ const clientI18n = {
           refresh();
         } else if (ev.key === 'ai-timeline-axis-group' && (ev.newValue === 'vendor' || ev.newValue === 'category')) {
           setGroup(ev.newValue, false);
+        } else if (ev.key === 'ai-timeline-axis-color' && COLOR_KEYS.includes(ev.newValue)) {
+          setColorBy(ev.newValue, false);
         }
       });
 
@@ -2296,6 +2387,7 @@ const clientI18n = {
       }
 
       const GROUP_KEY = 'ai-timeline-axis-group';
+      const COLOR_KEY = 'ai-timeline-axis-color';
       function vendorIgnoredCount() {
         let n = 0;
         for (const e of events) {
@@ -2315,21 +2407,71 @@ const clientI18n = {
         }
         const note = document.getElementById('axis-group-note');
         if (note) {
-          const show = isVendorMode();
+          const show = filtersByVendor();
           note.hidden = !show;
           if (show) note.textContent = I18N.text.vendorNote.replace('{n}', String(vendorIgnoredCount()));
         }
       }
 
+      function syncColorChips() {
+        if (!colorGroup) return;
+        Array.from(colorGroup.querySelectorAll('.chip')).forEach((chip) => {
+          const on = chip.dataset.color === state.colorBy;
+          chip.classList.toggle('is-active', on);
+          chip.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      }
+
+      function colorLegendItems() {
+        const mode = colorMode();
+        if (mode === 'vendor') {
+          return VENDORS.map((v) => ({ label: v.name, color: vendorColor(v.key) }));
+        }
+        if (mode === 'region') {
+          return Object.keys(I18N.regionLabels).map((k) => ({
+            label: I18N.regionLabels[k],
+            color: regionColor(k),
+          }));
+        }
+        if (mode === 'importance') {
+          return [5, 4, 3].map((n) => ({
+            label: I18N.levels[n] || String(n),
+            color: importanceColor(n),
+          }));
+        }
+        return [];
+      }
+
+      function syncColorLegend() {
+        const legend = document.getElementById('axis-color-legend');
+        if (!legend) return;
+        const items = state.topic === 'math' ? [] : colorLegendItems();
+        legend.replaceChildren();
+        if (!items.length) {
+          legend.hidden = true;
+          return;
+        }
+        legend.hidden = false;
+        for (const item of items) {
+          const span = document.createElement('span');
+          span.className = 'axis-color-legend-item';
+          const dot = document.createElement('i');
+          dot.style.background = item.color;
+          span.appendChild(dot);
+          span.appendChild(document.createTextNode(item.label));
+          legend.appendChild(span);
+        }
+      }
+
       function syncGroupingRow() {
         const hide = state.topic === 'math';
-        document.querySelectorAll('[data-axis-row="grouping"]').forEach((row) => {
+        document.querySelectorAll('[data-axis-row="grouping"], [data-axis-row="color"]').forEach((row) => {
           row.classList.toggle('is-hidden', hide);
         });
       }
 
       function syncStageModeClass() {
-        const on = isVendorMode() && state.mode === 'lanes';
+        const on = isVendorGroup() && state.mode === 'lanes';
         stage.classList.toggle('has-vendor-lanes', on);
       }
 
@@ -2346,6 +2488,22 @@ const clientI18n = {
         syncAxisChipCounts();
         resize();
         refresh();
+      }
+
+      function setColorBy(color, persist) {
+        const next = COLOR_KEYS.includes(color) ? color : 'category';
+        if (next === state.colorBy) return;
+        state.colorBy = next;
+        if (persist) {
+          try { localStorage.setItem(COLOR_KEY, next); } catch (e) {}
+        }
+        syncColorChips();
+        syncColorLegend();
+        syncGroupChips();
+        recomputeBins();
+        syncAxisChipCounts();
+        refresh();
+        drawMini();
       }
 
       function syncTopicChips() {
@@ -2388,13 +2546,14 @@ const clientI18n = {
         state.favOnly = false;
         state.query = '';
         searchInput.value = '';
-        document.querySelectorAll('[data-axis-row="region"], [data-axis-row="quick"], [data-axis-row="grouping"]').forEach((row) => {
+        document.querySelectorAll('[data-axis-row="region"], [data-axis-row="quick"], [data-axis-row="grouping"], [data-axis-row="color"]').forEach((row) => {
           row.classList.toggle('is-hidden', next === 'math');
         });
         const hadVendorStage = stage.classList.contains('has-vendor-lanes');
         syncStageModeClass();
         if (hadVendorStage !== stage.classList.contains('has-vendor-lanes')) resize();
         syncGroupChips();
+        syncColorLegend();
         syncCategoryChipsForTopic();
         syncTopicChips();
         syncCatChips();
@@ -2442,6 +2601,13 @@ const clientI18n = {
           const chip = ev.target.closest('.chip');
           if (!chip) return;
           setGroup(chip.dataset.group || 'category', true);
+        });
+      }
+      if (colorGroup) {
+        colorGroup.addEventListener('click', (ev) => {
+          const chip = ev.target.closest('.chip');
+          if (!chip) return;
+          setColorBy(chip.dataset.color || 'category', true);
         });
       }
       catGroup.addEventListener('click', (ev) => {
@@ -2617,6 +2783,7 @@ const clientI18n = {
       window.addEventListener('themechange', () => {
         hideTooltip();
         syncCategoryChipColors();
+        syncColorLegend();
         draw();
         drawMini();
       });
@@ -2686,6 +2853,8 @@ const clientI18n = {
         }
       })();
       syncGroupChips();
+      syncColorChips();
+      syncColorLegend();
       syncGroupingRow();
       syncCategoryChipsForTopic();
       syncTopicChips();
