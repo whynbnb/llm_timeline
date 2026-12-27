@@ -3515,6 +3515,24 @@ html[data-theme='light'] .ecard:hover {
   opacity: 0.55;
 }
 
+.axis-group-note {
+  align-self: center;
+  margin-left: 4px;
+  font-size: 0.74rem;
+  color: var(--text-faint);
+}
+
+/* Vendor grouping uses 20 major vendors, so give the lanes more room. */
+.axis-stage.has-vendor-lanes {
+  height: clamp(700px, 84vh, 900px);
+}
+
+@media (max-width: 760px) {
+  .axis-stage.has-vendor-lanes {
+    height: clamp(620px, 80vh, 780px);
+  }
+}
+
 
 /* ==========================================================================
    Header layout: brand / primary nav / actions (keeps nav reachable on mobile)
