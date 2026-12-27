@@ -127,6 +127,27 @@
 
 当前共 42 个家族、101 条分支、466 个版本节点（包含跨分支共享的发布事件）。页面按家族渲染垂直时间线，浏览器脚本只使用 `tracks` 数据；旧版扁平 `nodes` 结构仍可被 `src/lib/lineage.ts` 兼容读取，但校验与新数据统一使用 `tracks`。
 
+## 数学成就（`src/data/math.yaml`）
+
+用于数学成就页（`/math/`、`/en/math/`），独立于主时间线事件，按日期升序排列；每条通过可选的 `event` 字段引用主时间线事件 id，以便在页面中跳转查看。数据同时覆盖 AI 自主完成、人机协作与人类主导的 AI 辅助工作，以及工具、基准和生态条目。
+
+| 字段 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| `id` | string | 是 | 全局唯一，格式 `YYYY-MM-DD-slug`，且必须以 `YYYY-MM-DD-` 开头 |
+| `date` | string | 是 | `YYYY-MM-DD`，官方公布/首次公开日期（预印本以首次提交日、竞赛以成绩公布日为准） |
+| `type` | enum | 是 | `discovery` 研究突破 · `formalization` 形式化 · `competition` 竞赛 · `benchmark` 评测基准 · `system` 模型与系统 · `ecosystem` 生态 |
+| `mode` | enum | 是 | `autonomous` AI 自主 · `collaborative` 人机协作 · `assisted` AI 辅助（人类主导）· `tool` 工具与评测 |
+| `importance` | int | 是 | `5` 里程碑 · `4` 重大 · `3` 重要 |
+| `verification` | enum | 是 | `journal` 同行评审 · `lean` Lean 验证 · `graded` 官方阅卷 · `expert` 专家复核 · `computer` 计算验证 · `preprint` 预印本/公告 · `announcement` 公告 |
+| `title.zh` / `title.en` | string | 是 | 双语标题（中文不超过 60 字） |
+| `summary.zh` / `summary.en` | string | 是 | 双语摘要，包含模型、数字、日期、机构或分数等硬信息 |
+| `org` | string | 是 | 机构/作者，多个用英文逗号分隔 |
+| `models` | string[] | 否 | 相关模型、系统或证明助手；未填写时页面不显示 |
+| `sources` | object[] | 是 | 至少 1 条，字段同事件来源：`type` / `title` / `url`，优先官方公告、论文、仓库等一手来源 |
+| `event` | string | 否 | 对应主时间线事件 id；必须存在于 `src/data/events/`，页面据此显示“主时间线详情”链接 |
+
+当前共 81 条数学成就：按参与方式为 AI 自主 49、人机协作 9、AI 辅助 7、工具与评测 16；按验证方式其中 35 条带 Lean 验证。`npm run validate` 会校验 id/日期、枚举、双语字段、来源、`event` 引用与日期升序；所有条目均随全站“今天”设置按日期隐藏，并在页面实时重算统计与筛选计数。
+
 ## 分类说明
 
 | category | 中文 | 收录范围 |
@@ -155,7 +176,7 @@
 ## 校验
 
 ```bash
-npm run validate     # 字段完整性、枚举、id 唯一、日期升序与格式、中文标题 ≤40 字、details / 来源元数据 / lineage 校验
+npm run validate     # 字段完整性、枚举、id 唯一、日期升序与格式、中文标题 ≤40 字、details / 来源元数据 / lineage / 数学成就校验
 npm run check-links  # 检查所有 source URL 可访问（需网络，可用代理）
 node scripts/check-links.mjs --limit 20 --proxy http://192.168.31.101:19998 --wayback --json
 ```

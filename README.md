@@ -6,14 +6,14 @@ A bilingual (English / Chinese) archive of key AI events from 1986 to today: a *
 
 **Live site:** https://whynbnb.github.io/llm_timeline/
 
-| | Timeline & Cards | Zoomable Time Axis | Version Lineage | Organisations | Statistics |
-| --- | --- | --- | --- | --- | --- |
-| 中文 | [/](https://whynbnb.github.io/llm_timeline/) | [/axis/](https://whynbnb.github.io/llm_timeline/axis/) | [/lineage/](https://whynbnb.github.io/llm_timeline/lineage/) | [/orgs/](https://whynbnb.github.io/llm_timeline/orgs/) | [/stats/](https://whynbnb.github.io/llm_timeline/stats/) |
-| English | [/en/](https://whynbnb.github.io/llm_timeline/en/) | [/en/axis/](https://whynbnb.github.io/llm_timeline/en/axis/) | [/en/lineage/](https://whynbnb.github.io/llm_timeline/en/lineage/) | [/en/orgs/](https://whynbnb.github.io/llm_timeline/en/orgs/) | [/en/stats/](https://whynbnb.github.io/llm_timeline/en/stats/) |
+| | Timeline & Cards | Zoomable Time Axis | Version Lineage | Mathematics | Organisations | Statistics |
+| --- | --- | --- | --- | --- | --- | --- |
+| 中文 | [/](https://whynbnb.github.io/llm_timeline/) | [/axis/](https://whynbnb.github.io/llm_timeline/axis/) | [/lineage/](https://whynbnb.github.io/llm_timeline/lineage/) | [/math/](https://whynbnb.github.io/llm_timeline/math/) | [/orgs/](https://whynbnb.github.io/llm_timeline/orgs/) | [/stats/](https://whynbnb.github.io/llm_timeline/stats/) |
+| English | [/en/](https://whynbnb.github.io/llm_timeline/en/) | [/en/axis/](https://whynbnb.github.io/llm_timeline/en/axis/) | [/en/lineage/](https://whynbnb.github.io/llm_timeline/en/lineage/) | [/en/math/](https://whynbnb.github.io/llm_timeline/en/math/) | [/en/orgs/](https://whynbnb.github.io/llm_timeline/en/orgs/) | [/en/stats/](https://whynbnb.github.io/llm_timeline/en/stats/) |
 
 ## Dataset
 
-**1,086 events · 2,230 source links · 85% primary sources** (as of 2026-12-27)
+**1,086 events · 2,230 source links · 85% primary sources** (as of 2026-12-27) · **81 mathematics entries** (49 AI autonomous · 9 collaborative · 7 AI-assisted · 16 tools & benchmarks)
 
 - **Years:** 2023 (122) · 2024 (187) · 2025 (279) · 2026 (403) · historical foundations 1986–2022 (95)
 - **Categories:** `model` 443 · `research` 157 · `opensource` 195 · `business` 130 · `policy` 104 · `compute` 57
@@ -51,9 +51,10 @@ Full field reference: [`docs/SCHEMA.md`](docs/SCHEMA.md).
 - **Sharing, share cards & export:** `#event-<id>` deep links and copy-link in details; generate a 1200×630 event share card PNG (2× output) from the detail modal, axis panel or lineage panel, preview it, then download, copy the image or use native sharing; timeline search, filters, view and order sync to the URL; JSON/CSV export (`/data/events.json`, `/data/events.csv`) and Chinese/English RSS (`/feed.xml`, `/en/feed.xml`), plus favicon, Open Graph, sitemap and robots.txt.
 - **Zoomable Time Axis** (`/axis/`, `/en/axis/`): Canvas-rendered 1,086-point timeline opening on the most recent decade (2017–2026), with smooth zoom/pan, adaptive ticks (5-year → hour), minimap, hover tooltips, persistent coloured reference lines with date labels marking the two key moments — Transformer (2017-06-12) and ChatGPT (2022-11-30), deep-linkable detail panel with copy-link and structured facts, **lanes / mixed** dot layouts, compact filter bar, 2022 → 2026 quick-jump buttons and a window-width control (6 months, 1, 2, 3, 5 or 10 years) whose active state follows the actual zoom level; keyboard shortcuts (`+` / `-` zoom, `←` / `→` pan, `0` fit all, `/` search); **Fit all** shows the full 1986–2026 span.
 - **Organisation profiles** (`/orgs/`, `/en/orgs/`, `/org/<slug>/`, `/en/org/<slug>/`): 66 bilingual profiles for companies, labs and regulators with at least three recorded events or model families — OpenAI, Google DeepMind, Anthropic, Meta, DeepSeek, Alibaba, xAI, Tencent, ByteDance, NVIDIA, Zhipu AI, Moonshot AI, regulators and universities. Team and subsidiary names are grouped under canonical organisations (Google / DeepMind teams, Alibaba / Qwen Team, Tencent Cloud, ByteDance / Volcengine, Commerce / BIS, CAC), with aliases shown on each page. Every profile has a chronological event timeline linked to the main detail view, category and region breakdowns, source statistics and its linked model families; the index has instant search.
+- **Mathematics achievements** (`/math/`, `/en/math/`): 81 curated bilingual milestones from 2023–2026 spanning research breakthroughs (Erdős problems, Jacobian conjecture, Navier–Stokes, Riemann/BSD/abc claims, KLS, Ghys conjecture and more), formalizations (Fermat's Last Theorem, Poincaré, CFSG, Stacks Project, Lean proof agents), competitions (IMO 2024/2025/2026, Putnam 2025, CMO, AIME), benchmarks (FrontierMath, PutnamBench, MathArena, First Proof), model/system releases and ecosystem items. Every entry records participation mode (AI autonomous, collaborative, AI-assisted or tools/benchmarks), achievement type, verification status (peer-reviewed, Lean-verified, officially graded, expert-checked, computationally checked, preprint or announcement), organisations, models and primary sources; entries link back to matching timeline events where available. The page has instant search, mode/type filters, year grouping and full “Today” (`asof`) filtering with live counts.
 - **Statistics** (`/stats/`, `/en/stats/`): stacked events by year across all six categories, category / region / source-type / importance distributions, source health (reachable, restricted, dead, verified, archived), top organisations linked to their profiles, and lineage family / branch / node totals — all aggregated from the same YAML data and recalculated in the browser when “Today” changes.
 - **Global “Today”:** set what “today” is from the header and the whole site hides every event, dot, version node and statistic after that date; the axis draws a boundary line and refocuses, the lineage map and directory follow the same cut-off, and organisation profiles, statistics and filter counts update too. The setting is remembered across pages and languages (or open a snapshot with `?asof=YYYY-MM-DD`).
-- **Offline ready & PWA:** double-click `dist/index.html` after building — CSS is inlined and all links are relative; when served over HTTP(S), a service worker (`/sw.js`) and web app manifest are registered so the timeline, axis, lineage, organisation index, statistics, JSON/CSV and feeds work offline after the first visit and the site can be installed as a desktop/mobile app (visited organisation profiles are cached as you browse).
+- **Offline ready & PWA:** double-click `dist/index.html` after building — CSS is inlined and all links are relative; when served over HTTP(S), a service worker (`/sw.js`) and web app manifest are registered so the timeline, axis, lineage, mathematics, organisation index, statistics, JSON/CSV and feeds work offline after the first visit and the site can be installed as a desktop/mobile app (visited organisation profiles are cached as you browse).
 
 ## Tech Stack
 
@@ -94,11 +95,13 @@ Pushes to `main` trigger [`.github/workflows/deploy.yml`](.github/workflows/depl
 │   ├── components/TimelinePage.astro   # timeline + card views
 │   ├── components/AxisPage.astro       # zoomable time axis
 │   ├── components/LineagePage.astro    # version lineage page
+│   ├── components/MathPage.astro       # mathematics achievements page
 │   ├── data/events/1986–2026.yaml      # event dataset
 │   ├── data/lineage.yaml               # version families and branches
+│   ├── data/math.yaml                  # curated mathematics achievements
 │   ├── layouts/BaseLayout.astro        # theme / today / PWA / share card
-│   ├── lib/                            # schema / i18n / facts / lineage / data loading
-│   ├── pages/                          # /, /en/, /axis/, /en/axis/, /lineage/, /en/lineage/
+│   ├── lib/                            # schema / i18n / facts / lineage / math / data loading
+│   ├── pages/                          # /, /en/, /axis/, /lineage/, /math/, /orgs/, /stats/
 │   └── styles/global.css
 └── dist/                          # build output (generated)
 ```

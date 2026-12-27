@@ -1,0 +1,445 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TodayControl from './TodayControl.astro';
+import { getUI } from '../lib/i18n';
+import { mathEntries, groupMathByYearDesc, MATH_MODES, MATH_TYPES } from '../lib/math';
+import { SOURCE_TYPES } from '../lib/schema';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getUI(locale);
+const isZh = locale === 'zh';
+
+const entries = mathEntries;
+const total = entries.length;
+const years = groupMathByYearDesc(entries);
+const firstDate = entries[0]?.date ?? '';
+const lastDate = entries[entries.length - 1]?.date ?? '';
+
+const counts = {
+  total,
+  autonomous: entries.filter((e) => e.mode === 'autonomous').length,
+  collaborative: entries.filter((e) => e.mode === 'collaborative').length,
+  assisted: entries.filter((e) => e.mode === 'assisted').length,
+  lean: entries.filter((e) => e.verification === 'lean').length,
+};
+const modeCounts = Object.fromEntries(MATH_MODES.map((k) => [k, entries.filter((e) => e.mode === k).length]));
+const typeCounts = Object.fromEntries(MATH_TYPES.map((k) => [k, entries.filter((e) => e.type === k).length]));
+
+const modeColor: Record<string, string> = {
+  autonomous: '#a44a2a',
+  collaborative: '#5f86bd',
+  assisted: '#4f9880',
+  tool: '#8d949e',
+};
+const typeColor: Record<string, string> = {
+  discovery: '#8879bd',
+  formalization: '#4f9880',
+  competition: '#bd8f45',
+  benchmark: '#5f86bd',
+  system: '#b06f90',
+  ecosystem: '#8d949e',
+};
+
+const homeHref = '../index.html';
+const cardsHref = '../index.html?view=cards';
+const axisHref = '../axis/index.html';
+const lineageHref = '../lineage/index.html';
+const orgsHref = '../orgs/index.html';
+const statsHref = '../stats/index.html';
+const langHref = isZh ? '../en/math/index.html' : '../../math/index.html';
+
+const clientI18n = {
+  locale,
+  isZh,
+  text: {
+    showing: t.mathShowing,
+    of: t.mathOf,
+    countUnit: t.mathCountUnit,
+    empty: t.mathEmpty,
+    emptyAsOf: t.mathEmptyAsOf,
+    asOfPrefix: t.mathAsOf,
+  },
+};
+---
+
+<BaseLayout locale={locale} title={`${t.mathTitle} · ${t.siteName}`} description={t.mathSubtitle}>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href={homeHref}>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v5l3 2"></path>
+          </svg>
+        </span>
+        <span class="brand-name">{t.siteName}</span>
+      </a>
+      <nav class="topnav" aria-label="Primary">
+        <a href={homeHref}>{t.axisNavTimeline}</a>
+        <a href={cardsHref}>{t.axisNavCards}</a>
+        <a href={axisHref}>{t.axisNavAxis}</a>
+        <a href={lineageHref}>{t.axisNavLineage}</a>
+        <a class="is-current" href="./index.html" aria-current="page">{t.navMath}</a>
+        <a href={orgsHref}>{t.navOrgs}</a>
+        <a href={statsHref}>{t.navStats}</a>
+        <a href={`${homeHref}#about`}>{t.axisNavAbout}</a>
+      </nav>
+      <div class="topbar-actions">
+        <TodayControl locale={locale} />
+        <a class="lang-switch" href={langHref}>{t.langSwitch}</a>
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToggle} title={t.themeToggle} data-label-dark={t.themeToDark} data-label-light={t.themeToLight}>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero math-hero">
+      <div class="container">
+        <p class="eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          {t.mathEyebrow}
+        </p>
+        <h1 class="hero-title">{t.mathTitle}</h1>
+        <p class="hero-sub">{t.mathSubtitle}</p>
+        <p class="math-note">{t.mathNote}</p>
+        <p class="stats-asof" id="math-asof" hidden></p>
+
+        <div class="entity-stats math-stats">
+          <div class="entity-stat">
+            <b data-math-stat="total">{counts.total}</b>
+            <span>{t.mathStatTotal}</span>
+          </div>
+          <div class="entity-stat">
+            <b data-math-stat="autonomous">{counts.autonomous}</b>
+            <span>{t.mathStatAutonomous}</span>
+          </div>
+          <div class="entity-stat">
+            <b data-math-stat="collaborative">{counts.collaborative}</b>
+            <span>{t.mathStatCollaborative}</span>
+          </div>
+          <div class="entity-stat">
+            <b data-math-stat="assisted">{counts.assisted}</b>
+            <span>{t.mathStatAssisted}</span>
+          </div>
+          <div class="entity-stat">
+            <b data-math-stat="lean">{counts.lean}</b>
+            <span>{t.mathStatLean}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container math-section">
+      <div class="math-toolbar">
+        <label class="search-box orgs-search math-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input id="math-search" type="search" placeholder={t.mathSearchPlaceholder} autocomplete="off" spellcheck="false" />
+        </label>
+        <span class="orgs-count" id="math-count" aria-live="polite">{total} {t.mathCountUnit}</span>
+      </div>
+
+      <div class="math-filters">
+        <div class="math-filter-row" role="group" aria-label={t.mathModeLabel}>
+          <span class="math-filter-label">{t.mathModeLabel}</span>
+          <div class="chips">
+            <button class="chip is-active" type="button" data-mode="all" aria-pressed="true">
+              {t.mathAll} <span class="chip-count" data-filter-count="mode:all">{total}</span>
+            </button>
+            {MATH_MODES.map((k) => (
+              <button class="chip" type="button" data-mode={k} aria-pressed="false">
+                <i class="chip-dot" style={`--chip-color:${modeColor[k]}`} aria-hidden="true"></i>
+                {t.mathModes[k]} <span class="chip-count" data-filter-count={`mode:${k}`}>{modeCounts[k]}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+        <div class="math-filter-row" role="group" aria-label={t.mathTypeLabel}>
+          <span class="math-filter-label">{t.mathTypeLabel}</span>
+          <div class="chips">
+            <button class="chip is-active" type="button" data-type="all" aria-pressed="true">
+              {t.mathAll} <span class="chip-count" data-filter-count="type:all">{total}</span>
+            </button>
+            {MATH_TYPES.map((k) => (
+              <button class="chip" type="button" data-type={k} aria-pressed="false">
+                <i class="chip-dot" style={`--chip-color:${typeColor[k]}`} aria-hidden="true"></i>
+                {t.mathTypes[k]} <span class="chip-count" data-filter-count={`type:${k}`}>{typeCounts[k]}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div class="math-list" id="math-list">
+        {years.map(({ year, entries: yearEntries }) => (
+          <section class="math-year" data-year={year}>
+            <header class="math-year-head">
+              <h2>{year}</h2>
+              <span class="math-year-count" data-year-count>{yearEntries.length} {t.mathCountUnit}</span>
+            </header>
+            {yearEntries.map((m) => {
+              const title = m.title[locale] || m.title.zh;
+              const summary = m.summary[locale] || m.summary.zh;
+              const search = [
+                title,
+                summary,
+                m.org,
+                ...(m.models ?? []),
+                ...m.sources.map((s) => s.title),
+                m.date,
+                m.type,
+                m.mode,
+                m.verification,
+                t.mathTypes[m.type],
+                t.mathModes[m.mode],
+                t.mathVerifications[m.verification],
+                ...m.sources.map((s) => t.sourceTypes[s.type]),
+              ]
+                .join(' ')
+                .toLowerCase();
+              return (
+                <article
+                  class="math-item"
+                  id={`math-${m.id}`}
+                  data-id={m.id}
+                  data-date={m.date}
+                  data-mode={m.mode}
+                  data-type={m.type}
+                  data-verification={m.verification}
+                  data-importance={m.importance}
+                  data-search={search}
+                >
+                  <div class="math-date">
+                    <time datetime={m.date}>{m.date}</time>
+                  </div>
+                  <div class="math-card">
+                    <div class="math-card-head">
+                      <div class="math-badges">
+                        <span class="math-badge math-mode" style={`--badge:${modeColor[m.mode]}`}>{t.mathModes[m.mode]}</span>
+                        <span class="math-badge math-type" style={`--badge:${typeColor[m.type]}`}>{t.mathTypes[m.type]}</span>
+                        <span class="math-badge math-verify">{t.mathVerifications[m.verification]}</span>
+                      </div>
+                    </div>
+                    <h3 class="math-card-title">{title}</h3>
+                    <p class="math-card-summary">{summary}</p>
+                    <div class="math-card-meta">
+                      <span class="math-org">{m.org}</span>
+                      {m.models && m.models.length > 0 && (
+                        <span class="math-models">
+                          {t.mathModels}: {m.models.join(' · ')}
+                        </span>
+                      )}
+                    </div>
+                    <div class="math-card-foot">
+                      <span class="math-sources-label">{t.mathSources}</span>
+                      <span class="math-source-links">
+                        {m.sources.map((s) => (
+                          <a href={s.url} target="_blank" rel="noopener noreferrer" title={s.title}>
+                            <span class="math-source-type">{t.sourceTypes[s.type]}</span>
+                            <span class="math-source-title">{s.title}</span>
+                          </a>
+                        ))}
+                      </span>
+                      {m.event && (
+                        <a class="math-event-link" href={`${homeHref}#event-${m.event}`}>
+                          {t.mathTimelineLink} →
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
+          </section>
+        ))}
+      </div>
+
+      <div class="empty-state" id="math-empty" hidden>
+        <p>{t.mathEmpty}</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>{t.siteName} · {t.mathTitle}</span>
+      <span>{firstDate} — {lastDate} · {total} {t.mathCountUnit}</span>
+    </div>
+  </footer>
+
+  <script is:inline define:vars={{ I18N: clientI18n }}>
+    (function () {
+      const $ = (sel) => document.querySelector(sel);
+      const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+      const items = $$('.math-item');
+      const yearSections = $$('.math-year');
+      const input = $('#math-search');
+      const countEl = $('#math-count');
+      const emptyEl = $('#math-empty');
+      const asOfEl = $('#math-asof');
+      const modeButtons = $$('[data-mode]');
+      const typeButtons = $$('[data-type]');
+      const statEls = {};
+      for (const key of ['total', 'autonomous', 'collaborative', 'assisted', 'lean']) {
+        statEls[key] = document.querySelector('[data-math-stat="' + key + '"]');
+      }
+      const state = {
+        q: '',
+        mode: 'all',
+        type: 'all',
+        asOf: window.__getAsOf ? window.__getAsOf() : '',
+      };
+
+      function setCount(key, value) {
+        const node = document.querySelector('[data-filter-count="' + key + '"]');
+        if (node) node.textContent = String(value);
+      }
+
+      function apply() {
+        let afterAsOf = 0;
+        let autonomous = 0;
+        let collaborative = 0;
+        let assisted = 0;
+        let lean = 0;
+        const modeCounts = { all: 0, autonomous: 0, collaborative: 0, assisted: 0, tool: 0 };
+        const typeCounts = { all: 0, discovery: 0, formalization: 0, competition: 0, benchmark: 0, system: 0, ecosystem: 0 };
+        let visible = 0;
+
+        for (const item of items) {
+          const dateOk = !state.asOf || item.dataset.date <= state.asOf;
+          const searchOk = !state.q || (item.dataset.search || '').includes(state.q);
+          const baseOk = dateOk && searchOk;
+
+          if (dateOk) {
+            afterAsOf++;
+            if (item.dataset.mode === 'autonomous') autonomous++;
+            else if (item.dataset.mode === 'collaborative') collaborative++;
+            else if (item.dataset.mode === 'assisted') assisted++;
+            if (item.dataset.verification === 'lean') lean++;
+          }
+          if (baseOk) {
+            modeCounts.all++;
+            modeCounts[item.dataset.mode] = (modeCounts[item.dataset.mode] || 0) + 1;
+            typeCounts.all++;
+            typeCounts[item.dataset.type] = (typeCounts[item.dataset.type] || 0) + 1;
+          }
+
+          const show =
+            baseOk &&
+            (state.mode === 'all' || item.dataset.mode === state.mode) &&
+            (state.type === 'all' || item.dataset.type === state.type);
+          item.classList.toggle('is-hidden', !show);
+          if (show) visible++;
+        }
+
+        for (const section of yearSections) {
+          const shown = section.querySelectorAll('.math-item:not(.is-hidden)').length;
+          section.classList.toggle('is-hidden', shown === 0);
+          const count = section.querySelector('[data-year-count]');
+          if (count) count.textContent = shown + ' ' + I18N.text.countUnit;
+        }
+
+        setCount('mode:all', modeCounts.all);
+        for (const mode of ['autonomous', 'collaborative', 'assisted', 'tool']) {
+          setCount('mode:' + mode, modeCounts[mode]);
+        }
+        setCount('type:all', typeCounts.all);
+        for (const type of ['discovery', 'formalization', 'competition', 'benchmark', 'system', 'ecosystem']) {
+          setCount('type:' + type, typeCounts[type]);
+        }
+
+        if (statEls.total) statEls.total.textContent = String(afterAsOf);
+        if (statEls.autonomous) statEls.autonomous.textContent = String(autonomous);
+        if (statEls.collaborative) statEls.collaborative.textContent = String(collaborative);
+        if (statEls.assisted) statEls.assisted.textContent = String(assisted);
+        if (statEls.lean) statEls.lean.textContent = String(lean);
+
+        const filtered = state.q || state.mode !== 'all' || state.type !== 'all';
+        if (countEl) {
+          countEl.textContent = filtered
+            ? I18N.text.showing + ' ' + visible + ' ' + I18N.text.of + ' ' + afterAsOf + ' ' + I18N.text.countUnit
+            : afterAsOf + ' ' + I18N.text.countUnit;
+        }
+        if (asOfEl) {
+          asOfEl.hidden = !state.asOf;
+          asOfEl.textContent = state.asOf ? I18N.text.asOfPrefix + ' ' + state.asOf : '';
+        }
+        if (emptyEl) {
+          emptyEl.hidden = visible > 0;
+          const p = emptyEl.querySelector('p');
+          if (p) p.textContent = state.asOf && !filtered ? I18N.text.emptyAsOf : I18N.text.empty;
+        }
+      }
+
+      function setActive(buttons, attr, value) {
+        for (const btn of buttons) {
+          const active = btn.dataset[attr] === value;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        }
+      }
+
+      for (const btn of modeButtons) {
+        btn.addEventListener('click', () => {
+          state.mode = btn.dataset.mode || 'all';
+          setActive(modeButtons, 'mode', state.mode);
+          apply();
+        });
+      }
+      for (const btn of typeButtons) {
+        btn.addEventListener('click', () => {
+          state.type = btn.dataset.type || 'all';
+          setActive(typeButtons, 'type', state.type);
+          apply();
+        });
+      }
+      if (input) {
+        input.addEventListener('input', () => {
+          state.q = input.value.trim().toLowerCase();
+          apply();
+        });
+        input.addEventListener('keydown', (ev) => {
+          if (ev.key === 'Escape') {
+            input.value = '';
+            state.q = '';
+            apply();
+            input.blur();
+          }
+        });
+      }
+      const themeBtn = $('#theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          window.__setTheme(window.__getTheme() === 'light' ? 'dark' : 'light');
+        });
+      }
+      window.addEventListener('asofchange', (ev) => {
+        state.asOf = ev.detail || '';
+        apply();
+      });
+      document.addEventListener('keydown', (ev) => {
+        if (ev.key === '/' && document.activeElement !== input && !/input|textarea/i.test((document.activeElement && document.activeElement.tagName) || '')) {
+          ev.preventDefault();
+          if (input) input.focus();
+        }
+      });
+
+      apply();
+    })();
+  </script>
+</BaseLayout>

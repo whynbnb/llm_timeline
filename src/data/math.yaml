@@ -1,0 +1,1916 @@
+# AI 数学成就数据源
+# 字段规范见 docs/SCHEMA.md；按日期升序排列。
+- id: 2023-05-31-prm800k-process-supervision
+  date: 2023-05-31
+  type: system
+  mode: tool
+  importance: 3
+  verification: preprint
+  title:
+    zh: OpenAI 发布 PRM800K：80 万条步骤级数学推理标注
+    en: OpenAI releases PRM800K with 800,000 step-level math labels
+  summary:
+    zh: OpenAI 公开 PRM800K 过程监督数据集，包含约 80 万条人工步骤级反馈标注，用于训练过程奖励模型（PRM）；在 MATH 代表性测试子集上，过程监督模型正确率达 78.2%（结果监督为 72.4%），成为此后数学推理 RL 与验证器工作的重要基础。
+    en: OpenAI released PRM800K, a process-supervision dataset with about 800,000 human step-level feedback labels for training process reward models; on a representative MATH test subset the process-supervised model reached 78.2% versus 72.4% for outcome supervision, becoming a foundation for later math-reasoning RL and verifier work.
+  org: OpenAI
+  models:
+    - PRM800K
+    - GPT-4
+  sources:
+    - type: official
+      title: Improving mathematical reasoning with process supervision (OpenAI)
+      url: https://openai.com/index/improving-mathematical-reasoning-with-process-supervision/
+    - type: paper
+      title: Let's Verify Step by Step (arXiv:2305.20050)
+      url: https://arxiv.org/abs/2305.20050
+    - type: repo
+      title: openai/prm800k (GitHub)
+      url: https://github.com/openai/prm800k
+- id: 2023-06-27-leandojo
+  date: 2023-06-27
+  type: system
+  mode: tool
+  importance: 3
+  verification: preprint
+  title:
+    zh: LeanDojo 开源：面向大模型的 Lean 定理证明环境与检索基准
+    en: LeanDojo opens a Lean theorem-proving environment and retrieval benchmark for LLMs
+  summary:
+    zh: 2023 年 6 月，LeanDojo 公开可复现的 Lean 环境、数据集与基准，并从 mathlib 提取前提检索数据训练 ReProver；它把大语言模型生成与 Lean 证明检查器闭环连接，成为后续形式化数学 Agent 的常用基础设施。
+    en: LeanDojo released a reproducible Lean environment, dataset and benchmark for LLM theorem proving, with premise-retrieval data mined from mathlib and a retrieval-augmented ReProver baseline; it connected LLM generation to Lean proof checking in a closed loop and became widely used infrastructure for formal-math agents.
+  org: Caltech, CMU, MIT, NVIDIA
+  models:
+    - ReProver
+    - Lean 3
+  sources:
+    - type: paper
+      title: "LeanDojo: Theorem Proving with Retrieval-Augmented Language Models (arXiv:2306.15626)"
+      url: https://arxiv.org/abs/2306.15626
+    - type: repo
+      title: lean-dojo/LeanDojo (GitHub)
+      url: https://github.com/lean-dojo/LeanDojo
+- id: 2023-10-16-llemma
+  date: 2023-10-16
+  type: system
+  mode: tool
+  importance: 3
+  verification: preprint
+  title:
+    zh: EleutherAI 开源数学大模型 Llemma 7B/34B 与 Proof-Pile-2
+    en: EleutherAI open-sources the Llemma 7B/34B math models and Proof-Pile-2
+  summary:
+    zh: Llemma 基于 Code Llama 在数学论文、数学网页与代码组成的 Proof-Pile-2 上继续预训练，提供 7B 与 34B 两个规模；在 MATH 与形式化定理证明基准上大幅优于通用开源模型，并公开模型、数据与训练代码。
+    en: Llemma continues pre-training Code Llama on Proof-Pile-2, a mixture of mathematical papers, web pages and code, in 7B and 34B sizes; it substantially outperformed general open models on MATH and formal theorem-proving benchmarks, with weights, data and training code released openly.
+  org: EleutherAI
+  models:
+    - Llemma 7B
+    - Llemma 34B
+  sources:
+    - type: paper
+      title: "Llemma: An Open Language Model For Mathematics (arXiv:2310.10631)"
+      url: https://arxiv.org/abs/2310.10631
+    - type: repo
+      title: EleutherAI/math-lm (GitHub)
+      url: https://github.com/EleutherAI/math-lm
+- id: 2023-12-14-funsearch
+  date: 2023-12-14
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: journal
+  title:
+    zh: DeepMind FunSearch：大模型首次在开放数学问题上作出新发现
+    en: DeepMind FunSearch makes the first LLM-driven discovery on an open math problem
+  summary:
+    zh: Google DeepMind 将 PaLM 2 的代码生成与自动评估器组成进化搜索，在 cap set 难题中找到 20 年来最大增幅的新构造（8 维 cap set 大小由 496 增至 512），并为在线装箱问题发现优于既有启发式的算法；这是首次用大模型在开放数学问题上作出可验证的新发现，成果以可解释程序输出。
+    en: Google DeepMind paired PaLM 2 code generation with an automated evaluator in an evolutionary loop, finding new cap-set constructions with the largest improvement in 20 years (raising the 8-dimensional cap-set size from 496 to 512) and bin-packing heuristics that beat established rules—the first verifiable new discovery on open math problems made with LLMs, emitted as interpretable programs.
+  org: Google DeepMind
+  models:
+    - FunSearch
+    - PaLM 2
+  sources:
+    - type: official
+      title: "FunSearch: Making new discoveries in mathematical sciences using Large Language Models (Google DeepMind)"
+      url: https://deepmind.google/discover/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/
+    - type: paper
+      title: Mathematical discoveries from program search with large language models (Nature)
+      url: https://www.nature.com/articles/s41586-023-06924-6
+  event: 2023-12-14-funsearch-math-discoveries
+- id: 2024-01-17-alphageometry
+  date: 2024-01-17
+  type: system
+  mode: autonomous
+  importance: 5
+  verification: journal
+  title:
+    zh: DeepMind AlphaGeometry 解出 25/30 道 IMO 几何题
+    en: DeepMind AlphaGeometry solves 25 of 30 IMO geometry problems
+  summary:
+    zh: AlphaGeometry 将语言模型与符号推理引擎结合，用 1 亿个合成样本训练；在 2000–2022 年 IMO 的 30 道几何题中，于竞赛时限内解出 25 道，此前最先进方法仅解出 10 道，人类金牌选手平均为 25.9 道，代码与模型同步开源。
+    en: AlphaGeometry paired a language model with a symbolic deduction engine and trained on 100 million synthetic examples; it solved 25 of 30 IMO geometry problems from 2000–2022 within competition time limits versus 10 for the previous state of the art and an average of 25.9 for human gold medalists, with code and model open-sourced.
+  org: Google DeepMind
+  models:
+    - AlphaGeometry
+  sources:
+    - type: official
+      title: "AlphaGeometry: An olympiad-level AI system for geometry (Google DeepMind)"
+      url: https://deepmind.google/discover/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/
+    - type: paper
+      title: Solving olympiad geometry without human demonstrations (Nature)
+      url: https://www.nature.com/articles/s41586-023-06747-5
+  event: 2024-01-17-alphageometry-nature
+- id: 2024-02-05-deepseekmath-grpo
+  date: 2024-02-05
+  type: system
+  mode: tool
+  importance: 4
+  verification: preprint
+  title:
+    zh: DeepSeek 开源 DeepSeekMath 7B 并提出 GRPO 算法
+    en: DeepSeek releases DeepSeekMath 7B and introduces the GRPO algorithm
+  summary:
+    zh: DeepSeekMath 7B 在 120B 数学相关 token 上继续预训练，无工具在 MATH 基准取得 51.7%、64 样本自洽达 60.9%；论文提出 GRPO 强化学习算法，去掉 PPO 的 critic 模型、用同题多次采样的组内平均奖励作基线，显著降低推理模型训练资源，权重开源并允许商用。
+    en: DeepSeekMath 7B was continually pre-trained on 120B math-related tokens, scoring 51.7% on MATH without tools and 60.9% with 64-sample self-consistency; its paper introduced GRPO, which drops PPO's critic and uses the average reward of a group of sampled answers as the baseline, cutting the resources needed to train reasoning models. Weights were open-sourced for commercial use.
+  org: DeepSeek
+  models:
+    - DeepSeekMath 7B
+    - GRPO
+  sources:
+    - type: paper
+      title: "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models (arXiv:2402.03300)"
+      url: https://arxiv.org/abs/2402.03300
+    - type: repo
+      title: deepseek-ai/DeepSeek-Math (GitHub)
+      url: https://github.com/deepseek-ai/DeepSeek-Math
+    - type: repo
+      title: deepseek-ai/deepseek-math-7b-instruct (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/deepseek-math-7b-instruct
+  event: 2024-02-05-deepseekmath-grpo
+- id: 2024-05-23-deepseek-prover
+  date: 2024-05-23
+  type: system
+  mode: tool
+  importance: 4
+  verification: preprint
+  title:
+    zh: DeepSeek-Prover 用 800 万条 Lean 4 陈述推进开源定理证明
+    en: DeepSeek-Prover advances open theorem proving with 8 million Lean 4 statements
+  summary:
+    zh: DeepSeek 从高中与本科竞赛题生成 800 万条带证明的 Lean 4 形式化陈述并微调 DeepSeekMath 7B；在 Lean 4 miniF2F 上 64 样本整证明准确率 46.3%、累计 52%，高于 GPT-4 的 23.0% 与树搜索强化学习基线的 41.0%，并在 FIMO 证明 5/148 题（GPT-4 为 0）。
+    en: DeepSeek generated 8 million Lean 4 formal statements with proofs from high-school and undergraduate competition problems and fine-tuned DeepSeekMath 7B; it reached 46.3% whole-proof accuracy with 64 samples and 52% cumulatively on Lean 4 miniF2F, above GPT-4 (23.0%) and a tree-search RL baseline (41.0%), and proved 5 of 148 FIMO problems versus zero for GPT-4.
+  org: DeepSeek
+  models:
+    - DeepSeek-Prover
+    - DeepSeekMath 7B
+  sources:
+    - type: paper
+      title: "DeepSeek-Prover: Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data (arXiv:2405.14333)"
+      url: https://arxiv.org/abs/2405.14333
+  event: 2024-05-23-deepseek-prover
+- id: 2024-07-11-numinamath-aimo
+  date: 2024-07-11
+  type: competition
+  mode: autonomous
+  importance: 3
+  verification: graded
+  title:
+    zh: NuminaMath 7B 赢得首届 AIMO 进步奖：50 题答对 29 题
+    en: NuminaMath 7B wins the first AIMO Progress Prize with 29 of 50 problems
+  summary:
+    zh: 开源工具增强数学模型 NuminaMath 7B 在首届 AI Mathematical Olympiad（AIMO）进步奖中排名第一，在 50 道竞赛题中答对 29 道；团队公开模型权重、数据集与工具集成推理流程，展示了开源社区在奥赛级数学上的竞争力。
+    en: The open tool-augmented NuminaMath 7B placed first in the first AI Mathematical Olympiad (AIMO) Progress Prize, answering 29 of 50 competition problems correctly; the team released weights, datasets and a tool-integrated reasoning pipeline, showing open-community competitiveness on olympiad-level math.
+  org: Project Numina
+  models:
+    - NuminaMath 7B
+  sources:
+    - type: official
+      title: Winning the AIMO Progress Prize (Hugging Face)
+      url: https://huggingface.co/blog/winning-aimo-progress-prize
+    - type: repo
+      title: project-numina/aimo-progress-prize (GitHub)
+      url: https://github.com/project-numina/aimo-progress-prize
+- id: 2024-07-15-putnambench
+  date: 2024-07-15
+  type: benchmark
+  mode: tool
+  importance: 3
+  verification: preprint
+  title:
+    zh: PutnamBench：672 道 Putnam 竞赛题的 Lean 4 形式化基准
+    en: PutnamBench brings 672 formalized Putnam problems to Lean 4 evaluation
+  summary:
+    zh: PutnamBench 将 672 道历年 William Lowell Putnam 数学竞赛题手工转化为 Lean 4 形式化陈述，并配套自动证明检查；它把形式化定理证明评测从 miniF2F 等奥赛题提升到本科高年级竞赛水平，成为衡量神经定理证明器的重要基准。
+    en: PutnamBench manually formalized 672 historical William Lowell Putnam Competition problems in Lean 4 with automatic proof checking; it raised formal theorem-proving evaluation from olympiad benchmarks such as miniF2F to advanced undergraduate competition level and became a key benchmark for neural provers.
+  org: UT Austin
+  models:
+    - PutnamBench
+  sources:
+    - type: paper
+      title: "PutnamBench: Evaluating Neural Theorem-Provers on the Putnam Mathematical Competition (arXiv:2407.11214)"
+      url: https://arxiv.org/abs/2407.11214
+    - type: repo
+      title: trishullab/PutnamBench (GitHub)
+      url: https://github.com/trishullab/PutnamBench
+- id: 2024-07-25-alphaproof-imo-2024
+  date: 2024-07-25
+  type: competition
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: AlphaProof 与 AlphaGeometry 2 在 IMO 2024 达到银牌水平
+    en: AlphaProof and AlphaGeometry 2 reach silver-medal level at IMO 2024
+  summary:
+    zh: DeepMind 的 AlphaProof（强化学习 + Lean 形式化证明）与 AlphaGeometry 2 解出 IMO 2024 六题中的四题，合计 28/42 分，距 29 分金牌线仅 1 分；AlphaGeometry 2 在收到形式化题目后 19 秒内解出第 4 题，非几何题由人工转写为 Lean、部分证明耗时 2–3 天。
+    en: DeepMind's AlphaProof (reinforcement learning with Lean formal proofs) and AlphaGeometry 2 solved four of six IMO 2024 problems for 28/42 points, one below the 29-point gold threshold; AlphaGeometry 2 solved Problem 4 within 19 seconds of receiving its formal statement, while the non-geometry problems were human-translated into Lean and some proofs took 2–3 days of compute.
+  org: Google DeepMind
+  models:
+    - AlphaProof
+    - AlphaGeometry 2
+  sources:
+    - type: official
+      title: AI achieves silver-medal standard solving International Mathematical Olympiad problems (Google DeepMind)
+      url: https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/
+  event: 2024-07-25-deepmind-alphaproof-imo-silver
+- id: 2024-08-15-deepseek-prover-v1-5
+  date: 2024-08-15
+  type: system
+  mode: tool
+  importance: 3
+  verification: preprint
+  title:
+    zh: DeepSeek-Prover-V1.5：7B 开源 Lean 定理证明模型
+    en: DeepSeek-Prover-V1.5 releases a 7B open Lean theorem prover
+  summary:
+    zh: DeepSeek 开源 7B 定理证明模型 DeepSeek-Prover-V1.5，发布 Base、SFT 与 RL 三档权重；其基于 DeepSeekMath-Base，结合证明助手反馈强化学习（RLPAF）与内在奖励蒙特卡洛树搜索 RMaxTS，在 Lean 4 miniF2F-test 达 63.5%、ProofNet 达 25.3%，较 V1 的 50.0% 显著提升。
+    en: DeepSeek open-sourced the 7B Lean theorem prover DeepSeek-Prover-V1.5 in Base, SFT and RL variants; built on DeepSeekMath-Base, it combines reinforcement learning from proof-assistant feedback (RLPAF) with the RMaxTS intrinsic-reward tree search, reaching 63.5% on Lean 4 miniF2F-test and 25.3% on ProofNet versus 50.0% for V1.
+  org: DeepSeek
+  models:
+    - DeepSeek-Prover-V1.5
+  sources:
+    - type: paper
+      title: "DeepSeek-Prover-V1.5: Harnessing Proof Assistant Feedback for Reinforcement Learning and Monte-Carlo Tree Search (arXiv:2408.08152)"
+      url: https://arxiv.org/abs/2408.08152
+    - type: repo
+      title: deepseek-ai/DeepSeek-Prover-V1.5 (GitHub)
+      url: https://github.com/deepseek-ai/DeepSeek-Prover-V1.5
+  event: 2024-08-15-deepseek-prover-v1-5
+- id: 2024-09-12-openai-o1-preview-math
+  date: 2024-09-12
+  type: benchmark
+  mode: autonomous
+  importance: 5
+  verification: preprint
+  title:
+    zh: OpenAI o1-preview 将数学竞赛解题提升到新台阶
+    en: OpenAI o1-preview raises the bar on competition mathematics
+  summary:
+    zh: o1-preview 与 o1-mini 通过大规模强化学习生成长思维链：o1 在 IMO 数学资格考试中解出 83% 题目（GPT-4o 为 13%），o1-mini 在 AIME 得 70.0%（o1-preview 44.6%）；推理时计算成为新的扩展维度，也开启了 AIME/MATH 基准的快速提升期。
+    en: "The o1-preview and o1-mini reasoning models used large-scale reinforcement learning to generate long chains of thought: o1 solved 83% of IMO math qualifying-exam problems versus 13% for GPT-4o, while o1-mini scored 70.0% on AIME (o1-preview 44.6%); test-time compute became a new scaling axis and began a rapid climb on AIME and MATH."
+  org: OpenAI
+  models:
+    - o1-preview
+    - o1-mini
+  sources:
+    - type: official
+      title: Learning to reason with LLMs (OpenAI)
+      url: https://openai.com/index/learning-to-reason-with-llms/
+    - type: official
+      title: Introducing OpenAI o1-preview (OpenAI)
+      url: https://openai.com/index/introducing-openai-o1-preview/
+  event: 2024-09-12-openai-o1-preview
+- id: 2024-10-10-omni-math
+  date: 2024-10-10
+  type: benchmark
+  mode: tool
+  importance: 3
+  verification: preprint
+  title:
+    zh: Omni-MATH：4,428 道多领域奥赛题的基准
+    en: Omni-MATH gathers 4,428 olympiad problems across domains
+  summary:
+    zh: Omni-MATH 收录 4,428 道竞赛数学题，覆盖 33 个数学子领域，用于在 GSM8K、MATH 等旧基准逐渐饱和后更细粒度地衡量大模型的奥赛推理能力；题目按难度分级并提供标准答案，成为后续数学推理评测的常用数据集。
+    en: Omni-MATH collected 4,428 competition math problems spanning 33 subdomains to measure olympiad reasoning more finely as older benchmarks such as GSM8K and MATH saturated; problems are difficulty-graded with reference answers and became a common evaluation set for math reasoning.
+  org: Omni-MATH team
+  models:
+    - Omni-MATH
+  sources:
+    - type: paper
+      title: "Omni-MATH: A Universal Olympiad Level Mathematic Benchmark For Large Language Models (arXiv:2410.07985)"
+      url: https://arxiv.org/abs/2410.07985
+    - type: repo
+      title: KbsdJames/Omni-MATH (GitHub)
+      url: https://github.com/KbsdJames/Omni-MATH
+- id: 2024-11-08-frontiermath
+  date: 2024-11-08
+  type: benchmark
+  mode: tool
+  importance: 4
+  verification: preprint
+  title:
+    zh: Epoch AI 发布 FrontierMath：研究级数学基准
+    en: Epoch AI releases FrontierMath, a research-level math benchmark
+  summary:
+    zh: Epoch AI 发布 FrontierMath：由 60 多位数学家编写、尚未公开的数百道原创题，覆盖数论、代数几何、组合、分析等从高年级本科到研究前沿的领域，答案可程序化验证；发布时主流模型解题率不足 2%，OpenAI 随后公布的 o3 在早期版本上达到 25.2%，基准后来扩展出更难的 Tier 4。
+    en: "Epoch AI released FrontierMath: hundreds of unpublished original problems written by more than 60 mathematicians across number theory, algebraic geometry, combinatorics and analysis, from advanced undergraduate to research level, with programmatically verifiable answers. Leading models solved under 2% at launch; OpenAI later reported 25.2% for o3 on an early version, and a harder Tier 4 was added later."
+  org: Epoch AI
+  models:
+    - FrontierMath
+  sources:
+    - type: official
+      title: FrontierMath (Epoch AI)
+      url: https://epoch.ai/frontiermath
+    - type: paper
+      title: "FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning (arXiv:2411.04872)"
+      url: https://arxiv.org/abs/2411.04872
+  event: 2024-11-08-frontiermath
+- id: 2024-12-20-openai-o3-preview-math
+  date: 2024-12-20
+  type: benchmark
+  mode: autonomous
+  importance: 4
+  verification: preprint
+  title:
+    zh: OpenAI o3 公布：AIME 96.7%、FrontierMath 25.2%
+    en: OpenAI unveils o3 with 96.7% on AIME and 25.2% on FrontierMath
+  summary:
+    zh: OpenAI 在 12 Days of OpenAI 最后一天公布 o3：在 AIME 2024 得 96.7%、Codeforces 评分 2727、SWE-bench Verified 71.7%；Epoch AI 报告 o3 在 FrontierMath 早期版本上达到 25.2%，首次显著突破研究级数学基准，两款模型当时尚未公开发布。
+    en: On the final day of its 12 Days of OpenAI event, OpenAI unveiled o3, which scored 96.7% on AIME 2024, a 2727 Codeforces rating and 71.7% on SWE-bench Verified; Epoch AI reported that o3 reached 25.2% on an early version of FrontierMath, the first major jump on that research-level benchmark. Neither model was publicly released at the time.
+  org: OpenAI
+  models:
+    - o3
+    - o3-mini
+  sources:
+    - type: official
+      title: Early access for safety testing (OpenAI)
+      url: https://openai.com/index/early-access-for-safety-testing
+    - type: official
+      title: FrontierMath (Epoch AI)
+      url: https://epoch.ai/frontiermath
+  event: 2024-12-20-openai-o3-o3-mini-preview
+- id: 2025-01-20-deepseek-r1-math
+  date: 2025-01-20
+  type: benchmark
+  mode: autonomous
+  importance: 5
+  verification: preprint
+  title:
+    zh: DeepSeek-R1 开源：纯 RL 推理在 AIME 与 MATH 对标 o1
+    en: DeepSeek-R1 goes open-weight with RL reasoning matching o1 on AIME and MATH
+  summary:
+    zh: DeepSeek-R1 基于 DeepSeek-V3-Base（671B 总参/37B 激活 MoE），通过纯强化学习激发自我验证与反思推理，在 AIME 2024 得 79.8、MATH-500 得 97.3、Codeforces 2029，对标 o1-1217（79.2 / 96.4 / 2061）；R1、R1-Zero 与 6 个 1.5B–70B 蒸馏模型以 MIT 许可开源。
+    en: DeepSeek-R1, a 671B-total/37B-active MoE built on DeepSeek-V3-Base, used pure reinforcement learning to elicit self-verification and reflective reasoning, scoring 79.8 on AIME 2024, 97.3 on MATH-500 and 2029 on Codeforces, matching o1-1217 (79.2 / 96.4 / 2061); R1, R1-Zero and six 1.5B–70B distilled models were open-sourced under MIT.
+  org: DeepSeek
+  models:
+    - DeepSeek-R1
+    - DeepSeek-R1-Zero
+  sources:
+    - type: official
+      title: DeepSeek-R1 Release (DeepSeek API Docs)
+      url: https://api-docs.deepseek.com/news/news250120
+    - type: paper
+      title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning (arXiv:2501.12948)"
+      url: https://arxiv.org/abs/2501.12948
+    - type: repo
+      title: deepseek-ai/DeepSeek-R1 (GitHub)
+      url: https://github.com/deepseek-ai/DeepSeek-R1
+  event: 2025-01-20-deepseek-r1
+- id: 2025-04-16-openai-o3-o4-mini-math
+  date: 2025-04-16
+  type: benchmark
+  mode: autonomous
+  importance: 3
+  verification: preprint
+  title:
+    zh: OpenAI o3/o4-mini：o4-mini 借 Python 在 AIME 2025 达 99.5%
+    en: "OpenAI o3 and o4-mini: o4-mini hits 99.5% on AIME 2025 with Python"
+  summary:
+    zh: OpenAI 推出可自主组合搜索、Python、图像推理等工具的 o3 与 o4-mini；o4-mini 借助 Python 解释器在 AIME 2025 达 99.5% pass@1，o3 与 o4-mini 的 Codeforces Elo 分别为 2706 与 2719，展示了推理模型与工具调用结合后的竞赛数学上限。
+    en: OpenAI released o3 and o4-mini, reasoning models that can autonomously combine search, Python and image reasoning; o4-mini reached 99.5% pass@1 on AIME 2025 with a Python interpreter, while o3 and o4-mini scored Codeforces Elo ratings of 2706 and 2719, showing how tool use raised competition-math ceilings.
+  org: OpenAI
+  models:
+    - o3
+    - o4-mini
+  sources:
+    - type: official
+      title: Introducing OpenAI o3 and o4-mini (OpenAI)
+      url: https://openai.com/index/introducing-o3-and-o4-mini/
+  event: 2025-04-16-openai-o3-o4-mini
+- id: 2025-04-30-deepseek-prover-v2
+  date: 2025-04-30
+  type: system
+  mode: tool
+  importance: 4
+  verification: preprint
+  title:
+    zh: DeepSeek-Prover-V2：MiniF2F 通过率 88.9% 的开源 Lean 证明模型
+    en: DeepSeek-Prover-V2 reaches 88.9% on MiniF2F with open Lean provers
+  summary:
+    zh: DeepSeek 开源 7B 与 671B 两档 Lean 4 定理证明模型 DeepSeek-Prover-V2；671B 版基于 DeepSeek-V3-Base，用 DeepSeek-V3 递归拆解子目标合成冷启动数据并做强化学习，在 MiniF2F-test 通过率 88.9%、PutnamBench 658 题中解出 49 题，并发布含 325 题的 ProverBench 基准。
+    en: DeepSeek open-sourced DeepSeek-Prover-V2 for Lean 4 in 7B and 671B sizes; the 671B model, built on DeepSeek-V3-Base, used DeepSeek-V3 to recursively decompose subgoals into cold-start data before reinforcement learning, reaching 88.9% on MiniF2F-test and solving 49 of 658 PutnamBench problems, alongside a 325-problem ProverBench benchmark.
+  org: DeepSeek
+  models:
+    - DeepSeek-Prover-V2 7B
+    - DeepSeek-Prover-V2 671B
+    - ProverBench
+  sources:
+    - type: paper
+      title: "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition (arXiv:2504.21801)"
+      url: https://arxiv.org/abs/2504.21801
+    - type: repo
+      title: deepseek-ai/DeepSeek-Prover-V2 (GitHub)
+      url: https://github.com/deepseek-ai/DeepSeek-Prover-V2
+    - type: repo
+      title: deepseek-ai/DeepSeek-Prover-V2-671B (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-Prover-V2-671B
+  event: 2025-04-30-deepseek-prover-v2
+- id: 2025-05-14-alphaevolve
+  date: 2025-05-14
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: computer
+  title:
+    zh: DeepMind AlphaEvolve：48 次乘法刷新 4×4 矩阵乘法纪录
+    en: DeepMind AlphaEvolve sets a 48-multiplication record for 4×4 matrices
+  summary:
+    zh: Google DeepMind 推出由 Gemini 驱动的进化式编码智能体 AlphaEvolve：找到仅用 48 次标量乘法计算 4×4 复矩阵的算法，首次改进 Strassen 1969 年的 49 次；在 50 多个开放数学问题上约 20% 刷新此前最优界（含 11 维接吻数 593 的新下界），其数据中心调度方案回收谷歌全球算力约 0.7%。
+    en: Google DeepMind introduced AlphaEvolve, a Gemini-powered evolutionary coding agent that found an algorithm multiplying 4×4 complex matrices with 48 scalar multiplications, improving on Strassen's 49-multiplication construction from 1969; it improved the best known result on about 20% of 50+ open math problems (including a new 593 lower bound in the 11-dimensional kissing-number problem), and its data-center schedule recovered about 0.7% of Google's global compute.
+  org: Google DeepMind
+  models:
+    - AlphaEvolve
+    - Gemini
+  sources:
+    - type: official
+      title: "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms (Google DeepMind)"
+      url: https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
+    - type: paper
+      title: "AlphaEvolve: A coding agent for scientific and algorithmic discovery (arXiv:2506.13131)"
+      url: https://arxiv.org/abs/2506.13131
+    - type: repo
+      title: google-deepmind/alphaevolve_results (GitHub)
+      url: https://github.com/google-deepmind/alphaevolve_results
+  event: 2025-05-14-google-alphaevolve
+- id: 2025-05-29-matharena
+  date: 2025-05-29
+  type: benchmark
+  mode: tool
+  importance: 3
+  verification: preprint
+  title:
+    zh: MathArena：用刚结束的数学竞赛题做防污染评测
+    en: MathArena evaluates models on freshly released math competitions
+  summary:
+    zh: ETH Zurich SRI Lab 与 INSAIT 于 2025 年 5 月推出 MathArena，在当年数学竞赛结束后立即用新题评测模型，以降低训练数据污染；平台持续覆盖 AIME、HMMT、Putnam、IMO 等赛事，并公开模型解答与题解，后来成为追踪前沿数学能力的重要实时榜单。
+    en: ETH Zurich's SRI Lab and INSAIT launched MathArena to evaluate models on math competitions immediately after they occur, reducing contamination; the platform has covered AIME, HMMT, Putnam and IMO with public model solutions and analyses, becoming a key live tracker of frontier math capability.
+  org: ETH Zurich, INSAIT
+  models:
+    - MathArena
+  sources:
+    - type: paper
+      title: "MathArena: Evaluating LLMs on Uncontaminated Math Competitions (arXiv:2505.23281)"
+      url: https://arxiv.org/abs/2505.23281
+    - type: repo
+      title: eth-sri/matharena (GitHub)
+      url: https://github.com/eth-sri/matharena
+- id: 2025-07-19-openai-imo-2025-gold
+  date: 2025-07-19
+  type: competition
+  mode: autonomous
+  importance: 5
+  verification: expert
+  title:
+    zh: OpenAI 实验推理模型在 IMO 2025 达到金牌水平
+    en: OpenAI experimental reasoning model reaches gold level at IMO 2025
+  summary:
+    zh: OpenAI 公布一款通用实验性推理 LLM 在 IMO 2025 中解出 6 题中的 5 题（P1–P5），得 35/42 分达到金牌线；模型在无工具、无联网、两场各 4.5 小时赛制下用自然语言写证明，经三位前 IMO 奖牌得主独立评分并公开证明，是通用模型首次在该赛事达到金牌水平。
+    en: OpenAI said an experimental general-purpose reasoning LLM solved five of six IMO 2025 problems (P1–P5) for 35/42 and the gold threshold; working without tools or internet in two 4.5-hour sessions, it wrote natural-language proofs that were independently graded by three former IMO medalists and publicly released, marking the first gold-level result by a general model there.
+  org: OpenAI
+  models:
+    - OpenAI experimental reasoning model
+  sources:
+    - type: official
+      title: "OpenAI on X: gold medal-level performance on the 2025 International Mathematical Olympiad"
+      url: https://x.com/OpenAI/status/1946594928945148246
+    - type: repo
+      title: OpenAI IMO 2025 Proofs (GitHub)
+      url: https://github.com/aw31/openai-imo-2025-proofs
+  event: 2025-07-19-openai-imo-2025-gold
+- id: 2025-07-21-gemini-deep-think-imo-2025
+  date: 2025-07-21
+  type: competition
+  mode: autonomous
+  importance: 5
+  verification: graded
+  title:
+    zh: Gemini Deep Think 获 IMO 2025 官方评分金牌
+    en: Gemini Deep Think earns officially graded IMO 2025 gold
+  summary:
+    zh: Google DeepMind 宣布增强版 Gemini Deep Think（Gemini 2.5 Deep Think）在 IMO 2025 中完美解出 6 题中的 5 题，得 35/42 分、达到金牌线；该结果由 IMO 评分员按学生同一标准正式评分认证，模型在 4.5 小时时限内端到端用自然语言完成证明，是首个获 IMO 官方评分认证的金牌级 AI 成绩。
+    en: Google DeepMind said an advanced Gemini Deep Think (Gemini 2.5 Deep Think) solved five of six IMO 2025 problems perfectly for 35/42 and gold-medal level; IMO coordinators officially graded and certified the natural-language proofs under the same rules and 4.5-hour limit as students, the first such AI result verified by the competition's own graders.
+  org: Google DeepMind
+  models:
+    - Gemini 2.5 Deep Think
+  sources:
+    - type: official
+      title: Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the IMO (Google DeepMind)
+      url: https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/
+  event: 2025-07-21-deepmind-gemini-deep-think-imo
+- id: 2025-07-28-aristotle-imo-2025
+  date: 2025-07-28
+  type: competition
+  mode: autonomous
+  importance: 4
+  verification: lean
+  title:
+    zh: Harmonic Aristotle 为 IMO 2025 五题生成 Lean 4 形式证明
+    en: Harmonic Aristotle produces Lean 4 proofs for five IMO 2025 problems
+  summary:
+    zh: Harmonic 的 Aristotle 在人工将题面形式化为 Lean 后，为 IMO 2025 的 P1–P5 生成经 Lean 4 内核验证的完整证明（5/6），达到金牌水平；它结合 Lean 证明搜索、非形式推理与引理自动形式化及专用几何求解器，全部 Lean 证明在 GitHub 公开，无需人工逐步检查。
+    en: Harmonic's Aristotle generated machine-checked Lean 4 proofs for IMO 2025 Problems 1–5 (five of six) after humans formalized the statements, reaching gold-medal equivalence; it combines Lean proof search, informal reasoning with lemma autoformalization and a geometry solver, and published all Lean proofs on GitHub without human step-by-step checking.
+  org: Harmonic
+  models:
+    - Aristotle
+    - Lean 4
+  sources:
+    - type: official
+      title: Aristotle Achieves Gold Medal-Level Performance at the International Mathematical Olympiad (Harmonic)
+      url: https://www.harmonic.fun/news/imo-ios
+    - type: paper
+      title: "Aristotle: IMO-level Automated Theorem Proving (arXiv:2510.01346)"
+      url: https://arxiv.org/abs/2510.01346
+    - type: repo
+      title: harmonic-ai/IMO2025 (GitHub)
+      url: https://github.com/harmonic-ai/IMO2025
+- id: 2025-07-31-seed-prover-imo-2025
+  date: 2025-07-31
+  type: competition
+  mode: autonomous
+  importance: 4
+  verification: lean
+  title:
+    zh: 字节 Seed-Prover 用 Lean 4 证明 IMO 2025 五道题
+    en: ByteDance Seed-Prover proves five IMO 2025 problems in Lean 4
+  summary:
+    zh: 字节跳动 Seed 团队发布 Seed-Prover 正式化定理证明系统，结合深度推理与广泛引理搜索；它为 IMO 2025 六题中的五题生成 Lean 4 完整证明（其中四题在竞赛时限内完成，第五题赛后补全），达到金牌水平，代码与证明公开。
+    en: ByteDance Seed released Seed-Prover, a formal theorem-proving system combining deep and broad reasoning; it produced complete Lean 4 proofs for five of six IMO 2025 problems (four within the contest time limit and the fifth afterward), reaching gold-medal level, with code and proofs released publicly.
+  org: ByteDance Seed
+  models:
+    - Seed-Prover
+  sources:
+    - type: paper
+      title: "Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving (arXiv:2507.23726)"
+      url: https://arxiv.org/abs/2507.23726
+    - type: repo
+      title: ByteDance-Seed/Seed-Prover (GitHub)
+      url: https://github.com/ByteDance-Seed/Seed-Prover
+- id: 2025-08-05-goedel-prover-v2
+  date: 2025-08-05
+  type: system
+  mode: tool
+  importance: 3
+  verification: preprint
+  title:
+    zh: 开源形式化证明器 Goedel-Prover-V2 引入自我修正
+    en: Open-source Goedel-Prover-V2 adds self-correction to formal proving
+  summary:
+    zh: Goedel-Prover-V2 是面向 Lean 的开源形式化定理证明模型，通过自我修正与子目标分解扩展训练与推理规模；论文报告其在 miniF2F 等基准上达到当时开源模型的最佳水平，并公开模型权重、训练数据与代码，推动可复现的形式化数学研究。
+    en: Goedel-Prover-V2 is an open Lean theorem-proving model that scales training and inference with self-correction and subgoal decomposition; the paper reports state-of-the-art open-model results on benchmarks such as miniF2F and releases weights, training data and code to support reproducible formal-math research.
+  org: Goedel-Prover team
+  models:
+    - Goedel-Prover-V2
+  sources:
+    - type: paper
+      title: "Goedel-Prover-V2: Open-Source Formal Theorem Proving with Self-Correction (arXiv:2508.03613)"
+      url: https://arxiv.org/abs/2508.03613
+    - type: repo
+      title: Goedel-LM/Goedel-Prover-V2 (GitHub)
+      url: https://github.com/Goedel-LM/Goedel-Prover-V2
+- id: 2025-10-27-nesterov-ai-assisted-proof
+  date: 2025-10-27
+  type: discovery
+  mode: assisted
+  importance: 4
+  verification: preprint
+  title:
+    zh: ChatGPT 大幅协助证明 Nesterov 加速梯度法的点收敛性
+    en: ChatGPT-assisted proof resolves point convergence of Nesterov acceleration
+  summary:
+    zh: Uijeong Jang 与 Ernest K. Ryu 在 GPT-5 Pro 大幅协助下，解决 1983 年 Nesterov 加速梯度法提出以来的点收敛开放问题；作者公开与模型的对话记录，说明模型多次给出错误，但他们筛选有用中间步骤并完成验证与综合；同期 Boţ、Fadili、Nguyen 独立给出了更一般情形下的证明。
+    en: Uijeong Jang and Ernest K. Ryu, heavily assisted by GPT-5 Pro, resolved the point-convergence question left open since Nesterov introduced accelerated gradient methods in 1983; they released the chat logs, noting the model often erred but supplied useful intermediate steps that they verified and synthesized, while Boţ, Fadili and Nguyen independently proved a broader result at the same time.
+  org: Seoul National University
+  models:
+    - GPT-5 Pro
+  sources:
+    - type: paper
+      title: "Point Convergence of Nesterov's Accelerated Gradient Method: An AI-Assisted Proof (arXiv:2510.23513)"
+      url: https://arxiv.org/abs/2510.23513
+- id: 2025-11-12-alphaproof-nature
+  date: 2025-11-12
+  type: discovery
+  mode: autonomous
+  importance: 4
+  verification: journal
+  title:
+    zh: AlphaProof 论文登上 Nature：强化学习与形式化证明结合
+    en: "AlphaProof paper appears in Nature: RL meets formal proof"
+  summary:
+    zh: DeepMind 的 AlphaProof 工作正式发表于《自然》：模型在约 8000 万条机器翻译的数学陈述上学习证明或反驳，并用测试时强化学习在推理阶段生成大量相关问题变体；在 IMO 2024 上它解出 3 道非几何题（含最难题），与 AlphaGeometry 2 合计 28/42 分获银牌水平。
+    en: "DeepMind's AlphaProof work was published in Nature: it learned to prove or refute about 80 million machine-translated statements and used test-time reinforcement learning to generate millions of related problem variants at inference; at IMO 2024 it solved three non-geometry problems including the hardest, combining with AlphaGeometry 2 for 28/42 and silver-medal level."
+  org: Google DeepMind
+  models:
+    - AlphaProof
+  sources:
+    - type: paper
+      title: Olympiad-level formal mathematical reasoning with reinforcement learning (Nature)
+      url: https://www.nature.com/articles/s41586-025-09833-y
+- id: 2025-11-20-gpt5-science-acceleration
+  date: 2025-11-20
+  type: discovery
+  mode: assisted
+  importance: 4
+  verification: preprint
+  title:
+    zh: OpenAI 与数学家发布 GPT-5 加速科研案例：含 4 项数学新结果
+    en: OpenAI and mathematicians document GPT-5 research acceleration, including four math results
+  summary:
+    zh: Sébastien Bubeck、Timothy Gowers、Mehtaab Sawhney 等 14 位作者发布 GPT-5 在数学、物理、天文、CS、生物与材料中的协作案例，其中包含 4 项经作者验证的数学新结果，并记录 GPT-5 对 Erdős 问题 848 提供关键思路、再由人类与论坛参与者补全证明的过程；论文也坦承模型失误与人类引导仍不可少。
+    en: Fourteen authors including Sébastien Bubeck, Timothy Gowers and Mehtaab Sawhney documented GPT-5 case studies across mathematics, physics, astronomy, CS, biology and materials, including four new math results carefully verified by the human authors and GPT-5 supplying the key idea for Erdős problem 848 before humans and forum participants completed the proof; they also detail the model's failures and the human guidance still required.
+  org: OpenAI, University of Cambridge, UCLA, Princeton
+  models:
+    - GPT-5
+  sources:
+    - type: paper
+      title: Early science acceleration experiments with GPT-5 (arXiv:2511.16072)
+      url: https://arxiv.org/abs/2511.16072
+- id: 2025-11-27-deepseek-math-v2
+  date: 2025-11-27
+  type: system
+  mode: autonomous
+  importance: 4
+  verification: preprint
+  title:
+    zh: DeepSeek 开源 Math-V2：自验证推理达 IMO/CMO 金牌水平
+    en: DeepSeek open-sources Math-V2 with self-verifiable reasoning at IMO/CMO gold level
+  summary:
+    zh: DeepSeekMath-V2 训练忠实的 LLM 证明验证器，并以验证器为奖励训练证明生成器，同时扩展验证算力自动标注难验证证明；在扩展测试时算力下取得 IMO 2025 与 CMO 2024 金牌级成绩、Putnam 2024 得 118/120，基于 DeepSeek-V3.2-Exp-Base，权重与评测输出随论文开源。
+    en: DeepSeekMath-V2 trains a faithful LLM proof verifier, uses it as the reward for a proof generator and scales verification compute to auto-label hard-to-verify proofs; with scaled test-time compute it reaches gold level at IMO 2025 and CMO 2024 and 118/120 on Putnam 2024, built on DeepSeek-V3.2-Exp-Base with weights and evaluation outputs released.
+  org: DeepSeek
+  models:
+    - DeepSeekMath-V2
+  sources:
+    - type: paper
+      title: "DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning (arXiv:2511.22570)"
+      url: https://arxiv.org/abs/2511.22570
+    - type: repo
+      title: deepseek-ai/DeepSeek-Math-V2 (GitHub)
+      url: https://github.com/deepseek-ai/DeepSeek-Math-V2
+  event: 2025-11-27-deepseek-math-v2
+- id: 2025-12-01-deepseek-v3-2-speciale
+  date: 2025-12-01
+  type: competition
+  mode: autonomous
+  importance: 4
+  verification: preprint
+  title:
+    zh: DeepSeek-V3.2-Speciale 在 IMO、CMO、IOI 与 ICPC 达金牌线
+    en: DeepSeek-V3.2-Speciale reaches gold level at IMO, CMO, IOI and ICPC
+  summary:
+    zh: DeepSeek 发布 V3.2 与高算力版 V3.2-Speciale：V3.2 在 AIME 2025 得 93.1；V3.2-Speciale 在 IMO 2025（35/42）、CMO 2025（102/126）、IOI 2025（492/600）与 ICPC WF 2025（10/12）获金牌，ICPC 排名第 2、IOI 第 10，两者以 MIT 许可开源权重。
+    en: "DeepSeek released V3.2 and the high-compute V3.2-Speciale: V3.2 scored 93.1 on AIME 2025, while V3.2-Speciale won gold at IMO 2025 (35/42), CMO 2025 (102/126), IOI 2025 (492/600) and ICPC World Finals 2025 (10/12), ranking 2nd at ICPC and 10th at IOI; both are open-weight under MIT."
+  org: DeepSeek
+  models:
+    - DeepSeek-V3.2
+    - DeepSeek-V3.2-Speciale
+  sources:
+    - type: official
+      title: "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models (DeepSeek)"
+      url: https://www.deepseek.com/en/news/deepseek-v3-2/
+    - type: paper
+      title: "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models (arXiv:2512.02556)"
+      url: https://arxiv.org/abs/2512.02556
+    - type: repo
+      title: deepseek-ai/DeepSeek-V3.2-Speciale (Hugging Face)
+      url: https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Speciale
+  event: 2025-12-01-deepseek-v3-2
+- id: 2025-12-11-gpt-5-2-learning-curve-monotonicity
+  date: 2025-12-11
+  type: discovery
+  mode: autonomous
+  importance: 3
+  verification: preprint
+  title:
+    zh: GPT-5.2 Pro 推导最大似然估计学习曲线单调性新结果
+    en: GPT-5.2 Pro derives new learning-curve monotonicity results for MLE
+  summary:
+    zh: Mark Sellke 与 Steven Yin 证明最大似然估计在多种参数模型下的学习曲线单调性，包括高斯向量（均值已知或未知、协方差未知）与 Gamma 分布（尺度未知）的前向 KL 单调性，回答了此前文献明确提出的开放问题；论文声明全部结果由 GPT-5.2 Pro 变体推导，人类只负责提示继续、验证与誊写，未提供证明策略或中间论证。
+    en: Mark Sellke and Steven Yin established the first nontrivial learning-curve monotonicity guarantees for maximum likelihood estimators, including forward-KL monotonicity for Gaussian vectors (unknown covariance with known or unknown mean) and Gamma variables (unknown scale), answering a problem highlighted as open; the paper states that all results were derived by GPT-5.2 Pro variants, with humans only prompting further results and verifying and transcribing the proofs.
+  org: OpenAI, Stanford University
+  models:
+    - GPT-5.2 Pro
+  sources:
+    - type: paper
+      title: On Learning-Curve Monotonicity for Maximum Likelihood Estimators (arXiv:2512.10220)
+      url: https://arxiv.org/abs/2512.10220
+    - type: official
+      title: GPT-5.2 for science and math (OpenAI)
+      url: https://openai.com/index/gpt-5-2-for-science-and-math/
+- id: 2025-12-16-schmitt-ai-algebraic-geometry
+  date: 2025-12-16
+  type: discovery
+  mode: collaborative
+  importance: 3
+  verification: preprint
+  title:
+    zh: Johannes Schmitt 与多模型合作发现模空间交数极值不等式
+    en: Johannes Schmitt and AI models discover an extremal intersection inequality on moduli spaces
+  summary:
+    zh: Johannes Schmitt 发表模空间上纯 ψ 类交数的极值结果：交数在单个 ψ 类幂时最小、在平衡向量时最大；论文说明证明由 GPT-5 与 Gemini 3 Pro 找到并表述，大部分论文由 Claude Opus 4.5 起草，部分论证在 Claude Code 与 GPT-5.2 帮助下完成 Lean 形式化，并逐节标明人与 AI 的作者身份与对话日志。
+    en: Johannes Schmitt determined when pure ψ-class intersection numbers on moduli spaces of stable curves are extremal—minimal for powers of a single ψ-class and maximal for balanced vectors; the paper states the proof was found and formulated by GPT-5 and Gemini 3 Pro, much of the draft was written by Claude Opus 4.5 and part of the argument was formalized in Lean with Claude Code and GPT-5.2, with section-by-section attribution and prompts.
+  org: ETH Zurich
+  models:
+    - GPT-5
+    - Gemini 3 Pro
+    - Claude Opus 4.5
+    - GPT-5.2
+  sources:
+    - type: paper
+      title: "Extremal descendant integrals on moduli spaces of curves: An inequality discovered and proved in collaboration with AI (arXiv:2512.14575)"
+      url: https://arxiv.org/abs/2512.14575
+- id: 2026-01-12-erdos-728
+  date: 2026-01-12
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: GPT-5.2 Pro 与 Aristotle 解决 Erdős 问题 728
+    en: GPT-5.2 Pro and Aristotle resolve Erdős problem 728
+  summary:
+    zh: Kevin Barreto 用 GPT-5.2 Pro 提出证明思路、Harmonic Aristotle 形式化为 Lean：1 月 5 日升级到题目本意版本，1 月 6 日 Aristotle 产出经 Lean 验证的完整证明，被视为首个由 AI 系统基本自主完全解决的 Erdős 问题（关于阶乘二项式整除的间隙）；1 月 12 日 Nat Sothanaphan 发布非形式化转写，附录还给出问题 729 与 401 的推论。
+    en: "Kevin Barreto prompted GPT-5.2 Pro for the argument and Harmonic's Aristotle formalized it in Lean: the intended version was reached on January 5 and Aristotle produced a complete Lean-verified proof on January 6, regarded as the first Erdős problem fully resolved autonomously by an AI system (on factorial-binomial divisibility gaps); Nat Sothanaphan posted a human-readable write-up on January 12, with consequences for problems 729 and 401 in the appendix."
+  org: OpenAI, Harmonic
+  models:
+    - GPT-5.2 Pro
+    - Aristotle
+  sources:
+    - type: paper
+      title: "Resolution of Erdős Problem #728: a writeup of Aristotle's Lean proof (arXiv:2601.07421)"
+      url: https://arxiv.org/abs/2601.07421
+    - type: official
+      title: Problem 728 (Erdős Problems)
+      url: https://www.erdosproblems.com/728
+- id: 2026-01-20-numina-lean-agent
+  date: 2026-01-20
+  type: system
+  mode: tool
+  importance: 3
+  verification: preprint
+  title:
+    zh: Numina-Lean-Agent：用通用编码 Agent 解出 Putnam 2025 满分
+    en: Numina-Lean-Agent solves all of Putnam 2025 with a general coding agent
+  summary:
+    zh: Numina 团队提出直接把通用编码 Agent 当作形式化数学推理器：Numina-Lean-Agent 将 Claude Code 与 Numina-Lean-MCP 结合，自主调用 Lean、检索定理与非形式辅助工具；使用 Claude Opus 4.5 时解出 Putnam 2025 全部 12/12 题，追平当时最佳闭源系统，并与数学家合作完成 Brascamp–Lieb 定理形式化，全部开源。
+    en: "The Numina team proposed using a general coding agent directly as a formal-math reasoner: Numina-Lean-Agent combines Claude Code with Numina-Lean-MCP to autonomously interact with Lean, retrieve theorems and call informal reasoning tools; with Claude Opus 4.5 it solved all 12/12 Putnam 2025 problems, matching the best closed system, and formalized the Brascamp–Lieb theorem with mathematicians, with everything open-sourced."
+  org: Project Numina
+  models:
+    - Claude Opus 4.5
+    - Numina-Lean-Agent
+  sources:
+    - type: paper
+      title: "Numina-Lean-Agent: An Open and General Agentic Reasoning System for Formal Mathematics (arXiv:2601.14027)"
+      url: https://arxiv.org/abs/2601.14027
+    - type: repo
+      title: project-numina/numina-lean-agent (GitHub)
+      url: https://github.com/project-numina/numina-lean-agent
+- id: 2026-02-05-fel-conjecture
+  date: 2026-02-05
+  type: discovery
+  mode: autonomous
+  importance: 4
+  verification: lean
+  title:
+    zh: AxiomProver 自主证明 Fel 数值半群合冲猜想
+    en: AxiomProver autonomously proves Fel's conjecture on numerical semigroups
+  summary:
+    zh: Axiom Math 的 AxiomProver 从自然语言陈述与一组形式定义出发，自主生成并验证 Lean/Mathlib 证明，解决 Fel 关于数值半群合冲不变量的开放猜想：给出归一化合冲幂和的显式闭式，由缺数幂和与生成元幂和的通用对称多项式确定；论文 arXiv:2602.03716 于 2026 年 11 月发表在 Journal of Combinatorial Theory, Series A。
+    en: Axiom Math's AxiomProver, starting from a natural-language statement and formal definitions, autonomously generated and verified a Lean/Mathlib proof of Fel's open conjecture on syzygy invariants of numerical semigroups, giving an explicit closed formula for normalized syzygy power sums in terms of gap power sums and universal symmetric polynomials of generator power sums; the paper appeared in Journal of Combinatorial Theory, Series A in November 2026.
+  org: Axiom Math
+  models:
+    - AxiomProver
+    - Lean 4
+  sources:
+    - type: official
+      title: Proof of Concept (Axiom)
+      url: https://axiommath.ai/research/proof-of-concept
+    - type: paper
+      title: Fel's Conjecture on Syzygies of Numerical Semigroups (arXiv:2602.03716)
+      url: https://arxiv.org/abs/2602.03716
+    - type: repo
+      title: AxiomMath/fel-polynomial (GitHub)
+      url: https://github.com/AxiomMath/fel-polynomial
+- id: 2026-02-11-aletheia-erdos
+  date: 2026-02-11
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: expert
+  title:
+    zh: Gemini Deep Think 研究 Agent Aletheia 评估 700 道 Erdős 开放问题
+    en: Gemini Deep Think research agent Aletheia evaluates 700 open Erdős problems
+  summary:
+    zh: "Google DeepMind 公布数学研究 Agent Aletheia（基于 Gemini Deep Think）：2025 年 12 月 2–9 日对 Erdős 问题库中 700 道“开放”问题评估，返回 212 个候选解，经数学家审查 13 个在题意下正确，其中 4 个为新结果（完全解决 #652、#1051，部分解决 #654、#1040），其余 9 个为文献已有；同时发布全 AI 生成的 eigenweights 论文及多项人机协作研究。"
+    en: "Google DeepMind introduced Aletheia, a math research agent built on Gemini Deep Think: in a December 2–9, 2025 run on 700 problems marked open in the Erdős Problems database it returned 212 candidate answers; expert review found 13 correct for the intended problem, four novel (fully resolving #652 and #1051, partially solving #654 and #1040) and nine already in the literature, alongside an AI-only eigenweights paper and human-AI collaborative studies."
+  org: Google DeepMind
+  models:
+    - Gemini Deep Think
+    - Aletheia
+  sources:
+    - type: official
+      title: Accelerating Mathematical and Scientific Discovery with Gemini Deep Think (Google DeepMind)
+      url: https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/
+    - type: paper
+      title: Towards Autonomous Mathematics Research (arXiv:2602.10177)
+      url: https://arxiv.org/abs/2602.10177
+    - type: paper
+      title: "Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erdős Problems (arXiv:2601.22401)"
+      url: https://arxiv.org/abs/2601.22401
+- id: 2026-02-26-putnam-2025-ai
+  date: 2026-02-26
+  type: competition
+  mode: autonomous
+  importance: 4
+  verification: graded
+  title:
+    zh: Putnam 2025 官方评分：DeepSeek-Speciale Agent 103/120 进入人类前 3
+    en: "Official Putnam 2025 grading: DeepSeek-Speciale Agent scores 103/120, top 3 among humans"
+  summary:
+    zh: MathArena 与 Putnam 主办方合作官方评分：DeepSeek-V3.2-Speciale Agent 得 103/120（85.8%），可排 4,329 名人类选手前 3、超过 Putnam Fellow 门槛；Gemini Deep Think 3 得 100/120，GPT-5-Pro 93/120，Gemini 3 Pro 91/120 且是唯一解出 A5 的系统，所有 Agent 系统均进入人类前 10；开源模型 Agent 在同成本下追平并略超闭源系统。
+    en: In official grading organized by MathArena with the Putnam organizers, DeepSeek-V3.2-Speciale Agent scored 103/120 (85.8%), placing within the top 3 of 4,329 human participants and above the Putnam Fellow threshold; Gemini Deep Think 3 scored 100/120, GPT-5-Pro 93/120 and Gemini 3 Pro 91/120, with the last the only system to solve A5, and every agentic system placed in the human top 10; the open-model agent matched or edged closed systems under similar budgets.
+  org: MathArena, DeepSeek, Google DeepMind, OpenAI
+  models:
+    - DeepSeek-V3.2-Speciale Agent
+    - Gemini Deep Think 3
+    - GPT-5-Pro
+    - Gemini 3 Pro
+  sources:
+    - type: official
+      title: LLMs Achieve Fellowship-Level Scores on The 2025 Putnam Exam (MathArena)
+      url: https://matharena.ai/putnam
+- id: 2026-04-13-erdos-1196
+  date: 2026-04-13
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: GPT-5.4 Pro 提出关键方法，攻克 Erdős 问题 1196 与 1217
+    en: GPT-5.4 Pro supplies the key method to settle Erdős problems 1196 and 1217
+  summary:
+    zh: "Liam Price 向 GPT-5.4 Pro 单次提示，模型约 80 分钟给出 Erdős 问题 1196 的证明，提出带 von Mangoldt 权的马尔可夫链方法；Terence Tao、Jared Lichtman 等 8 人整理成论文（arXiv:2605.00301），同时证明 1966 年的 #1196 与 #1217、给出 #164 的新短证、解决 Banks–Martin 猜想的修订形式并证明 2 是“Erdős-strong”素数；Lean 形式化随后完成。"
+    en: "After a single prompt from Liam Price, GPT-5.4 Pro produced in about 80 minutes a proof of Erdős problem 1196 via Markov chains with von Mangoldt weights; Terence Tao, Jared Lichtman and six coauthors wrote it up (arXiv:2605.00301), proving the 1966 problems #1196 and #1217, giving a short new proof of #164, resolving a revised Banks–Martin conjecture and showing 2 is Erdős-strong, with a Lean formalization completed afterward."
+  org: OpenAI, UCLA, Stanford University
+  models:
+    - GPT-5.4 Pro
+  sources:
+    - type: paper
+      title: "Primitive sets and von Mangoldt chains: Erdős Problem #1196 and beyond (arXiv:2605.00301)"
+      url: https://arxiv.org/abs/2605.00301
+    - type: official
+      title: 1196 (Erdős Problems)
+      url: https://www.erdosproblems.com/1196
+- id: 2026-05-20-openai-unit-distance
+  date: 2026-05-20
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: expert
+  title:
+    zh: OpenAI 通用推理模型推翻 Erdős 单位距离猜想
+    en: An OpenAI general-purpose reasoning model disproves Erdős's unit distance conjecture
+  summary:
+    zh: OpenAI 宣布内部通用推理模型推翻 Erdős 1946 年的平面单位距离猜想，构造无穷多组使单位距离点对数达到 n^(1+δ) 的点集，否定长期认为的 n^(1+o(1)) 界；证明经外部数学家核验，普林斯顿 Will Sawin 的后续改进给出 δ=0.014，Tim Gowers 称其为“AI 数学的里程碑”，另有 9 位数学家撰写简化解读。
+    en: OpenAI announced that an internal general-purpose reasoning model disproved Erdős's 1946 planar unit distance conjecture, constructing infinitely many point sets with at least n^(1+δ) unit-distance pairs and refuting the long-held n^(1+o(1)) bound; external mathematicians checked the proof, Princeton's Will Sawin later showed δ=0.014 suffices, Tim Gowers called it a milestone in AI mathematics, and nine mathematicians wrote a simplified exposition.
+  org: OpenAI
+  models:
+    - OpenAI internal reasoning model
+  sources:
+    - type: official
+      title: An OpenAI model has disproved a central conjecture in discrete geometry (OpenAI)
+      url: https://openai.com/index/model-disproves-discrete-geometry-conjecture/
+    - type: paper
+      title: Remarks on the disproof of the unit distance conjecture (arXiv:2605.20695)
+      url: https://arxiv.org/abs/2605.20695
+  event: 2026-05-20-openai-unit-distance-proof
+- id: 2026-05-21-alphaproof-nexus
+  date: 2026-05-21
+  type: discovery
+  mode: autonomous
+  importance: 4
+  verification: lean
+  title:
+    zh: DeepMind AlphaProof Nexus：Lean Agent 解出 9/353 道 Erdős 开放问题
+    en: DeepMind AlphaProof Nexus solves 9 of 353 open Erdős problems with Lean agents
+  summary:
+    zh: DeepMind 发布 AlphaProof Nexus 的大规模评估：基于 Lean 的智能体自主解决 353 道开放 Erdős 问题中的 9 道（单题成本约数百美元），证明 OEIS 中 492 条猜想中的 44 条，并被用于组合、优化、图论、代数几何与量子光学研究；简单的 LLM 生成 + Lean 验证循环也能复现 Erdős 成果，但在最难题上更贵。
+    en: "DeepMind published a large-scale evaluation of AlphaProof Nexus: its Lean-based agent autonomously resolved 9 of 353 open Erdős problems at a few hundred dollars per problem, proved 44 of 492 OEIS conjectures and was deployed in combinatorics, optimization, graph theory, algebraic geometry and quantum optics; a simple loop alternating LLM generation with Lean verification replicated the Erdős successes but cost more on the hardest problems."
+  org: Google DeepMind
+  models:
+    - AlphaProof Nexus
+    - Gemini
+  sources:
+    - type: paper
+      title: Advancing Mathematics Research with AI-Driven Formal Proof Search (arXiv:2605.22763)
+      url: https://arxiv.org/abs/2605.22763
+    - type: repo
+      title: google-deepmind/alphaproof-nexus-results (GitHub)
+      url: https://github.com/google-deepmind/alphaproof-nexus-results
+- id: 2026-07-20-jacobian-conjecture
+  date: 2026-07-20
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: Claude Fable 5 找到反例，推翻三维雅可比猜想
+    en: Claude Fable 5 finds a counterexample refuting the Jacobian conjecture in dimension three
+  summary:
+    zh: Levent Alpöge 公布由 Akhil Mathew 提问、Claude Fable 5 找到的三维反例：多项式映射 C^3→C^3 的雅可比行列式恒为 -2，却把三个不同点映到同一点，从而推翻 1939 年提出的雅可比猜想（n≥3 均成立，二维仍开放）；Terence Tao 当天给出通俗解读，Isabelle/HOL 与 Lean 独立验证仓库同日出现。
+    en: "Levent Alpöge announced a three-dimensional counterexample found by Claude Fable 5 after a question from Akhil Mathew: a polynomial map C^3→C^3 with constant Jacobian determinant -2 that sends three distinct points to the same image, refuting the 1939 Jacobian conjecture in dimensions n ≥ 3 while dimension two remains open; Terence Tao published an exposition the same day and independent Isabelle/HOL and Lean verifications appeared alongside it."
+  org: Anthropic, Harvard University
+  models:
+    - Claude Fable 5
+  sources:
+    - type: official
+      title: "Levent Alpöge on X: the Jacobian conjecture is false"
+      url: https://x.com/__alpoge__/status/2079028340955197566
+    - type: official
+      title: A digestion of the Jacobian conjecture counterexample (Terence Tao)
+      url: https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample
+    - type: paper
+      title: Formal Verification of an Explicit Counterexample to the Jacobian Conjecture (Archive of Formal Proofs)
+      url: https://isa-afp.org/entries/Jacobian_Counterexample.html
+- id: 2026-07-24-claude-opus-5-imo-2026
+  date: 2026-07-24
+  type: competition
+  mode: autonomous
+  importance: 5
+  verification: expert
+  title:
+    zh: Claude Opus 5 在 IMO 2026 六题全对获 42/42
+    en: Claude Opus 5 scores 42/42 on IMO 2026
+  summary:
+    zh: Anthropic 在 Claude Opus 5 系统卡中披露，该模型在 7 月 15–16 日举行的 IMO 2026 六道题上全部正确，得 42/42 分，远高于当年 29 分金牌线；测试不使用工具、采用最大思考强度，每题生成 4 份独立证明共 24 份，由三模型评审组判定全部正确，人类专家复核每题预先指定的一份均给出 7/7。
+    en: Anthropic's Claude Opus 5 system card reported 42/42 on the six IMO 2026 problems held July 15–16, well above that year's 29-point gold cutoff; working without tools at maximum effort, the model produced four independent solutions per problem (24 total), which a three-model panel judged all correct, and human experts gave 7/7 to one pre-specified solution per problem.
+  org: Anthropic
+  models:
+    - Claude Opus 5
+  sources:
+    - type: paper
+      title: Claude Opus 5 System Card (Section 8.6 IMO 2026)
+      url: https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf
+  event: 2026-07-24-claude-opus-5-imo-2026
+- id: 2026-08-01-openai-ten-advances
+  date: 2026-08-01
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: OpenAI 内部模型 Astra 公布十项数学与理论 CS 进展
+    en: OpenAI's internal Astra model posts ten advances in math and theoretical CS
+  summary:
+    zh: OpenAI 公布内部版 Astra 在数学与理论计算机科学取得的 10 项结果，涵盖高维球堆积、二进制与球面码、非 sofic 群存在性、Connes 刚性猜想、算术电路复杂性、量子并行重复、最近向量问题、Ehrhart 体积猜想、多色 Ramsey 数（Erdős 问题 183）与极值图论（Erdős 问题 146、180）；找到这些解的 token 按 Sol API 价格约值 2,000 美元，每项均公开 Lean 形式化证书。
+    en: OpenAI published ten results by an internal version of Astra across mathematics and theoretical computer science, covering high-dimensional sphere packing, binary and spherical codes, non-sofic groups, Connes's rigidity conjecture, arithmetic circuit complexity, quantum parallel repetition, the closest vector problem, Ehrhart's volume conjecture, multicolor Ramsey numbers (Erdős problem 183) and extremal graph theory (Erdős problems 146 and 180); the tokens used would cost about $2,000 at Sol API rates, and a Lean certificate was released for each result.
+  org: OpenAI
+  models:
+    - Astra (internal)
+  sources:
+    - type: official
+      title: Ten advances in mathematics and theoretical computer science (OpenAI)
+      url: https://openai.com/index/ten-advances-in-mathematics
+    - type: repo
+      title: "openai/ten-proofs: Lean certificates for ten advances in mathematics (GitHub)"
+      url: https://github.com/openai/ten-proofs
+  event: 2026-08-01-openai-ten-advances-mathematics
+- id: 2026-08-10-claude-riemann-zeta-bound
+  date: 2026-08-10
+  type: discovery
+  mode: autonomous
+  importance: 4
+  verification: lean
+  title:
+    zh: Claude 将黎曼 ζ 临界线零点比例下界从 41.6% 提升到 67.2%
+    en: Claude raises the Riemann zeta critical-line zero-proportion lower bound from 41.6% to 67.2%
+  summary:
+    zh: Anthropic 未发布研究版 Claude 在尝试黎曼猜想时，意外改进长期下界：位于临界线上的 ζ 零点比例下界由 41.6% 提高到 67.2%；Anthropic 员工 Jarred Sumner 提示后，Claude 在两轮 Claude Code 会话中共用 3,100 万输出 token、协调约 60 个子 Agent（先尝试 650 个失败想法），两名 Anthropic 数学家与外部专家 Conrey、Goldston 审阅，Lean 形式化通过 comparator；该结果并不证明黎曼猜想本身。
+    en: An unreleased research version of Claude, while attempting the Riemann hypothesis, unexpectedly improved the longstanding lower bound on the fraction of zeta zeros on the critical line from 41.6% to 67.2%; prompted by Anthropic staffer Jarred Sumner, it used 31 million output tokens across two Claude Code sessions and about 60 subagents after 650 failed ideas, with two Anthropic mathematicians and external experts Conrey and Goldston examining the paper and a Lean formalization passing comparator; the result does not prove the Riemann hypothesis.
+  org: Anthropic
+  models:
+    - Claude (research version)
+    - Claude Code
+  sources:
+    - type: official
+      title: Learning more about Claude's mathematical capabilities (Anthropic)
+      url: https://www.anthropic.com/research/riemann-zeta
+    - type: repo
+      title: anthropics/zeta-23-lean (GitHub)
+      url: https://github.com/anthropics/zeta-23-lean
+- id: 2026-08-30-gpt6-astra-prime-gaps
+  date: 2026-08-30
+  type: discovery
+  mode: autonomous
+  importance: 4
+  verification: lean
+  title:
+    zh: GPT-6 Astra 将有界素数间隙记录改进到 186
+    en: GPT-6 Astra improves the bounded prime-gap record to 186
+  summary:
+    zh: OpenAI 公布 GPT-6 Astra 在有界素数间隙方向的新结果：将已知的可证明上界改进到 186，并同时发布论文与 Lean 形式化仓库 PrimeGaps186，附形式化清单；该结果属于近年素数分布与筛法研究的延续，尚待同行评审。
+    en: OpenAI reported that GPT-6 Astra improved the proven bounded prime-gap record to 186, releasing the paper and the PrimeGaps186 Lean formalization repository with a formalization manifest; the result continues recent work on bounded gaps and sieve methods and has not yet been peer-reviewed.
+  org: OpenAI
+  models:
+    - GPT-6 Astra
+  sources:
+    - type: paper
+      title: Short gaps between primes (OpenAI)
+      url: https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf
+    - type: repo
+      title: openai/PrimeGaps186 (GitHub)
+      url: https://github.com/openai/PrimeGaps186
+- id: 2026-09-04-claude-fermat-lean
+  date: 2026-09-04
+  type: formalization
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: Claude 多智能体 11 天完成费马大定理 Lean 形式化
+    en: Claude agents formalize Fermat's Last Theorem in Lean in 11 days
+  summary:
+    zh: Anthropic 公布 Claude 多智能体在 11 天（8 月 7–17 日）内完成费马大定理首个端到端、计算机可验证的证明：写出约 1,300 万行 Lean 4 代码、证明 29,500 个中间定理（累计 30,300 个），耗用约 60 亿输出 token，仅依赖 Lean 三条标准公理，沿用经 Darmon–Diamond–Taylor 简化的 Wiles/Taylor–Wiles 路线；代码已开源，Kevin Buzzard 复现编译并通过 comparator 检查。
+    en: Anthropic reported that Claude agents completed the first end-to-end, machine-checked proof of Fermat's Last Theorem in 11 days (August 7–17), writing about 13 million lines of Lean 4 and proving 29,500 intermediate theorems (30,300 in total) with roughly 6 billion output tokens, relying only on Lean's three standard axioms and following the Wiles/Taylor–Wiles route as simplified by Darmon–Diamond–Taylor; the code was open-sourced, and Kevin Buzzard reproduced the build and comparator check.
+  org: Anthropic
+  models:
+    - Claude (internal research model)
+    - Claude Code
+    - Lean 4
+  sources:
+    - type: official
+      title: Formalizing Fermat's Last Theorem (Anthropic)
+      url: https://www.anthropic.com/research/formalizing-fermats-last-theorem
+    - type: repo
+      title: anthropics/fermats-last-theorem (GitHub)
+      url: https://github.com/anthropics/fermats-last-theorem
+  event: 2026-09-04-claude-fermat-last-theorem-lean
+- id: 2026-09-08-buckmaster-alpoge-fluid
+  date: 2026-09-08
+  type: discovery
+  mode: collaborative
+  importance: 4
+  verification: lean
+  title:
+    zh: Buckmaster 与 Alpöge 用 Claude/Codex 推进光滑外力流体爆破
+    en: Buckmaster and Alpöge advance smooth-forcing fluid blowup with Claude and Codex
+  summary:
+    zh: 2026 年 9 月 8 日，Tristan Buckmaster 与 Levent Alpöge 在 Córdoba–Martínez-Zoroa 强迫奇点纲领基础上，借助 Claude 与 Codex 将结果推进到光滑外力，证明三维不可压缩 Euler、二维无粘 Boussinesq 与多孔介质方程（IPM）的有限时间爆破；公开的 Euler 与 Boussinesq Lean 形式化代码（含 statement 文件）由 Claude 在 Alpöge 指导下完成，IPM 无对应 Lean 项目，作者强调研究纲领并非由 LLM 提出。
+    en: Building on the Córdoba–Martínez-Zoroa forced-blowup program, Tristan Buckmaster and Levent Alpöge used Claude and Codex extensively to extend results to smooth forcing, proving finite-time blowup for the 3D incompressible Euler equations, planar inviscid Boussinesq and incompressible porous media; the public Lean developments for Euler and Boussinesq (including statement files) were written by Claude under Alpöge's direction, no Lean project was included for IPM, and the authors stress the research program was human-originated.
+  org: NYU, Anthropic
+  models:
+    - Claude
+    - Codex
+    - Lean 4
+  sources:
+    - type: official
+      title: Tristan Buckmaster statement on the joint fluid blowup work (NYU)
+      url: https://cims.nyu.edu/~tristanb/statement.pdf
+    - type: paper
+      title: Finite-time blow-up for the 3D incompressible Euler equations with smooth force
+      url: https://cims.nyu.edu/~tristanb/euler.pdf
+    - type: paper
+      title: Finite-time blow-up for the planar inviscid Boussinesq equations with smooth force
+      url: https://cims.nyu.edu/~tristanb/boussinesq.pdf
+    - type: repo
+      title: tristanbuckmaster/fluid_lean (GitHub)
+      url: https://github.com/tristanbuckmaster/fluid_lean
+- id: 2026-09-08-openai-navier-stokes
+  date: 2026-09-08
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: OpenAI 万级智能体给出带外力 Navier–Stokes 有限时间爆破证明
+    en: OpenAI's 10,000-agent run proves finite-time blowup for forced Navier–Stokes
+  summary:
+    zh: OpenAI 内部模型协调约 10,000 个并发 Agent、88 小时（9 月 5 日）得到带光滑外力的三维不可压缩 Navier–Stokes 从静止发展有限时间奇点的证明，17 小时后由 GPT-6 Astra 完成 Lean 形式化；该结果对应 Clay 官方表述的 C/D 结论（并非无外力情形），全程发送约 490 万条消息、消耗约 3,000 亿输出 token（其中 NS 约 1,300 亿 token、270 万条消息），OpenAI 表示不申领百万美元奖金。
+    en: An internal OpenAI model coordinated about 10,000 concurrent agents for 88 hours to find (on September 5) a proof that three-dimensional incompressible Navier–Stokes with a smooth external force develops a finite-time singularity from rest, with GPT-6 Astra completing the Lean formalization 17 hours later; the result addresses statements C and D of the official Clay formulation rather than the unforced case, with about 4.9 million messages and 300 billion output tokens overall (130 billion tokens and 2.7 million messages for Navier–Stokes), and OpenAI said it would not claim the $1M prize.
+  org: OpenAI
+  models:
+    - OpenAI internal model
+    - GPT-6 Astra
+  sources:
+    - type: official
+      title: On the Navier–Stokes Millennium Prize Problem (OpenAI)
+      url: https://openai.com/index/navier-stokes-solution/
+    - type: paper
+      title: Finite time blowup for Navier–Stokes (OpenAI)
+      url: https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf
+    - type: repo
+      title: "openai/NavierStokesAndEuler: Lean certificates (GitHub)"
+      url: https://github.com/openai/NavierStokesAndEuler
+- id: 2026-09-16-liouville-goldbach
+  date: 2026-09-16
+  type: discovery
+  mode: autonomous
+  importance: 4
+  verification: lean
+  title:
+    zh: GPT-6 Astra 被归功于刘维尔函数 Goldbach 型定理的无条件证明
+    en: GPT-6 Astra credited with an unconditional Liouville–Goldbach theorem
+  summary:
+    zh: Captain Sude 公布刘维尔函数 Goldbach 型定理的无条件证明，并将其归于 GPT-6 Astra：项目提供无作者署名的数学论文、针对 mathlib 中 Liouville 函数的完整 Lean 4 形式化、固定工具链元数据、构建与公理审计以及证明路线检查；结果尚待同行评审。
+    en: "Captain Sude released an unconditional Goldbach-type theorem for the Liouville function and attributed it to GPT-6 Astra: the project includes an authorless mathematical paper, a complete Lean 4 formalization against mathlib's Liouville function, pinned toolchain metadata, build and axiom audits and proof-route checks; the result awaits peer review."
+  org: Captain Sude (independent)
+  models:
+    - GPT-6 Astra
+  sources:
+    - type: repo
+      title: CaptainSude/Liouville-Goldbach (GitHub)
+      url: https://github.com/CaptainSude/Liouville-Goldbach
+    - type: paper
+      title: A Goldbach theorem for the Liouville function (PDF)
+      url: https://github.com/CaptainSude/Liouville-Goldbach/blob/main/paper/liouville-goldbach.pdf
+    - type: official
+      title: "Captain Sude on X: announcing the Liouville–Goldbach proof"
+      url: https://x.com/captain_sude/status/2100277626120163664
+- id: 2026-09-28-frenzymath-poincare
+  date: 2026-09-28
+  type: formalization
+  mode: collaborative
+  importance: 4
+  verification: lean
+  title:
+    zh: FrenzyMath 与数学家半月完成 Poincaré 猜想 Lean 4 形式化
+    en: FrenzyMath and mathematicians formalize the Poincaré conjecture in Lean 4 in half a month
+  summary:
+    zh: 北大 BICMR 背景的 FrenzyMath 团队宣布沿 Morgan–Tian 对 Perelman 证明的展开，在约半个月内完成三维 Poincaré 猜想的 Lean 4 形式化：3 名有数学背景的 AI 开发者与志愿者数学家、商用 LLM Agent 协作，产出约 320 万行代码，LLM 与算力成本低于 3 万美元，并通过 Lean 构建与 Comparator 独立内核检查；同日另有 DifferentialGeometry 团队公开独立形式化。
+    en: "FrenzyMath, associated with BICMR at Peking University, announced a Lean 4 formalization of the 3D Poincaré conjecture following Morgan and Tian's exposition of Perelman's proof, completed in about half a month by three AI developers with math backgrounds, volunteer mathematicians and commercial LLM agents: about 3.2 million lines of code, under $30,000 in LLM and compute costs, and checked by both a Lean build and the Comparator independent kernel; a separate DifferentialGeometry formalization appeared the same day."
+  org: FrenzyMath (BICMR, Peking University)
+  models:
+    - Commercial LLMs
+    - Lean 4
+    - Comparator
+  sources:
+    - type: official
+      title: Formalization of the Poincaré Conjecture (FrenzyMath)
+      url: https://frenzymath.com/news/poincare-formalization/
+    - type: repo
+      title: frenzymath/Poincare-Conjecture (GitHub)
+      url: https://github.com/frenzymath/Poincare-Conjecture
+    - type: paper
+      title: A Lean Formalization of the Hamilton–Perelman Proof of the Three-Dimensional Poincaré Conjecture (arXiv:2609.33842)
+      url: https://arxiv.org/abs/2609.33842
+- id: 2026-09-30-openai-quasi-riemann
+  date: 2026-09-30
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: OpenAI 内部模型证明拟黎曼猜想：Re(s) > 7/8 无零点
+    en: An OpenAI internal model proves the quasi-Riemann hypothesis with a zero-free half-plane Re(s) > 7/8
+  summary:
+    zh: OpenAI 发布论文声称黎曼 ζ 函数与所有 Dirichlet L 函数在 Re(s)>7/8 无零点（拟黎曼猜想），并给出有限阶 Hecke L 函数情形与 Landau–Siegel 零点的一致排除；附 Lean 形式化目录，10 月 19 日 Quanta 报道多位解析数论专家基本认可、Banks 独立给出显式常数版本，并有第三方独立重建 7/8 Lean 证明；该结果远弱于黎曼猜想本身。
+    en: OpenAI released a paper claiming that the Riemann zeta function and every Dirichlet L-function are zero-free for Re(s) > 7/8 (the quasi-Riemann hypothesis), with a finite-order Hecke L-function version and a uniform exclusion of Landau–Siegel zeros; a Lean formalization catalogue accompanied it, and on October 19 Quanta reported that several analytic number theorists broadly accepted the result, William Banks independently derived an explicit-constant version and a third party rebuilt the 7/8 Lean proof; it remains far weaker than the Riemann hypothesis.
+  org: OpenAI
+  models:
+    - OpenAI internal math model
+  sources:
+    - type: paper
+      title: The Quasi-Riemann Hypothesis — A Zero-Free Half-Plane Re(s) > 7/8 (OpenAI)
+      url: https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf
+    - type: repo
+      title: Lean formalization scope for the quasi-Riemann hypothesis
+      url: https://github.com/openai/math/blob/main/lean/docs/003.md
+    - type: news
+      title: AI Proved the Quasi-Riemann Hypothesis. What Happens Now? (Quanta Magazine)
+      url: https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/
+- id: 2026-10-02-meta-muse-spark
+  date: 2026-10-02
+  type: discovery
+  mode: collaborative
+  importance: 4
+  verification: preprint
+  title:
+    zh: Meta 发布数学家与 Muse Spark 合作的 6 篇论文，5 篇回答开放问题
+    en: Meta publishes six papers from mathematicians working with Muse Spark, five answering open questions
+  summary:
+    zh: Meta 公布数学家与 Muse Spark 1.1/1.2（在普通 meta.ai 聊天界面使用 Thinking Mode，无专用研究脚手架）合作的 6 篇论文，5 篇回答开放问题，涵盖：高斯椭球拟合的严格阈值约 n≈d²/4、质量临界双调和 NLS 径向负能量解有限时间爆破、384 元反例否定 Kida 2024 群论猜想、二元多项式优化松弛何时精确、演化代数分类反例等；每篇标注人类/AI 起草段落，第二组数学家审阅。
+    en: "Meta published six papers from mathematicians working with Muse Spark 1.1/1.2 in the standard meta.ai chat interface (Thinking Mode, no custom research scaffold), five answering open questions: a sharp threshold around n ≈ d²/4 for Gaussian ellipsoid fitting, finite-time blowup of radial negative-energy solutions of the mass-critical biharmonic NLS, a 384-element counterexample to Kida's 2024 group-theory conjecture, exactness of a binary polynomial optimization relaxation and a counterexample in evolution algebras; passages drafted by humans versus AI are labelled and a second group of mathematicians reviewed the work."
+  org: Meta
+  models:
+    - Muse Spark 1.1
+    - Muse Spark 1.2
+  sources:
+    - type: official
+      title: Solving Open Research Problems Together (Meta)
+      url: https://research.meta.ai/blog/solving-open-research-problems-together
+    - type: paper
+      title: The Strict Threshold for Gaussian Ellipsoid Fitting (Meta)
+      url: https://ai.meta.com/research/publications/the-strict-threshold-for-gaussian-ellipsoid-fitting/
+- id: 2026-10-04-kls-conjecture
+  date: 2026-10-04
+  type: discovery
+  mode: assisted
+  importance: 4
+  verification: preprint
+  title:
+    zh: Bizeul、Klartag 与 Lehec 的 ChatGPT 辅助 KLS 猜想证明
+    en: Bizeul, Klartag and Lehec present a ChatGPT-assisted proof of the KLS conjecture
+  summary:
+    zh: Pierre Bizeul、Boaz Klartag 与 Joseph Lehec 发表高维几何核心问题 Kannan–Lovász–Simonovits（KLS）猜想的证明；论文 AI 使用说明与致谢称论文中大部分证明与数学思路由 ChatGPT 找到，人类作者负责组织、检验与撰写，12 月 15 日修订版给出更简单的证明。
+    en: Pierre Bizeul, Boaz Klartag and Joseph Lehec posted a proof of the Kannan–Lovász–Simonovits (KLS) conjecture, a central problem in high-dimensional geometry; the paper's AI-use statement and acknowledgements say most proofs and mathematical ideas were found by ChatGPT, with the human authors organizing, checking and writing them up, and a December 15 revision gave a simpler proof.
+  org: Bizeul, Klartag, Lehec
+  models:
+    - ChatGPT
+  sources:
+    - type: paper
+      title: Presenting a proof of the Kannan–Lovász–Simonovits conjecture (arXiv:2610.05474)
+      url: https://arxiv.org/abs/2610.05474
+- id: 2026-10-05-claude-3sum-apsp
+  date: 2026-10-05
+  type: discovery
+  mode: autonomous
+  importance: 4
+  verification: lean
+  title:
+    zh: Claude 被归功于发现真正次二次 3SUM 与次三次 APSP 算法
+    en: Claude credited with truly subquadratic 3SUM and truly subcubic APSP algorithms
+  summary:
+    zh: Josh Alman 与 Virginia Vassilevska Williams 给出 3SUM 的 O(n^1.9992) 与有向图 APSP 的 O(n^2.9995) 确定性多项式改进，推翻 3SUM/APSP 猜想、Exact Triangle、零权 k-Clique 与三类矩形提示 OMv 猜想；论文方法部分称 Anthropic 一名员工让内部研究模型（Claude）研究一个基于平均情形 Zero-k-Clique 的密码学问题，随后由 Claude 发现关键算法，附 Lean 4 形式化。
+    en: Josh Alman and Virginia Vassilevska Williams gave the first polynomial improvements over textbook algorithms—O(n^1.9992) deterministic 3SUM and O(n^2.9995) APSP on directed graphs—refuting the 3SUM and APSP hypotheses, Exact Triangle, Zero-Weight k-Clique and three rectangular hinted OMv conjectures; the methodology says an Anthropic employee first asked an internal Claude research model about a cryptographic question based on average-case Zero-k-Clique, after which Claude discovered the key algorithm, with a Lean 4 formalization released.
+  org: Anthropic, Columbia University, MIT
+  models:
+    - Claude (internal research model)
+  sources:
+    - type: paper
+      title: Truly Subquadratic 3SUM and Truly Subcubic APSP via Triangles in Sparse Lopsided Graphs (arXiv:2610.06783)
+      url: https://arxiv.org/abs/2610.06783
+    - type: repo
+      title: Anthropic Lean 4 formalization for 3SUM/APSP (GitHub)
+      url: https://github.com/anthropics/formal-math/tree/main/3sum-apsp
+- id: 2026-10-06-openai-722-manuscripts
+  date: 2026-10-06
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: preprint
+  title:
+    zh: OpenAI 一次发布 722 篇 AI 数学手稿，分属 372 个结果族
+    en: OpenAI releases 722 AI-generated mathematics manuscripts across 372 result families
+  summary:
+    zh: OpenAI 在 GitHub 发布 722 篇由内部前沿模型生成的数学手稿，分属 372 个结果族，附总览与手稿地图、Lean 形式化库与目录、10 份推理摘要、按 ChatGPT Pro 用量估算的算力（平均约相当于 3 小时 Pro 思考）以及修订与引用协议；10 月 15 日 OpenAI 追加向 Simons Foundation 新计划捐赠 500 万美元，用于帮助数学家理解与检验这些 AI 结果。
+    en: OpenAI released 722 mathematics manuscripts generated by an internal frontier model across 372 result families in a public GitHub repository, with an overview and manuscript map, a Lean library and formalization catalogue, ten reasoning summaries, compute estimates (averaging roughly three hours of ChatGPT Pro thinking) and revision and citation protocols; on October 15 OpenAI added a $5 million contribution to a new Simons Foundation initiative to help mathematicians examine and build on AI-produced results.
+  org: OpenAI
+  models:
+    - OpenAI internal frontier model
+  sources:
+    - type: official
+      title: Sharing AI progress in mathematics (OpenAI)
+      url: https://openai.com/index/sharing-ai-progress-in-mathematics/
+    - type: repo
+      title: "openai/math: OpenAI mathematics manuscript collection (GitHub)"
+      url: https://github.com/openai/math
+    - type: repo
+      title: OpenAI mathematics collection history
+      url: https://github.com/openai/math/blob/main/history.md
+- id: 2026-10-07-nvidia-nemotron-imo
+  date: 2026-10-07
+  type: competition
+  mode: autonomous
+  importance: 3
+  verification: graded
+  title:
+    zh: NVIDIA 开源 Nemotron 竞赛配方：IMO 2026 金牌、IOI 超人类最高分
+    en: NVIDIA open-sources a Nemotron olympiad recipe with IMO 2026 gold and IOI superhuman score
+  summary:
+    zh: NVIDIA 在 Hugging Face 发布 Nemotron 3 的竞赛数学与编程完整可复用配方，含微调 checkpoint、训练数据、推理代码与 200 道新题的 Nemotron-IMO-Bench；基于 550B 总参/55B 激活的 Nemotron 3 Ultra，数学系统在 IMO 2026 获 30/42（金牌线 29，官方阅卷员评分），Nemotron-3-Ultra-CC 在 IOI 2026 非官方现场测试得 535.4/600，高于人类最高分 498.27。
+    en: NVIDIA released a reusable recipe for olympiad math and programming with Nemotron 3 on Hugging Face, including fine-tuned checkpoints, training data, inference code and the 200-problem Nemotron-IMO-Bench; on 550B-total/55B-active Nemotron 3 Ultra the math system scored 30/42 at IMO 2026 (gold cutoff 29, official IMO graders), while Nemotron-3-Ultra-CC scored 535.4/600 in an unofficial live IOI 2026 run, above the top human score of 498.27.
+  org: NVIDIA
+  models:
+    - Nemotron 3 Ultra
+    - Nemotron-3-Ultra-CC
+  sources:
+    - type: official
+      title: "One Model Family, Two Gold-Level Results: Fine-Tuning Nemotron for IOI and IMO (NVIDIA)"
+      url: https://huggingface.co/blog/nvidia/nemotron-ioi-and-imo-2026
+    - type: paper
+      title: "An Open Recipe for IMO Gold: Training Nemotron for Olympiad Mathematics (arXiv:2609.10712)"
+      url: https://arxiv.org/abs/2609.10712
+  event: 2026-10-07-nvidia-nemotron-imo-ioi-recipe
+- id: 2026-10-11-yau-math-ai-alliance
+  date: 2026-10-11
+  type: ecosystem
+  mode: tool
+  importance: 3
+  verification: announcement
+  title:
+    zh: 丘成桐数学与人工智能实验室联盟在清华大学成立
+    en: Yau Laboratory Alliance for Mathematics and Artificial Intelligence launches at Tsinghua
+  summary:
+    zh: 2026 年 10 月 11 日，丘成桐数学与人工智能实验室联盟在清华大学成立，联合求真书院、丘成桐数学科学中心、北京雁栖湖应用数学研究院（BIMSA）、晨兴数学中心、上海数学与交叉学科研究院等机构，旨在推动数学与人工智能的交叉研究与人才培养。
+    en: The Yau Laboratory Alliance for Mathematics and Artificial Intelligence launched at Tsinghua University, linking Qiuzhen College, the Yau Mathematical Sciences Center, BIMSA, the Morningside Center of Mathematics, the Shanghai Institute for Mathematics and Interdisciplinary Sciences and other institutions to advance mathematics–AI research and training.
+  org: Tsinghua University, BIMSA
+  models: []
+  sources:
+    - type: official
+      title: 丘成桐数学与人工智能实验室联盟在清华大学成立（清华大学）
+      url: https://www.tsinghua.edu.cn/info/1177/128669.htm
+    - type: official
+      title: Yau Laboratory Alliance for Mathematics and Artificial Intelligence
+      url: https://yaumathai.bimsa.net/en/about
+- id: 2026-10-12-axiom-dedekind-zeta
+  date: 2026-10-12
+  type: discovery
+  mode: collaborative
+  importance: 3
+  verification: lean
+  title:
+    zh: Cureton 与 Thorner 借 AxiomProver 建立 Dedekind ζ 一致无零点半平面
+    en: Cureton and Thorner establish a uniform Dedekind-zeta zero-free half-plane with AxiomProver
+  summary:
+    zh: Cureton 与 Thorner 在 AxiomProver 协助下建立任意数域 Dedekind ζ 函数的一致无零点半平面，把相关方法从有理数域推广到一般数域；论文、Lean 形式化仓库与后续关于类群及数域小生成元的应用论文同步发布（arXiv:2610.18491）。
+    en: Cureton and Thorner, working with AxiomProver, established a uniform zero-free half-plane for Dedekind zeta functions of arbitrary number fields, extending earlier methods beyond the rationals; the paper, Lean repository and follow-up applications to class groups and small generators of number fields were released together (arXiv:2610.18491).
+  org: Axiom Math
+  models:
+    - AxiomProver
+    - Lean 4
+    - Comparator
+  sources:
+    - type: paper
+      title: A quasi-Riemann hypothesis for Dedekind zeta functions (Hexagon Math)
+      url: https://hexagonmath.org/2610.00200v2
+    - type: repo
+      title: AxiomMath/DedekindZetaZeroFree (GitHub)
+      url: https://github.com/AxiomMath/DedekindZetaZeroFree
+    - type: paper
+      title: Applications of the quasi-Riemann hypothesis to class groups and generators (arXiv:2610.18491)
+      url: https://arxiv.org/abs/2610.18491
+- id: 2026-10-13-matrix-multiplication-rank21
+  date: 2026-10-13
+  type: discovery
+  mode: assisted
+  importance: 3
+  verification: lean
+  title:
+    zh: ChatGPT/Codex 协助将 3×3 矩阵乘法秩下界提高到 21
+    en: ChatGPT and Codex assistance raises the 3×3 matrix-multiplication rank lower bound to 21
+  summary:
+    zh: Ivanov 报告在 ChatGPT/Codex 大量协助下，将任意域上 3×3 矩阵乘法张量秩的通用下界提高到 21，并完成 Lean 4 形式化与证明重构；项目说明 AI 参与了数学探索、Lean 实现、证明重构与文档撰写，成果登记于 Palomar 验证数学注册表。
+    en: Ivanov reported an AI-assisted Lean 4 proof raising the general tensor-rank lower bound for 3×3 matrix multiplication over every field to 21; the project states ChatGPT/Codex substantially assisted mathematical exploration, Lean implementation, proof refactoring and documentation, and the result is registered in the Palomar verified-mathematics registry.
+  org: Ivanov (independent)
+  models:
+    - ChatGPT
+    - Codex
+    - Lean 4
+  sources:
+    - type: repo
+      title: "AIV5/mmrank21: A lower bound of 21 for 3×3 matrix multiplication (GitHub)"
+      url: https://github.com/AIV5/mmrank21
+    - type: repo
+      title: Palomar registry entry for 3×3 matrix-multiplication rank 21
+      url: https://palomar-registry.org/entry?id=PALOMAR-2026-10-13-000009&version=1
+- id: 2026-10-14-first-proof-batch-3
+  date: 2026-10-14
+  type: benchmark
+  mode: tool
+  importance: 4
+  verification: expert
+  title:
+    zh: First Proof 第三批：ProofCouncil 解出 9/10 研究级问题
+    en: "First Proof batch 3: ProofCouncil solves 9 of 10 research-level problems"
+  summary:
+    zh: First Proof 第三批 10 道未发表研究级数学题（人类解答最长 12 页）盲审结果：多模型编排的 ProofCouncil 解出 9/10，GPT-6 Astra 解出 7/10，所有系统合计覆盖 10/10；开源权重 Kimi K3 为 0/10，开放与闭源差距显著，ProofCouncil 与 Astra 成本分别为 1,888 与 36 美元；模型在引用与表达上仍明显落后于正确性。
+    en: In First Proof's third batch of ten unpublished research-level math problems (human proofs up to 12 pages), the multi-model ProofCouncil harness solved 9/10 and GPT-6 Astra 7/10, with every problem solved by some system; open-weight Kimi K3 solved 0/10, exposing a wide open-closed gap, while ProofCouncil and Astra cost $1,888 and $36 respectively; citation and exposition quality still lagged correctness.
+  org: First Proof Project
+  models:
+    - ProofCouncil
+    - GPT-6 Astra
+    - Claude Fable 5.1
+    - Claude Sonnet 5
+    - Gemini 3.1 Pro
+    - Kimi K3
+  sources:
+    - type: official
+      title: Third Batch Benchmark (First Proof)
+      url: https://1stproof.org/third-batch.html
+    - type: official
+      title: Frontier AI Systems Solve up to 9/10 Problems in First Proof Benchmark (First Proof)
+      url: https://1stproof.org/third-batch-press-release.html
+- id: 2026-10-15-altifina-directed-cuts
+  date: 2026-10-15
+  type: discovery
+  mode: assisted
+  importance: 3
+  verification: preprint
+  title:
+    zh: Altifina 多模型框架发现 Lee–Loh–Sudakov 有向割猜想证明
+    en: Altifina multi-model framework discovers a proof of the Lee–Loh–Sudakov directed-cut conjecture
+  summary:
+    zh: Altifina Discovery Lab 的多模型研究框架发现 Lee–Loh–Sudakov 有向割猜想的证明；作者称 AI 发现的证明由 Charles University 的 Tyomkyn 在 ChatGPT 6 Astra 协助下修订并扩展，形成论文关于最优双向大割的主要精确与稳定性结果。
+    en: Altifina Discovery Lab's multi-model research framework discovered a proof of the Lee–Loh–Sudakov directed-cut conjecture; the authors state that the AI-discovered proof was revised and extended by Tyomkyn at Charles University with ChatGPT 6 Astra assistance to obtain the paper's main exact and stability results on optimally large cuts in both directions.
+  org: Altifina Discovery Lab, Charles University
+  models:
+    - ChatGPT 6 Astra
+    - GPT-6.1 Sol
+    - Claude Opus 5.5
+    - Altifina research framework
+  sources:
+    - type: paper
+      title: Optimally large cuts in both directions (arXiv:2610.21381)
+      url: https://arxiv.org/abs/2610.21381
+- id: 2026-10-15-deepmind-busy-beaver
+  date: 2026-10-15
+  type: discovery
+  mode: autonomous
+  importance: 3
+  verification: lean
+  title:
+    zh: DeepMind Gemini Agent 自主发现经 Lean 验证的 Busy Beaver 加速
+    en: DeepMind Gemini agents autonomously discover Lean-verified Busy Beaver accelerations
+  summary:
+    zh: 2026 年 10 月 15 日，Google DeepMind 与剑桥大学团队发布《At the Limits of Computability》：Gemini Agent 在 Busy Beaver 前沿自主发现新的经 Lean 验证结果，探索可判定性极限上的自动化数学发现；公开的 Cryptids 库包含形式化验证的猜想检查器与 Busy Beaver 图灵机，论文与代码同步发布。
+    en: Google DeepMind and University of Cambridge researchers published "At the Limits of Computability," in which Gemini agents autonomously discovered Lean-verified results on the Busy Beaver frontier, probing automated mathematical discovery at the limits of computability; the public Cryptids repository contains formally verified conjecture checkers and Busy Beaver Turing machines alongside the paper.
+  org: Google DeepMind, University of Cambridge
+  models:
+    - Gemini
+  sources:
+    - type: paper
+      title: "At the Limits of Computability: Steps Towards Autonomous AI Discovery on the Busy Beaver Frontier (arXiv:2610.22603)"
+      url: https://arxiv.org/abs/2610.22603
+    - type: repo
+      title: google-deepmind/cryptids (GitHub)
+      url: https://github.com/google-deepmind/cryptids
+- id: 2026-10-15-intern-s2-ghys
+  date: 2026-10-15
+  type: discovery
+  mode: collaborative
+  importance: 5
+  verification: lean
+  title:
+    zh: 书生-S2 人机协同攻克三维 Ghys 猜想
+    en: Intern-S2 and mathematicians resolve the three-dimensional Ghys conjecture
+  summary:
+    zh: 上海人工智能实验室宣布，访问学者、大湾区大学教授许地生团队依托科学多模态大模型书生-S2（Intern-S2），通过多轮人机协同完成困扰数学界 30 余年的三维 Ghys 猜想证明；书生-S2 先后完成 7 批接续推演，问题图从 15 个节点扩展到 389 个、输出约千页推导；北京大学董彬、刘若川团队用 SHEAF 框架完成全部 4 个主定理的 Lean 形式化验证，约 5 天、峰值 100 个智能体、产出约 55 万行 Lean 代码。
+    en: Shanghai AI Laboratory announced that mathematician Disheng Xu's team, working with its Intern-S2 science multimodal model, resolved the three-dimensional Ghys conjecture open for more than 30 years through multi-round human-AI collaboration; across seven rounds Intern-S2 expanded the problem graph from 15 to 389 nodes and produced about 1,000 pages of derivations, while Peking University's team formally verified all four main theorems in Lean in about five days using up to 100 agents and roughly 550,000 lines of Lean code.
+  org: Shanghai AI Laboratory, Great Bay University, Peking University
+  models:
+    - Intern-S2
+  sources:
+    - type: official
+      title: 中国科学家首次用中国大模型攻克世界级数学难题（上海人工智能实验室）
+      url: https://www.shlab.org.cn/news/5444307
+    - type: paper
+      title: Codimension-one holomorphic Anosov diffeomorphisms (arXiv:2609.37695)
+      url: https://arxiv.org/abs/2609.37695
+  event: 2026-10-15-intern-s2-ghys-conjecture
+- id: 2026-10-15-mds-conjecture-even
+  date: 2026-10-15
+  type: discovery
+  mode: assisted
+  importance: 3
+  verification: lean
+  title:
+    zh: AI 辅助工作给出偶特征线性 MDS 猜想证明
+    en: AI-assisted works claim a resolution of the linear MDS conjecture in even characteristic
+  summary:
+    zh: 2026 年 10 月 15 日，Kumar 与合作者给出偶特征有限域上线性 MDS 猜想的证明；Kumar 表示数学论证由他设计，Claude 协助翻译、整理并打包 Lean 形式化，另有相关 AI 辅助工作登记在 Palomar 注册表并附 Comparator 与独立检查器配置。
+    en: Kumar and collaborators gave a proof of the linear MDS conjecture over finite fields of even order; Kumar states that he devised the mathematical argument while Claude assisted with translation, packaging and the Lean formalization, with associated AI-assisted entries in the Palomar registry including Comparator and independent-checker configurations.
+  org: Palomar Registry, South China University of Technology, Guangzhou University
+  models:
+    - Claude Opus 5.5
+    - ChatGPT
+    - Lean 4
+    - Comparator
+  sources:
+    - type: paper
+      title: On the MDS conjecture in even characteristic (arXiv:2610.28208)
+      url: https://arxiv.org/abs/2610.28208
+    - type: repo
+      title: PranavaKCode/EvenOrderMDS (GitHub)
+      url: https://github.com/PranavaKCode/EvenOrderMDS
+    - type: repo
+      title: "Palomar registry entry: the MDS conjecture over finite fields of even order"
+      url: https://palomar-registry.org/entry?id=PALOMAR-2026-10-15-000014&version=1
+- id: 2026-10-16-sair-open-math-os
+  date: 2026-10-16
+  type: ecosystem
+  mode: tool
+  importance: 3
+  verification: announcement
+  title:
+    zh: SAIR 软启动 Open Math OS：面向协作数学研究的开放环境
+    en: SAIR soft-launches Open Math OS for collaborative mathematical research
+  summary:
+    zh: Terry Tao 宣布 SAIR 开放数学操作系统（Open Math OS）软启动：该协作研究环境整合开放权重模型（DeepSeek-V4.1-Flash、Kimi K3、GLM-5.3-Flash 等）、科学计算与数学研究数据控制，面向数学家协作验证与探索，网站与说明同步上线。
+    en: Terry Tao announced the soft launch of SAIR's Open Math OS, a collaborative research environment combining open-weight models (including DeepSeek-V4.1-Flash, Kimi K3 and GLM-5.3-Flash), scientific computing and controls over mathematical research data; the site and announcement went live together.
+  org: SAIR, Open Math Model
+  models:
+    - DeepSeek-V4.1-Flash
+    - Kimi K3
+    - GLM-5.3-Flash
+  sources:
+    - type: official
+      title: SAIR Open Math OS released (Terence Tao)
+      url: https://terrytao.wordpress.com/2026/10/16/sair-open-math-os-released/
+    - type: official
+      title: Open Math OS — collaborative math research and scientific computing
+      url: https://www.openmathmodel.org/
+- id: 2026-10-18-autoresearch-attention-heads
+  date: 2026-10-18
+  type: discovery
+  mode: autonomous
+  importance: 3
+  verification: lean
+  title:
+    zh: GPT-5.6 Sol 自主推导并 Lean 形式化注意力头表达能力理论
+    en: GPT-5.6 Sol autonomously derives and Lean-formalizes a theory of attention-head expressivity
+  summary:
+    zh: 在人类研究者投入大量精力界定数学模型与验收标准后，GPT-5.6 Sol 在 Codex Desktop 中自主运行，推导并 Lean 形式化多头注意力的表达能力理论：刻画计算布尔函数所需注意力头数；论文与开源形式化仓库同步发布，作者称人类负责规格与验收，定理生成阶段为自主运行。
+    en: After human researchers invested substantial effort specifying the mathematical model and acceptance criteria, GPT-5.6 Sol ran autonomously in Codex Desktop to derive and Lean-formalize a theory of multi-head attention expressivity characterizing how many heads are needed to compute Boolean functions; the paper and open formalization repository were released together, with humans credited for specification and acceptance and the theorem-generation run described as autonomous.
+  org: VerifiedMechanisms
+  models:
+    - GPT-5.6 Sol
+    - Codex Desktop
+    - Lean 4
+  sources:
+    - type: paper
+      title: Formally Verified Autoresearch for Analyzing the Expressivity of Multi-Head Attention (arXiv:2610.25341)
+      url: https://arxiv.org/abs/2610.25341
+    - type: repo
+      title: VerifiedMechanisms/automlr (GitHub)
+      url: https://github.com/VerifiedMechanisms/automlr
+- id: 2026-10-22-d5-two-lattice-packing
+  date: 2026-10-22
+  type: discovery
+  mode: assisted
+  importance: 3
+  verification: lean
+  title:
+    zh: Claude 协助证明并分类五维两平移格最密堆积
+    en: Claude-assisted work proves and classifies the densest five-dimensional two-lattice-translate packings
+  summary:
+    zh: Bhattacharjee 在 Claude Opus 5.5 与 Claude Code 协助下，证明并分类五维空间中两个格平移的最密球堆积；作者选择并主导问题，Hexagon Math 的来源声明记录 Claude 参与，论文附 Lean 形式化仓库。
+    en: Bhattacharjee, assisted by Claude Opus 5.5 and Claude Code, proved and classified the densest packings of two translates of a lattice in five dimensions; the author chose and directed the problem, the Hexagon Math provenance statement records Claude's involvement, and the paper is accompanied by a Lean repository.
+  org: Hexagon Math
+  models:
+    - Claude Opus 5.5
+    - Claude Code
+    - Lean 4
+  sources:
+    - type: paper
+      title: Densest packings of two translates of a lattice in five dimensions (Hexagon Math)
+      url: https://hexagonmath.org/2610.00479v1
+    - type: repo
+      title: creelie/D5 (GitHub)
+      url: https://github.com/creelie/D5
+- id: 2026-10-23-goe-largest-gaps
+  date: 2026-10-23
+  type: discovery
+  mode: autonomous
+  importance: 3
+  verification: preprint
+  title:
+    zh: 多模型协作给出高斯正交系综最大特征值间隙律证明
+    en: A multi-model AI proof of the largest-gap law for the Gaussian orthogonal ensemble
+  summary:
+    zh: Lopatto 发布高斯正交系综（GOE）最大特征值间隙律的 AI 生成证明；论文来源声明确认证明发现、验证与写作由 GPT-6 Astra、GPT-6.1 Sol 与 Claude Opus 5.5 共同完成，尚未经同行评审。
+    en: Lopatto released an AI-generated proof of the largest-gap law for eigenvalues of the Gaussian orthogonal ensemble; the provenance statement says proof discovery, verification and writing were carried out with GPT-6 Astra, GPT-6.1 Sol and Claude Opus 5.5, and the work has not been peer-reviewed.
+  org: Hexagon Math
+  models:
+    - GPT-6 Astra
+    - GPT-6.1 Sol
+    - Claude Opus 5.5
+  sources:
+    - type: paper
+      title: Largest Gaps between Eigenvalues of the Gaussian Orthogonal Ensemble (Hexagon Math)
+      url: https://hexagonmath.org/2610.00491v1
+- id: 2026-10-26-axiom-cfsg
+  date: 2026-10-26
+  type: formalization
+  mode: collaborative
+  importance: 5
+  verification: lean
+  title:
+    zh: Axiom 在 Lean 中形式化有限单群分类（CFSG）
+    en: Axiom formalizes the Classification of Finite Simple Groups in Lean
+  summary:
+    zh: Axiom Math 宣布在 Lean 4 中证明“每个有限单群同构于显式分类表上的某个群”，沿用第一代有限单群分类证明，由工程师与数学家协调证明 Agent 完成庞大的中间结果依赖链；Axiom 称项目历时约 24 天、约 5,000 万行 Lean，11 月 16 日又报告用 CFSG 语料形式化了 30 项外部已发表结果，所有仓库与证明地图公开，仍待独立复核。
+    en: Axiom Math reported a Lean 4 proof that every finite simple group is isomorphic to a group on the explicit classification list, following the first-generation proof with engineers and mathematicians coordinating proof agents across the long dependency chain; Axiom cites about 24 days and 50 million lines of Lean, and on November 16 reported formalizing 30 external published results with the reusable CFSG corpus. Repositories and a proof map are public, pending independent replay.
+  org: Axiom Math
+  models:
+    - AxiomProver
+    - Lean 4
+    - TauCeti
+  sources:
+    - type: official
+      title: Formalizing the Enormous Theorem (Axiom Math)
+      url: https://axiommath.ai/research/the-enormous-theorem-formalized/
+    - type: repo
+      title: "AxiomMath/CFSG: Classification of Finite Simple Groups in Lean (GitHub)"
+      url: https://github.com/AxiomMath/CFSG
+    - type: repo
+      title: AxiomMath/CFSG-applications (GitHub)
+      url: https://github.com/AxiomMath/CFSG-applications
+- id: 2026-10-26-openai-local-smoothing
+  date: 2026-10-26
+  type: discovery
+  mode: autonomous
+  importance: 4
+  verification: preprint
+  title:
+    zh: OpenAI 提出欧氏波动方程局部光滑性证明及 Kakeya 推论
+    en: OpenAI proposes a local smoothing proof for the Euclidean wave equation with Kakeya consequences
+  summary:
+    zh: 2026 年 10 月 26 日，OpenAI 在与学术社区合作发布的成果中提出欧氏波动方程局部光滑性（local smoothing）证明，并称由此推出 Kakeya 猜想与 Stein 限制猜想的相应结论；附论文与 Lean 形式化范围文档，OpenAI 表示将与具名专家合作消化这些证明，结果尚待同行评审。
+    en: In a release made with academic communities, OpenAI proposed a proof of local smoothing for the Euclidean wave equation and said it implies corresponding cases of the Kakeya and Stein restriction conjectures; a paper and Lean formalization-scope document were released, and OpenAI said it would work with named experts to digest the proof, which remains unreviewed.
+  org: OpenAI
+  models:
+    - OpenAI internal math model
+  sources:
+    - type: official
+      title: Working with academic communities to build scientific understanding (OpenAI)
+      url: https://openai.com/index/building-scientific-understanding-with-academic-communities/
+    - type: paper
+      title: Local smoothing for the Euclidean wave equation (OpenAI)
+      url: https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf
+    - type: repo
+      title: Lean scope and comparator statements for Euclidean local smoothing
+      url: https://github.com/openai/math/blob/main/lean/docs/079.md
+- id: 2026-11-04-axiom-stacks-project
+  date: 2026-11-04
+  type: formalization
+  mode: collaborative
+  importance: 4
+  verification: lean
+  title:
+    zh: Axiom 完成 Stacks Project 的 Lean 形式化：约 1,500 万行代码
+    en: Axiom formalizes the Stacks Project in Lean with roughly 15 million lines
+  summary:
+    zh: Axiom Math 宣布完成 Stacks Project 的 Lean 形式化：这部约 7,500 页的代数几何参考书被转化为约 1,500 万行 Lean 代码，是继有限单群分类之后的又一超大规模形式化项目；官方发布研究说明与仓库，仍需独立构建与语义复核。
+    en: Axiom Math announced a Lean formalization of the Stacks Project, a roughly 7,500-page algebraic geometry reference, converted into about 15 million lines of Lean code—another very large formalization effort after the CFSG project; the research write-up and repository were released and still require independent builds and semantic review.
+  org: Axiom Math
+  models:
+    - AxiomProver
+    - Lean 4
+  sources:
+    - type: official
+      title: The Stacks Project, Formalized (Axiom Math)
+      url: https://axiommath.ai/research/the-stacks-project-formalized/
+- id: 2026-11-09-anthropic-fable-5-2-flt
+  date: 2026-11-09
+  type: formalization
+  mode: autonomous
+  importance: 4
+  verification: lean
+  title:
+    zh: 1,000 个 Claude Fable 5.2 Agent 在 28.7 小时内复现费马大定理 Lean 证明
+    en: A 1,000-agent Claude Fable 5.2 team reproduces the Lean FLT proof in 28.7 hours
+  summary:
+    zh: Anthropic 公布约 1,000 个运行早期版 Claude Fable 5.2 的 Agent 在 28.7 小时内、不使用 Prove2Me 平台与研究员指导，仅靠 Git 与共享数据库复现费马大定理 Lean 形式化：团队仅获 60 条陈述、路线草图、定义与 47 条已证引理，Langlands–Tunnell 于 28.4 小时被攻克，最终定理于 28.7 小时通过内核检查；输出 token 为 9 月首版的 1/3、证明长度为 1/7，同设置 Opus 5.5 18 小时仅完成 26%。
+    en: Anthropic reported that a team of about 1,000 agents running an early snapshot of Claude Fable 5.2 reproduced the Lean formalization of Fermat's Last Theorem in 28.7 hours without the Prove2Me platform or researcher steering, using Git and a shared database; given only 60 statements, a route sketch, definitions and 47 proved lemmas from the September run, it finished Langlands–Tunnell at hour 28.4 and the final kernel-checked theorem at hour 28.7, using one-third the output tokens and producing a proof one-seventh as long, while Opus 5.5 with the same setup reached only 26% after 18 hours.
+  org: Anthropic
+  models:
+    - Claude Fable 5.2 (early snapshot)
+    - Claude Opus 5.5
+  sources:
+    - type: official
+      title: Safely scaling multi-agent teams with Claude Fable 5.2 (claude.dev)
+      url: https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2
+    - type: official
+      title: Introducing Claude Fable 5.2 and Claude Mythos 5.2 (Anthropic)
+      url: https://anthropic.com/claude-fable-and-mythos-5-2
+- id: 2026-11-20-claude-riemann-lean
+  date: 2026-11-20
+  type: formalization
+  mode: collaborative
+  importance: 5
+  verification: lean
+  title:
+    zh: Alpöge 与 Claude 的黎曼猜想 Lean 证明获 Lean FRO 与 Mathlib 认证
+    en: Lean FRO and Mathlib certify Alpöge and Claude's Riemann Hypothesis Lean proof
+  summary:
+    zh: Anthropic 数学家 Levent Alpöge 发布与 Claude 合作完成的黎曼猜想及 Dirichlet L 函数广义黎曼猜想的 Lean 形式化证明，代码库约 1,700 万行；次日 Lean FRO 与 Mathlib 社区联合认证其陈述与证明均正确：代码无错误编译，官方内核及 con-leche、con-ron 等多个独立检查器均通过，且只使用 Lean 三条标准公理。
+    en: "Anthropic mathematician Levent Alpöge released a Lean formalization, developed with Claude, of the Riemann Hypothesis and the Generalized Riemann Hypothesis for Dirichlet L-functions, spanning about 17 million lines of code; the next day the Lean FRO and Mathlib Initiative jointly certified the statement and proof as correct: the library compiled cleanly and passed Lean's official kernel plus independent checkers including con-leche and con-ron, using only Lean's three standard axioms."
+  org: Anthropic, Levent Alpöge
+  models:
+    - Claude
+    - Lean 4
+    - Mathlib
+  sources:
+    - type: official
+      title: Lean verification of the Riemann Hypothesis（Lean FRO 与 Mathlib Initiative 联合声明）
+      url: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+    - type: paper
+      title: Remark on the Riemann Hypothesis（Levent Alpöge 证明公告）
+      url: https://alpo.ge/remark.pdf
+  event: 2026-11-20-riemann-hypothesis-lean-proof
+- id: 2026-11-23-vp-vnp
+  date: 2026-11-23
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: Anthropic 与 OpenAI 同日发布 VP≠VNP 证明与 Lean 成果
+    en: Anthropic and OpenAI release VP≠VNP proofs and Lean artifacts on the same day
+  summary:
+    zh: Anthropic 与 OpenAI 同日发布代数复杂性成果：Anthropic 称内部 Claude 研究模型证明 VP 严格包含于 VNP、VNP 不在 VP 闭包中，并给出哈密顿圈及（特征 2 外的）永久式的超多项式下界，附论文与 Lean 开发，README 明确称 AI 撰写内容、尚无人类数学家检查；OpenAI 给出显式 VNP 族在所有域上的边界算术电路下界 exp(Ω((log n)^(5/4)))。Harvard SEAS 12 月 17 日报道 Leslie Valiant 反应积极，但人类验证仍在进行；这并非布尔 P vs NP。
+    en: "Anthropic and OpenAI released algebraic-complexity claims on the same day: Anthropic credited an internal Claude research model with proving VP is properly contained in VNP and VNP is not in the closure of VP, with superpolynomial bounds for Hamiltonian cycle and (outside characteristic two) permanent, publishing a paper and Lean development whose README states AI wrote both and no human mathematician had checked the proof; OpenAI reported a border arithmetic circuit size lower bound exp(Ω((log n)^(5/4))) for an explicit VNP family over every field. Harvard SEAS reported Leslie Valiant's positive reaction on December 17 while human verification continued; this is not Boolean P versus NP."
+  org: Anthropic, OpenAI
+  models:
+    - Claude (internal research model)
+    - OpenAI internal math model
+  sources:
+    - type: repo
+      title: VP ≠ VNP over every field — Anthropic Lean development (GitHub)
+      url: https://github.com/anthropics/formal-math/tree/918c8e2778aee18b0283dc5a33ed39ab3cd63a96/vp-vnp
+    - type: repo
+      title: VP and VNP are different — OpenAI manuscript (GitHub)
+      url: https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026
+    - type: official
+      title: OpenAI mathematics release history
+      url: https://github.com/openai/math/blob/main/history.md
+    - type: news
+      title: 47-year-old math problem was solved by AI (Harvard SEAS)
+      url: https://seas.harvard.edu/news/47-year-old-math-problem-was-solved-ai
+- id: 2026-11-24-openai-batch
+  date: 2026-11-24
+  type: discovery
+  mode: autonomous
+  importance: 4
+  verification: preprint
+  title:
+    zh: OpenAI 集中发布矩阵乘法指数 9/4、LP 与向日葵等结果
+    en: OpenAI posts results on the 9/4 matrix exponent, linear programming, sunflowers and more
+  summary:
+    zh: OpenAI 在 11 月 24 日集中发布一批结果：声称任意域上矩阵乘法指数恰为 9/4、给出强多项式线性规划与简单多面体图直径超多项式反例（多项式 Hirsch 反例）、固定花瓣向日葵的指数上界，以及有限傅里叶变换与图灵机整数乘法的对数指数；这些工作与前一天 VP≠VNP 结果同属 379/380 号结果家族，附论文与 Lean 形式化范围。
+    en: On November 24 OpenAI released a batch of results claiming that the matrix multiplication exponent is exactly 9/4 over every field, strongly polynomial linear programming and superpolynomial diameter for simple polytopes (a polynomial Hirsch counterexample), an exponential bound for fixed-petal sunflowers, and sharp logarithmic exponents for finite Fourier transforms and integer multiplication on tapes; the papers belong to result families 379/380 alongside the previous day's VP≠VNP work, with Lean formalization scopes released.
+  org: OpenAI
+  models:
+    - OpenAI internal math model
+  sources:
+    - type: repo
+      title: OpenAI mathematics release history — November 24
+      url: https://github.com/openai/math/blob/main/history.md
+    - type: paper
+      title: The matrix multiplication exponent is nine fourths (OpenAI)
+      url: https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md
+    - type: repo
+      title: OpenAI Lean formalization scope for the 9/4 matrix exponent
+      url: https://github.com/openai/math/blob/main/lean/docs/107.md
+- id: 2026-12-02-claude-hilbert-invariant-subspace
+  date: 2026-12-02
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: Claude 给出可分无限维复 Hilbert 空间不变子空间问题反例
+    en: Claude produces a counterexample to the invariant subspace problem on complex Hilbert space
+  summary:
+    zh: Anthropic 发布内部 Claude 研究模型给出的反例：可分无限维复 Hilbert 空间 l² 上存在有界收缩算子，其闭不变子空间只有 {0} 与全空间；附论文与 Lean 开发，Anthropic 研究者称阅读并确认论证、与 Claude 一起改进表述（非独立评审），流水线通过 Lean 项目检查；若成立，这将解决算子理论的长期核心问题（Banach 空间此前已有反例）。
+    en: "Anthropic released a counterexample from an internal Claude research model: a bounded contraction on complex l² whose only closed invariant subspaces are {0} and the whole space, with a paper and Lean development; Anthropic researchers report reading and confirming the argument and improving its presentation with Claude (not independent review), and the Lean workflow passes publisher-side checks; if correct, it resolves a central longstanding problem in operator theory, where counterexamples were previously known only on Banach spaces."
+  org: Anthropic
+  models:
+    - Claude (internal research model)
+    - Lean 4
+  sources:
+    - type: repo
+      title: Anthropic invariant subspace paper and Lean project (GitHub)
+      url: https://github.com/anthropics/formal-math/tree/9d13dac5bac6f5906b044da4b0d7fb114271117b/isp-hilbert-spaces
+- id: 2026-12-04-openai-smooth-poincare
+  date: 2026-12-04
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: OpenAI 发布光滑四维 Poincaré 反例手稿，Lean 经第三方复核
+    en: OpenAI posts smooth four-dimensional Poincaré counterexample manuscripts with third-party Lean checks
+  summary:
+    zh: OpenAI 发布 6 篇手稿，声称存在与标准四维球面不微分同胚的光滑同伦四维球面，并给出相关异种四维球、规范场与链环同调结果；Formal scope 的 Lean 论证与论文不同（使用环面填充与非阿贝尔单极子计数）。12 月 7 日 Alpöge 的 Claude 生成 Lean 开发也公开，12 月 8 日 MIT 的 Sutherland 报告两套开发均通过沙箱构建、三公理审计与 Comparator 检查，并可在 Lean 中桥接；尚未完成全部手稿的数学审阅。
+    en: OpenAI posted six manuscripts claiming smooth homotopy four-spheres not diffeomorphic to the standard four-sphere, plus related exotic four-ball, gauge-theoretic and Khovanov-homology results; its Lean scope uses torus fillings and a nonabelian monopole count, differing from the papers. On December 7 Alpöge's Claude-generated Lean development was also published, and on December 8 MIT's Andrew Sutherland reported that both developments passed sandboxed builds, three-standard-axiom audits and Comparator checks and were bridged in Lean; full manuscript review remains outstanding.
+  org: OpenAI, Anthropic
+  models:
+    - OpenAI internal math model
+    - Claude (internal model)
+    - Lean 4
+  sources:
+    - type: paper
+      title: Exotic four-spheres detected by Khovanov homology (OpenAI)
+      url: https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md
+    - type: repo
+      title: Family 381 formalization scope (OpenAI)
+      url: https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/lean/docs/381.md
+    - type: official
+      title: MIT verification of both Lean counterexample developments
+      url: https://math.mit.edu/~drew/exotic4sphere/
+    - type: repo
+      title: Alpöge–Claude ExoticFourSphere Lean development (GitHub)
+      url: https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2c1838138f1b73a862cb7225736977f77
+- id: 2026-12-12-openai-number-theory-batch
+  date: 2026-12-12
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: OpenAI 发布 abc、ERH 与 Schanuel 等数论与代数几何结果
+    en: OpenAI posts number-theory and algebraic-geometry claims including abc, ERH and Schanuel
+  summary:
+    zh: OpenAI 同日发布三组结果（382–384 号家族）：abc、Vojta 与 Zilber–Pink 型命题（383）、所有数域上的广义黎曼猜想 ERH（384）、Schanuel 猜想与超越性结果（382，称可推出 π^e、π±e 等超越）；Sutherland 12 月 12 日报告称 ERH 与 Hecke–Artin 检查组通过，各组附 Lean 范围文档；均属未经同行评审的公开声明。
+    en: "OpenAI released three result families on the same day: abc, Vojta and Zilber–Pink-type claims (383), the Extended Riemann Hypothesis over all number fields (384), and Schanuel's conjecture with transcendence consequences (382, said to imply π^e and π±e are transcendental); Sutherland's December 12 report recorded the ERH and Hecke–Artin challenge groups passing, with Lean scope documents for each family; all remain unreviewed public claims."
+  org: OpenAI
+  models:
+    - OpenAI internal math model
+  sources:
+    - type: repo
+      title: OpenAI mathematics release history — December 12, 2026
+      url: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026
+    - type: repo
+      title: "Family 383 Lean scope: abc, Vojta and Zilber–Pink (OpenAI)"
+      url: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md
+    - type: repo
+      title: "Family 384 Lean scope: Extended Riemann Hypothesis (OpenAI)"
+      url: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md
+- id: 2026-12-15-openai-beal
+  date: 2026-12-15
+  type: discovery
+  mode: autonomous
+  importance: 4
+  verification: lean
+  title:
+    zh: OpenAI 发布 Beal 猜想与费马大定理相关证明声明
+    en: OpenAI posts a Beal conjecture and Fermat-related proof claim
+  summary:
+    zh: OpenAI 发布 385 号结果家族（4 篇手稿，日期为 12 月 14 日），PR 9 于 12 月 15 日 07:46 UTC 合并，声称证明 Beal 猜想及与费马大定理相关的命题；Lean 范围文档只覆盖 Beal 与 Fermat，并明确说明 Lean 证明与首篇论文不同；仍属部分验证、未经同行评审的公开声明。
+    en: OpenAI released family 385 (four manuscripts dated December 14), merged as PR 9 on December 15 at 07:46 UTC, claiming proofs of the Beal conjecture and Fermat-related statements; the Lean scope covers Beal and Fermat only and explicitly notes that the Lean proof differs from the first paper; the release remains partially verified and not peer-reviewed.
+  org: OpenAI
+  models:
+    - OpenAI internal math model
+  sources:
+    - type: repo
+      title: Family 385 public merge (OpenAI PR 9)
+      url: https://github.com/openai/math/pull/9
+    - type: repo
+      title: Family 385 Lean scope (OpenAI)
+      url: https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md
+- id: 2026-12-20-openai-bsd-rank
+  date: 2026-12-20
+  type: discovery
+  mode: autonomous
+  importance: 5
+  verification: lean
+  title:
+    zh: OpenAI 发布 BSD 秩猜想证明声明，Lean 结果获独立确认
+    en: OpenAI posts a Birch and Swinnerton-Dyer rank conjecture claim with independent Lean confirmation
+  summary:
+    zh: OpenAI 发布 386 号结果家族（4 篇手稿，日期为 12 月 19 日），PR 10 于 12 月 20 日 01:19 UTC 合并，声称对所有有理数域上的椭圆曲线，其秩等于对应 L 函数在 1 处的消失阶；一般首项系数仍未确定；12 月 20 日 Andrew Sutherland 确认 Lean 证明，Scientific American 同日报道；论文未经同行评审。
+    en: OpenAI released family 386 (four manuscripts dated December 19), merged as PR 10 on December 20 at 01:19 UTC, claiming that for every elliptic curve over the rationals the rank equals the order of vanishing of its L-function at 1; the general leading coefficient remains undetermined; Andrew Sutherland confirmed the Lean proof on December 20 and Scientific American reported it the same day, while the paper has not been peer-reviewed.
+  org: OpenAI
+  models:
+    - OpenAI internal math model
+  sources:
+    - type: repo
+      title: Family 386 public merge (OpenAI PR 10)
+      url: https://github.com/openai/math/pull/10
+    - type: repo
+      title: Family 386 Lean scope (OpenAI)
+      url: https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md
+    - type: news
+      title: OpenAI just solved another million-dollar math problem (Scientific American)
+      url: https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/
+- id: 2026-12-27-openai-strong-bsd
+  date: 2026-12-27
+  type: discovery
+  mode: autonomous
+  importance: 4
+  verification: preprint
+  title:
+    zh: OpenAI 追加 BSD 强公式手稿：覆盖有理数与数域上的 11 个目标
+    en: OpenAI adds strong BSD manuscripts covering 11 targets over Q and number fields
+  summary:
+    zh: OpenAI 追加 387 号结果家族 8 篇手稿（日期为 12 月 25 日），PR 11 于 12 月 27 日 07:10 UTC 合并；形式化范围列出 11 个 Comparator 目标，包括有理数域与数域上的 BSD 强公式，并附对 386 号手稿的更正；仍属未经同行评审、待验证的公开声明。
+    en: OpenAI added eight manuscripts in family 387 (dated December 25), merged as PR 11 on December 27 at 07:10 UTC; the formal scope lists 11 Comparator targets including the strong BSD formula over Q and over number fields, along with a correction to the family 386 manuscripts; it remains an unreviewed, partially verified public claim.
+  org: OpenAI
+  models:
+    - OpenAI internal math model
+  sources:
+    - type: repo
+      title: Family 387 public merge (OpenAI PR 11)
+      url: https://github.com/openai/math/pull/11
+    - type: repo
+      title: Family 387 Lean scope (OpenAI)
+      url: https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md

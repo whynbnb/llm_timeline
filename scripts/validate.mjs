@@ -445,11 +445,123 @@ try {
   errors.push(`src/data/lineage.yaml: ${e.message}`);
 }
 
+// Validate math achievement entries (src/data/math.yaml)
+const MATH_TYPES = new Set(['discovery', 'formalization', 'competition', 'benchmark', 'system', 'ecosystem']);
+const MATH_MODES = new Set(['autonomous', 'collaborative', 'assisted', 'tool']);
+const MATH_VERIFICATIONS = new Set(['journal', 'lean', 'graded', 'expert', 'computer', 'preprint', 'announcement']);
+const MATH_ID_RE = /^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$/;
+let mathCount = 0;
+let mathAutonomous = 0;
+let mathCollaborative = 0;
+let mathAssisted = 0;
+let mathLean = 0;
+try {
+  const math = parse(readFileSync(join(root, 'src/data/math.yaml'), 'utf8'));
+  if (!Array.isArray(math)) {
+    errors.push('src/data/math.yaml: top-level YAML must be a list of entries');
+  } else {
+    const mathIds = new Map();
+    let prevMathDate = '';
+    math.forEach((m, i) => {
+      const label = `src/data/math.yaml#${i + 1}${m && m.id ? ` (${m.id})` : ''}`;
+      if (!m || typeof m !== 'object' || Array.isArray(m)) {
+        errors.push(`${label}: entry must be an object`);
+        return;
+      }
+      mathCount++;
+      if (typeof m.id !== 'string' || !MATH_ID_RE.test(m.id)) {
+        errors.push(`${label}: id must match YYYY-MM-DD-slug`);
+      } else {
+        if (mathIds.has(m.id)) errors.push(`${label}: duplicate id (also in ${mathIds.get(m.id)})`);
+        mathIds.set(m.id, label);
+      }
+      if (typeof m.date !== 'string' || !isValidDate(m.date)) {
+        errors.push(`${label}: date must be a valid YYYY-MM-DD string`);
+      } else {
+        if (prevMathDate && m.date < prevMathDate) {
+          warn('math.yaml', m.id, `not sorted ascending by date (${m.date} after ${prevMathDate})`);
+        }
+        prevMathDate = m.date;
+        if (typeof m.id === 'string' && !m.id.startsWith(`${m.date}-`)) {
+          errors.push(`${label}: id must start with date ${m.date}-`);
+        }
+      }
+      if (!MATH_TYPES.has(m.type)) errors.push(`${label}: invalid type "${m.type}"`);
+      if (!MATH_MODES.has(m.mode)) errors.push(`${label}: invalid mode "${m.mode}"`);
+      else {
+        if (m.mode === 'autonomous') mathAutonomous++;
+        else if (m.mode === 'collaborative') mathCollaborative++;
+        else if (m.mode === 'assisted') mathAssisted++;
+      }
+      if (!Number.isInteger(m.importance) || m.importance < 3 || m.importance > 5) {
+        errors.push(`${label}: importance must be an integer 3, 4 or 5`);
+      }
+      if (!MATH_VERIFICATIONS.has(m.verification)) {
+        errors.push(`${label}: invalid verification "${m.verification}"`);
+      } else if (m.verification === 'lean') {
+        mathLean++;
+      }
+      if (typeof m.org !== 'string' || !m.org.trim()) errors.push(`${label}: org is required`);
+      for (const key of ['title', 'summary']) {
+        const v = m[key];
+        if (!v || typeof v !== 'object' || Array.isArray(v)) {
+          errors.push(`${label}: ${key} must have zh/en fields`);
+          continue;
+        }
+        for (const lang of ['zh', 'en']) {
+          if (typeof v[lang] !== 'string' || !v[lang].trim()) {
+            errors.push(`${label}: ${key}.${lang} is required`);
+          }
+        }
+        if (key === 'title' && typeof v.zh === 'string' && [...v.zh].length > 60) {
+          errors.push(`${label}: title.zh must be 60 characters or fewer (got ${[...v.zh].length})`);
+        }
+        if (key === 'summary' && typeof v.zh === 'string' && !/\d/.test(v.zh)) {
+          warn('math.yaml', m.id, 'summary.zh has no numeric detail');
+        }
+      }
+      if (m.models !== undefined) {
+        if (!Array.isArray(m.models) || m.models.some((x) => typeof x !== 'string' || !x.trim())) {
+          errors.push(`${label}: models must be an array of non-empty strings`);
+        }
+      }
+      if (!Array.isArray(m.sources) || m.sources.length === 0) {
+        errors.push(`${label}: sources must contain at least one source`);
+      } else {
+        m.sources.forEach((s, si) => {
+          if (!s || typeof s !== 'object') {
+            errors.push(`${label}: sources[${si}] must be an object`);
+            return;
+          }
+          if (!SOURCE_TYPES.has(s.type)) errors.push(`${label}: sources[${si}].type invalid ("${s.type}")`);
+          if (typeof s.title !== 'string' || !s.title.trim()) errors.push(`${label}: sources[${si}].title is required`);
+          if (typeof s.url !== 'string' || !/^https?:\/\/\S+$/.test(s.url)) {
+            errors.push(`${label}: sources[${si}].url must be an http(s) URL`);
+          }
+        });
+        if (m.sources.every((s) => s && s.type === 'news')) {
+          warn('math.yaml', m.id, 'only media (news) sources — try to add a primary source');
+        }
+      }
+      if (m.event !== undefined) {
+        if (typeof m.event !== 'string' || !seenIds.has(m.event)) {
+          errors.push(`${label}: unknown timeline event id "${m.event}"`);
+        }
+      }
+    });
+  }
+} catch (e) {
+  errors.push(`src/data/math.yaml: ${e.message}`);
+}
+
 if (!quiet) {
   console.log(`\nValidated ${total} events in ${files.length} files.`);
   console.log('By category:', catCount);
   console.log('By region:', regionCount);
   console.log(`Validated ${lineageNodes} lineage nodes in ${lineageTracks} tracks across ${lineageFamilies} families.`);
+  console.log(
+    `Validated ${mathCount} math entries (${mathAutonomous} autonomous, ${mathCollaborative} collaborative, ${mathAssisted} AI-assisted, ${mathLean} Lean-verified).`
+  );
   if (warnings.length) {
     console.log(`\n${warnings.length} warning(s):`);
     for (const w of warnings) console.log('  ⚠ ' + w);
@@ -462,4 +574,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`\n✓ Schema validation passed (${total} events).`);
+console.log(`\n✓ Schema validation passed (${total} events, ${mathCount} math entries).`);

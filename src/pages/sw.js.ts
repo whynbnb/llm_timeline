@@ -8,6 +8,8 @@ const CORE_PATHS = [
   './en/axis/index.html',
   './lineage/index.html',
   './en/lineage/index.html',
+  './math/index.html',
+  './en/math/index.html',
   './orgs/index.html',
   './en/orgs/index.html',
   './stats/index.html',

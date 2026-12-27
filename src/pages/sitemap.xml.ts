@@ -9,11 +9,13 @@ export const GET: APIRoute = () => {
     { loc: SITE_ROOT, priority: '1.0' },
     { loc: `${SITE_ROOT}axis/`, priority: '0.9' },
     { loc: `${SITE_ROOT}lineage/`, priority: '0.8' },
+    { loc: `${SITE_ROOT}math/`, priority: '0.8' },
     { loc: `${SITE_ROOT}orgs/`, priority: '0.8' },
     { loc: `${SITE_ROOT}stats/`, priority: '0.7' },
     { loc: `${SITE_ROOT}en/`, priority: '0.8' },
     { loc: `${SITE_ROOT}en/axis/`, priority: '0.8' },
     { loc: `${SITE_ROOT}en/lineage/`, priority: '0.7' },
+    { loc: `${SITE_ROOT}en/math/`, priority: '0.7' },
     { loc: `${SITE_ROOT}en/orgs/`, priority: '0.7' },
     { loc: `${SITE_ROOT}en/stats/`, priority: '0.6' },
     ...orgProfiles.flatMap((profile) => [
