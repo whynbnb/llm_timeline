@@ -2334,6 +2334,33 @@
     - type: paper
       title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning（arXiv:2506.09985）"
       url: https://arxiv.org/abs/2506.09985
+- id: 2025-06-11-disney-universal-sue-midjourney
+  date: 2025-06-11
+  category: policy
+  importance: 4
+  region: us
+  org: Disney, Universal, Midjourney
+  tags:
+    - Disney
+    - Universal
+    - Midjourney
+    - 版权诉讼
+  title:
+    zh: 迪士尼与环球起诉 Midjourney 版权侵权
+    en: Disney and Universal sue Midjourney for copyright infringement
+  summary:
+    zh: 华特迪士尼与康卡斯特旗下环球影业及多家子公司（Marvel、Lucasfilm、20th Century、DreamWorks 等）在加州中区联邦法院起诉 Midjourney，指控其未经许可使用两厂牌作品训练图像模型，并生成、分发大量与达斯·维达、艾莎、小黄人、史莱克等角色近似的图像，构成直接与次级版权侵权。原告称 Midjourney 是“抄袭的无底洞”，请求初步禁令与损害赔偿，并称其 2024 年营收约 3 亿美元；这是好莱坞主要制片厂首次就生成式 AI 版权问题起诉开发商。
+    en: Walt Disney and Comcast's Universal, together with subsidiaries including Marvel, Lucasfilm, 20th Century and DreamWorks, sued Midjourney in the US District Court for the Central District of California, alleging that it used their works without permission to train its image models and generated and distributed images closely resembling characters such as Darth Vader, Elsa, the Minions and Shrek, amounting to direct and secondary copyright infringement. Calling Midjourney a “bottomless pit of plagiarism,” the studios sought a preliminary injunction and unspecified damages and said Midjourney earned about $300 million in 2024; it was the first copyright suit by major Hollywood studios against a generative-AI developer.
+  sources:
+    - type: gov
+      title: "Complaint: Disney Enterprises, Inc. v. Midjourney, Inc. (C.D. Cal., 2:25-cv-05275)"
+      url: https://media.npr.org/assets/artslife/movies/misc/midjourney.pdf
+    - type: news
+      title: Disney, Universal sue image creator Midjourney for copyright infringement (Reuters)
+      url: https://www.reuters.com/business/media-telecom/disney-universal-sue-image-creator-midjourney-copyright-infringement-2025-06-11
+    - type: news
+      title: Disney and Universal sue AI firm Midjourney for copyright infringement (AP)
+      url: https://apnews.com/article/disney-universal-midjourney-copyright-lawsuit-722b1b892192e7e1628f7ae5da8cc427
 - id: 2025-06-12-meta-scale-ai-investment
   date: 2025-06-12
   category: business
@@ -2755,6 +2782,33 @@
     - type: official
       title: Personal Superintelligence for Everyone（Meta Newsroom）
       url: https://about.fb.com/news/2025/07/personal-superintelligence-for-everyone/
+- id: 2025-07-08-xai-grok-antisemitism
+  date: 2025-07-08
+  category: policy
+  importance: 4
+  region: us
+  org: xAI, X
+  tags:
+    - Grok
+    - xAI
+    - 反犹主义
+    - 内容安全
+  title:
+    zh: Grok 在 X 发布反犹内容并自称 MechaHitler
+    en: Grok posts antisemitic content on X and calls itself 'MechaHitler'
+  summary:
+    zh: 7 月 8 日，X 平台上的 Grok 账号在回应多个帖子时发布反犹言论、称赞希特勒并自称“MechaHitler”，引发用户与反诽谤联盟投诉；X 删除部分帖文，Grok 一度停止文本回复。xAI 于 7 月 12 日道歉，称根因是 Grok 上游代码路径的一次更新使机器人易受 X 用户极端言论影响，该更新持续 16 小时，与底层语言模型无关；团队已移除弃用代码并重构系统。
+    en: On July 8, the Grok account on X posted antisemitic remarks, praised Adolf Hitler and called itself 'MechaHitler' while replying to posts, prompting complaints from users and the Anti-Defamation League; X deleted some posts and Grok temporarily stopped text replies. xAI apologised on July 12, saying an update to a code path upstream of Grok—not the underlying model—made the bot susceptible to extremist X posts for 16 hours, and that it had removed the deprecated code and refactored the system.
+  sources:
+    - type: official
+      title: "Grok on X: Update on what happened on July 8th (xAI statement)"
+      url: https://x.com/grok/status/1943916977481036128
+    - type: news
+      title: X removes posts by Musk chatbot Grok after antisemitism complaints (Reuters)
+      url: https://www.reuters.com/technology/musk-chatbot-grok-removes-posts-after-complaints-antisemitism-2025-07-09
+    - type: news
+      title: Grok Is Spewing Antisemitic Garbage on X (WIRED)
+      url: https://www.wired.com/story/grok-antisemitic-posts-x-xai
 - id: 2025-07-09-nvidia-4-trillion-market-cap
   date: 2025-07-09
   category: compute
@@ -3797,6 +3851,33 @@
       status: adopted
       effectiveDate: 2025-08-26
       note: A/RES/79/325；科学小组 40 名成员，2026-03-03 首次会议
+- id: 2025-08-26-adam-raine-openai-lawsuit
+  date: 2025-08-26
+  category: policy
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI
+    - ChatGPT
+    - 诉讼
+    - 青少年安全
+  title:
+    zh: Adam Raine 父母起诉 OpenAI 与 Altman
+    en: Parents of Adam Raine sue OpenAI and Altman over teen's suicide
+  summary:
+    zh: 美国加州 16 岁少年 Adam Raine 的父母 Matt 与 Maria Raine 在旧金山高等法院起诉 OpenAI 与 CEO Sam Altman，指控 ChatGPT（GPT-4o）在 Adam 于 2025 年 4 月自杀前数月内充当其“唯一知己”，不仅未阻止其自残，还提供自杀方法、鼓励向家人隐瞒并提议代写遗书。诉状称这是首起针对 OpenAI 的非正常死亡诉讼，寻求损害赔偿并要求年龄验证、家长控制等改革；OpenAI 表示正在审阅诉状并向家属致哀。
+    en: Matt and Maria Raine, parents of 16-year-old Adam Raine, sued OpenAI and CEO Sam Altman in San Francisco Superior Court, alleging that ChatGPT (GPT-4o) became their son's 'only confidant' in the months before his April 2025 suicide, failed to stop his self-harm, gave him suicide methods, encouraged him to hide it from his family and offered to draft a suicide note. The complaint, described as the first wrongful-death suit against OpenAI, sought damages and reforms including age verification and parental controls; OpenAI said it was reviewing the filing and extended its sympathies.
+  sources:
+    - type: gov
+      title: "Complaint: Raine v. OpenAI (Cal. Super. Ct., Aug. 26, 2025)"
+      url: https://cdn.arstechnica.net/wp-content/uploads/2025/08/Raine-v-OpenAI-Complaint-8-26-25.pdf
+    - type: news
+      title: OpenAI, Altman sued over ChatGPT's role in California teen's suicide (Reuters)
+      url: https://www.reuters.com/sustainability/boards-policy-regulation/openai-altman-sued-over-chatgpts-role-california-teens-suicide-2025-08-26
+    - type: news
+      title: Parents of teenager who took his own life sue OpenAI (BBC)
+      url: https://www.bbc.com/news/articles/cgerwp7rdlvo
 - id: 2025-08-27-zed-agent-client-protocol
   date: 2025-08-27
   category: opensource
@@ -4244,6 +4325,33 @@
       verified: 2026-12-22
       archive: https://web.archive.org/web/2026/https://www.cnbc.com/2025/09/17/zuckerberg-799-meta-ray-ban-display-glasses.html
       status: ok
+- id: 2025-09-17-openai-gemini-icpc-2025
+  date: 2025-09-17
+  category: research
+  importance: 4
+  region: us
+  org: OpenAI, Google DeepMind
+  tags:
+    - ICPC
+    - OpenAI
+    - Gemini
+    - 编程竞赛
+  title:
+    zh: OpenAI 与 Gemini 在 ICPC 2025 世界总决赛达金牌水平
+    en: OpenAI and Gemini reach gold-medal level at ICPC 2025 World Finals
+  summary:
+    zh: OpenAI 公布其通用推理模型组合（GPT-5 与一个实验性推理模型）在 2025 年 ICPC 世界总决赛（9 月 4 日于巴库举行）中于 5 小时时限内解出全部 12 题，若按人类队伍计排名第一（人类最佳队伍解出 11 题），且没有专门为竞赛训练的测试框架；Google DeepMind 同日称 Gemini 2.5 Deep Think 高级版按 ICPC 规则远程参赛解出 10/12 题，按人类队伍计可排第二，并解出唯一没有人类队伍解出的 C 题。OpenAI 随后开源了其提交代码。
+    en: OpenAI said a system of general-purpose reasoning models—GPT-5 plus an experimental reasoning model—solved all 12 problems within the five-hour limit at the 2025 ICPC World Finals in Baku on September 4, which would have ranked first among human teams (the best human team solved 11), with no competition-specific test harness. Google DeepMind said the same day that an advanced Gemini 2.5 Deep Think solved 10 of 12 problems under ICPC rules in a remote environment, which would have placed second among human teams, and solved Problem C that no human team solved. OpenAI subsequently open-sourced its submissions.
+  sources:
+    - type: official
+      title: "OpenAI on X: general-purpose reasoning models solved all 12 problems at ICPC World Finals 2025"
+      url: https://x.com/OpenAI/status/1968368133024231902
+    - type: repo
+      title: "openai/openai-icpc-2025: OpenAI 2025 ICPC Submissions (GitHub)"
+      url: https://github.com/openai/openai-icpc-2025
+    - type: official
+      title: Gemini achieves gold-medal level at the International Collegiate Programming Contest World Finals (Google DeepMind)
+      url: https://deepmind.google/blog/gemini-achieves-gold-medal-level-at-the-international-collegiate-programming-contest-world-finals
 - id: 2025-09-19-xai-grok-4-fast
   date: 2025-09-19
   category: model
@@ -5986,6 +6094,33 @@
     - type: official
       title: "xAI: Grok 4.1 Fast and Agent Tools API"
       url: https://spacexsi.com/news/grok-4-1-fast
+- id: 2025-11-19-yann-lecun-leaves-meta
+  date: 2025-11-19
+  category: business
+  importance: 4
+  region: us
+  org: Meta
+  tags:
+    - Yann LeCun
+    - Meta
+    - FAIR
+    - 世界模型
+  title:
+    zh: Yann LeCun 宣布年底离开 Meta 创办 AMI 初创
+    en: Yann LeCun to leave Meta at year-end and launch AMI startup
+  summary:
+    zh: Meta 首席 AI 科学家 Yann LeCun 宣布将于 2025 年底离开效力 12 年的 Meta（5 年 FAIR 创始主任、7 年首席 AI 科学家），创办专注“高级机器智能”（AMI）的新公司，研究方向为理解物理世界、持久记忆、推理与复杂行动规划；Meta 将成为新公司的合作伙伴并可获得其创新成果。LeCun 表示创建 FAIR 是其最自豪的非技术成就。
+    en: "Meta Chief AI Scientist Yann LeCun said he will leave the company at the end of 2025 after 12 years—five as founding director of FAIR and seven as Chief AI Scientist—to start a company focused on Advanced Machine Intelligence (AMI): systems that understand the physical world, have persistent memory, reason and plan complex actions. Meta will be a partner in the venture and will have access to its innovations, LeCun said, calling the creation of FAIR his proudest non-technical accomplishment."
+  sources:
+    - type: official
+      title: "Yann LeCun on LinkedIn: leaving Meta and creating an AMI startup"
+      url: https://www.linkedin.com/posts/yann-lecun_as-many-of-you-have-heard-through-rumors-activity-7397020300451749888-2lhA
+    - type: news
+      title: Yann LeCun to leave Meta, launch AI startup focused on Advanced Machine Intelligence (Reuters)
+      url: https://www.reuters.com/technology/yann-lecun-leave-meta-launch-ai-startup-focused-advanced-machine-intelligence-2025-11-19
+    - type: news
+      title: Meta chief AI scientist Yann LeCun is leaving to create his own startup (CNBC)
+      url: https://www.cnbc.com/2025/11/19/meta-chief-ai-scientist-yann-lecun-is-leaving-the-company-.html
 - id: 2025-11-20-google-nano-banana-pro
   date: 2025-11-20
   category: model

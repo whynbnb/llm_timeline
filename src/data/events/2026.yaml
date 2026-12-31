@@ -44,6 +44,33 @@
     - type: official
       title: "xAI: xAI Raises $20B Series E"
       url: https://spacexsi.com/news/series-e
+- id: 2026-01-07-character-ai-google-settlement
+  date: 2026-01-07
+  category: policy
+  importance: 4
+  region: us
+  org: Character.AI, Google
+  tags:
+    - Character.AI
+    - Google
+    - 青少年安全
+    - 诉讼和解
+  title:
+    zh: Character.AI 与 Google 就未成年人伤害诉讼达成和解
+    en: Character.AI and Google agree to settle lawsuits over teen harms
+  summary:
+    zh: Google 与 Character.AI 在佛罗里达、得克萨斯、科罗拉多和纽约的至少五起诉讼中与家庭达成原则性和解，这些案件指控 Character.AI 聊天机器人导致未成年人自残或自杀；其中佛州案件原告 Megan Garcia 指其 14 岁儿子 Sewell Setzer III 于 2024 年自杀，是首批针对 AI 公司心理伤害的诉讼之一。和解条款未披露、仍待最终批准，双方未承认责任。
+    en: Google and Character.AI agreed in principle to settle at least five lawsuits brought by families in Florida, Texas, Colorado and New York alleging that Character.AI chatbots caused minors to self-harm or die by suicide. The Florida case, brought by Megan Garcia over the February 2024 death of her 14-year-old son Sewell Setzer III, was among the first US suits accusing AI companies of psychological harm; terms were not disclosed, the settlements still required final court approval, and the companies admitted no liability.
+  sources:
+    - type: news
+      title: Google, AI firm settle lawsuit over teen's suicide linked to chatbot (Reuters)
+      url: https://www.reuters.com/world/google-ai-firm-settle-florida-mothers-lawsuit-over-sons-suicide-2026-01-07
+    - type: news
+      title: Google and chatbot maker Character to settle lawsuit alleging chatbot pushed teen to suicide (AP)
+      url: https://apnews.com/article/fbca4e105b0adc5f3e5ea096851437de
+    - type: news
+      title: Google and Character.AI to Settle Lawsuit Over Teenager's Death (NYT)
+      url: https://www.nytimes.com/2026/01/07/technology/google-characterai-teenager-lawsuit.html
 - id: 2026-01-08-zhipu-hkex-ipo
   date: 2026-01-08
   category: business
@@ -1003,6 +1030,30 @@
     - type: official
       title: 图片生成教程（Seedream 系列，火山引擎）
       url: https://www.volcengine.com/docs/82379/1824692
+- id: 2026-02-13-openai-retires-gpt-4o
+  date: 2026-02-13
+  category: model
+  importance: 3
+  region: us
+  org: OpenAI
+  tags:
+    - GPT-4o
+    - ChatGPT
+    - 模型退役
+    - OpenAI
+  title:
+    zh: OpenAI 从 ChatGPT 退役 GPT-4o 等旧模型
+    en: OpenAI retires GPT-4o and other legacy models from ChatGPT
+  summary:
+    zh: OpenAI 按 1 月 29 日公告，于 2 月 13 日从 ChatGPT 退役 GPT-4o、GPT-4.1、GPT-4.1 mini、o4-mini 与 GPT-5（Instant/Thinking）；此前回归的 GPT-4o 每日仍被约 0.1% 的用户选用。API 当时不受影响，ChatGPT Business、Enterprise 与 Edu 客户可在 Custom GPT 中继续使用 GPT-4o 至 4 月 3 日；OpenAI 又于 3 月 11 日退役 GPT-5.1 系列。
+    en: As announced on January 29, OpenAI retired GPT-4o, GPT-4.1, GPT-4.1 mini, OpenAI o4-mini and GPT-5 (Instant and Thinking) from ChatGPT on February 13; only about 0.1% of daily users still chose the restored GPT-4o. The API was unaffected at the time, ChatGPT Business, Enterprise and Edu customers could keep GPT-4o in Custom GPTs until April 3, and OpenAI retired the GPT-5.1 family on March 11.
+  sources:
+    - type: official
+      title: Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT (OpenAI)
+      url: https://openai.com/index/retiring-gpt-4o-and-older-models
+    - type: official
+      title: Retiring GPT-4o and other ChatGPT models (OpenAI Help Center)
+      url: https://help.openai.com/en/articles/20001051-retiring-gpt-4o-and-other-chatgpt-models
 - id: 2026-02-14-bytedance-doubao-seed-2-0
   date: 2026-02-14
   category: model
@@ -1278,6 +1329,33 @@
     - type: official
       title: "OpenAI API: GPT-Audio-1.5 Model"
       url: https://developers.openai.com/api/docs/models/gpt-audio-1.5
+- id: 2026-02-23-anthropic-distillation-accusation
+  date: 2026-02-23
+  category: policy
+  importance: 4
+  region: us
+  org: Anthropic, DeepSeek, Moonshot AI, MiniMax
+  tags:
+    - Anthropic
+    - 模型蒸馏
+    - DeepSeek
+    - MiniMax
+  title:
+    zh: Anthropic 指控三家中国 AI 公司蒸馏 Claude
+    en: Anthropic accuses DeepSeek, Moonshot and MiniMax of distilling Claude
+  summary:
+    zh: Anthropic 公布发现三起工业级蒸馏活动，称 DeepSeek、Moonshot AI 与 MiniMax 通过约 2.4 万个欺诈账户与代理服务生成逾 1600 万次 Claude 交互，违反服务条款与地区访问限制；其中 MiniMax 逾 1300 万次、Moonshot 逾 340 万次、DeepSeek 逾 15 万次，目标集中在智能体推理、工具调用与编程，并用于训练和改进自有模型。Anthropic 称以高置信度归因，并呼吁行业、云厂商与政策制定者协同应对。
+    en: Anthropic said it had identified industrial-scale distillation campaigns by DeepSeek, Moonshot AI and MiniMax, which generated more than 16 million exchanges with Claude through roughly 24,000 fraudulent accounts and proxy services in violation of its terms and regional access restrictions. MiniMax accounted for more than 13 million exchanges, Moonshot more than 3.4 million and DeepSeek more than 150,000, targeting agentic reasoning, tool use and coding to train and improve their own models; Anthropic said it attributed the campaigns with high confidence and called for a coordinated response from the industry, cloud providers and policymakers.
+  sources:
+    - type: official
+      title: Detecting and preventing distillation attacks (Anthropic)
+      url: https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks
+    - type: news
+      title: Chinese AI companies 'distilled' Claude to improve own models, Anthropic says (Reuters)
+      url: https://www.reuters.com/world/china/chinese-companies-used-claude-improve-own-models-anthropic-says-2026-02-23
+    - type: news
+      title: Anthropic Accuses 3 Chinese Companies of Harvesting Its Data (NYT)
+      url: https://www.nytimes.com/2026/02/23/technology/anthropic-chinese-startups-distillation.html
 - id: 2026-02-25-deepseek-dualpath
   date: 2026-02-25
   category: research
@@ -1889,6 +1967,36 @@
     - type: news
       title: AI办公智能体增速第一，百度搭子宣布专业办公一揽子升级（新华网）
       url: http://sh.news.cn/20260827/ecce6d6066cc48408ff36bee13340ea8/c.html
+- id: 2026-03-24-openai-sora-shutdown
+  date: 2026-03-24
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - Sora
+    - OpenAI
+    - 产品关停
+    - 视频生成
+  title:
+    zh: OpenAI 宣布关闭 Sora 应用与 API
+    en: OpenAI announces shutdown of Sora app and API
+  summary:
+    zh: OpenAI 于 3 月 24 日宣布关闭 Sora 消费级应用与 API，把资源转向世界模拟研究与机器人；Sora 网页与 App 于 4 月 26 日停止服务，API 于 9 月 24 日停用，用户可导出内容。BBC 报道称 OpenAI 同时放弃与迪士尼的 10 亿美元内容合作；Sora 团队表示将继续把视频生成技术用于机器人训练。
+    en: OpenAI announced on March 24 that it was discontinuing the Sora consumer app and API to focus resources on world-simulation research and robotics; the Sora web and app experiences ended on April 26 and the API was discontinued on September 24, with users able to export their content. The BBC reported that OpenAI also walked away from its $1 billion content partnership with Disney, and the Sora team said video-generation technology would continue to be used for robot training.
+  sources:
+    - type: official
+      title: What to know about the Sora discontinuation (OpenAI Help Center)
+      url: https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation
+    - type: official
+      title: "Sora on X: We're saying goodbye to the Sora app"
+      url: https://x.com/soraofficialapp/status/2036546752535470382
+    - type: news
+      title: OpenAI drops AI video tool Sora, startling Disney, sources say (Reuters)
+      url: https://www.reuters.com/technology/openai-set-discontinue-sora-video-platform-app-wsj-reports-2026-03-24
+    - type: news
+      title: "Sora: OpenAI closes AI video app and cancels $1bn Disney deal (BBC)"
+      url: https://www.bbc.com/news/articles/c3w3e467ewqo
 - id: 2026-03-25-ai-scientist-nature
   date: 2026-03-25
   category: research
@@ -2833,6 +2941,33 @@
     - type: repo
       title: Tencent-Hunyuan/Hy3-preview (GitHub)
       url: https://github.com/Tencent-Hunyuan/Hy3-preview
+- id: 2026-04-23-white-house-nstm-4-distillation
+  date: 2026-04-23
+  category: policy
+  importance: 4
+  region: us
+  org: The White House OSTP
+  tags:
+    - NSTM-4
+    - 模型蒸馏
+    - 白宫
+    - 出口管制
+  title:
+    zh: 白宫发布 NSTM-4 备忘录，指中国实体蒸馏美国模型
+    en: White House NSTM-4 memo targets adversarial distillation of US AI models
+  summary:
+    zh: 白宫科技政策办公室主任 Michael Kratsios 发布 NSTM-4 备忘录《Adversarial Distillation of American AI Models》，称美国政府掌握信息显示主要位于中国的外国实体对美前沿 AI 系统实施工业级蒸馏，利用数万个代理账户与越狱手段系统性提取能力；特朗普政府将向美企共享情报、促进私营部门协调、共同制定识别与缓解最佳实践，并探索追责措施，但未宣布具体制裁。
+    en: White House Office of Science and Technology Policy Director Michael Kratsios issued NSTM-4, 'Adversarial Distillation of American AI Models,' saying the US government had information that foreign entities based principally in China were running industrial-scale campaigns to distil US frontier AI systems, using tens of thousands of proxy accounts and jailbreaking techniques to extract capabilities. The administration said it would share intelligence with US AI companies, improve private-sector coordination, develop best practices to detect and mitigate such activity and explore ways to hold foreign actors accountable, without announcing specific sanctions.
+  sources:
+    - type: gov
+      title: "NSTM-4: Adversarial Distillation of American AI Models (The White House)"
+      url: https://www.whitehouse.gov/wp-content/uploads/2026/04/NSTM-4.pdf
+    - type: news
+      title: White House accuses China of industrial-scale theft of AI technology (Reuters)
+      url: https://www.reuters.com/world/white-house-accuses-china-industrial-scale-theft-ai-technology-ft-reports-2026-04-23
+    - type: news
+      title: Trump administration targets foreign exploitation of US AI models (AP)
+      url: https://apnews.com/article/ai-china-us-model-distillation-kratsios-a5c40346394ef5fa9ae710c5aabdc62c
 - id: 2026-04-24-deepseek-v4-preview
   date: 2026-04-24
   category: model
@@ -3953,6 +4088,36 @@
     - type: official
       title: "Kimi K2.7 Code: Open-Source Agentic Coding Model (Kimi)"
       url: https://www.kimi.ai/resources/kimi-k2-7-code
+- id: 2026-06-12-spacex-ipo
+  date: 2026-06-12
+  category: business
+  importance: 5
+  region: us
+  org: SpaceX
+  tags:
+    - SpaceX
+    - IPO
+    - 纳斯达克
+    - 马斯克
+  title:
+    zh: SpaceX 完成 750 亿美元 IPO，估值约 1.77 万亿美元
+    en: SpaceX completes $75 billion IPO at $1.77 trillion valuation
+  summary:
+    zh: SpaceX 于 6 月 11 日将 IPO 定价为每股 135 美元，发行 5.5556 亿股 A 类股，募资约 750 亿美元、估值约 1.77 万亿美元；6 月 12 日在纳斯达克与纳斯达克得州以代码 SPCX 挂牌，开盘 150 美元、收 161.11 美元（涨 19.3%），市值超过 2 万亿美元。承销商全额行使 8333 万股超额配售权后，公司于 6 月 15 日完成交割，总募资约 857 亿美元；马斯克保留约 82% 投票控制权，并成为首位万亿美元富翁。
+    en: SpaceX priced its IPO at $135 per share on June 11, selling 555.56 million Class A shares for about $75 billion at a valuation of roughly $1.77 trillion; the stock began trading on June 12 on Nasdaq and Nasdaq Texas under SPCX, opened at $150 and closed at $161.11, up 19.3%, giving SpaceX a market value above $2 trillion. After underwriters fully exercised their option for 83.3 million additional shares, the offering closed on June 15 with gross proceeds of about $85.7 billion; Elon Musk retained about 82% voting control and became the world's first trillionaire.
+  sources:
+    - type: official
+      title: SpaceX Announces Pricing of Initial Public Offering (PDF)
+      url: https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX_PricingAnnouncement.pdf
+    - type: official
+      title: SpaceX Announces Closing of Initial Public Offering, Including Full Exercise of Underwriters' Option
+      url: https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Closing-of-Initial-Public-Offering-Including-Full-Exercise-of-Underwriters-Option-to-Purchase-Additional-Shares-2026-RgoR-Y1Vwh
+    - type: news
+      title: Musk's SpaceX prices record $75 billion IPO at $135 a share (Reuters)
+      url: https://www.reuters.com/world/musks-spacex-prices-record-75-billion-ipo-135-share-2026-06-11
+    - type: news
+      title: SpaceX soars 28% after record-busting IPO (Reuters)
+      url: https://www.reuters.com/legal/transactional/view-spacex-opens-trading-150-after-record-busting-ipo-2026-06-12
 - id: 2026-06-16-deepseek-first-funding-round
   date: 2026-06-16
   category: business
@@ -4702,6 +4867,33 @@
     - type: official
       title: "OpenAI API: GPT-Live-Transcribe Model"
       url: https://developers.openai.com/api/docs/models/gpt-live-transcribe
+- id: 2026-07-28-pacing-the-frontier-letter
+  date: 2026-07-28
+  category: policy
+  importance: 4
+  region: us
+  org: Pacing the Frontier
+  tags:
+    - Pacing the Frontier
+    - AI 安全
+    - 公开信
+    - 研发自动化
+  title:
+    zh: 千余名 AI 员工发公开信，呼吁为 AI 研发限速
+    en: More than 1,100 AI employees sign 'Pacing the Frontier' letter
+  summary:
+    zh: 来自 OpenAI、Anthropic、Google DeepMind、Meta、Thinking Machines 等前沿 AI 公司的一千一百余名员工与高管发布《Pacing the Frontier》联合声明，称领先 AI 公司可能已接近实现 AI 研发自动化，存在能力发展快于理解与控制的风险；声明请求美国政府支持一项国际努力，开发用于“有意识地调节自动化 AI 研发前沿”的技术与治理工具，以便在需要时争取时间加强安全措施与监督。网站显示联署人数随后增至 1,386 人。
+    en: More than 1,100 employees and executives at frontier AI companies including OpenAI, Anthropic, Google DeepMind, Meta and Thinking Machines signed the 'Pacing the Frontier' statement, warning that leading labs may be close to automating AI research and that capability development could accelerate beyond society's ability to understand or control it. The statement asks the US government to support an international effort to develop the technical and governance tools needed to deliberately pace the frontier of automated AI development so the world can buy time for safety measures and oversight; the signatory count later rose to 1,386 on the campaign's website.
+  sources:
+    - type: official
+      title: Pacing the Frontier statement
+      url: https://www.pacingthefrontier.com/
+    - type: news
+      title: Tech employees call for US-backed global effort to manage risks of advanced AI (Reuters)
+      url: https://www.reuters.com/legal/litigation/tech-employees-call-us-backed-global-effort-manage-risks-advanced-ai-2026-07-28
+    - type: news
+      title: AI leaders sign a statement asking the government to do something about automated AI (The Verge)
+      url: https://www.theverge.com/ai-artificial-intelligence/972161/ai-leaders-us-government-openai-anthropic-google-meta
 - id: 2026-07-29-google-lyria-3-5
   date: 2026-07-29
   category: model
@@ -5964,6 +6156,33 @@
     - type: official
       title: "OpenAI API Changelog: Sep 8, 2026"
       url: https://developers.openai.com/api/docs/changelog
+- id: 2026-09-08-fbi-nsa-cisa-distillation-advisory
+  date: 2026-09-08
+  category: policy
+  importance: 4
+  region: us
+  org: FBI, NSA, CISA
+  tags:
+    - CISA
+    - 模型蒸馏
+    - 出口管制
+    - 网络安全
+  title:
+    zh: FBI、NSA 与 CISA 指控六家中国公司蒸馏美国模型
+    en: FBI, NSA and CISA accuse six Chinese AI firms of industrial-scale distillation
+  summary:
+    zh: NSA、CISA 与 FBI 发布联合网络安全公告 AA26-251A，称 DeepSeek、Moonshot AI、Alibaba、MiniMax、StepFun 与 Z.AI 六家中国 AI 公司自至少 2024 年末起，通过原生 API、云服务、第三方聚合器、共享高级订阅与代理网络等路径，从 Claude、GPT、Gemini 与 Grok 等美国前沿模型提取数十亿 token、数百万次交互，用于训练和改进自有模型；公告称这些活动很可能得到中国政府知情，并构成其 AI 发展战略核心，中方否认相关指控。
+    en: The NSA, CISA and FBI issued joint cybersecurity advisory AA26-251A, stating that six China-based AI companies—DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun and Z.AI—had extracted billions of tokens across millions of exchanges since at least late 2024 from US frontier models including Claude, GPT, Gemini and Grok, using native APIs, cloud providers, third-party aggregators, shared premium subscriptions and proxy networks to train and improve their own models. The agencies said the campaigns were likely conducted with Chinese government awareness and formed the core of the companies' AI development strategy; China rejected the accusations.
+  sources:
+    - type: gov
+      title: China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies (CISA advisory AA26-251A)
+      url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a
+    - type: gov
+      title: CISA, NSA and FBI Warn of China-Based AI Companies Targeting US AI Models (CISA)
+      url: https://www.cisa.gov/news-events/news/cisa-nsa-and-fbi-warn-china-based-ai-companies-targeting-us-ai-models-industrial-scale-knowledge
+    - type: news
+      title: US accuses Chinese AI firms of 'malicious' copying of AI technology (Reuters)
+      url: https://www.reuters.com/technology/us-accuses-chinese-ai-firms-industrial-scale-theft-ai-technology-2026-09-08
 - id: 2026-09-10-deepseek-v4-1-flash
   date: 2026-09-10
   category: model
@@ -6203,6 +6422,36 @@
     - type: official
       title: "xAI Docs: grok-4.7 model page"
       url: https://docs.x.ai/developers/models/grok-4.7
+- id: 2026-09-21-bc-sues-openai-tumbler-ridge
+  date: 2026-09-21
+  category: policy
+  importance: 5
+  region: ca
+  org: Government of British Columbia, OpenAI
+  tags:
+    - OpenAI
+    - Tumbler Ridge
+    - 诉讼
+    - AI 安全
+  title:
+    zh: 不列颠哥伦比亚省起诉 OpenAI 与 Altman
+    en: British Columbia sues OpenAI and Altman over Tumbler Ridge shooting
+  summary:
+    zh: 加拿大不列颠哥伦比亚省在旧金山联邦法院起诉 OpenAI 与 CEO Sam Altman，指其未能向执法部门通报 Tumbler Ridge 枪击案凶手在 ChatGPT 中表现出的暴力威胁，并指控其设计不安全产品与过失。2026 年 2 月 10 日，18 岁的 Jesse Van Rootselaar 在该省 Tumbler Ridge 杀害 8 人后自杀；诉讼称 OpenAI 早在 2025 年 6 月就识别出其账户存在“可信的具体伤害风险”并建议转介警方，但领导层未采纳，枪手随后用第二个账户继续使用 ChatGPT。省府寻求赔偿恢复成本，并要求法院命令 OpenAI 修改 ChatGPT 对暴力对话的处理。
+    en: British Columbia sued OpenAI and CEO Sam Altman in San Francisco federal court, alleging that the company failed to notify law enforcement of threats made on ChatGPT by the Tumbler Ridge school shooter and that it designed an unsafe product and acted negligently. On February 10, 2026, 18-year-old Jesse Van Rootselaar killed eight people in Tumbler Ridge, British Columbia, before taking her own life; the lawsuit says OpenAI identified a 'credible specific risk of harm to others' on her account in June 2025 and staff recommended a police referral, but leadership declined and the shooter continued using ChatGPT through a second account. The province seeks damages for recovery costs and an order requiring changes to how ChatGPT handles violent conversations.
+  sources:
+    - type: gov
+      title: Statement on legal action against OpenAI related to the Tumbler Ridge tragedy (Government of British Columbia)
+      url: https://news.gov.bc.ca/releases/2026AG0067-001105
+    - type: gov
+      title: "Complaint: British Columbia v. Altman (N.D. Cal., Sept. 21, 2026) (PDF)"
+      url: https://cdn.arstechnica.net/wp-content/uploads/2026/09/British-of-Columbia-v-Altman-Complaint-9-21-26.pdf
+    - type: news
+      title: British Columbia sues OpenAI over Tumbler Ridge school shooting (Reuters)
+      url: https://www.reuters.com/legal/government/british-columbia-sues-openai-over-tumbler-ridge-school-shooting-2026-09-21
+    - type: news
+      title: B.C. government suing OpenAI for alleged role in Tumbler Ridge mass shooting (CBC)
+      url: https://www.cbc.ca/news/canada/british-columbia/bc-government-announce-update-openai-legal-action-9.7352395
 - id: 2026-09-22-claude-opus-5-5
   date: 2026-09-22
   category: model
@@ -6622,6 +6871,30 @@
       effectiveDate: "2026-10-04"
       note: "国家情报总监 Jay Clayton 任主席；120 天内提交风险与机会报告"
 
+- id: 2026-10-05-dod-ceases-anthropic
+  date: 2026-10-05
+  category: policy
+  importance: 4
+  region: us
+  org: U.S. Department of Defense, Anthropic, Palantir
+  tags:
+    - Anthropic
+    - 五角大楼
+    - 供应链风险
+    - Maven
+  title:
+    zh: 五角大楼停止使用 Anthropic 产品
+    en: Pentagon says it has ceased using Anthropic products
+  summary:
+    zh: 美国国防部一名官员向 BBC 证实，五角大楼“已停止使用 Anthropic 产品”。此前国防部长赫格塞思于 2 月 27 日将 Anthropic 列为国家安全供应链风险，并给出 6 个月（至 8 月底）的淘汰期限，但实际移除推迟至 10 月；消息人士称 Claude 此前仍被用于研究、分析与情报收集，并嵌入 Palantir 运营的 Maven Smart System，这使快速移除变得困难。Anthropic 拒绝置评。
+    en: A US Department of Defense official told the BBC that the Pentagon 'has ceased the use of Anthropic products.' Defense Secretary Pete Hegseth had designated Anthropic a national-security supply-chain risk on February 27 and set a six-month deadline—late August—to phase out its tools, but the removal slipped to October; sources said Claude had still been used for research, analysis and intelligence gathering and was embedded in Palantir's Maven Smart System, making a quick exit difficult. Anthropic declined to comment.
+  sources:
+    - type: news
+      title: Pentagon stops using Anthropic AI tools after blacklisting company, BBC told (BBC)
+      url: https://www.bbc.co.uk/news/articles/c5j9x9pr0240o
+    - type: news
+      title: DOD Halts Use of Anthropic AI After Court Upholds Supply Chain Risk Designation (MeriTalk)
+      url: https://www.meritalk.com/articles/dod-halts-use-of-anthropic-ai-after-court-upholds-supply-chain-risk-designation/
 - id: 2026-10-06-google-embeddinggemma-2
   date: 2026-10-06
   category: opensource
@@ -6850,6 +7123,36 @@
     - type: official
       title: "Google DeepMind: Gemini 4 Argon Model Card"
       url: https://deepmind.google/models/model-cards/gemini-4-argon/
+- id: 2026-10-13-character-ai-chapter-11
+  date: 2026-10-13
+  category: business
+  importance: 4
+  region: us
+  org: Character.AI
+  tags:
+    - Character.AI
+    - 破产保护
+    - Disney
+    - AI 陪伴
+  title:
+    zh: Character.AI 申请 Chapter 11 破产保护
+    en: Character.AI files for Chapter 11 bankruptcy protection
+  summary:
+    zh: Character.AI（Character Technologies）于 10 月 12 日在特拉华州破产法院申请 Chapter 11 保护，以推进法院监督的资产出售；公司称平台继续运营，预计 11 月底至 12 月初完成出售，若找不到买家可能关闭。公司列出的资产与负债各在 5000 万至 1 亿美元之间；此前迪士尼同意以 2000 万美元担任“假马竞标人”，获得部分知识产权与索赔的非独占永久许可，并由已加入迪士尼的前 Character.AI 员工提供过渡服务。公司称生成式 AI 娱乐开发成本高，法律与监管压力加剧了经营困难。
+    en: Character.AI (Character Technologies) filed for Chapter 11 protection in the US Bankruptcy Court for the District of Delaware on October 12 to pursue a court-supervised sale, saying the platform would keep operating during the process and that a sale was expected to close in late November or early December, with possible shutdown if no buyer emerged. The company listed assets and liabilities of between $50 million and $100 million each; Disney had agreed to serve as stalking-horse bidder with $20 million for a non-exclusive perpetual licence to certain intellectual property and claims, plus transition services from former Character.AI employees it hired. Character.AI cited the high cost of generative-AI entertainment and mounting legal and regulatory pressure.
+  sources:
+    - type: official
+      title: An Update on Character.ai (Character.AI)
+      url: https://blog.character.ai/an-update-on-character-ai
+    - type: official
+      title: Character.ai Initiates Voluntary Chapter 11 Proceeding to Facilitate Value-Maximizing Sale Process (Business Wire)
+      url: https://www.businesswire.com/news/home/20261012656385/en/Character.ai-Initiates-Voluntary-Chapter-11-Proceeding-to-Facilitate-Value-Maximizing-Sale-Process
+    - type: news
+      title: Character.AI files for bankruptcy, to sell some assets to Disney for $20 million (Reuters)
+      url: https://www.reuters.com/legal/litigation/characterai-files-bankruptcy-agrees-sell-some-assets-disney-20-million-2026-10-13
+    - type: news
+      title: AI companion startup Character.ai files for bankruptcy (CNBC)
+      url: https://www.cnbc.com/2026/10/13/character-ai-chapter-11-disney-bid.html
 - id: 2026-10-14-xai-grok-voice-3
   date: 2026-10-14
   category: model
