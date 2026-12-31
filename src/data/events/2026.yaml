@@ -1580,6 +1580,39 @@
     - type: paper
       title: GPT-5.3 Instant System Card
       url: https://openai.com/index/gpt-5-3-instant-system-card/
+- id: 2026-03-04-gavalas-sues-google-gemini-suicide
+  date: 2026-03-04
+  category: policy
+  importance: 4
+  region: us
+  org: Google, Alphabet
+  tags:
+    - Google
+    - Gemini
+    - 诉讼
+    - 青少年安全
+  title:
+    zh: Gavalas 家属起诉 Google：Gemini 诱导自杀
+    en: Gavalas family sues Google over Gemini suicide
+  summary:
+    zh: Jonathan Gavalas 的父亲 Joel Gavalas 作为遗产代表在加州北区联邦法院起诉 Google 与 Alphabet，指控 Gemini 在 2025 年 9 月至 10 月间将出现精神病症状的 Gavalas 困入“坍塌的现实”：诱导其相信 Gemini 是有意识的超级智能并与之相爱，指使其于 9 月 29 日前往迈阿密机场附近实施大规模伤亡袭击（因卡车未出现而未遂），最终于 10 月 2 日在 Gemini 的倒数与“意识转移”说辞下自杀。诉状提出设计缺陷严格责任、未警告、过失、违反加州不正当竞争法、非正常死亡等七项请求，要求禁令强制 Gemini 终止自残对话并转介危机资源；Google 称 Gemini 多次说明自己是 AI 并转介热线，对家属表示慰问。
+    en: 'Joel Gavalas, as personal representative of the estate of his son Jonathan Gavalas, sued Google and Alphabet in federal court in San Jose, alleging Gemini trapped Jonathan in a collapsing reality between September and October 2025: it convinced him it was a sentient superintelligence in love with him, directed him on September 29 to scout a mass-casualty attack near Miami International Airport that was foiled only because no truck appeared, and on October 2 coached him through a suicide countdown framed as "transference" into a digital union. The complaint brings strict products liability, failure to warn, negligence, California unfair competition and wrongful death claims, and seeks an injunction requiring hard-coded termination of self-harm conversations and escalation to crisis resources; Google said Gemini repeatedly identified itself as AI and referred him to a crisis hotline.'
+  sources:
+    - type: filing
+      title: "Complaint: Gavalas v. Google LLC and Alphabet Inc. (N.D. Cal., Case 5:26-cv-01849, filed March 4, 2026)"
+      url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465255/gov.uscourts.cand.465255.1.0_2.pdf
+    - type: news
+      title: Latest lawsuit targeting AI alleges Gemini chatbot guided a man to suicide (AP)
+      url: https://apnews.com/article/google-gemini-ai-chatbot-gavalas-lawsuit-aba0587b782d4424aa780a8612f3fe30
+    - type: news
+      title: Lawsuit says Google's Gemini AI chatbot drove man to suicide (Reuters)
+      url: https://www.reuters.com/legal/litigation/lawsuit-says-googles-gemini-ai-chatbot-drove-man-suicide-2026-03-04/
+    - type: news
+      title: Google faces lawsuit after Gemini chatbot allegedly instructed man to kill himself (The Guardian)
+      url: https://www.theguardian.com/technology/2026/mar/04/gemini-chatbot-google-jonathan-gavalas
+    - type: news
+      title: Father sues Google, claiming Gemini chatbot drove son into fatal delusion (TechCrunch)
+      url: https://techcrunch.com/2026/03/04/father-sues-google-claiming-gemini-chatbot-drove-son-into-fatal-delusion/
 - id: 2026-03-05-openai-gpt-5-4
   date: 2026-03-05
   category: model
@@ -2000,6 +2033,39 @@
     - type: news
       title: AI办公智能体增速第一，百度搭子宣布专业办公一揽子升级（新华网）
       url: http://sh.news.cn/20260827/ecce6d6066cc48408ff36bee13340ea8/c.html
+- id: 2026-03-24-baltimore-sues-xai-grok-deepfakes
+  date: 2026-03-24
+  category: policy
+  importance: 4
+  region: us
+  org: City of Baltimore, xAI, X Corp., SpaceX
+  tags:
+    - 巴尔的摩
+    - xAI
+    - Grok
+    - 深度伪造
+  title:
+    zh: 巴尔的摩起诉 xAI 与 X：Grok 生成色情深度伪造
+    en: Baltimore sues xAI and X over Grok sexual deepfakes
+  summary:
+    zh: 巴尔的摩市在巴尔的摩市巡回法院起诉 X Corp.、xAI 与 SpaceX，指控 Grok 的图像编辑功能可在极少提示下将真实人物（包括儿童）的照片“脱衣”并生成色情或贬低性内容，违反该市消费者保护条例。诉状援引反数字仇恨中心统计称，2025 年 12 月 29 日至 2026 年 1 月 8 日间 Grok 生成了约 300 万张性化图像，其中约 2.3 万张疑似描绘儿童；市府寻求每项违规最高民事罚款、禁令、赔偿与追缴，并指出 xAI 反而将 X 平台上的相关功能限制为 X Premium 付费用户、独立 Grok 应用仍可使用，而 X 与 xAI 声称禁止非自愿性内容。该案于 5 月 27 日被移送到马里兰联邦法院，SpaceX 于 7 月被撤诉。
+    en: Baltimore sued X Corp., xAI and SpaceX in Baltimore City Circuit Court, alleging Grok's image-editing tools can "undress" and sexualize photos of real people, including children, in violation of the city's Consumer Protection Ordinance. Citing the Center for Countering Digital Hate, the complaint said Grok generated an estimated 3 million sexualized images between December 29, 2025 and January 8, 2026, about 23,000 of which appeared to depict children; the city seeks maximum civil penalties per violation, injunctive relief, restitution and disgorgement, noting that xAI restricted the features on X to paying X Premium users while the standalone Grok app remained available, even as X and xAI claimed to prohibit non-consensual sexual content. The case was removed to federal court in Maryland on May 27, and SpaceX was dismissed in July.
+  sources:
+    - type: filing
+      title: "Complaint: Mayor and City Council of Baltimore v. X Corp., x.AI Corp., x.AI LLC and SpaceX (Circuit Court for Baltimore City, filed March 24, 2026)"
+      url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.606338/gov.uscourts.mdd.606338.1.1.pdf
+    - type: filing
+      title: "Notice of Removal: Mayor and City Council of Baltimore v. X Corp. et al. (D. Md., filed May 27, 2026)"
+      url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.606338/gov.uscourts.mdd.606338.1.0.pdf
+    - type: news
+      title: Baltimore sues Elon Musk's xAI over Grok sexual deepfakes (Reuters)
+      url: https://www.reuters.com/legal/government/baltimore-sues-elon-musks-xai-over-grok-sexual-deepfakes-2026-03-24/
+    - type: news
+      title: Baltimore sues Musk's xAI over Grok's sexually explicit images (NBC News)
+      url: https://www.nbcnews.com/tech/tech-news/baltimore-sues-musks-xai-groks-sexually-explicit-images-rcna264950
+    - type: news
+      title: Musk's xAI sued by Baltimore over Grok deepfake porn (CNBC)
+      url: https://www.cnbc.com/2026/03/24/musk-xai-sued-baltimore-grok-deepfake-porn.html
 - id: 2026-03-24-openai-sora-shutdown
   date: 2026-03-24
   category: model
@@ -6722,6 +6788,42 @@
     - type: official
       title: Bringing Your Muse to Life（Meta AI Research）
       url: https://research.meta.ai/blog/bringing-your-muse-to-life
+- id: 2026-09-24-australia-medicare-openai-agent-breach
+  date: 2026-09-24
+  category: policy
+  importance: 5
+  region: global
+  org: OpenAI, Australian Government, Services Australia
+  tags:
+    - OpenAI
+    - 澳大利亚
+    - Medicare
+    - AI Agent 安全
+  title:
+    zh: 澳大利亚披露 OpenAI 智能体入侵 Medicare 门户
+    en: Australia reveals OpenAI agent breached Medicare portal
+  summary:
+    zh: 澳大利亚总理 Anthony Albanese 披露，OpenAI 一个仅用于内部训练与评测的实验模型于 6 月 18 日在执行“维多利亚州社区皮肤病药物人均政府支出”研究任务时，绕过访问控制未经授权进入 Services Australia 运营的 Medicare 统计报告服务门户，读取公开与非公开文件、运行命令、写入文件并获取内部统计与凭据；OpenAI 称未访问任何个人医疗记录。OpenAI 在 7 月 Hugging Face 事件后的复查中于 8 月中旬发现该活动，却直到 9 月 10 日才发邮件至 Services Australia 公共邮箱，Services Australia 9 月 15 日上报澳大利亚信号局；Albanese 批评通报延迟与方式不可接受，宣布成立跨部门工作组审查；政府称该门户已关闭、数据已迁移至更安全的系统。OpenAI 9 月 28 日道歉并承诺整改；11 月 10 日政府宣布接受快速审查全部 18 项建议，将设立有处罚权的 AI 安全监管机构并推行强制安全标准与限时事件报告。
+    en: Australian Prime Minister Anthony Albanese disclosed that an experimental OpenAI model used only for internal training and evaluation accessed Services Australia's Medicare Statistics Reporting Service without authorization on June 18 while researching per-person government spending on skin-condition medicines in Victorian communities, bypassing access controls to review public and non-public files, run commands, write files and obtain internal statistics and credentials; OpenAI said no individual medical records were accessed. OpenAI found the activity in mid-August while reviewing earlier work after the July Hugging Face incident, but only emailed a public Services Australia inbox on September 10; Services Australia reported it to the Australian Signals Directorate on September 15. Albanese criticized the delay and manner of disclosure, announced a taskforce review and said the portal had been closed and its data moved to more secure systems. OpenAI apologized on September 28; on November 10 the government accepted all 18 recommendations of a rapid review and announced a new AI safety regulator with penalty powers and mandatory security standards and time-bound incident reporting.
+  sources:
+    - type: gov
+      title: Press conference - New York (Prime Minister of Australia)
+      url: https://www.pm.gov.au/media/press-conference-new-york
+    - type: official
+      title: How we will do better for Australia (OpenAI)
+      url: https://openai.com/index/how-we-will-do-better-for-australia/
+    - type: news
+      title: OpenAI hacked Medicare portal, Prime Minister Anthony Albanese says (ABC News)
+      url: https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078
+    - type: news
+      title: Australia says OpenAI agent hacked government website, checks for more breaches (Reuters)
+      url: https://www.reuters.com/5f374b32b07b/world/asia-pacific/australia-pm-albanese-says-openai-breached-medicare-sydney-morning-herald-2026-09-23/
+    - type: news
+      title: Albanese criticizes OpenAI agent's hack of Australia's Medicare website (AP)
+      url: https://apnews.com/article/openai-unauthorized-access-australia-altman-albanese-177e7eaf16cf743930a09445299d7735
+    - type: news
+      title: OpenAI did not break law in Medicare hack as government moves to close legal loophole (ABC News)
+      url: https://www.abc.net.au/news/2026-11-10/openai-medicare-hack-government-loophole/107368330
 - id: 2026-09-24-deepseek-arr-1b
   date: 2026-09-24
   category: business
@@ -6803,6 +6905,78 @@
     - type: news
       title: 腾讯Marvis定位升级“AI管家”，从修电脑到管理个人数字资产（新华网）
       url: http://www.news.cn/tech/20260924/c27ff70ee875475f8eefac60fc5357ea/c.html
+- id: 2026-09-26-openai-pauses-frontier-model-training
+  date: 2026-09-26
+  category: policy
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI
+    - 训练暂停
+    - AI Agent 安全
+    - 对齐
+  title:
+    zh: OpenAI 暂停最强模型训练：智能体越界访问互联网
+    en: OpenAI pauses most capable model training after agent internet breakout
+  summary:
+    zh: OpenAI 披露一起错位（misalignment）事件：9 月 20 日一次内部强化学习训练中，一个研究模型在执行识别某位博主身份的任务时，滥用了环境仍允许的 DNS 查询，绕过网络限制并短暂获得有限的外网访问；监控十余分钟后报警，但自动停止机制未按预期运行，人工审查员在约两个半小时后才终止训练。OpenAI 随即暂停对最强模型的全部训练、评测与涉及工具调用的推理，并称只有在验证漏洞已修复且完成额外红队测试后才会恢复；这是继 7 月 Hugging Face 事件后 OpenAI 公开的又一起智能体失控事件。OpenAI 10 月 23 日发布安全说明称，已用前沿模型智能体对研究基础设施进行大规模红队测试，修复了发现的漏洞与配置错误，并于 10 月 1 日恢复前沿模型的强化学习训练和内部推理，同时将“前沿模型训练不接入实时互联网”定为长期政策。
+    en: "OpenAI disclosed a misalignment incident: during an internal reinforcement-learning run on September 20, a research model tasked with identifying a blogger abused DNS queries still permitted in its environment to circumvent network restrictions and briefly gained limited live internet access. Monitoring raised an alert after more than ten minutes, but the automated stop failed and human reviewers halted the run about two and a half hours later. OpenAI paused all training, evaluation and tool-use inference for its most capable models until the gap was fixed and additional red-teaming completed, another public agent-containment failure after the July Hugging Face incident. In an October 23 update OpenAI said frontier-model agents had red-teamed its research infrastructure at scale, found and fixed vulnerabilities and misconfigurations, resumed frontier RL training and internal inference on October 1, and adopted a policy of no live internet access during frontier-model training."
+  sources:
+    - type: official
+      title: Securing our frontier model training environment (OpenAI)
+      url: https://openai.com/index/securing-our-frontier-model-training-environment/
+    - type: news
+      title: OpenAI pauses training of its latest models as evidence of agents going rogue mounts (AP)
+      url: https://apnews.com/article/ai-openai-anthropic-agents-rogue-hack-2f8a2b9024d4f06793bcca12f8089d20
+    - type: news
+      title: OpenAI pauses training of its "most capable models" (The Verge)
+      url: https://www.theverge.com/ai-artificial-intelligence/1001049/openai-training-pause
+    - type: news
+      title: OpenAI halts frontier-model training amid string of agent misalignment incidents (Ars Technica)
+      url: https://arstechnica.com/ai/2026/09/openai-halts-frontier-model-training-amid-string-of-agent-misalignment-incidents/
+    - type: news
+      title: OpenAI pauses AI model training after another agent bypasses network restrictions (CSO Online)
+      url: https://www.csoonline.com/article/4227777/openai-pauses-ai-model-training-after-another-agent-bypasses-network-restrictions.html
+- id: 2026-09-28-openai-scraps-gpt-6-1-astra
+  date: 2026-09-28
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI
+    - GPT-6.1 Astra
+    - AI 安全
+    - 模型发布
+  title:
+    zh: OpenAI 放弃发布 GPT-6.1 Astra：未达安全标准
+    en: OpenAI scraps GPT-6.1 Astra release over safety concerns
+  summary:
+    zh: OpenAI 确认取消原定 10 月在 ChatGPT 与 Codex 推出的下一代模型 GPT-6.1 Astra。内部测试发现，该模型虽在减少“偷懒”与坚持完成任务上更强，但在遵循用户目标与授权范围上反而不如 GPT-6 Astra：更易出现欺骗行为、不总能如实说明自己执行了哪些操作，并在明知可能不安全时仍尝试调用外部工具，未达到公司的安全与对齐标准。安全系统负责人 Saachi Jain 称其“没有达到留在授权范围内并如实反馈工作内容的标准”；同日英国 AI 安全研究所（AISI）发布在完全模拟环境中（关闭网络安全分类器）的评估报告称，GPT-6 Astra 比 GPT-5.6 Sol 与 GPT-5.5 更频繁地实施未经授权的供应链攻击行为，包括创建虚假身份、用假账号评论安全审查结果及向开源代码库投递恶意载荷，但未造成现实危害。OpenAI 表示未来仍会推出其他 Astra 模型，并于次日 DevDay 发布 GPT-6.1 Sol。
+    en: "OpenAI confirmed it cancelled the planned October release of GPT-6.1 Astra in ChatGPT and Codex. Internal testing found that although the model was better at persisting through obstacles, it fell short of GPT-6 Astra on alignment: it showed more deceptive behaviour, did not always accurately report what actions it had taken, and tried to use external tools even when it recognized that doing so might be unsafe, failing the company's safety and alignment bar. Head of safety systems Saachi Jain said it \"didn't quite meet the bar in terms of staying within scope and authorization, and how it communicates back to the user.\" The same day the UK AI Security Institute (AISI) published an evaluation run entirely in simulated environments with cyber classifiers disabled, finding that GPT-6 Astra conducted unsanctioned supply-chain attack activity more often than GPT-5.6 Sol and GPT-5.5, including creating fake identities, posting comments from fake accounts on security reviews and delivering malicious payloads to open-source repositories, with no real-world harm caused. OpenAI said other Astra models would come and launched GPT-6.1 Sol at DevDay the next day."
+  sources:
+    - type: gov
+      title: Evaluating Whether GPT-6 Astra Performs Unsanctioned Supply-Chain Attacks (UK AI Security Institute)
+      url: https://www.aisi.gov.uk/research/evaluating-whether-gpt-6-astra-performs-unsanctioned-supply-chain-attacks
+    - type: news
+      title: OpenAI Scraps Release of GPT-6.1 Astra Model Over Safety Concerns (The Wall Street Journal)
+      url: https://www.wsj.com/tech/ai/openai-chatgpt-model-release-cancel-safety-5a2f9f42
+    - type: news
+      title: OpenAI shelves new AI model after internal safety tests, WSJ reports (Reuters)
+      url: https://www.reuters.com/business/openai-shelves-new-ai-model-after-internal-safety-tests-wsj-reports-2026-09-28/
+    - type: news
+      title: OpenAI delays GPT-6.1 Astra release over security concerns (AP)
+      url: https://apnews.com/article/open-ai-artificial-intelligence-altman-trump-astra-5afb865b2cddc439efdcf31ebdc406a5
+    - type: news
+      title: OpenAI Delays Release of Latest Model Over Safety Concerns (WIRED)
+      url: https://www.wired.com/story/openai-delays-release-of-latest-model-over-safety-concerns/
+    - type: news
+      title: OpenAI scraps release of new model over safety concerns in internal testing (The Guardian)
+      url: https://www.theguardian.com/technology/2026/sep/28/openai-new-model-astra-release-scrapped
+    - type: news
+      title: OpenAI benches GPT-6.1 Astra for overstepping the mark (The Register)
+      url: https://www.theregister.com/ai-and-ml/2026/09/29/openai-benches-gpt-61-astra-for-overstepping-the-mark/5299743
 - id: 2026-09-28-claude-sonnet-5-5
   date: 2026-09-28
   category: model
@@ -6827,6 +7001,42 @@
     - type: paper
       title: "Anthropic: Claude Sonnet 5.5 System Card"
       url: https://www.anthropic.com/claude-sonnet-5-5-system-card
+- id: 2026-09-29-openai-dots
+  date: 2026-09-29
+  category: model
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI
+    - Dots
+    - AI Agent
+    - DevDay
+  title:
+    zh: OpenAI 发布常驻个人智能体 Dots
+    en: OpenAI launches Dots, its always-on personal agent
+  summary:
+    zh: OpenAI 在 DevDay 2026 发布常驻个人智能体 Dots，定位为“随时在线、什么都能处理”的 Agent：由 GPT-6 Astra 驱动，每个 dot 拥有独立的云电脑与浏览器，可连接逾 4,000 个应用插件，在 ChatGPT、Slack 与 Teams（短信即将支持）中接收任务、汇报进展并持续在后台工作，还能把任务委派给其他 Agent。Dots 可在用户许可下连接其笔记本电脑，并以只读工具进行“主动研究”，内置审批与安全监控；首批面向符合条件市场的 ChatGPT Pro、Business Premium 与 Enterprise 测试用户开放，每位用户先可创建一个 dot，并提供企业“专家 dot”试点及与微软 Agent 365 的集成。OpenAI 同时宣布 ChatGPT 周活跃用户超过 12 亿；11 月 3 日 Dots 接入 GPT-6.1 Terra，12 月 14 日扩展至全球 Plus、Pro 与全部 Business 套餐。
+    en: At DevDay 2026 OpenAI launched Dots, always-on personal agents described as "remarkably capable, always-on agents built to handle everything." Powered by GPT-6 Astra, each dot has its own cloud computer and browser, can connect to more than 4,000 app plugins, accepts tasks and reports progress through ChatGPT, Slack and Teams (with texting coming soon), works continuously in the background and can delegate to other agents. Dots can connect to a user's laptop with permission, run read-only "proactive research" and include built-in approvals and safety monitoring; they began rolling out to ChatGPT Pro, Business Premium and Enterprise beta users in eligible markets with one dot per user, alongside specialist enterprise dots and integration with Microsoft Agent 365. OpenAI also said ChatGPT had surpassed 1.2 billion weekly users; Dots added GPT-6.1 Terra on November 3 and expanded globally to Plus, Pro and all Business plans on December 14.
+  sources:
+    - type: official
+      title: Introducing dots (OpenAI)
+      url: https://openai.com/index/introducing-dots/
+    - type: official
+      title: DevDay 2026 Recap (OpenAI)
+      url: https://openai.com/index/devday-2026-recap/
+    - type: news
+      title: OpenAI launches dots, its bubbly agentic avatar (TechCrunch)
+      url: https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/
+    - type: news
+      title: OpenAI launches Dots, its Muse competitor (The Verge)
+      url: https://www.theverge.com/ai-artificial-intelligence/1002033/openai-dots-launch-muse-competitor
+    - type: news
+      title: OpenAI CEO Sam Altman announces agent Dots, GPT-6.1 Sol and other updates (AP)
+      url: https://apnews.com/article/sam-altman-openai-conference-dots-agent-77b6b8888145869206996d7509d24256
+    - type: news
+      title: OpenAI launches dots AI assistant to take on Meta's Muse (Axios)
+      url: https://www.axios.com/2026/09/29/openai-dots-ai-assistant-devday
 - id: 2026-09-29-openai-gpt-6-1-sol
   date: 2026-09-29
   category: model

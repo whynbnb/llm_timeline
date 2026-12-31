@@ -6164,6 +6164,39 @@
     - type: news
       title: OpenHands Raises $18.8M Series A to Bring Open-Source Cloud Coding Agents to Enterprises (Business Wire)
       url: https://www.businesswire.com/news/home/20251118768131/en/OpenHands-Raises-%2418.8M-Series-A-to-Bring-Open-Source-Cloud-Coding-Agents-to-Enterprises
+- id: 2025-11-19-warner-udio-settlement
+  date: 2025-11-19
+  category: policy
+  importance: 3
+  region: us
+  org: Warner Music Group, Udio
+  tags:
+    - 华纳音乐
+    - Udio
+    - AI 音乐
+    - 版权和解
+  title:
+    zh: 华纳音乐与 Udio 和解，将推出授权音乐平台
+    en: Warner Music settles with Udio and plans licensed AI music platform
+  summary:
+    zh: 华纳音乐集团（WMG）与 AI 音乐生成平台 Udio 宣布和解版权侵权诉讼，并达成涵盖录音与词曲出版的授权协议，将合作开发 Udio 的新一代授权 AI 音乐订阅服务，计划 2026 年上线；平台允许用户使用自愿参与的艺人声音与词曲作者作品制作混音、翻唱与新歌，并确保署名与报酬。Udio 现有封闭系统在过渡期继续提供访问；这是继 10 月环球音乐之后 Udio 与第二家主要唱片公司的和解，Sony Music 仍是唯一未与 Udio 和解的主要唱片公司。
+    en: Warner Music Group and AI music platform Udio announced a settlement of their copyright infringement lawsuit and a licensing agreement spanning WMG's recorded music and publishing businesses. They will build a new licensed AI music subscription service planned for 2026, letting users make remixes, covers and new songs using the voices and compositions of artists and songwriters who opt in, with credit and payment; Udio's current closed system continues during the transition. It was Udio's second settlement with a major label after Universal Music in October, leaving Sony Music as the only major label still litigating against Udio.
+  sources:
+    - type: official
+      title: Warner Music Group and Udio Collaborate to Build a New Licensed Music Creation Service (WMG)
+      url: https://www.wmg.com/news/warner-music-group-and-udio-collaborate-to-build-a-new-licensed-music-creation-service
+    - type: official
+      title: Udio with Warner Music Group (Udio Blog)
+      url: https://www.udio.com/blog/udio-warner
+    - type: news
+      title: Warner Music Group, Udio settle copyright case, plan new AI song creation platform (Reuters)
+      url: https://www.reuters.com/legal/litigation/warner-music-settles-with-ai-firm-udio-plans-joint-platform-2025-11-19/
+    - type: news
+      title: Warner Music settles copyright lawsuit with Udio, signs deal for AI music platform (TechCrunch)
+      url: https://techcrunch.com/2025/11/19/warner-music-settles-copyright-lawsuit-with-udio-signs-deal-for-ai-music-platform/
+    - type: news
+      title: Warner Music Settles With Udio, Signs Deal for AI Music Platform (Billboard)
+      url: https://www.billboard.com/pro/warner-music-settles-udio-deal-ai-music-platform/
 - id: 2025-11-19-eu-digital-omnibus-ai
   date: 2025-11-19
   category: policy
