@@ -1266,3 +1266,15 @@
       name: { zh: HappyShrimp 主线, en: HappyShrimp mainline }
       nodes:
         - { event: 2026-12-25-alibaba-happyshrimp-2-0, label: HappyShrimp 2.0 }
+
+- id: telegram-tinyasr
+  name: { zh: Telegram TinyASR 端侧语音模型, en: Telegram TinyASR on-device speech models }
+  org: Telegram
+  summary:
+    zh: Telegram 开源的端侧语音识别系列，INT4 Zipformer 模型覆盖 75 种语言与文字变体，每个语言包约 30–38 MiB，支持移动端、桌面与浏览器 WebAssembly。
+    en: Telegram's open on-device speech-recognition series, with INT4 Zipformer models covering 75 languages and script variants at 30–38 MiB per pack for mobile, desktop and browser WebAssembly.
+  tracks:
+    - id: main
+      name: { zh: TinyASR 主线, en: TinyASR mainline }
+      nodes:
+        - { event: 2026-12-29-telegram-tinyasr-apache, label: TinyASR }

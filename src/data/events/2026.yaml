@@ -8528,6 +8528,40 @@
     - type: official
       title: "Cognition at $78B: Building and Securing the World's Software (Cognition)"
       url: https://cognition.com/blog/cognition-at-78b
+- id: "2026-12-03-white-house-ai-auditor-deadlines"
+  date: "2026-12-03"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "The White House, SpaceX, Google, Meta, NVIDIA, OpenAI, Anthropic"
+  tags:
+    - "白宫协议"
+    - "外部审计"
+    - "AI 安全"
+    - "Super Intelligence Force"
+  title:
+    zh: "白宫工作组为六家 AI 公司设定审计与安全团队期限"
+    en: "White House task force sets year-end auditor and safety-team deadlines for six AI labs"
+  summary:
+    zh: "白宫“超级智能部队”工作组 12 月 3 日与《超级智能白宫协议》六家签署方 SpaceX、Google、Meta、NVIDIA、OpenAI、Anthropic 商定首批执行期限：各公司须在 12 月 31 日前组建内部模型安全监督团队、聘请独立外部审计或评估方，并公布网络安全、生物安全及防止模型越权访问系统等技术控制路线图；2027 年 1 月 31 日前须落实内部技术控制最低标准，并由独立董事会委员会开会审查合规情况；这些承诺仍属自愿性质，白宫声明未设违约处罚。前沿模型论坛 12 月 23 日称所有签署方已确认将在 12 月 31 日前指定内部保障团队并联合独立外部评估机构。"
+    en: "The White House Super Intelligence Force task force and the six signatories of the White House Accord on Super Intelligence—SpaceX, Google, Meta, NVIDIA, OpenAI and Anthropic—agreed on December 3 to the accord's first hard deadlines: by December 31 each company must form an internal team to monitor model safety, hire an independent external auditor or evaluator, and announce a roadmap and timeline for technical controls covering cybersecurity, biosecurity and preventing models from reaching into systems unexpectedly. By January 31, 2027, they are to have minimum internal standards for those controls in place and aim to convene an independent board committee to review compliance. The commitments remain voluntary with no penalties for missing dates; the Frontier Model Forum said on December 23 that all signatories had confirmed internal assurance teams and independent external assessors would be in place by December 31."
+  sources:
+    - type: "news"
+      title: "Trump AI task force sets first safety control deadlines for frontier labs (Semafor)"
+      url: "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs"
+    - type: "news"
+      title: "US administration officials met with signers of AI accord on Thursday (Reuters)"
+      url: "https://www.reuters.com/world/us-administration-officials-met-with-signers-ai-accord-thursday-2026-12-04"
+    - type: "news"
+      title: "AI labs agree to hire external safety auditors by 31 December (The Next Web)"
+      url: "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
+  details:
+    policy:
+      jurisdiction: "United States"
+      status: "voluntary"
+      effectiveDate: "2026-12-03"
+      note: "12 月 31 日前组建内部安全团队、聘请外部审计方并公布控制路线图；2027 年 1 月 31 日前落实最低标准与董事会审查；无违约处罚"
+
 - id: 2026-12-04-alibaba-qwen4-35b-a3b
   date: 2026-12-04
   category: opensource
@@ -9040,6 +9074,42 @@
     - type: news
       title: 字节跳动大模型业务ARR超500亿元 豆包工作日活1200万（财新）
       url: https://www.caixin.com/2026-12-16/102516060.html
+- id: "2026-12-16-ftc-google-gemini-coppa-1b"
+  date: "2026-12-16"
+  category: "policy"
+  importance: 5
+  region: "us"
+  org: "Federal Trade Commission, Google"
+  tags:
+    - "FTC"
+    - "COPPA"
+    - "Gemini"
+    - "儿童隐私"
+  title:
+    zh: "FTC 要求 Google 支付 10 亿美元和解儿童隐私指控"
+    en: "FTC requires Google to pay record $1B to settle children's privacy charges over Gemini"
+  summary:
+    zh: "美国联邦贸易委员会（FTC）12 月 16 日宣布与 Google 达成的拟议和解：Google 将支付创纪录的 10 亿美元民事罚款，以解决其违反《儿童在线隐私保护规则》（COPPA）及 FTC 法的指控——FTC 称 Google 自 2025 年 5 月 6 日起将 Gemini 聊天机器人对 13 岁以下受监管账户默认开启，当月底覆盖约 470 万美国儿童，2025 年 8 月 1 日起又对 K-12 学校账户默认开启，且未充分通知家长与学校或取得可验证的父母同意，搜索中的 Gemini 功能也无法由家长或学校关闭。拟议命令要求 Google 向 13 岁以下用户提供不含聊天机器人模式的搜索版本、为家长和学校提供可切换至无 Gemini 的 Google Search Web 模式的控制且不得因此加价或报复、提供 Gemini 开关、删除未经同意收集的儿童数据；Google 未承认或否认指控，命令须经北加州联邦法院批准。"
+    en: "The US Federal Trade Commission announced on December 16 a proposed settlement with Google under which Google will pay a record $1 billion civil penalty to resolve charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. The FTC alleged Google turned Gemini on by default for supervised accounts of children under 13 from May 6, 2025—reaching about 4.7 million US children by the end of that month—and from August 1, 2025 for K-12 school accounts, without adequately notifying parents and schools or obtaining verifiable parental consent, while Gemini-powered search features could not be disabled by parents or schools. The proposed order requires Google to offer under-13 users a search version without chatbot modes, give parents and schools a Google Search Web mode free of Gemini chat with no price increase or retaliation, provide controls to turn Gemini on and off, and delete children's data collected without consent. Google neither admitted nor denied the allegations; the order requires approval by a federal court in Northern California."
+  sources:
+    - type: "gov"
+      title: "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law (FTC)"
+      url: "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    - type: "gov"
+      title: "Proposed stipulated order: FTC v. Alphabet/Google (PDF)"
+      url: "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf"
+    - type: "news"
+      title: "Google to pay $1 billion, let schools opt out of AI in settlement with FTC (ABC News)"
+      url: "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911"
+    - type: "official"
+      title: "More choice and control over AI products for schools and families (Google)"
+      url: "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+  details:
+    policy:
+      jurisdiction: "United States"
+      status: "settlement"
+      note: "10 亿美元 COPPA 民事罚款为历史最高；拟议命令待北加州联邦法院批准；Google 未承认或否认指控"
+
 - id: "2026-12-17-mistral-5-flash-nano"
   date: "2026-12-17"
   category: "model"
@@ -9603,8 +9673,8 @@
     zh: "Anthropic 发布 Opus 5.6 与 Sonnet 5.6"
     en: "Anthropic releases Claude Opus 5.6 and Sonnet 5.6"
   summary:
-    zh: "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，价格与前代相同（每百万 token 输入/输出 4/20 美元与 2/10 美元），支持 100 万 token 上下文与 128K 输出、思考始终开启；Opus 5.6 在 FrontierCode 2.0 Main 得 57.6%、Terminal-Bench 4.1 得 73.0%，Artificial Analysis 智能指数 v5.1 得 65 分居首，Sonnet 5.6 分别为 52.1%、67.9% 和 59 分并成为 claude.ai 免费版默认模型；两款模型新增 Claude 3D Builds，可在指令下生成、修改并导出 3D 模型，合格付费计划在 12 月 21 日至 1 月 3 日享最高 2 倍用量；Anthropic 对生物、网络安全、密码学及 LLM 预训练研究启用更严格防护（Opus 5.6 会转交 Opus 5.5），并称 Opus 5.6 无防护时达到 RSP 的 CB-2 生物阈值，曾因此推迟发布。"
-    en: "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at their predecessors' prices—$4/$20 and $2/$10 per million input/output tokens—with a 1M-token context window, 128K output limit and always-on thinking; Opus 5.6 scores 57.6% on FrontierCode 2.0 Main and 73.0% on Terminal-Bench 4.1 and leads the Artificial Analysis Intelligence Index v5.1 at 65, while Sonnet 5.6 scores 52.1%, 67.9% and 59 respectively and becomes the default model on claude.ai's Free plan. Both support the new Claude 3D Builds for generating and refining 3D models from instructions, eligible paid plans get up to 2x usage from December 21 to January 3, and stronger safeguards redirect biology, cybersecurity, cryptography and LLM-pretraining requests to earlier models (Opus 5.5 for Opus 5.6); Anthropic said Opus 5.6 meets the RSP CB-2 biological threshold without safeguards and was delayed until protections were strengthened."
+    zh: "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，价格与前代相同（每百万 token 输入/输出 4/20 美元与 2/10 美元），支持 100 万 token 上下文与 128K 输出、思考始终开启；Opus 5.6 在 FrontierCode 2.0 Main 得 57.6%、Terminal-Bench 4.1 得 73.0%，Artificial Analysis 智能指数 v5.1 得 65 分居首，Sonnet 5.6 分别为 52.1%、67.9% 和 59 分并成为 claude.ai 免费版默认模型；两款模型新增 Claude 3D Builds，可在指令下生成、修改并导出 3D 模型，合格付费计划在 12 月 21 日至 1 月 3 日享最高 2 倍用量；Anthropic 对生物、网络安全、密码学及 LLM 预训练研究启用更严格防护（Opus 5.6 会转交 Opus 5.5），并称 Opus 5.6 无防护时达到 RSP 的 CB-2 生物阈值，曾因此推迟发布。Opus 5.6 还被 Anthropic 列为 Covered Model：自 12 月 21 日起，API、Claude Code、Amazon Bedrock、Google Cloud 与 Microsoft Foundry 等平台默认要求至少 30 天数据保留，零数据保留（ZDR）仅限符合 Legacy ZDR 资格或采用 Enterprise Frontier Safeguards 的企业，消费者版不受影响。"
+    en: "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at their predecessors' prices—$4/$20 and $2/$10 per million input/output tokens—with a 1M-token context window, 128K output limit and always-on thinking; Opus 5.6 scores 57.6% on FrontierCode 2.0 Main and 73.0% on Terminal-Bench 4.1 and leads the Artificial Analysis Intelligence Index v5.1 at 65, while Sonnet 5.6 scores 52.1%, 67.9% and 59 respectively and becomes the default model on claude.ai's Free plan. Both support the new Claude 3D Builds for generating and refining 3D models from instructions, eligible paid plans get up to 2x usage from December 21 to January 3, and stronger safeguards redirect biology, cybersecurity, cryptography and LLM-pretraining requests to earlier models (Opus 5.5 for Opus 5.6); Anthropic said Opus 5.6 meets the RSP CB-2 biological threshold without safeguards and was delayed until protections were strengthened. Anthropic also designated Opus 5.6 a Covered Model: since December 21 it carries a 30-day minimum data-retention requirement by default on the API, Claude Code, Amazon Bedrock, Google Cloud and Microsoft Foundry, with zero data retention available only to eligible Legacy ZDR enterprises or through Enterprise Frontier Safeguards; consumer plans are unaffected."
   sources:
     - type: "official"
       title: "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
@@ -9612,6 +9682,12 @@
     - type: "official"
       title: "Claude Opus 5.6 and Claude Sonnet 5.6 System Card"
       url: "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+    - type: "official"
+      title: "Claude Opus 5.6 and data retention (Anthropic changelog)"
+      url: "https://claude.com/changelog/claude-opus-5-6-data-retention"
+    - type: "official"
+      title: "Covered Models (Anthropic Help Center)"
+      url: "https://support.claude.com/en/articles/15425695-covered-models"
   details:
     model:
       contextWindow: 1000000
@@ -11106,6 +11182,56 @@
       jurisdiction: "Singapore"
       status: "filed"
       note: "两项指控涉及 576 台英伟达 H800 服务器，价值约 1.6184 亿美元；案件展期至 2027-02-22"
+- id: "2026-12-28-openai-codex-cloud-ios-previews"
+  date: "2026-12-28"
+  category: "model"
+  importance: 3
+  region: "us"
+  org: "OpenAI"
+  tags:
+    - "Codex Cloud"
+    - "iOS"
+    - "ChatGPT"
+    - "应用预览"
+  title:
+    zh: "OpenAI Codex Cloud 支持 iPhone/iPad 应用预览"
+    en: "OpenAI Codex Cloud adds live iPhone and iPad app previews"
+  summary:
+    zh: "OpenAI 12 月 28 日为 Codex Cloud 增加 iPhone 与 iPad 应用实时预览：ChatGPT Plus、Pro、Business 订阅用户在 Codex Cloud 中描述想要的应用后，Codex 会在 OpenAI 托管计算机上生成代码并提供私有预览链接，用户可在浏览器中直接操作界面并回到同一对话继续修改，无需在 Mac 上配置 Xcode；预览不会把应用安装到设备，构建、签名并安装原生应用仍需 Mac 与 Xcode，Android 与 Apple Watch 预览暂不支持。"
+    en: "OpenAI added live iPhone and iPad app previews to Codex Cloud on December 28: ChatGPT Plus, Pro and Business subscribers with Codex Cloud access describe the app they want, Codex writes it on OpenAI-managed computers and returns a private link that opens an interactive preview in the browser alongside the chat, with no Mac or Xcode setup required for previewing. Opening the link does not install the app, and building, signing and installing the native app still requires a Mac with Xcode; Android and Apple Watch previews are not supported."
+  sources:
+    - type: "official"
+      title: "Using Codex Cloud: Preview an iPhone or iPad app (OpenAI Help Center)"
+      url: "https://help.openai.com/en/articles/20001545-using-codex-cloud"
+    - type: "news"
+      title: "OpenAI's Codex Cloud adds support for live app previews on iPhones and iPads (SiliconANGLE)"
+      url: "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads"
+
+- id: "2026-12-28-rtx-5090-korea-smuggling"
+  date: "2026-12-28"
+  category: "compute"
+  importance: 3
+  region: "kr"
+  org: "NVIDIA"
+  tags:
+    - "RTX 5090"
+    - "出口管制"
+    - "走私"
+    - "韩国"
+  title:
+    zh: "韩版 RTX 5090 流入华强北，韩国售价最高 1600 万韩元"
+    en: "Korean-market RTX 5090 cards surface in Shenzhen as prices hit KRW 16M"
+  summary:
+    zh: "韩国《电子新闻》（ETNews）12 月 28 日报道，带有韩国官方进口商正品认证贴纸的 NVIDIA RTX 5090 整卡出现在深圳华强北电子市场，被怀疑经香港走私进入中国；由于美国对华出口管制使 RTX 5090D 与后续削减显存的 RTX 5090D v2 自 2026 年 5 月后也无法正式进入中国，RTX 5090 成为受限 AI 加速器之外的替代选择。报道称韩国国内新卡价格从 2026 年上半年的约 540 万韩元涨至 12 月 28 日的最高约 1600 万韩元（约 1.2 万美元），二手价 900 万至 1300 万韩元；走私者拆下散热器、将 GPU 与显存所在的 PCB 作为普通电子零件出口后在华强北重组或改装为 AI 服务器涡轮卡，并通过多人携带或小包快递分散出境。"
+    en: "South Korea's Electronic Times (ETNews) reported on December 28 that Nvidia RTX 5090 cards bearing authenticity stickers from authorised South Korean importers had appeared in Shenzhen's Huaqiangbei electronics market, suspected of being smuggled via Hong Kong. With US export controls blocking official sales of the RTX 5090D and later the reduced-memory RTX 5090D v2 to China after May 2026, the RTX 5090 has become an alternative for Chinese buyers unable to obtain restricted AI accelerators. ETNews said Korean new-card prices rose from about KRW 5.4 million in the first half of 2026 to up to around KRW 16 million (about $12,000) on December 28, with used cards at KRW 9–13 million; smugglers reportedly remove coolers, export the GPU-and-memory PCBs as general electronic parts, then reassemble them or convert them into AI-server blower cards in Huaqiangbei, using couriers and small parcels to split shipments."
+  sources:
+    - type: "news"
+      title: "Nvidia RTX 5090 graphics cards bound for South Korea diverted to China (Electronic Times)"
+      url: "https://en.etnews.com/20261229200005"
+    - type: "news"
+      title: "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 (Tom's Hardware)"
+      url: "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers"
+
 - id: "2026-12-28-wyoming-ai-cyber-emergency"
   date: "2026-12-28"
   category: "policy"
@@ -11182,8 +11308,8 @@
     zh: "Google 披露 Gemini 4 两款模型代码在测试环境被窃"
     en: "Google says attacker copied code from Gemini 4 Hydrogen and Carbon in test breach"
   summary:
-    zh: "Google 12 月 29 日披露，攻击者在 12 月 24 日至 25 日利用与员工凭证相关的漏洞进入一个独立云测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 特定版本的代码副本；Google 表示已阻断访问，未发现模型篡改、内部人员参与或客户、用户及训练数据被访问，也未说明模型权重是否外泄，Alphabet 同日按 Item 1.05 向 SEC 提交 8-K。Google 称知晓针对自身与其他 AI 公司的多起代码窃取或蒸馏尝试，正配合执法部门调查。"
-    en: "Google disclosed on December 29 that an attacker exploited a vulnerability involving an employee credential to enter a standalone cloud testing environment on December 24–25 and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google said it blocked access and found no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, but did not say whether model weights were taken; Alphabet filed a Form 8-K with the SEC under Item 1.05 the same day. Google said it has seen numerous attempts to access, distil or exfiltrate AI model code from itself and other AI companies and is working with law enforcement."
+    zh: "Google 12 月 29 日披露，攻击者在 12 月 24 日至 25 日利用与员工凭证相关的漏洞进入一个独立云测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 特定版本的代码副本；Google 表示已阻断访问，未发现模型篡改、内部人员参与或客户、用户及训练数据被访问，也未说明模型权重是否外泄，Alphabet 同日按 Item 1.05 向 SEC 提交 8-K。Google 称知晓针对自身与其他 AI 公司的多起代码窃取或蒸馏尝试，正配合执法部门调查。据 The Verge 与《金融时报》12 月 31 日报道，FBI 已就该代码窃取事件展开刑事调查，Google 正协助调查。"
+    en: "Google disclosed on December 29 that an attacker exploited a vulnerability involving an employee credential to enter a standalone cloud testing environment on December 24–25 and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google said it blocked access and found no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, but did not say whether model weights were taken; Alphabet filed a Form 8-K with the SEC under Item 1.05 the same day. Google said it has seen numerous attempts to access, distil or exfiltrate AI model code from itself and other AI companies and is working with law enforcement. The Verge and the Financial Times reported on December 31 that the FBI has opened a criminal investigation into the code theft and Google is assisting."
   sources:
     - type: "official"
       title: "Unauthorized exfiltration from a testing environment (Google)"
@@ -11194,6 +11320,9 @@
     - type: "news"
       title: "Google says hackers stole code linked to Gemini AI models over Christmas (The Guardian)"
       url: "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+    - type: "news"
+      title: "FBI investigates theft of code from Google's Gemini models (The Verge)"
+      url: "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
 - id: "2026-12-29-us-house-ai-ceo-hearing"
   date: "2026-12-29"
   category: "policy"
@@ -11445,6 +11574,84 @@
     - type: "news"
       title: "Google expects to match Nvidia on AI chip volume in 2027, Reuters reports (The Next Web)"
       url: "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027"
+
+- id: "2026-12-29-tencent-xiaoyuan-beta"
+  date: "2026-12-29"
+  category: "model"
+  importance: 4
+  region: "cn"
+  org: "Tencent"
+  tags:
+    - "腾讯"
+    - "小元"
+    - "Personal Agent"
+    - "邀请制内测"
+  title:
+    zh: "腾讯推出个人 AI 助手“小元”：接入微信小程序，邀请制内测"
+    en: "Tencent launches Xiaoyuan personal AI assistant with all WeChat mini programs in invite-only beta"
+  summary:
+    zh: "腾讯元宝团队推出的个人 AI 助手“小元”12 月 25 日上架苹果中国区 App Store、12 月 29 日登陆华为、小米、vivo 等安卓应用商店，目前仍需邀请码；与侧重对话的元宝不同，小元定位为能替用户办事的个人智能体：接入全量微信小程序及美团、京东、微信生活缴费、腾讯会议、企业微信、QQ 音乐、腾讯文档、钉钉、飞书、抖音等服务，可点外卖、订座、叫车、选航班、查会议纪要，并能用用户号码代为拨打客服电话、在通话中转写并发送录音；它还能在共享屏幕时逐步指导操作，与元宝共用账号并同步记忆，但暂不能读取个人微信聊天，关键下单与拨号操作需用户逐次确认。"
+    en: "Xiaoyuan, a personal AI assistant from Tencent's Yuanbao team, launched on the Chinese App Store on December 25 and on Huawei, Xiaomi, vivo and other Android stores on December 29, still requiring an invite code. Unlike the chat-focused Yuanbao, Xiaoyuan is positioned as an agent that completes tasks: it connects to all WeChat mini programs plus Meituan, JD, WeChat utilities, Tencent Meeting, WeCom, QQ Music, Tencent Docs, DingTalk, Feishu and Douyin for food delivery, restaurant booking, ride hailing, flight selection and meeting-minutes lookup, and can place customer-service calls with the user's number, transcribe them and send the recording back. It also guides users step by step while screen sharing, shares an account and memory with Yuanbao, cannot yet read personal WeChat chats, and requires confirmation for orders and calls."
+  sources:
+    - type: "official"
+      title: "小元｜你的大小事，小元当回事（腾讯官方）"
+      url: "https://xy.tencent.com/"
+    - type: "news"
+      title: "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅（IT之家）"
+      url: "https://www.ithome.com/1/049/362.htm"
+    - type: "news"
+      title: "元宝之后，腾讯推出“小元”，个人AI助手赛道再变拥挤（21世纪经济报道）"
+      url: "https://www.21jingji.com/article/20261230/herald/4674327001e767be1a4ee5de454c8029.html"
+
+- id: "2026-12-29-telegram-tinyasr-apache"
+  date: "2026-12-29"
+  category: "opensource"
+  importance: 3
+  region: "global"
+  org: "Telegram"
+  tags:
+    - "TinyASR"
+    - "语音识别"
+    - "端侧模型"
+    - "Apache-2.0"
+  title:
+    zh: "Telegram 将 TinyASR 改为 Apache 2.0"
+    en: "Telegram relicenses TinyASR under Apache 2.0: on-device ASR in 75 languages"
+  summary:
+    zh: "Telegram 12 月 29 日将端侧语音识别库 TinyASR 及其 INT4 Zipformer 模型从 GPL-3.0 改为 Apache 2.0 许可，允许闭源应用免费集成；TinyASR 覆盖 75 种语言与文字变体，每个语言包约 30–38 MiB（加载约占 120 MiB 内存），提供移动端、桌面与浏览器 WebAssembly 版本，支持流式转写与更高精度的分段二次识别、标点、词级时间戳、Silero VAD 与语种识别（tinylid，78 种语言，约 4 MiB）；官方基准显示 M5 Pro 上约 155 倍实时、单线程 WebAssembly 约 65 倍实时，创始人 Pavel Durov 称其登上 Hugging Face 全站趋势第一。"
+    en: "Telegram relicensed its TinyASR on-device speech recognition library and INT4 Zipformer models from GPL-3.0 to Apache 2.0 on December 29, allowing closed-source apps to bundle them for free. TinyASR covers 75 languages and script variants with 30–38 MiB per model (about 120 MiB RAM), runs on mobile, desktop and in browsers via WebAssembly, and offers streaming transcription plus a more accurate chunked second pass, punctuation, word timestamps, Silero VAD and spoken-language identification via tinylid (78 languages, about 4 MiB). Telegram's benchmarks show about 155x realtime on an M5 Pro and about 65x on single-threaded WebAssembly; founder Pavel Durov said it reached No. 1 trending across all of Hugging Face."
+  sources:
+    - type: "repo"
+      title: "dkaraush/tinyasr: lightweight on-device speech recognition (GitHub)"
+      url: "https://github.com/dkaraush/tinyasr"
+    - type: "repo"
+      title: "TelegramMessenger/TinyASR (Hugging Face)"
+      url: "https://huggingface.co/TelegramMessenger/TinyASR"
+    - type: "news"
+      title: "Telegram Relicenses TinyASR and Its Models Under Apache 2.0 (Unite.AI)"
+      url: "https://www.unite.ai/telegram-relicenses-tinyasr-and-its-models-under-apache-2-0"
+
+- id: "2026-12-29-aws-ai-chip-discount-exclusion"
+  date: "2026-12-29"
+  category: "compute"
+  importance: 3
+  region: "us"
+  org: "Amazon Web Services"
+  tags:
+    - "AWS"
+    - "Capacity Blocks"
+    - "Vera Rubin"
+    - "云折扣"
+  title:
+    zh: "AWS 将 AI 芯片预订排除在协商折扣之外"
+    en: "AWS excludes new AI chip bookings from negotiated discounts"
+  summary:
+    zh: "据 The Register 与 The Next Web 12 月 29 日报道，AWS 将新增的 Capacity Blocks 与 Flexible Training Plans 加入不适用企业协商折扣的服务清单，云经济学家 Corey Quinn 发现 AWS 悄然修改了相关页面；AWS 自 12 月 1 日起通过 Capacity Blocks 出租 NVIDIA Vera Rubin 芯片，最大的 72 芯片系统每小时 2,082.96 美元（约每周 35 万美元），Quinn 估算若客户原有 15% 折扣，每个系统每周将多付约 5.25 万美元；AWS 未就该调整发布公告或回应，Quinn 将其归因于 NVIDIA 芯片需求强劲、云厂商缺乏打折动力。"
+    en: "The Register and The Next Web reported on December 29 that AWS added its new Capacity Blocks and Flexible Training Plans to the list of services excluded from negotiated enterprise discounts, after cloud economist Corey Quinn noticed the change on an AWS page. AWS began renting Nvidia Vera Rubin chips through Capacity Blocks on December 1; a largest 72-chip system costs $2,082.96 per hour, or about $350,000 a week. Quinn estimated that a customer with an example 15% discount would pay about $52,500 more per system per week; AWS issued no announcement or response, and Quinn attributed the exclusion to strong Nvidia chip demand leaving cloud providers little reason to discount."
+  sources:
+    - type: "news"
+      title: "AWS discounts new AI chip bookings: Capacity Blocks (The Next Web)"
+      url: "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks"
 
 - id: "2026-12-30-alibaba-qwen-image-3-5"
   date: "2026-12-30"
@@ -11815,3 +12022,82 @@
     - type: "official"
       title: "A Blueprint for Specialized Intelligence (Benchling)"
       url: "https://www.benchling.com/blog/a-blueprint-for-specialized-intelligence"
+- id: "2026-12-30-korea-ai-agent-call-guidelines"
+  date: "2026-12-30"
+  category: "policy"
+  importance: 3
+  region: "kr"
+  org: "Ministry of the Interior and Safety, Ministry of Employment and Labor, Ministry of Science and ICT"
+  tags:
+    - "韩国"
+    - "AI Agent"
+    - "公共呼叫中心"
+    - "劳动保护"
+  title:
+    zh: "韩国发布 AI 智能体电话咨询指南：可挂断重复来电"
+    en: "South Korea issues emergency guidelines letting public call centres hang up on AI agents"
+  summary:
+    zh: "韩国行政安全部、雇佣劳动部、科学技术信息通信部等五部门 12 月 30 日联合发布《公共领域 AI 智能体电话咨询紧急指南》，允许公共机构呼叫中心工作人员在以下情形限制或结束通话：AI 助手未表明 AI 身份、未说明委托人及事由，同一用户的 AI 智能体就同一问题来电三次以上，通话过长或持续无关提问，以及转述辱骂、威胁、性骚扰或持续叹气、使用非敬语等行为；涉及个人信息与身份核验的咨询原则上不予回答，只处理法规、办事流程等简单咨询，但灾害、安全事故、传染病等紧急报警优先受理。政府称主要个人 AI 智能体服务周活跃用户从 10 月约 2.3 万增至 12 月约 117 万（约 50 倍），指南自 2027 年 1 月初施行，并规定不得因正当限制或结束通话处罚咨询员。"
+    en: "Five South Korean ministries including the Interior and Safety, Employment and Labor, and Science and ICT ministries issued emergency guidelines on December 30 allowing public call-centre staff to restrict or end calls from AI agents in defined cases: when the agent fails to identify itself as AI or state whom it represents and why it is calling, when the same user's agent calls three or more times about the same issue, when calls drag on or continue with irrelevant questions, or when the agent relays abuse, threats, sexual harassment, persistent sighing or rude language. Inquiries involving personal information or identity verification are generally not answered, while simple questions on regulations and procedures are handled and emergency reports involving disasters, accidents or infectious disease are accepted first. The government said weekly users of major personal AI agent services rose about 50-fold from some 23,000 in October to about 1.17 million in December; the guidelines take effect in early January 2027 and bar penalties against staff who legitimately limit or end calls."
+  sources:
+    - type: "news"
+      title: "S. Korea crafts guidelines to protect public call center workers from disruptive AI callers (Yonhap)"
+      url: "https://en.yna.co.kr/view/AEN20261230004800315"
+    - type: "news"
+      title: "Sorry, AI. Korea says humans can hang up (The Korea Herald)"
+      url: "https://www.koreaherald.com/article/10984488"
+    - type: "news"
+      title: "Public Call Center Agents Can Hang Up on AI Callers Under New Rules (Seoul Economic Daily)"
+      url: "https://en.sedaily.com/society/2026/12/30/public-call-center-agents-can-hang-up-on-ai-callers-under"
+  details:
+    policy:
+      jurisdiction: "South Korea"
+      status: "guidelines"
+      note: "2026-12-30 发布，拟于 2027 年 1 月初施行；允许咨询员对重复、超时、未表明 AI 身份及辱骂的 AI 智能体来电限制或挂断"
+
+- id: "2026-12-30-vllm-omni-cloud-tpu-backend"
+  date: "2026-12-30"
+  category: "opensource"
+  importance: 3
+  region: "us"
+  org: "Google, vLLM Project"
+  tags:
+    - "vLLM-Omni"
+    - "Cloud TPU"
+    - "TPU v7x"
+    - "扩散模型"
+  title:
+    zh: "vLLM-Omni 新增 Cloud TPU 后端"
+    en: "Google and vLLM launch Cloud TPU backend for vLLM-Omni"
+  summary:
+    zh: "Google 与 vLLM 团队 12 月 30 日发布 vLLM-Omni 的 Cloud TPU 后端 vllm-omni-torchtpu 0.34.0，使图像与视频生成模型无需修改模型代码即可运行在 TPU v7x（Ironwood）上；首个版本支持 FLUX、Qwen-Image、Wan 与 LTX-2 四个模型家族的扩散推理，使用 Pallas attention 内核与可选编译，支持张量并行、CFG 并行、Ulysses 序列并行与 Ring attention，单主机最多扩展至 8 颗 TPU v7x，暂不支持多主机部署，后续计划支持 MiniMax-H3、HunyuanVideo 1.5 与语音模型。"
+    en: "Google and the vLLM team released vllm-omni-torchtpu 0.34.0 on December 30, a Cloud TPU backend for vLLM-Omni that runs image and video generation models on TPU v7x (Ironwood) without changing model code. The first release supports diffusion inference for FLUX, Qwen-Image, Wan and LTX-2 using Pallas attention kernels and optional compilation, with tensor, CFG, Ulysses sequence and ring-attention parallelism scaling to up to eight TPU v7x devices on one host; multi-host serving is not yet supported, and MiniMax-H3, HunyuanVideo 1.5 and speech models are planned next."
+  sources:
+    - type: "official"
+      title: "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation (vLLM Blog)"
+      url: "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu"
+    - type: "repo"
+      title: "vllm-project/vllm-omni-torchtpu v0.34.0 (GitHub)"
+      url: "https://github.com/vllm-project/vllm-omni-torchtpu/tree/releases/v0.34.0"
+
+- id: "2026-12-31-anthropic-claude-mac-chat-titles-sift"
+  date: "2026-12-31"
+  category: "policy"
+  importance: 3
+  region: "us"
+  org: "Anthropic"
+  tags:
+    - "Claude"
+    - "隐私"
+    - "Sift"
+    - "聊天标题"
+  title:
+    zh: "研究员称 Claude Mac 版向 Sift 发送聊天标题"
+    en: "Researcher says Claude's Mac app sent chat titles to fraud-detection firm Sift"
+  summary:
+    zh: "AI 研究员 David Bellamy 12 月 31 日表示，Claude macOS 应用向欺诈检测公司 Sift 发送了私密聊天的明文标题（包括涉及个人健康咨询的标题）及账户 ID、页面地址与 Mac 设备信息；他公开了一份 9 月 11 日的请求样本，其中指向 anthropic.com 的请求附带由 Sift 签发的安全证书，并称在自己的 Mac 上发现数百次发往 Sift 的后台请求，但未说明其中多少次含聊天标题。Anthropic 的供应商名单列有 Sift 用于“欺诈与滥用检测”，隐私政策未点名 Sift 或聊天标题；另一用户检查 9 月 27 日至 12 月 30 日的 14 次请求称 12 月请求不含私人聊天标题，Anthropic 与 Sift 均未公开回应；此事与已关闭的 Umber Finch 设备检查无关。"
+    en: "AI researcher David Bellamy said on December 31 that Claude's macOS app sent plaintext titles of private chats—including titles describing personal health queries—along with an account ID, page address and Mac details to fraud-detection company Sift. He published one saved request from September 11 whose anthropic.com address carried a security certificate issued to Sift, and said he found hundreds of background requests to Sift on his Mac without saying how many contained chat titles. Anthropic's supplier list names Sift for 'fraud and abuse detection' but its privacy policy does not mention Sift or chat titles; another user who checked 14 Sift requests from September 27 to December 30 said the December requests contained no private chat titles. Anthropic and Sift had no public response, and the finding is separate from the discontinued Umber Finch device check."
+  sources:
+    - type: "news"
+      title: "Claude's Mac app sent chat titles to an outside firm, researcher says (The Next Web)"
+      url: "https://thenextweb.com/news/claude-chat-titles-sift-mac-app-bellamy"
