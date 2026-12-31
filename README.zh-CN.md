@@ -13,13 +13,13 @@
 
 ## 数据概览
 
-**1132 条事件 · 2346 条来源链接 · 83% 为一手资料**（截至 2026-12-31）· **82 条数学成就**（AI 自主 49 · 人机协作 10 · AI 辅助 7 · 工具与评测 16）
+**1132 条事件 · 2352 条来源链接 · 83% 为一手资料**（截至 2026-12-31）· **82 条数学成就**（AI 自主 49 · 人机协作 10 · AI 辅助 7 · 工具与评测 16）
 
 - **年份：** 2023（122）· 2024（187）· 2025（279）· 2026（449）· 1986–2022 历史奠基（95）
 - **分类：** 模型与产品 452 · 研究与论文 157 · 开源与工具 199 · 融资与商业 134 · 政策与安全 128 · 算力与硬件 62
 - **地区：** 美国 652 · 中国 354 · 英国 51 · 欧盟 30 · 全球 21 · 加拿大 8 · 韩国 9 · 印度 3 · 日本 4
-- **来源：** 官方博客/公告 1216 · 论文 236 · 代码仓库 298 · 媒体报道 411 · 政府与监管文件 142 · 交易所文件 43
-- **重点覆盖：** Google / DeepMind、OpenAI、Anthropic、Meta、DeepSeek、xAI（Grok）、月之暗面（Kimi）、MiniMax、智谱（GLM）、小米（MiMo）、阿里（Qwen 通义千问）、腾讯（混元 Hy）、百度（文心 ERNIE），以及 Cohere、Perplexity、Thinking Machines Lab、Sakana AI、Sarvam AI、Scale AI 与视频和图像生成（Sora、Veo、Midjourney、FLUX、Runway、Seedance、Seedream、Kling、Wan、Vidu）—— 2023–2026 全部模型版本与关键事件
+- **来源：** 官方博客/公告 1219 · 论文 237 · 代码仓库 298 · 媒体报道 411 · 政府与监管文件 144 · 交易所文件 43
+- **重点覆盖：** Google / DeepMind、OpenAI、Anthropic、Meta、DeepSeek、xAI（Grok）、月之暗面（Kimi）、MiniMax、智谱（GLM）、小米（MiMo）、阿里（Qwen 通义千问）、腾讯（混元 Hy）、百度（文心 ERNIE），以及 Cohere、Perplexity、Thinking Machines Lab、Sakana AI、Sarvam AI、Scale AI 与视频和图像生成（Sora、Veo、Midjourney、FLUX、Runway、Seedance、Seedream、Kling、Wan、Vidu）—— 2023–2026 主要模型版本与关键事件
 - **编码 Agent 与 IDE：** 官方里程碑覆盖 OpenAI、Anthropic、Google、GitHub、AWS、JetBrains 与 Replit（Operator、deep research、ChatGPT agent、Agents SDK、MCP、Claude Code 及网页版/Agent Teams、Codex CLI、Symphony、GitHub Copilot CLI / coding agent / Agent HQ、Cursor 2.0 / 3 / CLI、Kiro、Junie、Replit Agent 3、Antigravity 2.0 / CLI、A2A），第三方工具收录 Aider、LangChain、AutoGPT、Cline、OpenHands、Goose、Devin 2.0、Windsurf、Warp、Roo Code、Kilo Code、Continue、Conductor、Dify、Coze、OpenCode、Orca、T3 Code、Pi、Amp、Crush、Mistral Vibe、Herdr、Trae 2.0 / SOLO、Qoder、Kimi CLI / Kimi Code、Factory Droid 等，并覆盖 ACP 协议/注册表、编码 Agent 安全事件（Claude Code npm 源码泄漏、Cline CLI 与 Tensorlake npm 攻击）以及 ChatGPT / Claude 桌面端、Open WebUI、LobeChat、Cherry Studio、Chatbox 等 Chat 客户端
 - **个人与办公 Agent：** 腾讯 WorkBuddy（上线、全球化、企业版、Buddy One 与 90 亿次任务）、QClaw（全量公测与停运）、Marvis（操作系统级助手与四大 AI 管家），阿里 QoderWork、千问办公 2.0 与千问 Personal Agent，字节跳动豆包工作（发布、日活 800 万 / 企业 ARR 20 亿元、日活 1200 万 / 飞书与豆包工作 ARR 65 亿元）、百度搭子，智谱 AutoGLM 1.0 / 2.0 / 开源，Kimi OK Computer 与 Kimi Work，以及扣子空间、OpenClaw 转入基金会与 Peter Steinberger 加入 OpenAI
 - **手机与系统级 Agent：** 豆包手机助手与努比亚 M153 / NaviX Ultra（技术预览、微信与银行风控调整、消费者版与 SAEP、155 款应用拒绝 GUI 自动化、2026 年 12 月系统级智能体下线），微信与手机厂商的 A2A 合作，华为 HarmonyOS 7 / 小艺、荣耀 MagicOS 11 Agent Harness、阶跃 STEPX Neo，以及工信部智能体终端进网管理与应用调用声明规则

@@ -71,8 +71,8 @@
     zh: 微软宣布与 OpenAI 延长多年期合作并追加数十亿美元投资
     en: Microsoft extends OpenAI partnership with multibillion-dollar investment
   summary:
-    zh: 微软宣布通过多年期、数十亿美元（multiyear, multibillion-dollar）投资延长与 OpenAI 的合作，覆盖 AI 超级计算与研究，Azure 继续作为 OpenAI 独家云服务商；多家媒体随后报道本轮投资规模约为 100 亿美元。
-    en: Microsoft announced a multiyear, multibillion-dollar investment (widely reported at about $10 billion) extending its partnership with OpenAI across AI supercomputing and research, with Azure remaining OpenAI's exclusive cloud provider.
+    zh: 2023 年 1 月 23 日，微软宣布通过多年期、数十亿美元投资延长与 OpenAI 的合作，这是双方长期合作的第三阶段，覆盖 AI 超级计算与研究，并使双方可各自独立商业化由此产生的先进 AI 技术。Azure 继续作为 OpenAI 独家云服务商，为其研究、产品与 API 的全部工作负载提供算力；微软将把 OpenAI 模型部署到消费级与企业级产品及 Azure OpenAI 服务中。多家媒体随后报道本轮投资规模约为 100 亿美元。
+    en: On January 23, 2023, Microsoft announced the third phase of its long-term partnership with OpenAI through a multiyear, multibillion-dollar investment extending their collaboration across AI supercomputing and research and letting each company independently commercialize the resulting advanced AI technologies. Azure remains OpenAI's exclusive cloud provider for all workloads across research, products and API services; Microsoft will deploy OpenAI's models across its consumer and enterprise products and Azure OpenAI Service. Media reports later put the investment at about $10 billion.
   sources:
     - type: official
       title: Microsoft and OpenAI extend partnership
@@ -596,7 +596,7 @@
     zh: 科大讯飞发布讯飞星火认知大模型
     en: iFlytek Launches Spark Cognitive LLM
   summary:
-    zh: 科大讯飞在合肥发布讯飞星火认知大模型，展示文本生成、语言理解、知识问答、逻辑推理、数学能力、代码能力、数学、代码与多模态 7 大能力，并称中文文本生成、知识问答、数学等 3 项已超越 ChatGPT；同步发布教育、办公、汽车、数字员工四大行业应用成果。
+    zh: 科大讯飞在合肥发布讯飞星火认知大模型，展示文本生成、语言理解、知识问答、逻辑推理、数学能力、代码能力与多模态 7 大能力，并称中文文本生成、知识问答、数学等 3 项已超越 ChatGPT；同步发布教育、办公、汽车、数字员工四大行业应用成果。
     en: "iFlytek launched its Spark Cognitive LLM in Hefei, demonstrating 7 capabilities spanning text generation, language understanding, knowledge Q&A, reasoning, math, coding and multimodality. The company said it already surpassed ChatGPT in 3 areas: Chinese text generation, knowledge Q&A and math, and announced applications for education, office, automotive and digital-employee scenarios."
   sources:
     - type: official
@@ -1333,12 +1333,15 @@
     zh: 阿里云开源通义千问70亿参数模型 Qwen-7B
     en: Alibaba Cloud Open-Sources 7B Qwen Model
   summary:
-    zh: 阿里云开源通义千问70亿参数模型 Qwen-7B，基于2.4万亿 tokens 中英文数据预训练，支持最高32K上下文与工具调用；这是通义千问系列首个开源模型，此后阿里陆续开源14B、72B及多模态版本。
-    en: Alibaba Cloud open-sourced Qwen-7B, a 7-billion-parameter model pre-trained on 2.4 trillion tokens of Chinese and English data with up to 32K context and tool-use capabilities. It was the first open-weight model in the Qwen family, later expanded to 14B, 72B and multimodal variants.
+    zh: 阿里云开源通义千问 70 亿参数模型 Qwen-7B 及对话版，初始版本基于 2.2 万亿 tokens 中英文数据预训练、上下文 2048；同年 9 月更新版扩至 2.4 万亿 tokens 与 8K 上下文，后续进一步支持 32K 上下文与工具调用。这是通义千问首个开源模型，此后阿里陆续开源 14B、72B 及多模态版本。
+    en: Alibaba Cloud open-sourced Qwen-7B and its chat version, a 7-billion-parameter model initially pre-trained on 2.2 trillion tokens of Chinese and English data with a 2,048-token context; a September 2023 update raised this to 2.4 trillion tokens and 8K context, and later releases added 32K context and tool use. It was the first open-weight model in the Qwen family, later expanded to 14B, 72B and multimodal variants.
   sources:
     - type: repo
       title: "QwenLM/Qwen: The official repo of Qwen (通义千问) chat & pretrained large language model (GitHub)"
       url: https://github.com/QwenLM/Qwen
+    - type: paper
+      title: "Qwen Technical Report (arXiv:2309.16609)"
+      url: https://arxiv.org/abs/2309.16609
 - id: 2023-08-09-anthropic-claude-instant-1-2
   date: 2023-08-09
   category: model

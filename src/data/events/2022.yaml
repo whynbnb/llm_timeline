@@ -490,8 +490,8 @@
     zh: "AlphaCode 登《Science》：Codeforces 进前 54.3%"
     en: "DeepMind's AlphaCode reaches top 54.3% in simulated Codeforces contests"
   summary:
-    zh: "DeepMind 在《Science》发表《Competition-level code generation with AlphaCode》：系统基于编码器—解码器 Transformer，先大规模采样生成数百万个候选程序，再经测试过滤与聚类，每题最多提交 10 个；在 10 场近期 Codeforces 模拟赛（每场超 5,000 人）中平均排名前 54.3%，估计 Elo 评分 1238，首次让 AI 在编程竞赛中达到人类中等选手水平；论文预印本于 2022 年 2 月发布，并开源竞赛编程数据集。"
-    en: "DeepMind published \"Competition-level code generation with AlphaCode\" in Science: using an encoder-decoder Transformer, AlphaCode sampled millions of candidate programs and filtered and clustered them down to at most 10 submissions per problem; across 10 recent simulated Codeforces contests with over 5,000 participants each, it achieved an average rank in the top 54.3% and an estimated rating of 1,238, the first AI system to perform competitively in programming contests. A preprint appeared in February 2022 and DeepMind open-sourced its competitive-programming dataset."
+    zh: "DeepMind 在《Science》发表《Competition-level code generation with AlphaCode》：系统基于编码器—解码器 Transformer，先大规模采样生成数百万个候选程序，再经测试过滤与聚类，每题最多提交 10 个；在 10 场近期 Codeforces 模拟赛（每场超 5,000 人）中平均排名前 54.3%，估计 Elo 评分 1238，首次让 AI 在编程竞赛中达到人类中等选手水平；DeepMind 于 2022 年 2 月公布成果，arXiv 预印本于 3 月上线，并开源竞赛编程数据集。"
+    en: "DeepMind published \"Competition-level code generation with AlphaCode\" in Science: using an encoder-decoder Transformer, AlphaCode sampled millions of candidate programs and filtered and clustered them down to at most 10 submissions per problem; across 10 recent simulated Codeforces contests with over 5,000 participants each, it achieved an average rank in the top 54.3% and an estimated rating of 1,238, the first AI system to perform competitively in programming contests. DeepMind announced the results in February 2022, the arXiv preprint followed in March, and DeepMind open-sourced its competitive-programming dataset."
   sources:
     - type: paper
       title: "Competition-level code generation with AlphaCode (Science 378, 1092–1097)"

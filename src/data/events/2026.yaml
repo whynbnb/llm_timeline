@@ -120,8 +120,8 @@
     zh: Anthropic 推出 Claude Cowork 研究预览
     en: Anthropic launches Claude Cowork research preview
   summary:
-    zh: 2026 年 1 月 12 日，Anthropic 发布面向非编程知识工作者的桌面 Agent Cowork，基于 Claude Agent SDK，可授权访问本地文件夹并读写、创建文件，首批面向 macOS 上的 Claude Max 订阅用户开放研究预览。
-    en: On January 12, 2026, Anthropic launched Cowork, a desktop agent built on the Claude Agent SDK that gives Claude access to a chosen folder to read, edit and create files for non-coding knowledge work; it debuted as a research preview for Claude Max subscribers on macOS.
+    zh: 2026 年 1 月 12 日，Anthropic 发布面向非编程知识工作者的桌面 Agent Cowork（研究预览），内置在 Claude Desktop 中并基于 Claude Agent SDK；用户指定一个文件夹后，Claude 可读取、编辑和创建文件，并通过聊天界面接收多步任务指令。首批仅面向 macOS 上的 Claude Max 订阅用户，其他套餐可加入候补名单；Anthropic 同时提醒其可连续执行多步操作，需防范提示词注入与误删文件等风险。
+    en: On January 12, 2026, Anthropic launched Cowork, a research-preview desktop agent built into Claude Desktop on the Claude Agent SDK as a more accessible version of Claude Code for non-programmers. Users designate a folder that Claude can read, edit and create files in, then give multi-step instructions through chat. It debuted for Claude Max subscribers on macOS with a waitlist for other plans, and Anthropic warned that because Cowork can act across many steps without input, users should guard against prompt injection and accidental file deletion.
   sources:
     - type: official
       title: Claude Cowork 官方产品页
@@ -394,8 +394,8 @@
     zh: xAI 开放 Grok Imagine API 与视频生成
     en: xAI Opens Grok Imagine API for Image and Video Generation
   summary:
-    zh: xAI 开放 Grok Imagine API，提供 grok-imagine-image-quality 与 grok-imagine-video 图像及视频生成模型，并同步上线 Batch API 与新版图像生成能力（提供 2 款模型）。
-    en: xAI opened the Grok Imagine API with the grok-imagine-image-quality and grok-imagine-video models for image and video generation, alongside the Batch API and a revamped image generation model (with 2 models).
+    zh: 2026 年 1 月 28 日，xAI 开放 Grok Imagine API，统一提供文生视频、图生视频与视频编辑，以及图像生成、编辑与风格重绘能力，首发模型包括 grok-imagine-video 与 grok-imagine-image-quality，并同步上线 Batch API；官方引用 Artificial Analysis 1 月 28 日数据称 Grok Imagine 以每秒 0.07 美元、8 秒 720p 约 45 秒延迟位列文生视频榜第一。
+    en: On January 28, 2026, xAI opened the Grok Imagine API for end-to-end visual workflows—text-to-video, image-to-video and video editing plus image generation, editing and restyling—launching with the grok-imagine-video and grok-imagine-image-quality models and a Batch API. xAI cited Artificial Analysis data from January 28 showing Grok Imagine ranked first in text-to-video at $0.07 per second with about 45 seconds of latency for an 8-second 720p clip.
   sources:
     - type: official
       title: xAI Release Notes（2026-10-16 存档）：January 28 — Video Generation & Next-Gen Image Generation
@@ -403,6 +403,9 @@
     - type: official
       title: "xAI Docs: Image & video overview"
       url: https://docs.x.ai/developers/model-capabilities/imagine
+    - type: official
+      title: "xAI: Grok Imagine API"
+      url: https://x.ai/news/grok-imagine-api
 - id: 2026-01-28-acp-registry
   date: 2026-01-28
   category: opensource
@@ -6969,15 +6972,21 @@
     zh: OpenAI 升级语音模型至 GPT-Live-1.1
     en: OpenAI upgrades ChatGPT Voice to GPT-Live-1.1 and Quip
   summary:
-    zh: OpenAI 在 ChatGPT Voice 中推出 GPT-Live-1.1 与轻量版 GPT-Live-1.1 Quip，改进多语言口音自然度、搜索提示语与实时交互，并新增法语、德语、印地语、日语、韩语、墨西哥西班牙语及英语 Bubbie 等音色；此前 GPT-Live-1 于 10 月 16 日通过 API 向开发者开放。
-    en: OpenAI rolled out GPT-Live-1.1 and the smaller GPT-Live-1.1 Quip in ChatGPT Voice, improving accent naturalness across languages and search prompts, and adding new voices for French, German, Hindi, Japanese, Korean and Mexican Spanish plus Bubbie in English; GPT-Live-1 had become available to developers through the API on October 16.
+    zh: OpenAI 在 ChatGPT Voice 中推出 GPT-Live-1.1 与轻量版 GPT-Live-1.1 Quip，改进多语言口音自然度、搜索提示语与实时交互，并新增法语、德语、印地语、日语、韩语、墨西哥西班牙语及英语 Bubbie 等音色；GPT-Live-1 已于 2026 年 9 月 10 日通过 API 向开发者开放，GPT-Live-1.1 于 11 月 19 日上线 API，10 月 16 日 API 还向所有客户开放按文本描述生成自定义音色（prompt-to-voice）并新增九种自然音色。
+    en: OpenAI rolled out GPT-Live-1.1 and the smaller GPT-Live-1.1 Quip in ChatGPT Voice, improving accent naturalness across languages and search prompts, and adding new voices for French, German, Hindi, Japanese, Korean and Mexican Spanish plus Bubbie in English. GPT-Live-1 had entered the API on September 10, 2026, GPT-Live-1.1 followed on November 19, and on October 16 the API opened prompt-to-voice custom voices to all customers with nine new natural voices.
   sources:
     - type: official
       title: "OpenAI Help Center: ChatGPT Release Notes (Oct 15, 2026)"
       url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
     - type: official
-      title: "OpenAI API Changelog: Oct 16, 2026"
+      title: "OpenAI API Changelog (Oct 16–Nov 19, 2026)"
       url: https://developers.openai.com/api/docs/changelog
+    - type: official
+      title: "Build more natural voice experiences with GPT-Live-1 in the API (OpenAI)"
+      url: https://openai.com/index/introducing-gpt-live-1-in-the-api
+    - type: official
+      title: "GPT-Live-1.1 model documentation (OpenAI API)"
+      url: https://developers.openai.com/api/docs/models/gpt-live-1.1
 - id: 2026-10-15-kuaishou-kling-4-0
   date: 2026-10-15
   category: model
@@ -7885,8 +7894,8 @@
     zh: 英伟达 CEO 黄仁勋辞职，11 天后在政府介入下复职
     en: Nvidia CEO Jensen Huang resigns, then is reinstated 11 days later
   summary:
-    zh: NVIDIA 董事会宣布黄仁勋辞去总裁、CEO 及董事职务，立即生效，CFO Colette Kress 出任临时 CEO，Harvey C. Jones 被任命为首位董事会主席；此前媒体报道其涉及一名被指中国间谍的女性及一名下属高管的婚外情。11 月 23 日董事会在听取美国政府高层意见后一致决定恢复黄仁勋职务，称其复职不构成国家安全风险，并新设国家安全与出口管制委员会。
-    en: NVIDIA's board announced that Jensen Huang resigned as president, CEO and board member effective immediately, naming CFO Colette Kress interim CEO and Harvey C. Jones the board's first chair, after reports of extramarital affairs including one with a woman U.S. officials suspected of being a Chinese spy. On November 23 the board unanimously reinstated Huang after receiving input from senior U.S. government officials, saying his return posed no national security risk, and formed a National Security and Export Control Committee.
+    zh: NVIDIA 董事会于 11 月 11 日接受黄仁勋辞去总裁、CEO 及董事职务，并于 11 月 12 日公告，CFO Colette Kress 出任临时 CEO，Harvey C. Jones 被任命为首位董事会主席；此前媒体报道其涉及一名被指中国间谍的女性及一名下属高管的婚外情。11 月 22 日董事会在听取美国政府高层意见后一致决定恢复黄仁勋职务，11 月 23 日公告，称其复职不构成国家安全风险，并新设国家安全与出口管制委员会。
+    en: NVIDIA's board accepted Jensen Huang's resignation as president, CEO and board member on November 11 and announced it on November 12, naming CFO Colette Kress interim CEO and Harvey C. Jones the board's first chair, after reports of extramarital affairs including one with a woman U.S. officials suspected of being a Chinese spy. On November 22 the board unanimously reinstated Huang after receiving input from senior U.S. government officials and announced the decision on November 23, saying his return posed no national security risk, and formed a National Security and Export Control Committee.
   sources:
     - type: official
       title: NVIDIA Announces CEO Transition
