@@ -1373,7 +1373,7 @@
     en: AI Futures Project publishes the AI 2027 scenario forecast
   summary:
     zh: 由前 OpenAI 研究员 Daniel Kokotajlo 领导的非营利机构 AI Futures Project 发布《AI 2027》情景预测，以逐月叙事设想 AI 研发在 2027 年实现自动化并引发智能爆炸：2027 年初出现超级人类程序员、年中出现超级 AI 研究员、年底达到人工超级智能。报告给出“竞赛”与“放缓”两条分支，前者以 AI 接管告终，后者在政府介入下避免失控；报告由 Kokotajlo、Scott Alexander、Thomas Larsen、Eli Lifland 与 Romeo Dean 撰写，引发政策与 AI 安全界广泛讨论。
-    en: 'The nonprofit AI Futures Project, led by former OpenAI researcher Daniel Kokotajlo, published AI 2027, a month-by-month scenario in which AI research is automated in 2027 and triggers an intelligence explosion: a superhuman coder in early 2027, a superhuman AI researcher by mid-year and artificial superintelligence by year-end. The report branches into a "Race" ending in AI takeover and a "Slowing Down" ending where government intervention averts it; written by Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland and Romeo Dean, it prompted wide debate in policy and AI-safety circles.'
+    en: 'The nonprofit AI Futures Project, led by former OpenAI researcher Daniel Kokotajlo, published AI 2027, a month-by-month scenario in which AI research is automated in 2027 and triggers an intelligence explosion: a superhuman coder in early 2027, a superhuman AI researcher by mid-year and artificial superintelligence by year-end. The report branches into a "Race" ending in AI takeover and a "Slowdown" ending where government intervention averts it; written by Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland and Romeo Dean, it prompted wide debate in policy and AI-safety circles.'
   sources:
     - type: official
       title: AI 2027 scenario (AI Futures Project)
