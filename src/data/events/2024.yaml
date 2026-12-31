@@ -337,6 +337,36 @@
     - type: paper
       title: "Gemma: Open Models Based on Gemini Research and Technology (arXiv:2403.08295)"
       url: https://arxiv.org/abs/2403.08295
+- id: 2024-02-22-google-pauses-gemini-people-images
+  date: 2024-02-22
+  category: model
+  importance: 4
+  region: us
+  org: Google
+  tags:
+    - Gemini
+    - 图像生成
+    - 算法偏见
+    - Google
+  title:
+    zh: Google 暂停 Gemini 生成人物图像
+    en: Google pauses Gemini image generation of people
+  summary:
+    zh: Google 宣布暂停 Gemini 生成人物图像的功能：此前用户发现 Gemini 在历史场景中生成与史实不符的多元种族与性别形象（如美国开国元勋、纳粹时期德国士兵），引发争议；Google 称其图像生成在追求多样性时“偏离目标”，将暂时停止人物生成并尽快推出改进版本。CEO Sundar Pichai 在内部备忘录中称相关结果“不可接受”，承诺进行结构调整、更新产品指南并加强评估和红队测试；该功能随后在 2024 年 8 月 Imagen 3 接入 Gemini 后恢复。
+    en: Google paused Gemini's ability to generate images of people after users flagged historically inaccurate depictions, including racially and gender-diverse portrayals of the US Founding Fathers and Nazi-era German soldiers. Google said the feature had "missed the mark" while trying to diversify outputs and that it would pause people generation and release an improved version; CEO Sundar Pichai told staff the results were "completely unacceptable" and promised structural changes, updated product guidelines and stronger evaluations and red-teaming. People generation returned in August 2024 when Imagen 3 was added to Gemini.
+  sources:
+    - type: official
+      title: Gemini image generation got it wrong. We'll do better. (Google)
+      url: https://blog.google/products-and-platforms/products/gemini/gemini-image-generation-issue
+    - type: official
+      title: "News from Google on X: pausing image generation of people in Gemini"
+      url: https://x.com/NewsFromGoogle/status/1760603321944121506
+    - type: news
+      title: Google to pause Gemini AI model's image generation of people due to inaccuracies (Reuters)
+      url: https://www.reuters.com/technology/google-pause-gemini-ai-models-image-generation-people-2024-02-22
+    - type: news
+      title: Google suspends Gemini AI chatbot's ability to generate pictures of people (AP)
+      url: https://apnews.com/article/google-gemini-ai-chatbot-image-generation-1bd45f1e67dfe0f88e5419a6efe3e06f
 - id: 2024-02-26-micron-hbm3e-production
   date: 2024-02-26
   category: compute
@@ -1432,6 +1462,39 @@
     - type: official
       title: Project Astra (Google DeepMind)
       url: https://deepmind.google/models/project-astra/
+- id: 2024-05-14-openai-sutskever-leike-departures
+  date: 2024-05-14
+  category: business
+  importance: 4
+  region: us
+  org: OpenAI
+  tags:
+    - OpenAI
+    - Ilya Sutskever
+    - Jan Leike
+    - 超级对齐
+  title:
+    zh: OpenAI 超级对齐团队解散，Sutskever 离职
+    en: Sutskever and Leike leave OpenAI as Superalignment team disbands
+  summary:
+    zh: OpenAI 联合创始人兼首席科学家 Ilya Sutskever 宣布离开公司，研究总监 Jakub Pachocki 接任首席科学家；超级对齐（Superalignment）团队联合负责人 Jan Leike 也离职，并于 5 月 17 日公开表示 OpenAI 的“安全文化和流程已让位于亮眼产品”。OpenAI 随后确认解散成立于 2023 年 7 月的超级对齐团队，将其成员分散整合进其他研究团队；该团队原计划在四年内解决控制超级智能的核心技术挑战。
+    en: OpenAI co-founder and chief scientist Ilya Sutskever announced he was leaving the company, with research director Jakub Pachocki named chief scientist; Jan Leike, co-lead of the Superalignment team, also departed and said on May 17 that OpenAI's "safety culture and processes have taken a backseat to shiny products." OpenAI confirmed it had disbanded the Superalignment team, created in July 2023 to solve core technical challenges of controlling superintelligent AI within four years, and reassigned its members across research teams.
+  sources:
+    - type: official
+      title: "Ilya Sutskever on X: leaving OpenAI"
+      url: https://x.com/ilyasut/status/1790517455628198322
+    - type: official
+      title: Jakub Pachocki announced as Chief Scientist (OpenAI)
+      url: https://openai.com/index/jakub-pachocki-announced-as-chief-scientist/
+    - type: official
+      title: "Jan Leike on X: yesterday was my last day at OpenAI"
+      url: https://x.com/janleike/status/1791498174659715494
+    - type: news
+      title: OpenAI co-founder Ilya Sutskever departs ChatGPT maker (Reuters)
+      url: https://www.reuters.com/technology/openai-co-founder-ilya-sutskever-departs-2024-05-14
+    - type: news
+      title: OpenAI dissolves Superalignment AI safety team (CNBC)
+      url: https://www.cnbc.com/2024/05/17/openai-superalignment-sutskever-leike.html
 - id: 2024-05-15-doubao-price-war
   date: 2024-05-15
   category: model

@@ -132,6 +132,39 @@
       amount: 4818000000
       currency: HKD
       note: 发行价 165.00 港元，公开发售获 1,837.17 倍认购；首日收涨 109.1%，市值超 1,030 亿港元
+- id: 2026-01-10-grok-deepfake-bans-southeast-asia
+  date: 2026-01-10
+  category: policy
+  importance: 4
+  region: global
+  org: Indonesia Ministry of Communication and Digital Affairs, Malaysian Communications and Multimedia Commission, Philippines DICT, xAI
+  tags:
+    - Grok
+    - 深度伪造
+    - 东南亚
+    - 内容监管
+  title:
+    zh: 印尼、马来西亚与菲律宾因色情深度伪造封禁 Grok
+    en: Indonesia, Malaysia and the Philippines block Grok over sexual deepfakes
+  summary:
+    zh: 印度尼西亚通信与数字事务部于 1 月 10 日因非自愿性化深度伪造风险临时封禁 Grok，成为首个封禁该工具的国家；马来西亚通信与多媒体委员会 1 月 11 日、菲律宾信息与通信技术部 1 月 16 日相继采取限制措施。监管机构称 Grok 的“脱衣”式图像生成被用于制作真实人物（包括妇女与未成年人）的非自愿色情图像，而 X/xAI 的防护主要依赖用户举报。菲律宾于 1 月 21 日、马来西亚于 1 月 23 日、印度尼西亚于 2 月初在 xAI 实施额外安全措施后陆续解除封禁。
+    en: Indonesia's Ministry of Communication and Digital Affairs temporarily blocked Grok on January 10 over the risk of non-consensual sexualized deepfakes, becoming the first country to do so; Malaysia's communications regulator followed on January 11 and the Philippines' DICT imposed restrictions on January 16. Regulators said Grok's "undressing" image feature was used to create non-consensual sexual images of real people, including women and minors, while X and xAI relied mainly on user reporting; the Philippines lifted its block on January 21, Malaysia on January 23 and Indonesia in early February after xAI added safeguards.
+  sources:
+    - type: gov
+      title: Pernyataan Resmi Menteri Komunikasi dan Digital RI：pemutusan akses sementara terhadap Grok (Komdigi)
+      url: https://portal.komdigi.go.id/kanal-publik/berita-kini/9923
+    - type: gov
+      title: DICT lifts ban on xAI's Grok following corrective actions (Philippines DICT)
+      url: https://dict.gov.ph/news-and-updates/25522
+    - type: news
+      title: Indonesia temporarily blocks access to Grok over sexualised images (Reuters)
+      url: https://www.reuters.com/legal/litigation/indonesia-temporarily-blocks-access-grok-over-sexualised-images-2026-01-10
+    - type: news
+      title: Grok is blocked in 2 countries over explicit AI images (AP)
+      url: https://apnews.com/article/grok-malaysia-indonesia-block-c7cb320327f259c4da35908e1269c225
+    - type: news
+      title: Malaysia lifts block on Grok AI after X implements safety measures (Reuters)
+      url: https://www.reuters.com/world/asia-pacific/malaysia-lifts-block-grok-ai-after-x-implements-safety-measures-2026-01-23
 - id: 2026-01-12-claude-cowork
   date: 2026-01-12
   category: opensource
@@ -3751,6 +3784,36 @@
     - type: repo
       title: MiniMax-AI/MiniMax-M3 (GitHub)
       url: https://github.com/MiniMax-AI/MiniMax-M3
+- id: 2026-06-01-florida-sues-openai-altman
+  date: 2026-06-01
+  category: policy
+  importance: 4
+  region: us
+  org: State of Florida, OpenAI
+  tags:
+    - Florida
+    - OpenAI
+    - 诉讼
+    - 青少年安全
+  title:
+    zh: 佛罗里达州起诉 OpenAI 与 Altman
+    en: Florida sues OpenAI and Sam Altman over ChatGPT safety
+  summary:
+    zh: 佛罗里达州总检察长 James Uthmeier 在州法院起诉 OpenAI 与 CEO Sam Altman，指控其明知风险仍向公众（包括儿童）推广 ChatGPT、压制内部安全警告，并违反《佛罗里达州欺骗性与不公平贸易行为法》；诉讼寻求数十亿美元损害赔偿、禁止令及每项违规最高 1 万美元民事罚款，并要求 OpenAI 停止在未获可验证父母同意时收集 13 岁以下用户数据。这是美国首个由州政府主导的针对 OpenAI 的诉讼；此前该州于 4 月对 OpenAI 展开刑事调查，涉及 2025 年佛罗里达州立大学枪击案。
+    en: Florida Attorney General James Uthmeier sued OpenAI and CEO Sam Altman in state court, alleging that they marketed ChatGPT to the public including children while concealing serious risks, suppressing internal safety warnings and violating the Florida Deceptive and Unfair Trade Practices Act. The state seeks damages reported in the billions, injunctive relief and civil penalties of up to $10,000 per violation, and wants OpenAI barred from collecting data from under-13 users without verifiable parental consent; it was the first state-led lawsuit against OpenAI. The state had opened a criminal investigation in April tied to the 2025 Florida State University shooting.
+  sources:
+    - type: gov
+      title: Attorney General James Uthmeier Files First-in-the-Nation State-Led Lawsuit Against OpenAI, CEO Sam Altman (Florida AG)
+      url: https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-files-first-nation-state-led-lawsuit-against-openai-ceo
+    - type: gov
+      title: "Complaint: State of Florida v. OpenAI et al. (Highlands County Circuit Court, June 1, 2026)"
+      url: https://www.myfloridalegal.com/sites/default/files/openai-filed-stamped-complaint.pdf
+    - type: news
+      title: Florida becomes first state to sue OpenAI over child safety risks (Reuters)
+      url: https://www.reuters.com/legal/litigation/florida-becomes-first-state-sue-openai-over-child-safety-risks-2026-06-01/
+    - type: news
+      title: Florida sues OpenAI and CEO Altman over claims of danger posed by ChatGPT (AP)
+      url: https://apnews.com/article/sam-altman-openai-lawsuit-florida-396d70c5a2d9bae7e95a8ee9adaef836
 - id: 2026-06-02-us-eo-ai-innovation-security
   date: 2026-06-02
   category: policy
@@ -5231,6 +5294,33 @@
     - type: official
       title: Introducing Muse Code and Muse Spark 1.2（Meta AI Research）
       url: https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2
+- id: 2026-08-06-ai-designed-bacteriophages-science
+  date: 2026-08-06
+  category: research
+  importance: 4
+  region: us
+  org: Stanford University
+  tags:
+    - 噬菌体
+    - Evo 2
+    - 基因组语言模型
+    - 合成生物学
+  title:
+    zh: AI 设计出 16 种可存活噬菌体全基因组
+    en: AI designs 16 viable bacteriophage genomes
+  summary:
+    zh: 斯坦福大学团队在《科学》发表研究：利用基因组语言模型 Evo 1 与 Evo 2，以噬菌体 ΦX174 为模板生成完整噬菌体基因组；团队化学合成并测试近 300 个 AI 候选基因组，得到 16 种可存活、能感染大肠杆菌 E. coli C 的合成噬菌体，序列与已知天然噬菌体明显不同。由这些设计噬菌体组成的混合物可迅速克服对天然 ΦX174 耐药的大肠杆菌，而天然噬菌体混合物则无法做到，展示了 AI 全基因组设计及噬菌体疗法潜力。
+    en: Stanford University researchers reported in Science that they used genome language models Evo 1 and Evo 2 to generate complete bacteriophage genomes based on phage ΦX174. They chemically synthesized and tested nearly 300 AI-designed genomes, yielding 16 viable phages that infect E. coli C and differ substantially from known natural phages; a cocktail of the designed phages rapidly overcame E. coli resistant to natural ΦX174, whereas a natural-phage cocktail did not, demonstrating AI-guided whole-genome design and potential for phage therapy.
+  sources:
+    - type: paper
+      title: Generative design of bacteriophages with genome language models (Science)
+      url: https://www.science.org/doi/10.1126/science.aec2657
+    - type: official
+      title: AI designs a novel E. coli killer (Stanford Report)
+      url: https://news.stanford.edu/stories/2026/08/evo-2-ai-tool-e-coli-killer-bacteriophages
+    - type: paper
+      title: AI-guided design of complete bacteriophage genomes (Nature Biotechnology research highlight)
+      url: https://www.nature.com/articles/s41587-026-03311-0
 - id: 2026-08-07-cambricon-h1-2026-results
   date: 2026-08-07
   category: compute
@@ -6216,6 +6306,36 @@
     - type: official
       title: Models & Pricing (DeepSeek API Docs)
       url: https://api-docs.deepseek.com/quick_start/pricing
+- id: 2026-09-11-fields-medalists-ai-math-declaration
+  date: 2026-09-11
+  category: research
+  importance: 4
+  region: global
+  org: Fields Medalist signatories
+  tags:
+    - 数学
+    - Fields 奖
+    - AI 治理
+    - 公开信
+  title:
+    zh: 菲尔兹奖得主发表声明：AI 数学研究严重错位
+    en: Fields Medalists warn of severe misalignment of AI in mathematics
+  summary:
+    zh: Terence Tao 等菲尔兹奖得主发表联合声明《A Severe Misalignment of AI in Mathematics》，警告 AI 公司把解决重大数学问题当作基准竞赛，与数学界追求概念理解的目标严重错位；声明称快速发布、缺乏完整写作与引用会带来署名与抄袭问题，并威胁数学知识的传承，呼吁数学界、AI 公司与全社会紧急应对。首批 25 位菲尔兹奖得主签署，数日内逾 7,400 名研究者联署，至 9 月下旬联署的菲尔兹奖得主增至 27 位。
+    en: Fields Medalists including Terence Tao published a declaration, "A Severe Misalignment of AI in Mathematics," warning that AI companies' push to treat major open problems as benchmarks is severely misaligned with mathematics' goal of conceptual understanding. They argued that rushed announcements without proper write-ups or citations raise attribution and plagiarism concerns and threaten the transmission of mathematical knowledge, urging the mathematical community, AI companies and society to respond. The declaration had 25 initial Fields Medalist signatories, drew more than 7,400 researcher endorsements within days and listed 27 Fields Medalists by late September.
+  sources:
+    - type: official
+      title: A Severe Misalignment of AI in Mathematics (declaration)
+      url: https://www.mathandai.org/
+    - type: official
+      title: "Terence Tao: A Severe Misalignment of AI in Mathematics"
+      url: https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/
+    - type: official
+      title: A Severe Misalignment of AI in Mathematics (Zenodo record)
+      url: https://zenodo.org/records/22737751
+    - type: news
+      title: Fields medalists denounce AI companies (Quanta Magazine)
+      url: https://www.quantamagazine.org/updates/transformation/fields-medalists-denounce-ai-companies/
 - id: 2026-09-14-doubao-phone-assistant-consumer-version
   date: 2026-09-14
   category: model

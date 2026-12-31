@@ -797,6 +797,33 @@
     - type: news
       title: Tencent’s AI chatbot dethrones DeepSeek in China’s iOS app store (South China Morning Post)
       url: https://www.scmp.com/tech/big-tech/article/3300992/tencents-ai-chatbot-dethrones-deepseek-chinas-ios-app-store-amid-fierce-competition
+- id: 2025-03-05-acm-turing-award-barto-sutton
+  date: 2025-03-05
+  category: research
+  importance: 4
+  region: us
+  org: ACM, University of Massachusetts Amherst, University of Alberta
+  tags:
+    - 图灵奖
+    - 强化学习
+    - Andrew Barto
+    - Richard Sutton
+  title:
+    zh: Barto 与 Sutton 获 2024 年图灵奖
+    en: Barto and Sutton win 2024 ACM Turing Award
+  summary:
+    zh: "美国计算机协会（ACM）将 2024 年 A.M. 图灵奖授予 Andrew G. Barto 与 Richard S. Sutton，表彰他们为强化学习奠定概念与算法基础。两人自 1980 年代起系统提出时序差分学习、策略梯度方法以及用神经网络表示学习函数，并合著经典教材《Reinforcement Learning: An Introduction》；这些工作为深度强化学习及后来的 RLHF 推理模型奠定基础，两人共享 100 万美元奖金（由 Google 赞助）。"
+    en: "ACM named Andrew G. Barto and Richard S. Sutton the recipients of the 2024 A.M. Turing Award for developing the conceptual and algorithmic foundations of reinforcement learning. From the 1980s they introduced temporal-difference learning, policy-gradient methods and neural networks as function approximators, and co-authored the standard textbook Reinforcement Learning: An Introduction; their work underpinned deep reinforcement learning and later RLHF-trained reasoning models. They shared the $1 million prize, sponsored by Google."
+  sources:
+    - type: official
+      title: ACM A.M. Turing Award Honors Two Researchers Who Led the Development of Cornerstone AI Technology (ACM)
+      url: https://www.acm.org/media-center/2025/march/turing-award-2024
+    - type: official
+      title: Barto, Sutton Announced as ACM 2024 A.M. Turing Award Recipients (CACM)
+      url: https://cacm.acm.org/news/barto-sutton-announced-as-acm-2024-a-m-turing-award-recipients
+    - type: news
+      title: AI pioneers who channeled hedonistic machines win computer science top prize (AP)
+      url: https://apnews.com/article/turing-award-ai-reinforcement-learning-83db773712dd3abccd21e3782d9059ec
 - id: 2025-03-06-manus-general-agent
   date: 2025-03-06
   category: model
@@ -1330,6 +1357,33 @@
     - type: official
       title: Devin 2.0 (Cognition)
       url: https://cognition.com/blog/devin-2
+- id: 2025-04-03-ai-2027-scenario
+  date: 2025-04-03
+  category: research
+  importance: 3
+  region: us
+  org: AI Futures Project
+  tags:
+    - AI 2027
+    - 超级智能
+    - 情景预测
+    - AI Futures Project
+  title:
+    zh: AI Futures Project 发布《AI 2027》情景预测
+    en: AI Futures Project publishes the AI 2027 scenario forecast
+  summary:
+    zh: 由前 OpenAI 研究员 Daniel Kokotajlo 领导的非营利机构 AI Futures Project 发布《AI 2027》情景预测，以逐月叙事设想 AI 研发在 2027 年实现自动化并引发智能爆炸：2027 年初出现超级人类程序员、年中出现超级 AI 研究员、年底达到人工超级智能。报告给出“竞赛”与“放缓”两条分支，前者以 AI 接管告终，后者在政府介入下避免失控；报告由 Kokotajlo、Scott Alexander、Thomas Larsen、Eli Lifland 与 Romeo Dean 撰写，引发政策与 AI 安全界广泛讨论。
+    en: 'The nonprofit AI Futures Project, led by former OpenAI researcher Daniel Kokotajlo, published AI 2027, a month-by-month scenario in which AI research is automated in 2027 and triggers an intelligence explosion: a superhuman coder in early 2027, a superhuman AI researcher by mid-year and artificial superintelligence by year-end. The report branches into a "Race" ending in AI takeover and a "Slowing Down" ending where government intervention averts it; written by Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland and Romeo Dean, it prompted wide debate in policy and AI-safety circles.'
+  sources:
+    - type: official
+      title: AI 2027 scenario (AI Futures Project)
+      url: https://ai-2027.com/
+    - type: official
+      title: "Our first project: AI 2027 (AI Futures Project blog)"
+      url: https://blog.ai-futures.org/p/our-first-project-ai-2027
+    - type: news
+      title: This A.I. Forecast Predicts Storms Ahead (The New York Times)
+      url: https://www.nytimes.com/2025/04/03/technology/this-ai-forecast-predicts-storms-ahead.html
 - id: 2025-04-05-meta-llama-4
   date: 2025-04-05
   category: opensource
@@ -2782,6 +2836,36 @@
     - type: official
       title: Personal Superintelligence for Everyone（Meta Newsroom）
       url: https://about.fb.com/news/2025/07/personal-superintelligence-for-everyone/
+- id: 2025-07-01-cloudflare-blocks-ai-crawlers
+  date: 2025-07-01
+  category: policy
+  importance: 3
+  region: us
+  org: Cloudflare
+  tags:
+    - Cloudflare
+    - AI 爬虫
+    - Pay Per Crawl
+    - 版权
+  title:
+    zh: Cloudflare 默认屏蔽 AI 爬虫并推出按次付费抓取
+    en: Cloudflare blocks AI crawlers by default and launches Pay Per Crawl
+  summary:
+    zh: Cloudflare 宣布将 AI 爬虫默认设置为屏蔽：新注册域名必须明确选择是否允许 AI 爬虫，并可按训练、推理与搜索区分用途；现有客户也可启用此前的一键屏蔽工具（已覆盖逾 100 万站点）。Cloudflare 称其为首家默认阻止未经许可或未付费 AI 抓取的大型互联网基础设施提供商，同时推进“Pay Per Crawl”计划，允许出版商为每次抓取设定价格；Reddit、Condé Nast 等出版与社交平台支持该举措，OpenAI 以反对增加中间商为由拒绝参与。
+    en: Cloudflare began blocking AI crawlers by default, requiring newly registered domains to explicitly choose whether to allow them and letting sites distinguish crawlers used for training, inference or search; existing customers can enable its earlier one-click blocking tool, already used by over 1 million sites. Cloudflare called itself the first major internet infrastructure provider to block AI crawling without permission or compensation by default, and advanced its Pay Per Crawl plan letting publishers set a price per crawl; Reddit, Condé Nast and other publishers backed the move, while OpenAI declined to participate, arguing it added a middleman.
+  sources:
+    - type: official
+      title: Cloudflare Just Changed How AI Crawlers Scrape the Internet-at-Large (Cloudflare)
+      url: https://www.cloudflare.com/press/press-releases/2025/cloudflare-just-changed-how-ai-crawlers-scrape-the-internet-at-large
+    - type: official
+      title: "Content Independence Day: no AI crawl without compensation! (Cloudflare Blog)"
+      url: https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation
+    - type: news
+      title: Cloudflare to block AI firms from scraping content without consent (CNBC)
+      url: https://www.cnbc.com/2025/07/01/cloudflare-to-block-ai-firms-from-scraping-content-without-consent.html
+    - type: news
+      title: Cloudflare launches tool to help website owners monetize AI bot crawler access (Reuters)
+      url: https://www.reuters.com/business/media-telecom/cloudflare-launches-tool-help-website-owners-monetize-ai-bot-crawler-access-2025-07-01
 - id: 2025-07-08-xai-grok-antisemitism
   date: 2025-07-08
   category: policy
@@ -2897,6 +2981,33 @@
     - type: gov
       title: The General-Purpose AI Code of Practice (European Commission)
       url: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
+- id: 2025-07-10-metr-rct-ai-slower-developers
+  date: 2025-07-10
+  category: research
+  importance: 4
+  region: us
+  org: METR
+  tags:
+    - METR
+    - 编程 Agent
+    - 生产力
+    - 随机对照试验
+  title:
+    zh: METR 随机试验：AI 工具让资深开发者慢 19%
+    en: METR trial finds AI tools made experienced developers 19% slower
+  summary:
+    zh: AI 安全评估机构 METR 发布随机对照试验：16 名资深开源开发者在自己长期维护的 246 个真实任务上，被随机分配允许或禁止使用早期 2025 年 AI 工具（主要使用 Cursor Pro 与 Claude 3.5/3.7 Sonnet）。结果显示允许使用 AI 时完成任务平均耗时反而增加 19%；而开发者事前预计会快 24%，事后仍主观认为快了 20%，凸显感知与实际的差距。METR 指出结果反映早期 AI 工具在成熟大型代码库中的局限。
+    en: AI evaluation nonprofit METR published a randomized controlled trial in which 16 experienced open-source developers completed 246 real tasks in repositories they maintained, with each task randomly assigned to allow or disallow early-2025 AI tools, mainly Cursor Pro with Claude 3.5/3.7 Sonnet. Allowing AI increased completion time by 19% on average, even though developers had forecast a 24% speedup beforehand and still believed after the study that AI had made them 20% faster; METR framed the result as a snapshot of early-2025 tools in mature, large codebases.
+  sources:
+    - type: official
+      title: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (METR)
+      url: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study
+    - type: paper
+      title: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (PDF)
+      url: https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf
+    - type: news
+      title: AI slows down some experienced software developers, study finds (Reuters)
+      url: https://www.reuters.com/business/ai-slows-down-some-experienced-software-developers-study-finds-2025-07-10
 - id: 2025-07-11-kimi-k2
   date: 2025-07-11
   category: opensource
@@ -5387,6 +5498,33 @@
       verified: 2026-12-22
       archive: https://web.archive.org/web/2026/https://www.1x.tech/order
       status: ok
+- id: 2025-10-28-amazon-14000-layoffs
+  date: 2025-10-28
+  category: business
+  importance: 4
+  region: us
+  org: Amazon
+  tags:
+    - Amazon
+    - 裁员
+    - AI
+    - 组织精简
+  title:
+    zh: Amazon 裁员约 1.4 万企业员工，押注 AI
+    en: Amazon cuts about 14,000 corporate jobs in AI push
+  summary:
+    zh: Amazon 宣布在全球企业员工中裁减约 1.4 万个岗位，约占其约 35 万企业员工的 4%，为该公司历史上最大规模企业裁员之一；受影响部门包括设备、广告、Prime Video、人力资源与 AWS 等，多数员工获得 90 天内部转岗期。高级副总裁 Beth Galetti 在备忘录中称，生成式 AI 是“自互联网以来最具变革性的技术”，公司需要更精简的组织、更少层级并将资源转向 AI 等最大押注；CEO Andy Jassy 此前已警告 AI 将在未来几年缩减企业员工规模。
+    en: Amazon said it would cut about 14,000 corporate roles, roughly 4% of its approximately 350,000 corporate employees and one of the largest corporate layoffs in its history, affecting units including devices, advertising, Prime Video, HR and AWS; most affected staff received 90 days to find another role internally. Senior Vice President Beth Galetti wrote that generative AI is "the most transformative technology we've seen since the Internet" and that Amazon needed fewer layers and more ownership while shifting resources to its biggest bets including AI; CEO Andy Jassy had warned earlier that AI would shrink its corporate workforce in the coming years.
+  sources:
+    - type: official
+      title: An update from SVP Beth Galetti on Amazon workforce reduction (Amazon)
+      url: https://www.aboutamazon.com/news/company-news/amazon-workforce-reduction
+    - type: news
+      title: Amazon to cut about 14,000 corporate jobs in AI push (Reuters)
+      url: https://www.reuters.com/sustainability/amazon-lay-off-about-14000-roles-2025-10-28
+    - type: news
+      title: Amazon cuts 14,000 corporate jobs as spending on artificial intelligence accelerates (AP)
+      url: https://apnews.com/article/amazon-layoff-ai-14000-artificial-intelligence-cb64af47ebb794541fbdfa8fd264932c
 - id: 2025-10-29-character-ai-under-18-chat-ban
   date: 2025-10-29
   category: policy
@@ -5457,6 +5595,33 @@
     - type: official
       title: Cursor 2.0 changelog (Cursor)
       url: https://cursor.com/changelog/2-0
+- id: 2025-10-29-umg-udio-settlement
+  date: 2025-10-29
+  category: policy
+  importance: 4
+  region: us
+  org: Universal Music Group, Udio
+  tags:
+    - 环球音乐
+    - Udio
+    - AI 音乐
+    - 版权和解
+  title:
+    zh: 环球音乐与 Udio 和解，将推出授权 AI 音乐平台
+    en: UMG settles with Udio and plans licensed AI music platform
+  summary:
+    zh: 环球音乐集团（UMG）与 AI 音乐生成平台 Udio 就版权侵权诉讼达成和解，并签署录音与词曲版权许可协议，将合作推出仅使用授权音乐训练的新订阅平台，计划 2026 年上线；UMG 艺人及词曲作者可按意愿选择加入，并在模型训练与输出中获得报酬。作为和解的一部分，Udio 立即停止允许用户下载其现有模型生成的歌曲，现有作品被限制在“围墙花园”内并加入指纹与过滤措施；这是 RIAA 三大唱片公司 2024 年起诉 Suno 与 Udio 后首个主要唱片公司和解。
+    en: Universal Music Group and AI music platform Udio settled their copyright infringement lawsuit and signed licences for recorded music and publishing to build a subscription platform trained only on authorized music, planned for 2026; UMG artists and songwriters can opt in and be compensated for both training and outputs. As part of the deal Udio immediately stopped letting users download songs made with its existing model, with works kept in a "walled garden" and fingerprinting and filtering added; it was the first major-label settlement after the RIAA labels sued Suno and Udio in 2024.
+  sources:
+    - type: official
+      title: Universal Music Group and Udio Announce Udio's First Strategic Agreements for New Licensed AI Music Creation Platform (UMG)
+      url: https://www.universalmusic.com/universal-music-group-and-udio-announce-udios-first-strategic-agreements-for-new-licensed-ai-music-creation-platform
+    - type: news
+      title: Universal Music settles copyright dispute with AI firm Udio (Reuters)
+      url: https://www.reuters.com/business/media-telecom/universal-music-settles-copyright-dispute-with-ai-firm-udio-2025-10-30
+    - type: news
+      title: Universal Music and AI song tool Udio settle lawsuit and partner on new platform (AP)
+      url: https://apnews.com/article/b90f9f5f968101ef617e41c5369da02a
 - id: 2025-10-30-moonshot-kimi-linear
   date: 2025-10-30
   category: opensource
@@ -6221,6 +6386,36 @@
     - type: paper
       title: "Anthropic: Claude Opus 4.5 System Card (PDF)"
       url: https://assets.claude.com/bf10f64990cfda0ba858290be7b8cc6317685f47.pdf
+- id: 2025-11-24-genesis-mission-executive-order
+  date: 2025-11-24
+  category: policy
+  importance: 4
+  region: us
+  org: The White House OSTP, U.S. Department of Energy
+  tags:
+    - Genesis Mission
+    - 行政令
+    - AI for Science
+    - 美国能源部
+  title:
+    zh: 特朗普签署行政令启动 Genesis Mission
+    en: Trump signs executive order launching the Genesis Mission
+  summary:
+    zh: 美国总统特朗普签署第 14363 号行政令《Launching the Genesis Mission》，由能源部牵头建设“美国科学与安全平台”，整合联邦科学数据集、国家实验室超算与实验设施，用 AI 训练科学基础模型、构建可自动提出假设与设计实验的智能体，目标在十年内使美国科研与工程的生产力及影响力翻倍；行政令要求 60 天内确定 20 项高优先级挑战、90 天内盘点算力资源、120 天内制定数据整合计划、270 天内展示至少一项挑战的进展。
+    en: President Trump signed Executive Order 14363, "Launching the Genesis Mission," directing the Department of Energy to build an American Science and Security Platform integrating federal scientific datasets, national-lab supercomputers and experimental facilities to train scientific foundation models and create AI agents that test hypotheses and automate experiments, aiming to double the productivity and impact of US science within a decade. The order set 60-day deadlines to identify 20 high-priority challenges, 90 days to inventory computing resources, 120 days for a data integration plan and 270 days to show progress on at least one challenge.
+  sources:
+    - type: gov
+      title: Launching the Genesis Mission (Executive Order 14363, Federal Register)
+      url: https://www.federalregister.gov/documents/2025/11/28/2025-21665/launching-the-genesis-mission
+    - type: gov
+      title: "Fact Sheet: President Donald J. Trump Unveils the Genesis Mission (The White House)"
+      url: https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-unveils-the-genesis-missionto-accelerate-ai-for-scientific-discovery
+    - type: gov
+      title: Energy Department Launches 'Genesis Mission' (U.S. Department of Energy)
+      url: https://www.energy.gov/articles/energy-department-launches-genesis-mission-transform-american-science-and-innovation
+    - type: news
+      title: Trump aims to boost AI innovation, build platform to harness government data (Reuters)
+      url: https://www.reuters.com/business/trump-aims-boost-ai-innovation-build-platform-harness-government-data-2025-11-24
 - id: 2025-11-25-black-forest-flux-2
   date: 2025-11-25
   category: opensource
