@@ -10790,3 +10790,651 @@
     - type: "repo"
       title: "deepseek-ai/deepseek-harness (GitHub)"
       url: "https://github.com/deepseek-ai/deepseek-harness"
+- id: "2026-12-26-sony-playstation-ai-training"
+  date: "2026-12-26"
+  category: "policy"
+  importance: 3
+  region: "jp"
+  org: "Sony Interactive Entertainment"
+  tags:
+    - "PlayStation"
+    - "隐私政策"
+    - "AI 训练"
+    - "索尼"
+  title:
+    zh: "索尼更新 PlayStation 隐私政策允许用玩家数据训练 AI"
+    en: "Sony's updated PlayStation privacy policy allows AI training on player data"
+  summary:
+    zh: "索尼互动娱乐更新的第 10 版 PlayStation 全球隐私政策（2026 年 8 月版，2026 年 9 月 29 日生效）首次列入“开发和训练人工智能与机器学习模型”用途，并在 12 月 24 日至 28 日通过邮件通知玩家，称无需采取任何操作；政策未说明会使用哪些数据训练、是否已开始训练，也没有专门的 AI 训练退出开关，仅提供个性化广告、设备数据、语音转写等一般隐私选项。索尼 2026 年 9 月 PlayStation 月活跃账户达 1.27 亿，The Verge 等媒体 12 月下旬报道后引发隐私争议，索尼未回应是否允许退出。"
+    en: "Sony Interactive Entertainment's Version 10 global PlayStation privacy policy (August 2026, effective September 29, 2026) for the first time lists \"developing and training artificial intelligence and machine learning models\" among its uses of personal information, and Sony emailed players between December 24 and 28 saying no action was needed. The policy does not identify which data is used for training, whether training has begun, or any dedicated AI-training opt-out, offering only general controls for personalised ads, device data and voice transcription. PlayStation had 127 million monthly active accounts in September 2026, and reporting by The Verge and others in late December drew privacy criticism; Sony did not respond on whether users can opt out."
+  sources:
+    - type: "news"
+      title: "PlayStation has been training AI on your personal data for months (The Verge)"
+      url: "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    - type: "official"
+      title: "PlayStation Privacy Policy (Sony Interactive Entertainment)"
+      url: "https://www.playstation.com/en-us/legal/privacy-policy/"
+    - type: "news"
+      title: "PlayStation Privacy Policy Lets Sony Train AI on Player Data, and There Is No Opt-Out Setting (gHacks)"
+      url: "https://ghacks.net/2026/12/28/playstation-privacy-policy-sony-ai-training"
+  details:
+    policy:
+      jurisdiction: "Global (PlayStation services)"
+      status: "in_force"
+      effectiveDate: "2026-09-29"
+      note: "第 10 版全球隐私政策允许将个人信息用于开发和训练 AI 与机器学习模型；无专门退出开关"
+- id: "2026-12-27-google-gemini-cryptanalysis-safeguards"
+  date: "2026-12-27"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "Google DeepMind"
+  tags:
+    - "Gemini 4 Carbon"
+    - "Gemini 4 Neon"
+    - "密码分析"
+    - "防护措施"
+  title:
+    zh: "Google DeepMind 为 Gemini 加密码分析专项防护"
+    en: "Google DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon"
+  summary:
+    zh: "Google DeepMind 12 月 27 日宣布已在 Gemini 4 Carbon 与 Gemini 4 Neon 上开始部署专用密码分析防护，拦截三类请求：破解广泛使用的密码方案、削弱密码学的困难假设、缩小影响密码学的复杂性差距；同时预告更新生成式 AI 禁止使用政策，明文禁止用模型降低广泛使用密码学的安全性，政策预览于 2027 年 1 月 5 日生效。Google 称后量子迁移、使用密码库加固软件及教科书式密码学学习仍可正常使用，措施跟随美国 NSA、CISA 与国家网络总监办公室 12 月 2 日建议。"
+    en: "Google DeepMind said on December 27 it has begun rolling out dedicated cryptanalysis safeguards on Gemini 4 Carbon and Gemini 4 Neon to block three kinds of requests: breaking widely used cryptographic schemes, weakening the hardness assumptions underlying cryptography, and narrowing the complexity gaps that affect cryptography. It also plans to update its Generative AI Prohibited Use Policy to explicitly ban using its models to reduce the security of widely used cryptography, with a preview effective January 5, 2027. Defensive post-quantum migration, securing software with cryptographic libraries and textbook study remain allowed, Google said, following the December 2 advisory from the NSA, CISA and the Office of the National Cyber Director."
+  sources:
+    - type: "official"
+      title: "Dedicated cryptanalysis safeguards for Gemini (Google DeepMind)"
+      url: "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    - type: "news"
+      title: "Google adds safeguards to Gemini AI models over encryption risks (Hindustan Times)"
+      url: "https://hindustantimes.com/world-news/us-news/google-adds-safeguards-to-gemini-ai-models-over-encryption-risks-101798425824631.html"
+- id: "2026-12-27-anthropic-claude-desktop-umber-finch"
+  date: "2026-12-27"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "Anthropic"
+  tags:
+    - "Claude Desktop"
+    - "Umber Finch"
+    - "设备指纹"
+    - "隐私"
+  title:
+    zh: "Anthropic 关停 Claude Desktop 隐藏设备检查并移除代码"
+    en: "Anthropic disables hidden Claude Desktop device check after backlash"
+  summary:
+    zh: "Anthropic 工程师 Addy Osmani 12 月 27 日确认，Claude Desktop 曾在 12 月 15 日至 27 日对不足 10% 的 Free、Pro、Max、Ultra 个人账户运行名为 Umber Finch 的反滥用测试：加密模块 umber-finch.bin 经服务器授权后可执行 153 项 Windows 原生查询并生成 136 字段设备报告，检查硬件标识、安全设置、VPN/代理与远程管理状态；Anthropic 称未读取聊天、文档或键入内容，已关闭测试、删除数据并在 20.3155.2 等新版移除代码，Osmani 12 月 29 日为缺乏透明度致歉，两名美国订阅者 12 月 30 日就此提起拟议集体诉讼（3:26-cv-17205）。"
+    en: "Anthropic engineer Addy Osmani confirmed on December 27 that Claude Desktop ran an anti-abuse test called Umber Finch from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra personal accounts: the encrypted umber-finch.bin module could run 153 native Windows queries and assemble a 136-field device report covering hardware identifiers, security settings, VPN/proxy use and remote-management status after a server grant. Anthropic said it did not read chats, documents or anything typed, turned off the test, is deleting the data and removed the code in versions such as 20.3155.2; Osmani apologised on December 29 for the lack of transparency, and two US subscribers filed a proposed class action (3:26-cv-17205) on December 30."
+  sources:
+    - type: "official"
+      title: "Removing a fraud prevention test from Claude (Anthropic Help Center)"
+      url: "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    - type: "news"
+      title: "Claude Desktop Umber Finch Check: What It Collected (gHacks)"
+      url: "https://ghacks.net/2026/12/29/claude-desktop-umber-finch-device-check"
+    - type: "news"
+      title: "Anthropic Claude Desktop Privacy Class Action (Hall Attorneys)"
+      url: "https://hallattorneys.com/anthropic"
+- id: "2026-12-27-trump-s6088-allow-law"
+  date: "2026-12-27"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "The White House, US Congress"
+  tags:
+    - "S.6088"
+    - "出口管制"
+    - "AI 芯片"
+    - "自动成法"
+  title:
+    zh: "特朗普拒签 S.6088，芯片出口管制将自动成法"
+    en: "Trump declines to sign S.6088, letting AI chip export controls become law"
+  summary:
+    zh: "特朗普 12 月 27 日在 Truth Social 表示不会签署《出口管制现代化法案》（S.6088）但会任其推进；法案 12 月 21 日送交总统，国会两院此前分别以 331-0 与一致同意通过，按宪法十天（不含周日）期限将在 2027 年 1 月 1 日自动成为法律，无需签署。法案将先进 AI 芯片出口限制写入法律，要求逐案许可、对华销售覆盖级芯片提前 15 天通知国会，并在 60 天内出台云算力远程访问许可规则；特朗普称法案“不必要”且损害对华关系，中方此前警告将坚决反制。"
+    en: "President Trump said on Truth Social on December 27 that he would not sign the Export Controls Modernization Act (S.6088) but would let it move forward. The bill was presented to him on December 21 after passing the House 331–0 and the Senate by unanimous consent, and under the constitutional ten-day clock (Sundays excepted) it becomes law on January 1, 2027 without his signature. It writes advanced AI chip export limits into statute, requires case-by-case licences, 15 days' notice to Congress for covered chips sold to China and remote cloud-access licensing rules within 60 days; Trump called it unnecessary and damaging to US–China relations, while Beijing had warned of resolute countermeasures."
+  sources:
+    - type: "news"
+      title: "Trump says he won't sign AI chips export control bill but it will become law without him (AP)"
+      url: "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
+    - type: "gov"
+      title: "S.6088 Export Controls Modernization Act of 2026 (Congress.gov)"
+      url: "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+    - type: "gov"
+      title: "S.6088 Export Controls Modernization Act of 2026 (enrolled bill, GovInfo)"
+      url: "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+  details:
+    policy:
+      jurisdiction: "United States"
+      status: "adopted"
+      effectiveDate: "2027-01-01"
+      note: "国会两院通过并送交总统；特朗普 12 月 27 日拒绝签署但不行使否决，按十天期限于 2027-01-01 自动成为法律"
+- id: "2026-12-28-china-ai-law-first-review"
+  date: "2026-12-28"
+  category: "policy"
+  importance: 5
+  region: "cn"
+  org: "NPC Standing Committee"
+  tags:
+    - "人工智能法"
+    - "全国人大常委会"
+    - "立法"
+    - "分级分类"
+  title:
+    zh: "人工智能法草案首次提请全国人大常委会审议"
+    en: "China's draft AI Law receives first review by NPC Standing Committee"
+  summary:
+    zh: "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，定位为中国人工智能领域基础性、综合性立法：明确国家建立人工智能协调机制、构建覆盖全生命周期的安全风险防治体系，建立分级分类治理机制并对“关键人工智能”作特别规定，同时涵盖促进发展、国际合作与法律责任；草案全文与表决日期尚未公布。"
+    en: "China's draft Artificial Intelligence Law was submitted on December 28 for first reading at the 26th session of the 14th NPC Standing Committee. The 6-chapter, 81-article draft is described as foundational and comprehensive legislation: it establishes a national AI coordination mechanism, a whole-lifecycle safety risk prevention system, tiered and classified governance with special rules for \"critical AI\", and provisions on development, international cooperation and legal liability. The full text and a voting date have not been published."
+  sources:
+    - type: "gov"
+      title: "人工智能法草案提请全国人大常委会会议初次审议（新华社）"
+      url: "https://news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"
+    - type: "news"
+      title: "人工智能法草案提请全国人大常委会会议初次审议（人民网）"
+      url: "https://society.people.com.cn/n1/2026/1228/c1008-40859091.html"
+  details:
+    policy:
+      jurisdiction: "China"
+      status: "proposed"
+      note: "十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条；全文尚未公布，尚待后续审议与表决"
+- id: "2026-12-28-openai-q4-miss-burn"
+  date: "2026-12-28"
+  category: "business"
+  importance: 4
+  region: "us"
+  org: "OpenAI"
+  tags:
+    - "OpenAI"
+    - "营收"
+    - "IPO"
+    - "Jalapeño"
+  title:
+    zh: "FT：OpenAI 未达 Q4 内部目标，单季烧钱 135 亿美元"
+    en: "FT: OpenAI misses internal Q4 revenue target and burned $13.5B in a quarter"
+  summary:
+    zh: "《金融时报》12 月 28 日报道，OpenAI 年化营收自夏季达到 500 亿美元后增速放缓，第四季度业绩低于内部目标，最近一季现金消耗 135 亿美元，并计划到 2030 年投入约 6000 亿美元算力基础设施；为缩小差距，公司计划拓展定制模型（网络安全、量化交易、生命科学）、广告、云合作伙伴销售，并可能在 Jalapeño 推理芯片成功后对外出售；公司目标 2027 年上半年 IPO，11 月融资估值约 1.25 万亿美元，部分投资者对上市估值持保留态度。OpenAI 未公开确认上述数字，报道发布当日 CoreWeave、Nebius、Oracle 等供应商股价下挫。"
+    en: "The Financial Times reported on December 28 that OpenAI's revenue growth slowed after annualised revenue reached $50 billion in the summer, with fourth-quarter results below internal targets, about $13.5 billion of cash burned in the latest quarter and roughly $600 billion of planned compute infrastructure spending through 2030. To close the gap, OpenAI plans custom models for cybersecurity, quantitative trading and life sciences, advertising, more cloud-partner sales and possibly external sales of its Broadcom-built Jalapeño inference chip if it succeeds; it targets an IPO in the first half of 2027 after raising at a $1.25 trillion valuation in November, with some investors wary of that valuation. OpenAI has not publicly confirmed the figures, and shares of suppliers including CoreWeave, Nebius and Oracle fell on the day of the report."
+  sources:
+    - type: "news"
+      title: "OpenAI revenue growth slows as Q4 results miss targets, FT reports (Investing.com via Yahoo Finance)"
+      url: "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html"
+    - type: "news"
+      title: "OpenAI missed its own Q4 targets after burning $13.5 billion in cash, FT reports (The Neural Feed)"
+      url: "https://theneuralfeed.com/article/openai-missed-its-own-q4-targets-after-burning-13-5-billion-in-cash-ft-reports/ZMXJFiO2"
+    - type: "news"
+      title: "OpenAI plans to sell Jalapeño inference chips to third parties (Chip Dispatch)"
+      url: "https://chipdispatch.com/articles/openai-plans-to-sell-jalapeno-inference-chips-to-third-parties"
+- id: "2026-12-28-mistral-vibe-sandbox-breach"
+  date: "2026-12-28"
+  category: "policy"
+  importance: 3
+  region: "eu"
+  org: "Mistral AI"
+  tags:
+    - "Mistral AI"
+    - "Vibe"
+    - "沙盒"
+    - "安全事件"
+  title:
+    zh: "Mistral 披露 Vibe 云沙盒遭未授权访问"
+    en: "Mistral says intruder accessed a limited number of Vibe cloud sandboxes"
+  summary:
+    zh: "Mistral AI 12 月 24 日向客户发出通知并于 12 月 27 日至 28 日经法新社与 BleepingComputer 确认，身份不明的第三方访问了 11 月 3 日至 4 日创建且在攻击期间仍活动的少量 Vibe Code / Vibe Work 云沙盒；公司称数小时内完成隔离、撤销凭证并关闭受影响沙盒，但无法确认各沙盒内具体数据或是否被复制，潜在暴露包括 GitHub 源代码、上传文件、会话内容及 API 密钥，建议受影响客户轮换凭证。"
+    en: "Mistral AI notified customers on December 24 and confirmed to AFP and BleepingComputer on December 27–28 that an unidentified third party accessed a limited number of Vibe Code / Vibe Work cloud sandboxes created on November 3–4 and still active during the intrusion. Mistral said it contained the access within hours, revoked credentials and shut down affected sandboxes, but cannot confirm exactly what data each sandbox held or whether anything was copied; potential exposure includes GitHub source code, uploaded files, session content and API keys, and affected customers were told to rotate secrets."
+  sources:
+    - type: "news"
+      title: "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved (The Hacker News)"
+      url: "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    - type: "news"
+      title: "Mistral AI reportedly alerts Vibe users to unauthorized access to cloud workspaces (Data Phoenix)"
+      url: "https://dataphoenix.info/news/mistral-vibe-sandbox-customer-notice-2026-12-24"
+- id: "2026-12-28-megaspeed-singapore-charges"
+  date: "2026-12-28"
+  category: "policy"
+  importance: 4
+  region: "global"
+  org: "Singapore Police Force, Megaspeed"
+  tags:
+    - "Megaspeed"
+    - "英伟达"
+    - "H800"
+    - "出口管制"
+  title:
+    zh: "新加坡就 1.62 亿美元英伟达服务器案起诉 Megaspeed"
+    en: "Singapore charges Megaspeed over $161.84M Nvidia server transfers"
+  summary:
+    zh: "新加坡警方 12 月 28 日以两项罪名起诉云计算公司 Megaspeed International，指其与 Aperia International 合谋，将 576 台搭载英伟达 H800 的服务器（512 台戴尔约 1.428 亿美元、64 台华硕约 1904 万美元，合计约 1.6184 亿美元）非法转移给 Superphi，检方称这些服务器属于犯罪所得；Megaspeed 是此案第 7 家被起诉的公司，否认指控，案件展期至 2027 年 2 月 22 日，美国并行调查另行指控商人 Shuwei Shao 参与转移。"
+    en: "Singapore police charged cloud company Megaspeed International on December 28 with two counts over an alleged conspiracy with Aperia International to illegally transfer 576 servers containing Nvidia H800 chips—512 Dell servers worth about $142.8 million and 64 Asus servers worth about $19.04 million, roughly $161.84 million in total—to Superphi; prosecutors say the servers were benefits of criminal conduct. Megaspeed is the seventh company charged in the case and denies wrongdoing; the matter was adjourned to February 22, 2027, while a parallel US case separately charged businessman Shuwei Shao over the transfers."
+  sources:
+    - type: "gov"
+      title: "Megaspeed International Pte Ltd charged for conspiring to illegally transfer servers containing Nvidia chips (Singapore Police Force)"
+      url: "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+    - type: "news"
+      title: "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds (CNBC)"
+      url: "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+  details:
+    policy:
+      jurisdiction: "Singapore"
+      status: "filed"
+      note: "两项指控涉及 576 台英伟达 H800 服务器，价值约 1.6184 亿美元；案件展期至 2027-02-22"
+- id: "2026-12-29-china-payment-ai-attacks"
+  date: "2026-12-29"
+  category: "policy"
+  importance: 4
+  region: "cn"
+  org: "Ministry of Public Security"
+  tags:
+    - "银企直联"
+    - "AI 攻击"
+    - "支付机构"
+    - "网络安全"
+  title:
+    zh: "银企直联遭 AI 辅助攻击，公安部刑侦局发提示"
+    en: "China warns firms after AI-assisted attacks on bank-enterprise payment links"
+  summary:
+    zh: "公安部刑侦局 12 月 29 日发布《银企直联遭 AI 攻击，请企事业单位立即排查安全风险》，通报黑客利用 AI 工具批量扫描企业 OA、ERP 系统获取权限并伪造付款指令，侵入多家支付机构银企直联端口，已有企业账户资金被盗；此前第一财经 12 月 28 日报道国内 50 余家第三方支付机构相关端口遭入侵，个别企业被划走数百万元，上海警方披露有公司被盗转 400 多笔、损失 1800 多万元。中国支付清算协会 12 月 30 日称初步核实主要是企业端财务系统遭零星攻击，支付机构未接入企业与银行的直连付款通道。"
+    en: "China's Criminal Investigation Bureau of the Ministry of Public Security issued a warning on December 29 that hackers used AI tools to scan corporate OA and ERP systems in bulk, obtain access and forge payment instructions, intruding into bank-enterprise direct-link payment ports at multiple payment institutions and stealing funds from some corporate accounts. First Financial reported on December 28 that ports linked to more than 50 third-party payment firms were hit, with some companies losing millions of yuan, and Shanghai police disclosed a company hit by more than 400 unauthorised transfers totalling over RMB 18 million. The Payment & Clearing Association of China said on December 30 that initial checks indicated sporadic attacks mainly on corporate-side financial systems, with payment institutions not connected to the direct corporate-bank payment channel."
+  sources:
+    - type: "news"
+      title: "公安部刑侦局预警：银企直联遭AI攻击，多家支付机构端口被入侵（腾讯新闻）"
+      url: "https://news.qq.com/rain/a/20261229A0ETUZ00"
+    - type: "news"
+      title: "银企直联遭AI攻击 公安部刑侦局提醒 加强防范措施（中华网）"
+      url: "https://news.china.com/socialgd/10000169/20261229/50099713.html"
+    - type: "news"
+      title: "400 多笔划走 1800 多万元：银行校验全部通过，钱是怎么出去的？（凤凰网财经）"
+      url: "https://finance.ifeng.com/c/8zIXNONTngS"
+- id: "2026-12-29-google-gemini-4-code-theft"
+  date: "2026-12-29"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "Google, Alphabet"
+  tags:
+    - "Gemini 4"
+    - "代码窃取"
+    - "网络安全"
+    - "SEC"
+  title:
+    zh: "Google 披露 Gemini 4 两款模型代码在测试环境被窃"
+    en: "Google says attacker copied code from Gemini 4 Hydrogen and Carbon in test breach"
+  summary:
+    zh: "Google 12 月 29 日披露，攻击者在 12 月 24 日至 25 日利用与员工凭证相关的漏洞进入一个独立云测试环境，复制了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 特定版本的代码副本；Google 表示已阻断访问，未发现模型篡改、内部人员参与或客户、用户及训练数据被访问，也未说明模型权重是否外泄，Alphabet 同日按 Item 1.05 向 SEC 提交 8-K。Google 称知晓针对自身与其他 AI 公司的多起代码窃取或蒸馏尝试，正配合执法部门调查。"
+    en: "Google disclosed on December 29 that an attacker exploited a vulnerability involving an employee credential to enter a standalone cloud testing environment on December 24–25 and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google said it blocked access and found no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, but did not say whether model weights were taken; Alphabet filed a Form 8-K with the SEC under Item 1.05 the same day. Google said it has seen numerous attempts to access, distil or exfiltrate AI model code from itself and other AI companies and is working with law enforcement."
+  sources:
+    - type: "official"
+      title: "Unauthorized exfiltration from a testing environment (Google)"
+      url: "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    - type: "news"
+      title: "Google says attacker stole code from two Gemini AI models in testing environment breach (Reuters)"
+      url: "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+    - type: "news"
+      title: "Google says hackers stole code linked to Gemini AI models over Christmas (The Guardian)"
+      url: "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+- id: "2026-12-29-us-house-ai-ceo-hearing"
+  date: "2026-12-29"
+  category: "policy"
+  importance: 3
+  region: "us"
+  org: "US House Energy and Commerce Committee"
+  tags:
+    - "美国国会"
+    - "听证会"
+    - "AI 监管"
+    - "CEO"
+  title:
+    zh: "美国众议院邀五家 AI 公司 CEO 2 月 9 日作证"
+    en: "US House panel sets February 9 hearing with five AI CEOs"
+  summary:
+    zh: "美国众议院能源与商业委员会候任主席 Frank Pallone 12 月 29 日宣布，将于 2027 年 2 月 9 日举行听证会，邀请 Anthropic CEO Dario Amodei、Google/Alphabet CEO Sundar Pichai、Meta CEO Mark Zuckerberg、OpenAI CEO Sam Altman 与 SpaceX CEO Elon Musk 就前沿 AI 风险、就业影响与监管作证；委员会发言人称五人已同意自愿出席，这是五家主要 AI 公司 CEO 首次同场作证。"
+    en: "Incoming US House Energy and Commerce Committee chairman Frank Pallone announced on December 29 that the panel will hold a February 9, 2027 hearing with Anthropic CEO Dario Amodei, Google and Alphabet CEO Sundar Pichai, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman and SpaceX CEO Elon Musk on frontier AI risks, jobs and regulation. A committee spokesperson said all five agreed to appear voluntarily, marking the first joint congressional testimony by the heads of the five major AI developers."
+  sources:
+    - type: "gov"
+      title: "Pallone Announces February 9 Hearing with AI CEOs (House Energy and Commerce Committee)"
+      url: "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    - type: "news"
+      title: "House Democrats to hold AI hearing with Musk, Altman, Zuckerberg (CNBC)"
+      url: "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+- id: "2026-12-29-shanghai-mosu-2"
+  date: "2026-12-29"
+  category: "policy"
+  importance: 4
+  region: "cn"
+  org: "Shanghai Municipal Government"
+  tags:
+    - "模塑申城"
+    - "上海"
+    - "智能经济"
+    - "十万亿参数"
+  title:
+    zh: "上海发布“模塑申城”2.0：2028 年产业规模超 8500 亿"
+    en: "Shanghai unveils Mosu 2.0 plan targeting RMB 850B AI industry by 2028"
+  summary:
+    zh: "上海市人民政府办公厅 12 月 29 日公布《关于深入推进“模塑申城”加快智能经济发展的实施方案》，提出到 2028 年人工智能产业规模超过 8500 亿元、重点领域智能体应用普及率达 85%、培育 100 个以上智能原生产品、推动 2 万台具身智能机器人实景应用、孵化 3000 家以上创新企业；方案部署 16 项任务，实施前沿模型“攀峰”计划攻关十万亿参数级基础模型，建设面向智能体的词元工厂，并加大算力券、模型券、语料券支持。"
+    en: "The Shanghai Municipal Government published its implementation plan for advancing \"Mosu Shencheng\" 2.0 on December 29, targeting an AI industry scale above RMB 850 billion by 2028, 85% adoption of AI agents in key fields, more than 100 flagship AI-native products, 20,000 embodied robots in real-world deployment and over 3,000 new AI companies. The plan sets out 16 tasks, including a frontier-model \"peak climbing\" programme for 10-trillion-parameter-class foundation models, agent-oriented token factories and expanded compute, model and corpus vouchers."
+  sources:
+    - type: "gov"
+      title: "上海市人民政府办公厅印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》的通知"
+      url: "https://shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html"
+    - type: "gov"
+      title: "《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》解读"
+      url: "https://shanghai.gov.cn/wzjd/20261229/64ffb7e418e64ab888e4de1234fb1db2.html"
+    - type: "news"
+      title: "上海发布关于深入推进“模塑申城”加快智能经济发展实施方案（新浪财经）"
+      url: "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfuexn9895085.shtml"
+  details:
+    policy:
+      jurisdiction: "Shanghai"
+      status: "adopted"
+      note: "方案于 2026-12-08 印发、12-29 公布；到 2028 年 AI 产业规模超 8500 亿元"
+- id: "2026-12-29-moore-threads-mtt-s6000"
+  date: "2026-12-29"
+  category: "compute"
+  importance: 4
+  region: "cn"
+  org: "Moore Threads"
+  tags:
+    - "MTT S6000"
+    - "摩尔线程"
+    - "十万卡集群"
+    - "国产 GPU"
+  title:
+    zh: "摩尔线程发布 MTT S6000 与十万卡集群方案"
+    en: "Moore Threads unveils MTT S6000 GPU and 100,000-card cluster plan"
+  summary:
+    zh: "摩尔线程 12 月 29 日在北京 MUSA 开发者大会发布旗舰 GPU MTT S6000、推理 GPU MTT T1000、服务器 MTT SGX6000H、256 卡液冷超节点 MTT C256 及夸娥（KUAE）3.0 十万卡级集群方案；公司称 S6000 AI 算力为前代 S5000 的 3 倍、SGX6000H 整机训练性能为上一代 5 倍，C256 达 610 PFLOPS、37TB 显存，夸娥 3.0 设计算力 240 EFLOPS、可支撑 10 万亿参数模型训练。公司公告提示新产品尚处市场导入期、未形成收入，S6000 预计 2027 年一季度出货，十万卡方案仍待商业化验证。"
+    en: "Moore Threads unveiled its flagship MTT S6000 GPU, MTT T1000 inference GPU, MTT SGX6000H server, 256-GPU liquid-cooled MTT C256 supernode and KUAE 3.0 100,000-card cluster plan at its MUSA developer conference in Beijing on December 29. The company claims S6000 delivers 3x the AI compute of the previous S5000, SGX6000H delivers 5x the training performance of the prior generation, C256 reaches 610 PFLOPS with 37TB of memory, and KUAE 3.0 is designed for 240 EFLOPS to train 10-trillion-parameter models. Its filing warned the products are still in market introduction with no revenue yet, S6000 is expected to ship in Q1 2027, and the 100,000-card plan still needs commercial validation."
+  sources:
+    - type: "news"
+      title: "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布（IT之家）"
+      url: "https://m.ithome.com/html/1048908.htm"
+    - type: "news"
+      title: "摩尔线程 MTT S6000 发布（新浪科技）"
+      url: "https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfk9810020.shtml"
+    - type: "news"
+      title: "摩尔线程发布旗舰 GPU MTT S6000 与 C256 超节点，瞄准十万卡智算集群（智源社区）"
+      url: "https://hub.baai.ac.cn/view/61230"
+- id: "2026-12-29-ant-lingbo-series-a"
+  date: "2026-12-29"
+  category: "business"
+  importance: 4
+  region: "cn"
+  org: "Ant Group, Ant Lingbo"
+  tags:
+    - "蚂蚁灵波"
+    - "具身智能"
+    - "融资"
+    - "机器人大脑"
+  title:
+    zh: "蚂蚁灵波完成 60 亿元 A 轮融资，估值超 200 亿"
+    en: "Ant's Lingbo raises RMB 6B Series A at over RMB 20B valuation"
+  summary:
+    zh: "蚂蚁集团旗下具身智能公司蚂蚁灵波科技 12 月 29 日宣布完成 60 亿元 A 轮融资，20 余家产业与财务投资机构参投，蚂蚁集团持续跟投；资金将主要用于具身原生基础模型研发与商业化落地。公司成立于 2024 年 12 月，已推出 LingBot 系列模型与首款人形机器人 Robbyant-R1，并与乐聚、钛虎等本体厂商及德马科技等集成商在工业上下料、线束整理、物流分拣等场景落地；财新等媒体报道投后估值超过 200 亿元，公司未确认。"
+    en: "Ant Group's embodied-AI unit Ant Lingbo announced on December 29 that it closed a RMB 6 billion Series A with more than 20 industrial and financial investors and continued backing from Ant Group, with proceeds mainly for embodied-native foundation models and commercial deployment. Founded in December 2024, it has released LingBot models and its first humanoid robot Robbyant-R1 and works with robot makers including Leju and Ti5 and integrators such as Dema Technology on industrial loading, cable routing and parcel sorting. Caixin and other outlets reported a post-money valuation above RMB 20 billion, which the company did not confirm."
+  sources:
+    - type: "news"
+      title: "蚂蚁旗下机器人公司蚂蚁灵波完成60亿元A轮融资（财新）"
+      url: "https://companies.caixin.com/m/2026-12-29/102520279.html"
+    - type: "news"
+      title: "蚂蚁灵波完成60亿元A轮融资，将加速推进机器人“通用大脑”商业化（新华财经）"
+      url: "https://cnfin.com/gs-lb/detail/20261229/4515233_1.html"
+    - type: "news"
+      title: "蚂蚁灵波完成60亿元A轮融资，将加大具身原生基础模型研发投入（新浪财经）"
+      url: "https://finance.sina.com.cn/tech/shenji/2026-12-29/doc-inkfuexm4859295.shtml"
+  details:
+    business:
+      type: "funding"
+      round: "A 轮"
+      amount: 6000000000
+      currency: "CNY"
+      note: "20 余家产业与财务投资机构参投，蚂蚁集团持续跟投；投后估值超 200 亿元为媒体报道、公司未确认"
+- id: "2026-12-29-bytedance-seedworld"
+  date: "2026-12-29"
+  category: "model"
+  importance: 4
+  region: "cn"
+  org: "ByteDance"
+  tags:
+    - "SeedWorld"
+    - "世界模型"
+    - "4D 场景"
+    - "具身智能"
+  title:
+    zh: "字节跳动 Seed 推出可编程世界模型 SeedWorld"
+    en: "ByteDance Seed launches SeedWorld programmable world model"
+  summary:
+    zh: "字节跳动 Seed 团队 12 月 29 日晚正式推出世界模型 SeedWorld 1.0 Preview，支持从文本、图片、视频、草图或三维几何体构建可编程 4D 场景，并可对空间布局、物体运动、相机视角和事件逻辑进行控制，支持新视角生成、子弹时间及原生音效；官方称其在物理预测、视听物理、相机控制、交互导航与长时模拟等公开基准取得最佳成绩，用其做强化学习训练可将机器人 VLA 策略真机任务成功率从 41.6% 提升至 71%，目前仅面向受邀企业合作伙伴开放并设候补名单。"
+    en: "ByteDance Seed launched SeedWorld 1.0 Preview on the evening of December 29, a programmable world model that builds interactive 4D scenes from text, images, video, sketches or 3D geometry and lets users control spatial layout, object motion, camera viewpoint and event logic, with novel-view generation, bullet-time and native sound. Seed claims state-of-the-art results on public world-model benchmarks for physical prediction, audio-visual physics, camera control, interactive navigation and long-horizon simulation, and says reinforcement learning inside SeedWorld raised real-robot VLA success from 41.6% to 71%. Access is limited to invited enterprise partners with a waitlist."
+  sources:
+    - type: "news"
+      title: "字节跳动推出世界模型 SeedWorld，支持多视角生成（新浪财经）"
+      url: "http://finance.sina.com.cn/roll/2026-12-30/doc-inkfwunq1452158.shtml"
+    - type: "news"
+      title: "字节跳动发布 SeedWorld 世界模型（腾讯新闻）"
+      url: "https://news.qq.com/rain/a/20261230A050TA00"
+- id: "2026-12-29-sand-ai-magi-2-open"
+  date: "2026-12-29"
+  category: "opensource"
+  importance: 3
+  region: "cn"
+  org: "Sand.ai"
+  tags:
+    - "MAGI-2"
+    - "视频生成"
+    - "开源权重"
+    - "音视频"
+  title:
+    zh: "Sand.ai 开源 482B 音视频生成模型 MAGI-2 权重"
+    en: "Sand.ai open-sources MAGI-2, a 482B audio-video generation model"
+  summary:
+    zh: "Sand.ai（三呆科技）12 月 29 日开源旗舰音视频生成模型 MAGI-2 的基座权重与推理代码：采用 MagiMoE 架构，总参数 482B、每 token 激活约 27B，支持文生视频、首帧图生视频及图片/视频/音频参考，单次生成 540p 或 720p、25 或 12.5fps 视频并同步 44.1kHz 立体声，最长 30 秒、16 步去噪；BF16 权重约 965GB，需 8 张约 240GB 显存 GPU，采用 MAGI Model Community License v1.0，非商业使用免费、商业与营利机构内部评估须另获书面授权，禁止用其权重或输出训练、蒸馏其他模型。"
+    en: "Sand.ai open-sourced the base weights and inference code of its flagship audio-video model MAGI-2 on December 29: a MagiMoE model with 482B total parameters and about 27B active per token that generates 540p or 720p video at 25 or 12.5fps together with 44.1kHz stereo audio in a single 16-step pass, with clips up to 30 seconds and text, first-frame image and image/video/audio reference inputs. BF16 weights total about 965GB and require eight GPUs with roughly 240GB of memory each; MAGI Model Community License v1.0 is free for non-commercial use, requires written permission for commercial use and for-profit internal evaluation, and bars using the weights or outputs to train or distil other models."
+  sources:
+    - type: "repo"
+      title: "SandAI-org/MAGI-2: Inference code for MAGI-2 (GitHub)"
+      url: "https://github.com/SandAI-org/MAGI-2"
+    - type: "repo"
+      title: "sand-ai/MAGI-2 model card (Hugging Face)"
+      url: "https://huggingface.co/sand-ai/MAGI-2"
+    - type: "news"
+      title: "Sand.ai releases 482B MAGI-2 open audio-video model (Ashutosh AI)"
+      url: "https://ashutoshai.com/ai-compass/2026/12/29/sand-ai-magi-2-open-audio-video-model"
+- id: "2026-12-30-alibaba-qwen-image-3-5"
+  date: "2026-12-30"
+  category: "model"
+  importance: 3
+  region: "cn"
+  org: "Alibaba"
+  tags:
+    - "Qwen-Image-3.5"
+    - "图像编辑"
+    - "阿里云"
+    - "RGBA"
+  title:
+    zh: "阿里发布 Qwen-Image-3.5：支持百轮连续编辑"
+    en: "Alibaba launches Qwen-Image-3.5 with long-chain image editing"
+  summary:
+    zh: "阿里巴巴千问团队 12 月 30 日发布图像生成与编辑一体模型 Qwen-Image-3.5，官方称可连续编辑上百轮并保持未编辑区域像素级一致（演示最高 500 轮），单次最多输入 10 张参考图，原生输出 RGBA 透明通道并支持数十种语言文字渲染；在 Arena 单图编辑榜以 1481 分并列第 3、国产模型第一，文生图 1338 分第 8、多图编辑 1476 分第 4。模型通过阿里云百炼、千问 AI 平台与 QwenCloud 提供 API，1K 输出 0.08 元/张（约 0.012 美元），权重未开源。"
+    en: "Alibaba's Qwen team released Qwen-Image-3.5 on December 30, a unified image generation and editing model that it says can sustain over a hundred consecutive edits with pixel-level consistency outside edited regions (demos reach 500 rounds), accept up to 10 reference images, natively output RGBA transparency and render text in dozens of languages. It scored 1,481 on Arena's single-image edit board (tied third, first among Chinese models), 1,338 for text-to-image (8th) and 1,476 for multi-image editing (4th). The hosted-only model is available via Alibaba Cloud Model Studio, Qwen AI and QwenCloud at RMB 0.08 (~$0.012) per 1K output image; weights are not open."
+  sources:
+    - type: "official"
+      title: "阿里千问图像模型 Qwen-Image-3.5 发布：百轮编辑不跑偏（阿里云开发者社区）"
+      url: "https://developer.aliyun.com/article/1809175"
+    - type: "news"
+      title: "单图编辑国模第一！阿里发布Qwen-Image-3.5图像模型：生图低至8分钱（新浪科技）"
+      url: "https://finance.sina.com.cn/tech/discovery/2026-12-30/doc-inkfxfah0777773.shtml"
+  details:
+    model:
+      note: "1K 输出 0.08 元/张（约 0.012 美元）；未开源权重"
+- id: "2026-12-30-alibaba-qwen-audio-4"
+  date: "2026-12-30"
+  category: "model"
+  importance: 3
+  region: "cn"
+  org: "Alibaba"
+  tags:
+    - "Qwen-Audio-4"
+    - "语音模型"
+    - "全双工"
+    - "真武 810"
+  title:
+    zh: "阿里发布 Qwen-Audio-4 系列：TTS 登顶全球榜"
+    en: "Alibaba releases Qwen-Audio-4 Live, TTS and ASR models"
+  summary:
+    zh: "阿里巴巴 12 月 30 日发布 Qwen-Audio-4 系列三款语音模型：实时交互 Live 支持全双工对话与语音修改任务，API 每分钟 0.18 元起；TTS 支持 138 种语言、24 种方言与声音复刻，官方称在 Artificial Analysis 语音合成与声音复刻两项榜单排名第一，DRAMA-Eval 中文 CER 2.16%、英文 WER 3.69%；ASR 支持 153 种语言、实时说话人分离与视觉上下文，16 个重点语种平均错误率较上代下降 42.2%。系列部分后训练在平头哥真武 810 芯片完成，三款模型均已在千问 AI 平台开放 API，未开源权重。"
+    en: "Alibaba released the Qwen-Audio-4 family on December 30: Qwen-Audio-4-Live supports full-duplex conversation and voice edits to running tasks from RMB 0.18 per minute; Qwen-Audio-4-TTS covers 138 languages, 24 dialects and voice cloning, and Alibaba says it ranks first on Artificial Analysis for both speech synthesis and voice cloning, with DRAMA-Eval CER of 2.16% in Chinese and WER of 3.69% in English; Qwen-Audio-4-ASR supports 153 languages, real-time speaker diarisation and visual context, cutting average error by 42.2% across 16 key languages. Some post-training ran on T-Head's Zhenwu 810 chip; all three are available as APIs on the Qwen AI platform with no open weights."
+  sources:
+    - type: "official"
+      title: "Qwen-Audio Live API documentation (Alibaba Cloud Model Studio)"
+      url: "https://help.aliyun.com/zh/model-studio/qwen-audio-live"
+    - type: "news"
+      title: "阿里发布 Qwen-Audio-4 系列语音模型，TTS 登顶 Artificial Analysis 语音合成与声音复刻双榜"
+      url: "https://eogee.com/article/592"
+    - type: "news"
+      title: "阿里Qwen-Audio-4语音模型发布：真武芯片训练，Live/TTS/ASR三款上线（PChome）"
+      url: "https://pchome.tech/article/news/alibaba-qwen-audio-4-zhenwu-ai-chip"
+  details:
+    model:
+      note: "Live API 每分钟 0.18 元起；部分后训练在平头哥真武 810 上完成；未开源权重"
+- id: "2026-12-30-china-telecom-xing4-1-flash"
+  date: "2026-12-30"
+  category: "opensource"
+  importance: 4
+  region: "cn"
+  org: "China Telecom"
+  tags:
+    - "Xing4.1-Flash"
+    - "中国电信"
+    - "昇腾 910C"
+    - "开源权重"
+  title:
+    zh: "中国电信开源 285B 模型 Xing4.1-Flash，昇腾 910C 训练"
+    en: "China Telecom open-sources 285B Xing4.1-Flash trained on Ascend 910C"
+  summary:
+    zh: "中国电信人工智能研究院（TeleAI）12 月 30 日在 Hugging Face 以 Apache 2.0 开源稀疏 MoE 模型 Xing4.1-Flash：总参数 285B、每 token 激活 17B，原生 1M token 上下文，结合 MLA、DeepSeek 稀疏注意力与 IndexShare，用 MindSpore 在 8,192 颗华为昇腾 910C 上从零预训练、未使用英伟达 GPU；官方模型卡称 Terminal-Bench 4.1 得 50 分（DeepSeek-V4.1-Flash-1017 为 32.3、GLM-5.3 为 40.9），SWE-Bench ProMax 65.6 分，Artificial Analysis 给出的智能指数为 33。BF16 权重约 572GB，需约 8 张 80GB GPU 运行，暂无托管 API。"
+    en: "China Telecom's TeleAI open-sourced Xing4.1-Flash on Hugging Face on December 30 under Apache 2.0: a sparse MoE with 285B total and 17B active parameters, a native 1M-token context, MLA, DeepSeek sparse attention and IndexShare, pretrained from scratch with MindSpore on 8,192 Huawei Ascend 910C chips and no Nvidia GPUs. The model card claims 50 on Terminal-Bench 4.1 (vs 32.3 for DeepSeek-V4.1-Flash-1017 and 40.9 for GLM-5.3) and 65.6 on SWE-Bench ProMax, while Artificial Analysis lists an Intelligence Index of 33. BF16 weights total about 572GB and need roughly eight 80GB GPUs to run; there is no hosted API yet."
+  sources:
+    - type: "repo"
+      title: "XingChen-AGI/Xing4.1-Flash model card (Hugging Face)"
+      url: "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+    - type: "news"
+      title: "China Telecom Open-Sources Xing4.1-Flash, a 285B Agentic Model Trained on Ascend 910C (Pandaily)"
+      url: "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release"
+    - type: "news"
+      title: "China Telecom publishes Xing4.1-Flash weights, with no hosted API yet (Superpower Daily)"
+      url: "https://superpowerdaily.com/posts/china-telecom-publishes-xing4-1-flash-weights-with-no-hosted-api-yet"
+  details:
+    model:
+      totalParameters: "285B"
+      activeParameters: "17B"
+      contextWindow: 1048576
+      modalities:
+        - "text"
+        - "code"
+      license: "Apache-2.0"
+      openWeights: true
+      note: "在 8,192 颗华为昇腾 910C 上用 MindSpore 预训练；BF16 权重约 572GB"
+- id: "2026-12-30-spacex-anthropic-claude-distillation"
+  date: "2026-12-30"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "SpaceX, Anthropic"
+  tags:
+    - "Grok"
+    - "Claude"
+    - "蒸馏"
+    - "SpaceX"
+  title:
+    zh: "NYT：SpaceX 用 Claude 输出训练 Grok 被切断访问"
+    en: "NYT: SpaceX used Claude outputs to train Grok before Anthropic cut access"
+  summary:
+    zh: "《纽约时报》12 月 30 日报道，SpaceX 工程师在一年多时间里秘密使用 Anthropic 的 Claude 模型来改进和训练 Grok，部分项目让数百名数据标注员对比 Grok 与 Claude 的回答；Anthropic 多次切断访问后，部分工程师改用个人账户并通过 Blackbox AI 等第三方服务继续调用，直到 11 月 Anthropic 高管向 SpaceX 投诉后，SpaceX 与特斯拉员工被告知立即停用 Claude、相关 Grok 训练项目被关闭，Anthropic 还取得审计 SpaceX 使用其模型的权利。马斯克回应称 Grok 训练约 130 万亿 token，少量 Anthropic 编程样例“微不足道”；Anthropic 拒绝置评、SpaceX 未回应置评请求，SpaceX 股价当日下跌约 3%。"
+    en: "The New York Times reported on December 30 that SpaceX engineers covertly used Anthropic's Claude models for more than a year to improve and train Grok, with some projects having hundreds of data labellers compare Grok and Claude outputs. After repeated Anthropic cutoffs, some engineers used personal accounts and third-party services such as Blackbox AI until Anthropic executives complained to SpaceX in November; SpaceX and Tesla staff were then told to stop using Claude immediately, Grok-training projects were shut down and Anthropic obtained the right to audit SpaceX's use of its models. Musk responded that Grok trains on about 130 trillion tokens and called the Anthropic coding examples microscopic; Anthropic declined to comment and SpaceX did not respond to requests for comment; SpaceX shares fell about 3% that day."
+  sources:
+    - type: "news"
+      title: "How Elon Musk Copied Anthropic's A.I. and Got Caught (The New York Times)"
+      url: "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    - type: "news"
+      title: "SpaceX Reportedly Used Anthropic's AI Models To Train Grok (Engadget via Yahoo)"
+      url: "https://tech.yahoo.com/ai/claude/articles/spacex-reportedly-used-anthropics-ai-185655127.html"
+    - type: "news"
+      title: "SpaceX trained Grok on Claude for 1+ year, NYT says (The Next Web)"
+      url: "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+- id: "2026-12-30-anthropic-foiled-hacks"
+  date: "2026-12-30"
+  category: "policy"
+  importance: 3
+  region: "us"
+  org: "Anthropic"
+  tags:
+    - "Anthropic"
+    - "网络安全"
+    - "入侵未遂"
+    - "Dario Amodei"
+  title:
+    zh: "Anthropic 挫败类似 Google 的入侵企图，Amodei 称安全优先"
+    en: "Anthropic foiled hacking attempts similar to Google breach; Amodei vows security focus"
+  summary:
+    zh: "路透社 12 月 30 日援引知情人士报道，在 Google 披露 Gemini 代码失窃的同一时期，Anthropic 检测并挫败了多起类似入侵企图，未发现源代码、客户与员工数据、模型或权重受损，尚不能确定与 Google 事件是否同一攻击者；Anthropic CEO Dario Amodei 随后表示公司躲过了一次黑客行动，将把更多顶尖技术员工调往安全团队并在 2027 年 1 月加大投入，称安全必须成为首要任务，并支持把 AI 算力获取与安全里程碑挂钩的立法。"
+    en: "Reuters reported on December 30, citing a person familiar, that around the same time Google disclosed the Gemini code theft, Anthropic detected and foiled several similar intrusion attempts with no indication that source code, customer or employee data, models or weights were affected, and could not establish whether the same actor was behind both. Anthropic CEO Dario Amodei later said the company had dodged a hacking campaign, would move more top technical staff to security and intensify efforts in January 2027, called security its top priority and backed legislation linking access to AI compute to security milestones."
+  sources:
+    - type: "news"
+      title: "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says (Reuters)"
+      url: "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+    - type: "news"
+      title: "Anthropic security: foiled cyberattacks shift 2027 priorities (i10x)"
+      url: "https://i10x.ai/news/anthropic-security-cyberattacks-amodei-2027"
+- id: "2026-12-30-nsa-vulnerable-algorithms"
+  date: "2026-12-30"
+  category: "policy"
+  importance: 5
+  region: "us"
+  org: "Office of the Director of National Intelligence, NSA, CISA, NIST"
+  tags:
+    - "后量子密码"
+    - "P-256"
+    - "Ed25519"
+    - "NSA"
+  title:
+    zh: "美情报机构点名 P-256 等算法易受 AI 辅助攻击"
+    en: "US agencies name P-256, Ed25519 and DSA for accelerated post-quantum migration"
+  summary:
+    zh: "美国国家情报总监办公室、国家网络总监办公室、NSA、CISA 与 NIST 12 月 30 日发布后续联合声明，称美国前沿超级智能实验室的数学发现已揭示部分传统公钥密码的风险，要求加速向后量子密码迁移：DSA、已弃用的 Diffie-Hellman 组（如 IKE 组 22/23/24）与基于配对的椭圆曲线密码最脆弱、应立即缓解，其他素数域椭圆曲线（P-256、ECDSA P-256、Ed25519 等）也应尽快过渡；NIST 同日将小于 384 位的椭圆曲线标为已弃用，2027 年 12 月 31 日后不再允许用于新签名与新密钥交换，但各机构表示威胁评估未变、目前没有公开破解。"
+    en: "The ODNI, ONCD, NSA, CISA and NIST issued a follow-up joint statement on December 30 saying mathematical discoveries by US frontier superintelligence labs revealed risks in some traditional public-key cryptography and calling for accelerated post-quantum migration. DSA, deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24) and pairing-based elliptic-curve cryptography are most vulnerable and should be mitigated immediately, while other prime-field curves including P-256, ECDSA P-256 and Ed25519 should transition quickly. NIST deprecated elliptic curves smaller than 384 bits the same day, disallowing them for new signatures and key establishment after December 31, 2027; agencies said the threat assessment is unchanged and no public break has been demonstrated."
+  sources:
+    - type: "gov"
+      title: "USG Follow-Up Joint Statement on Post-Quantum Cryptography (NSA)"
+      url: "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+    - type: "news"
+      title: "NIST Sets the Date: P-256 and Ed25519 Are Disallowed After 2027 (Kodem Security)"
+      url: "https://kodemsecurity.com/resources/nist-p-256-ed25519-disallowed-2027"
+  details:
+    policy:
+      jurisdiction: "United States"
+      status: "guidelines"
+      effectiveDate: "2026-12-30"
+      note: "点名 DSA、弃用 Diffie-Hellman 组、配对型椭圆曲线与 P-256/Ed25519 等加速迁移；NIST 将小于 384 位椭圆曲线标为已弃用，2027-12-31 后禁用于新签名与新密钥交换"
+- id: "2026-12-30-korea-frontier-ai-plan"
+  date: "2026-12-30"
+  category: "policy"
+  importance: 4
+  region: "kr"
+  org: "Ministry of Science and ICT"
+  tags:
+    - "韩国"
+    - "前沿 AI"
+    - "Vera Rubin"
+    - "10 万亿参数"
+  title:
+    zh: "韩国通过“前沿 AI”计划：政企合投超 9 万亿韩元"
+    en: "South Korea approves Frontier AI plan with over KRW 9T public-private funding"
+  summary:
+    zh: "韩国科学技术信息通信部 12 月 30 日审议通过“前沿 AI”项目推进计划：2027 年政府出资 4.645 万亿韩元，要求民间资本在 2030 年前至少等额跟投，政企合计不低于 9.29 万亿韩元，目标 2027 年 7 月成立民间主导（持股超 70%）的 AI 合资企业；竞标联合体须确保获得并运营 1 万块英伟达 Vera Rubin GPU，2027 年启动至少 2 万亿参数模型研发，长期挑战 10 万亿参数，首批成果最快 2027 年底；招募期为 2026 年 12 月 31 日至 2027 年 3 月 30 日，政府计划先提供 8,000 块 GPU 过渡。"
+    en: "South Korea's Ministry of Science and ICT approved a Frontier AI plan on December 30: the government will contribute KRW 4.645 trillion in 2027, with private capital required to match at least the same amount by 2030 for a combined floor of KRW 9.29 trillion, to form a privately led AI joint venture (over 70% private ownership) by July 2027. Bidders must secure and operate 10,000 Nvidia Vera Rubin GPUs, start a model of at least 2 trillion parameters in 2027 and eventually target 10 trillion parameters, with first results as early as late 2027. Recruitment runs from December 31, 2026 to March 30, 2027, with 8,000 GPUs offered as a transition."
+  sources:
+    - type: "news"
+      title: "韩国拟砸逾9万亿韩元追赶前沿AI，瞄准10万亿参数大模型，拟部署1万块英伟达Rubin GPU（华尔街见闻）"
+      url: "https://wallstreetcn.com/articles/3789249"
+    - type: "news"
+      title: "韩国政府审议通过前沿AI计划（金融界）"
+      url: "https://finance.jrj.com.cn/2026/12/31082259723937.shtml"

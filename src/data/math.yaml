@@ -1914,3 +1914,28 @@
     - type: repo
       title: Family 387 Lean scope (OpenAI)
       url: https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md
+- id: "2026-12-29-anonymous-langlands-gln"
+  date: "2026-12-29"
+  type: discovery
+  mode: collaborative
+  importance: 4
+  verification: lean
+  title:
+    zh: "匿名者发布 1,800 万行 Lean 证明，声称攻克 Langlands 部分情形"
+    en: "Anonymous Lean repository claims Langlands reciprocity proof for GL(n)"
+  summary:
+    zh: "匿名 GitHub 账户 constantterm 于 12 月 29 日发布 gln 仓库，含 129,496 个 Lean 文件、18,164,373 行代码，声称证明数域上 GL(n) 的 Langlands 互反律、Ramanujan–Selberg 猜想、大黎曼猜想、动机自守性及 Fontaine–Mazur 等结果，Challenge.lean 定义 3,858 条定理（含 29 条主定理）；MIT 数学家 Andrew Sutherland 的独立核验截至 12 月 30 日 15:40 UTC 为 6/8 项通过、2 项因导出过大无结论、无一项被拒，但他强调机器只验证证明，不验证 37,779 行定义是否准确陈述了这些猜想，仍需专家审阅。作者匿名、无配套论文，报道称过程有 AI 辅助且文件注释提及 Alpöge–Anonymous–Claude，但 Alpöge 与 Anthropic 均未确认。"
+    en: "Anonymous GitHub account constantterm published the gln repository on December 29: 129,496 Lean files and 18,164,373 lines claiming Langlands reciprocity for GL(n) over number fields, the Ramanujan–Selberg conjecture, the grand Riemann hypothesis, automorphy of motives and Fontaine–Mazur, among other results, with Challenge.lean stating 3,858 theorems including 29 headline results. By 15:40 UTC on December 30, MIT mathematician Andrew Sutherland's independent audit recorded 6 of 8 checks passed, 2 with no verdict because the export was too large and none rejected, but he stressed that machine checks validate the proofs, not whether the 37,779 lines of definitions state the named conjectures; expert review is still required. The author is anonymous with no paper, reports describe AI-assisted work and a file comment mentions Alpöge–Anonymous–Claude, but neither Alpöge nor Anthropic has confirmed involvement."
+  org: "Anonymous (constantterm), MIT"
+  models:
+    - "Lean 4"
+  sources:
+    - type: "repo"
+      title: "constantterm/gln: Lean repository claiming Langlands reciprocity for GL(n) (GitHub)"
+      url: "https://github.com/constantterm/gln"
+    - type: "official"
+      title: "Verification files for Lean proofs of Langlands reciprocity for GL(n) and related results (Andrew Sutherland, MIT)"
+      url: "https://math.mit.edu/~drew/gln/"
+    - type: "news"
+      title: "Anonymous Lean upload claims Langlands proof as MIT checks pass"
+      url: "https://mlq.ai/news/anonymous-lean-upload-claims-langlands-proof-as-mit-checks-pass-5-of-8"
