@@ -680,6 +680,7 @@
         - { event: 2026-07-16-xai-grok-4-5, label: Grok 4.5 }
         - { event: 2026-08-12-xai-grok-4-6, label: Grok 4.6 }
         - { event: 2026-09-21-xai-grok-4-7, label: Grok 4.7 }
+        - { event: 2026-12-24-musk-grok-4-8-looped-1-8t, label: Grok 4.8（1.8T 循环模型） }
     - id: fast
       name: { zh: Fast 轻量分支, en: Fast lightweight branch }
       nodes:
@@ -715,8 +716,8 @@
   name: { zh: 阿里通义千问 Qwen, en: Alibaba Qwen }
   org: Alibaba Cloud
   summary:
-    zh: 从通义千问到 Qwen4 的通用主线，并另列 Coder / Omni / Flash 等专项与开源分支、以及从通义万相到 Qwen-Image / Z-Image 的图像生成分支。
-    en: The general Qwen line from Tongyi Qianwen to Qwen4, plus specialised / open branches and an image-generation branch from Tongyi Wanxiang to Qwen-Image / Z-Image.
+    zh: 从通义千问到 Qwen4 的通用主线，并另列 Coder / Omni / Flash 等专项与开源分支、从通义万相到 Qwen-Image / Z-Image 的图像生成分支，以及 Qwen-Audio 语音分支。
+    en: The general Qwen line from Tongyi Qianwen to Qwen4, plus specialised / open branches, an image-generation branch from Tongyi Wanxiang to Qwen-Image / Z-Image and a Qwen-Audio speech branch.
   tracks:
     - id: main
       name: { zh: Qwen 主线, en: Qwen mainline }
@@ -754,6 +755,11 @@
         - { event: 2023-07-07-alibaba-tongyi-wanxiang, label: 通义万相 }
         - { event: 2025-08-04-alibaba-qwen-image, label: Qwen-Image }
         - { event: 2025-11-26-alibaba-z-image-turbo, label: Z-Image }
+        - { event: 2026-12-30-alibaba-qwen-image-3-5, label: Qwen-Image-3.5 }
+    - id: audio
+      name: { zh: 语音与音频分支, en: Speech & audio branch }
+      nodes:
+        - { event: 2026-12-30-alibaba-qwen-audio-4, label: Qwen-Audio-4 }
 
 - id: alibaba-wan
   name: { zh: 阿里通义万相 Wan 视频模型, en: Alibaba Wan video models }
@@ -820,6 +826,10 @@
         - { event: 2024-12-18-doubao-vision-model, label: 豆包视觉理解模型 }
         - { event: 2025-06-11-doubao-1-6-seed, label: 豆包 1.6 (Seed 1.6) }
         - { event: 2026-02-14-bytedance-doubao-seed-2-0, label: 豆包 Seed 2.0 }
+    - id: speech
+      name: { zh: 语音与 ASR 分支, en: Speech & ASR branch }
+      nodes:
+        - { event: 2026-12-25-bytedance-seed-asr-2-5, label: Seed ASR 2.5 }
 
 - id: tencent-hunyuan
   name: { zh: 腾讯混元 Hunyuan / Hy, en: Tencent Hunyuan / Hy }
@@ -860,8 +870,8 @@
   name: { zh: 智谱 GLM 系列, en: Zhipu GLM series }
   org: Zhipu AI
   summary:
-    zh: GLM 主线从 ChatGLM3 到 GLM-5.4，另有视觉推理、Flash 轻量与 CogVideoX 视频分支。
-    en: The GLM mainline from ChatGLM3 to GLM-5.4, plus vision-reasoning, Flash lightweight and CogVideoX video branches.
+    zh: GLM 主线从 ChatGLM3 到 GLM-5.4 及其开放权重，另有视觉推理、Flash 轻量与 CogVideoX 视频分支。
+    en: The GLM mainline from ChatGLM3 to GLM-5.4 and its open weights, plus vision-reasoning, Flash lightweight and CogVideoX video branches.
   tracks:
     - id: main
       name: { zh: GLM 主线, en: GLM mainline }
@@ -877,6 +887,7 @@
         - { event: 2026-06-16-zhipu-glm-5-2, label: GLM-5.2 }
         - { event: 2026-08-14-zhipu-glm-5-3, label: GLM-5.3 }
         - { event: 2026-11-23-zhipu-glm-5-4, label: GLM-5.4 }
+        - { event: 2026-12-23-zhipu-glm-5-4-open-weights, label: GLM-5.4（开放权重） }
     - id: vision
       name: { zh: 视觉推理分支, en: Vision reasoning branch }
       nodes:
@@ -1195,3 +1206,63 @@
       name: { zh: Inkling Interaction 分支, en: Inkling Interaction branch }
       nodes:
         - { event: 2026-12-17-thinking-machines-inkling-interaction, label: Inkling Interaction }
+
+- id: xiaomi-robotics
+  name: { zh: 小米 Xiaomi-Robotics 机器人模型, en: Xiaomi Robotics models }
+  org: Xiaomi
+  summary:
+    zh: 小米面向真实环境的通用机器人基础模型系列，Xiaomi-Robotics-2 强调开箱即用操作与长时稳定运行。
+    en: Xiaomi's generalist robot foundation model series for the real world, with Xiaomi-Robotics-2 focused on out-of-the-box manipulation and long-duration reliability.
+  tracks:
+    - id: main
+      name: { zh: Xiaomi-Robotics 主线, en: Xiaomi-Robotics mainline }
+      nodes:
+        - { event: 2026-12-30-xiaomi-robotics-2, label: Xiaomi-Robotics-2 }
+
+- id: bytedance-seedworld
+  name: { zh: 字节跳动 SeedWorld 世界模型, en: ByteDance SeedWorld world models }
+  org: ByteDance
+  summary:
+    zh: 字节跳动 Seed 团队的可编程世界模型系列，SeedWorld 1.0 Preview 支持从多模态输入构建可交互 4D 场景。
+    en: ByteDance Seed's programmable world-model series; SeedWorld 1.0 Preview builds interactive 4D scenes from multimodal inputs.
+  tracks:
+    - id: main
+      name: { zh: SeedWorld 主线, en: SeedWorld mainline }
+      nodes:
+        - { event: 2026-12-29-bytedance-seedworld, label: SeedWorld 1.0 Preview }
+
+- id: ant-ling
+  name: { zh: 蚂蚁百灵 Ling 多模态模型, en: Ant Group Ling multimodal models }
+  org: Ant Group
+  summary:
+    zh: 蚂蚁集团百灵（inclusionAI）开源的多模态 MoE 模型系列，Ling-3.3-flash 支持文本、图像与视频输入及 100 万 token 上下文。
+    en: Ant Group's inclusionAI open multimodal MoE series; Ling-3.3-flash supports text, image and video input with a 1M-token context.
+  tracks:
+    - id: main
+      name: { zh: Ling 开源主线, en: Ling open mainline }
+      nodes:
+        - { event: 2026-12-26-ant-ling-3-3-flash-open-source, label: Ling-3.3-flash }
+
+- id: nvidia-nemotron
+  name: { zh: 英伟达 Nemotron 开放模型, en: NVIDIA Nemotron open models }
+  org: NVIDIA
+  summary:
+    zh: NVIDIA 面向智能体与推理场景的开放 Nemotron 模型系列，当前收录 Nemotron-Labs Cascade-3。
+    en: NVIDIA's open Nemotron series for agentic and reasoning workloads, currently covering Nemotron-Labs Cascade-3.
+  tracks:
+    - id: main
+      name: { zh: Nemotron 主线, en: Nemotron mainline }
+      nodes:
+        - { event: 2026-12-18-nvidia-nemotron-cascade-3, label: Nemotron-Labs Cascade-3 }
+
+- id: alibaba-happyshrimp
+  name: { zh: 阿里 HappyShrimp 音乐模型, en: Alibaba HappyShrimp music models }
+  org: Alibaba
+  summary:
+    zh: 阿里通义系的音乐生成模型系列，HappyShrimp 2.0 支持最长 10 分钟歌曲与人声模仿。
+    en: Alibaba's music-generation model series; HappyShrimp 2.0 generates songs up to 10 minutes with voice imitation.
+  tracks:
+    - id: main
+      name: { zh: HappyShrimp 主线, en: HappyShrimp mainline }
+      nodes:
+        - { event: 2026-12-25-alibaba-happyshrimp-2-0, label: HappyShrimp 2.0 }

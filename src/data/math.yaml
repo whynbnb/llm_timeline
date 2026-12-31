@@ -1897,13 +1897,13 @@
   type: discovery
   mode: autonomous
   importance: 4
-  verification: preprint
+  verification: lean
   title:
     zh: OpenAI 追加 BSD 强公式手稿：覆盖有理数与数域上的 11 个目标
     en: OpenAI adds strong BSD manuscripts covering 11 targets over Q and number fields
   summary:
-    zh: OpenAI 追加 387 号结果家族 8 篇手稿（日期为 12 月 25 日），PR 11 于 12 月 27 日 07:10 UTC 合并；形式化范围列出 11 个 Comparator 目标，包括有理数域与数域上的 BSD 强公式，并附对 386 号手稿的更正；仍属未经同行评审、待验证的公开声明。
-    en: OpenAI added eight manuscripts in family 387 (dated December 25), merged as PR 11 on December 27 at 07:10 UTC; the formal scope lists 11 Comparator targets including the strong BSD formula over Q and over number fields, along with a correction to the family 386 manuscripts; it remains an unreviewed, partially verified public claim.
+    zh: OpenAI 追加 387 号结果家族 8 篇手稿（日期为 12 月 25 日），PR 11 于 12 月 27 日 07:10 UTC 合并；形式化范围列出 11 个 Comparator 目标，包括有理数域与数域上的 BSD 强公式，并附对 386 号手稿的更正。MIT 数学家 Andrew Sutherland 的独立核验截至 12 月 29 日报告 88/88 项检查通过，其中 9 项使用作者两处不改变命题的补丁；12 月 30 日 Michael Rubinstein 团队也报告 11 项比较检查全部通过，但机器检查不验证形式化命题是否与论文原意一致，论文仍未经同行评审。
+    en: OpenAI added eight manuscripts in family 387 (dated December 25), merged as PR 11 on December 27 at 07:10 UTC; the formal scope lists 11 Comparator targets including the strong BSD formula over Q and over number fields, along with a correction to the family 386 manuscripts. Andrew Sutherland's independent verification reported on December 29 that all 88 checks passed, nine of them after two author-supplied patches that change no statement; Michael Rubinstein's team also reported all 11 comparison checks passing on December 30. Machine checks do not establish that the formal statements match the papers' intended meanings, and the manuscripts have not been peer-reviewed.
   org: OpenAI
   models:
     - OpenAI internal math model
@@ -1914,6 +1914,9 @@
     - type: repo
       title: Family 387 Lean scope (OpenAI)
       url: https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md
+    - type: "official"
+      title: "Independent Lean verification of the strong BSD formal claims (Andrew Sutherland, MIT)"
+      url: "https://math.mit.edu/~drew/full-bsd/"
 - id: "2026-12-29-anonymous-langlands-gln"
   date: "2026-12-29"
   type: discovery

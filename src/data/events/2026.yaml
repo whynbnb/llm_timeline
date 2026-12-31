@@ -6503,6 +6503,34 @@
     - type: news
       title: How does Trump's White House AI accord work?
       url: https://www.aljazeera.com/economy/2026/9/30/how-does-trumps-white-house-ai-accord-work
+- id: "2026-09-29-executive-order-14434-super-intelligence"
+  date: "2026-09-29"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "The White House"
+  tags:
+    - "超级智能"
+    - "行政令"
+    - "AI 更名"
+    - "联邦政府"
+  title:
+    zh: "特朗普签署行政令，联邦政府改用“超级智能”替代“AI”"
+    en: "Trump signs EO 14434 directing federal agencies to use 'Super Intelligence' instead of 'AI'"
+  summary:
+    zh: "美国总统特朗普 9 月 29 日签署第 14434 号行政令《Inaugurating the Era of Super Intelligence》（10 月 2 日刊登于联邦公报），规定在法律允许的最大范围内，行政部门在官方通信、公开传播、网站、报告、政策文件等非法律文件中以“Super Intelligence”（SI）取代“Artificial Intelligence”（AI），并不再承认后者的用法；行政令不要求修改既有法规、合同与历史文件，并要求总统科技助理在 60 天内提交确立联邦“超级智能”法律定义的立法草案，评估是否修改或取代现行法定 AI 定义。"
+    en: "US President Donald Trump signed Executive Order 14434, 'Inaugurating the Era of Super Intelligence,' on September 29 (published in the Federal Register on October 2). It directs executive departments and agencies, to the maximum extent permitted by law, to use 'Super Intelligence' and 'SI' in place of 'Artificial Intelligence' and 'AI' in official correspondence, public communications, websites, reports, policy documents and other non-statutory documents, and not to acknowledge the older usage. It does not require altering existing regulations, contracts or historical documents, and requires the Assistant to the President for Science and Technology to submit proposed legislation within 60 days establishing a federal legal definition of 'Super Intelligence' and assessing whether to modify or supersede the existing statutory definition of AI."
+  sources:
+    - type: "gov"
+      title: "Executive Order 14434: Inaugurating the Era of Super Intelligence (Federal Register)"
+      url: "https://www.federalregister.gov/documents/2026/10/02/2026-20321/inaugurating-the-era-of-super-intelligence"
+  details:
+    policy:
+      jurisdiction: "United States"
+      status: "in_force"
+      effectiveDate: "2026-09-29"
+      note: "行政部门以 Super Intelligence / SI 取代 AI；60 天内提交联邦定义立法草案"
+
 - id: 2026-09-30-deepseek-ascend-kernels
   date: 2026-09-30
   category: compute
@@ -6557,6 +6585,40 @@
     - type: official
       title: Pi documentation
       url: https://pi.dev/
+- id: "2026-10-04-super-intelligence-force"
+  date: "2026-10-04"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "The White House"
+  tags:
+    - "超级智能"
+    - "Super Intelligence Force"
+    - "Jay Clayton"
+    - "AI 工作组"
+  title:
+    zh: "特朗普成立“超级智能部队”工作组，Clayton 牵头"
+    en: "Trump announces Super Intelligence Force task force led by Jay Clayton"
+  summary:
+    zh: "特朗普 10 月 4 日宣布成立“Super Intelligence Force”（SIF）工作组，由国家情报总监 Jay Clayton 牵头，成员包括 FTC 主席 Andrew Ferguson、国防部研究与工程副部长 Emil Michael、人事管理局局长 Scott Kupor，负责协调联邦政府与消费者、公共利益团体、宗教组织、关键基础设施提供方及“超级智能”企业的沟通，并直接向总统与白宫幕僚长汇报；Clayton 称工作组有 120 天时间提交评估 AI 风险与机会、建议联邦政府角色的报告，此前 9 月 29 日特朗普已签署行政令要求联邦政府改用“Super Intelligence”一词，并与六家 AI 公司签署自愿性《超级智能白宫协议》。"
+    en: "President Trump announced on October 4 the formation of the Super Intelligence Force (SIF), a task force chaired by Director of National Intelligence Jay Clayton with FTC Chair Andrew Ferguson, Under Secretary of Defense for Research and Engineering Emil Michael and Office of Personnel Management Director Scott Kupor. It is tasked with coordinating federal engagement with consumers, public-interest groups, religious organisations, critical-infrastructure providers and 'Super Intelligence' companies, and reports to the president and White House chief of staff. Clayton said the task force has 120 days to deliver a report assessing AI risks and opportunities and recommending the federal government's role, following the September 29 executive order renaming AI as 'Super Intelligence' and the voluntary White House Accord on Super Intelligence signed with six AI companies."
+  sources:
+    - type: "news"
+      title: "Trump names intelligence chief Clayton as AI czar, to head task force (Reuters)"
+      url: "https://www.reuters.com/world/us/jay-clayton-lead-trumps-ai-task-force-deliver-report-120-days-wsj-reports-2026-10-03"
+    - type: "news"
+      title: "Trump's national intelligence chief will lead a new federal AI task force (AP)"
+      url: "https://apnews.com/article/trump-jay-clayton-artificial-intelligence-task-force-b8689ea07de9102a52bd1cd2049b5901"
+    - type: "news"
+      title: "President Donald Trump announces creation of 'Super Intelligence Force' AI task force (ABC News)"
+      url: "https://abcnews.com/Politics/president-donald-trump-announces-creation-super-intelligence-force/story?id=136986122"
+  details:
+    policy:
+      jurisdiction: "United States"
+      status: "in_force"
+      effectiveDate: "2026-10-04"
+      note: "国家情报总监 Jay Clayton 任主席；120 天内提交风险与机会报告"
+
 - id: 2026-10-06-google-embeddinggemma-2
   date: 2026-10-06
   category: opensource
@@ -7438,6 +7500,34 @@
       valuationUsd: 2500000000
       counterparty: Churchill Capital Corp XI
       note: 约 4.65 亿美元总资金（交易费用前）；2026-11-05 起交易
+- id: "2026-11-04-doj-super-intelligence-task-force"
+  date: "2026-11-04"
+  category: "policy"
+  importance: 3
+  region: "us"
+  org: "U.S. Department of Justice"
+  tags:
+    - "美国司法部"
+    - "超级智能"
+    - "执法"
+    - "DOJ-SITF"
+  title:
+    zh: "美国司法部成立“超级智能”特别工作组"
+    en: "US Justice Department launches Super Intelligence Task Force"
+  summary:
+    zh: "美国司法部 11 月 4 日宣布成立“司法部超级智能特别工作组”（DOJ-SITF），负责协调该部涉及超级智能（SI）的刑事与民事执法、消除各调查与案件之间的冲突、提出执法优先事项，并作为司法部与白宫“超级智能部队”（SIF）的主要联络点，同时采取措施应对外国国家行为体、跨国犯罪组织及个人或企业利用 SI 从事欺诈等违法行为，以维护美国在 SI 领域的主导地位。"
+    en: "The US Department of Justice announced on November 4 the formation of its Super Intelligence Task Force (DOJ-SITF) to coordinate the department's criminal and civil enforcement involving super intelligence (SI), deconflict investigations and cases, recommend enforcement priorities and serve as its principal point of contact with the White House Super Intelligence Force (SIF). It is also tasked with countering misuse of SI by foreign state and state-sponsored actors, transnational criminal organisations and individuals or companies engaged in fraud or other unlawful conduct, and with promoting American leadership in SI."
+  sources:
+    - type: "gov"
+      title: "Department of Justice Launches Super Intelligence Task Force (DOJ)"
+      url: "https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force"
+  details:
+    policy:
+      jurisdiction: "United States"
+      status: "in_force"
+      effectiveDate: "2026-11-04"
+      note: "DOJ-SITF 协调涉及 SI 的刑事与民事执法，并对接白宫 SIF"
+
 - id: 2026-11-05-google-gemini-omni-1-2-flash
   date: 2026-11-05
   category: model
@@ -11016,6 +11106,40 @@
       jurisdiction: "Singapore"
       status: "filed"
       note: "两项指控涉及 576 台英伟达 H800 服务器，价值约 1.6184 亿美元；案件展期至 2027-02-22"
+- id: "2026-12-28-wyoming-ai-cyber-emergency"
+  date: "2026-12-28"
+  category: "policy"
+  importance: 4
+  region: "us"
+  org: "State of Wyoming"
+  tags:
+    - "Wyoming"
+    - "AI 网络攻击"
+    - "国民警卫队"
+    - "紧急状态"
+  title:
+    zh: "怀俄明州因 AI 辅助网络攻击宣布紧急状态并部署国民警卫队"
+    en: "Wyoming declares emergency and deploys National Guard after AI-assisted cyberattacks"
+  summary:
+    zh: "怀俄明州州长 Mark Gordon 12 月 28 日宣布州进入紧急状态并动员国民警卫队网络专家，应对 12 月一系列针对州政府网站与应用的网络攻击；州信息技术部门称 12 月 20 日攻击影响薪资系统、12 月 25 日凌晨的攻击利用 Web 服务器与应用漏洞，官员称攻击得到 AI 工具协助，部分居民个人信息已被窃取，多个州部门在线服务下线并以干净服务器重建，CISA 与联邦伙伴协助调查与恢复；怀俄明是 12 月继罗德岛、堪萨斯、马里兰之后第四个因网络攻击宣布紧急状态的州。"
+    en: "Wyoming Governor Mark Gordon declared a state of emergency on December 28 and mobilised National Guard cyber specialists after a series of December cyberattacks on state websites and applications. The state's Enterprise Technology Services said a December 20 attack hit the payroll system and a pre-dawn December 25 attack exploited web-server and application vulnerabilities; officials said the attacks were AI-assisted, some residents' personal information was taken, and multiple agency services were taken offline and are being rebuilt on clean servers with CISA and federal partners assisting. Wyoming is the fourth state to declare a cyber emergency in December after Rhode Island, Kansas and Maryland."
+  sources:
+    - type: "gov"
+      title: "2026 Cyber Incident Update (Wyoming Enterprise Technology Services)"
+      url: "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+    - type: "news"
+      title: "Wyoming governor declares state of emergency, deploys National Guard after string of cyberattacks (ABC News)"
+      url: "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884"
+    - type: "news"
+      title: "Gordon declares state of emergency over cyberattacks (Wyoming Public Media)"
+      url: "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
+  details:
+    policy:
+      jurisdiction: "Wyoming, United States"
+      status: "in_force"
+      effectiveDate: "2026-12-28"
+      note: "州长 Mark Gordon 宣布紧急状态并动员国民警卫队；CISA 协助；12 月 20 日与 25 日攻击，部分个人信息被窃取"
+
 - id: "2026-12-29-china-payment-ai-attacks"
   date: "2026-12-29"
   category: "policy"
@@ -11238,6 +11362,90 @@
     - type: "news"
       title: "Sand.ai releases 482B MAGI-2 open audio-video model (Ashutosh AI)"
       url: "https://ashutoshai.com/ai-compass/2026/12/29/sand-ai-magi-2-open-audio-video-model"
+- id: "2026-12-29-1x-neo-first-deliveries"
+  date: "2026-12-29"
+  category: "model"
+  importance: 3
+  region: "us"
+  org: "1X"
+  tags:
+    - "1X"
+    - "NEO"
+    - "人形机器人"
+    - "家庭机器人"
+  title:
+    zh: "1X 开始交付 NEO 家用机器人，首批面向亲友"
+    en: "1X begins NEO home robot deliveries, starting with friends and family"
+  summary:
+    zh: "1X 创始人兼 CEO Bernt Børnich 12 月 29 日发布年终信，确认公司已在 12 月开始向已预订的员工亲友交付 NEO 家用机器人，首批位于旧金山湾区，数量有限且未披露；亲友用户获得早期版完整产品体验与 SDK，开发者交付将于 2027 年开始，随后才轮到普通预订用户；NEO 定价约 2 万美元，1X 放弃原计划中由远程人工接管部分任务的设计，改由运行在 NVIDIA Thor 上的 AI 世界模型驱动，并计划 2027 年在洛杉矶开设新的服务中心。"
+    en: "1X founder and CEO Bernt Børnich said in a year-end letter on December 29 that the company began delivering its NEO home humanoid robot in December to pre-order holders who are friends and family of the team, starting in the San Francisco Bay Area in limited, undisclosed numbers. Early recipients get an early version of the full product experience and the SDK; deliveries to developers start in 2027, followed by the wider reservation list. NEO costs about $20,000, and 1X has dropped its earlier plan for remote human teleoperation of some tasks in favour of an AI world model running on an Nvidia Thor computer; the company plans a new service centre in Los Angeles in 2027."
+  sources:
+    - type: "official"
+      title: "1X Delivery Update: NEO deliveries began in 2026 (1X)"
+      url: "https://www.1x.tech/discover/1x-delivery-update"
+    - type: "official"
+      title: "2026 Update from Bernt Børnich (1X)"
+      url: "https://www.1x.tech/discover/1x-2026-update"
+    - type: "news"
+      title: "1X Ships First Neo Humanoid Robots, 2 Days Ahead Of Deadline (Forbes)"
+      url: "https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline"
+
+- id: "2026-12-29-glibc-output-charset-root"
+  date: "2026-12-29"
+  category: "policy"
+  importance: 4
+  region: "global"
+  org: "Wakefield"
+  tags:
+    - "glibc"
+    - "CVE-2026-136270"
+    - "AI Agent"
+    - "提权漏洞"
+  title:
+    zh: "Wakefield AI Agent 发现 26 年 glibc 提权漏洞"
+    en: "Wakefield AI agents find 26-year-old glibc root-escalation bug"
+  summary:
+    zh: "安全公司 Wakefield 12 月 29 日披露，其 AI Agent 在测试 su 错误信息的字符集处理时发现 glibc 的 OUTPUT_CHARSET 环境变量缺陷（CVE-2026-136270，CVSS 7.8）：在 glibc 2.2–2.44 中，setuid 程序未过滤该变量，配合 UTF-7 编码可使错误信息越过缓冲区末尾并把攻击者数据当作格式化字符串，本地用户无需密码即可在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux、Arch、openSUSE 等主流发行版提权至 root，编写可用利用仅花费数美分；glibc 已于 12 月 8 日发布修复（加入 unsecvars 并改用 __libc_secure_getenv），Alpine 等 musl 系统不受影响。"
+    en: "Security firm Wakefield disclosed on December 29 that its AI agents found a flaw in glibc's handling of the OUTPUT_CHARSET environment variable (CVE-2026-136270, CVSS 7.8) while testing how su formats error messages in UTF-7. In glibc 2.2–2.44 the variable was not sanitised in setuid programs, letting a local user make a translated error message run past its buffer and become an attacker-controlled format string; the agents obtained root without a password on Debian, Ubuntu, RHEL, Fedora, Amazon Linux, Arch and openSUSE for a few cents of compute. glibc released fixes on December 8 adding OUTPUT_CHARSET to unsecvars and switching to __libc_secure_getenv; musl-based systems such as Alpine are not affected."
+  sources:
+    - type: "official"
+      title: "A 26-year-old glibc bug gives you root without a password (Wakefield Research)"
+      url: "https://wakefield.co/research/glibc-local-privilege-escalation"
+    - type: "repo"
+      title: "glibc fix: Ignore OUTPUT_CHARSET in AT_SECURE programs (commit 360590d3)"
+      url: "https://github.com/bminor/glibc/commit/360590d3b2339f1418e82806c334a3dffc7313e7"
+    - type: "repo"
+      title: "GLIBC-SA-2026-0033 security advisory (glibc)"
+      url: "https://sourceware.org/git/?p=glibc.git;a=blob;f=advisories/GLIBC-SA-2026-0033;hb=HEAD"
+
+- id: "2026-12-29-google-tpu-match-nvidia-2027"
+  date: "2026-12-29"
+  category: "compute"
+  importance: 4
+  region: "us"
+  org: "Google, Meta"
+  tags:
+    - "Google"
+    - "TPU"
+    - "NVIDIA"
+    - "Meta"
+  title:
+    zh: "路透：Google 预计 2027 年 TPU 产量追平 NVIDIA"
+    en: "Reuters: Google expects 2027 TPU output to match Nvidia"
+  summary:
+    zh: "路透社 12 月 29 日援引知情人士报道，Google 预计 2027 年由台积电等代工厂为其生产的 TPU 数量将达到与 NVIDIA AI 芯片相当的水平，直接挑战 NVIDIA 在 AI 加速器市场的主导地位；报道同时称 Meta 已同意租用 Google 与 Blackstone 合资的 Crux AI 在 2027 年持有的大部分 TPU 产能，Google 与 NVIDIA 均未置评。"
+    en: "Reuters reported on December 29, citing people familiar with the plans, that Google expects contract chipmakers such as TSMC to build about as many of its TPUs in 2027 as they build AI chips for Nvidia, challenging Nvidia's dominance in AI accelerators. The report also said Meta has agreed to lease most of the 2027 TPU capacity held by Crux AI, a Google and Blackstone joint venture; Google and Nvidia declined to comment."
+  sources:
+    - type: "news"
+      title: "Alphabet's Google expects to match Nvidia's chip production volumes in 2027, sources say (Reuters via MarketScreener)"
+      url: "https://www.marketscreener.com/news/alphabet-s-google-expects-to-match-nvidia-s-chip-production-volumes-in-2027-according-to-sources-ci-ce7959d8dd89fe20"
+    - type: "news"
+      title: "Google TPU output nears Nvidia GPU levels next year (Seoul Economic Daily)"
+      url: "https://en.sedaily.com/world/2026/12/30/google-tpu-output-nears-nvidia-gpu-levels-next-year"
+    - type: "news"
+      title: "Google expects to match Nvidia on AI chip volume in 2027, Reuters reports (The Next Web)"
+      url: "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027"
+
 - id: "2026-12-30-alibaba-qwen-image-3-5"
   date: "2026-12-30"
   category: "model"
@@ -11438,3 +11646,172 @@
     - type: "news"
       title: "韩国政府审议通过前沿AI计划（金融界）"
       url: "https://finance.jrj.com.cn/2026/12/31082259723937.shtml"
+- id: "2026-12-30-oracle-broadcom-openai-jalapeno-loan"
+  date: "2026-12-30"
+  category: "business"
+  importance: 4
+  region: "us"
+  org: "Oracle, Broadcom, OpenAI"
+  tags:
+    - "Oracle"
+    - "Broadcom"
+    - "Jalapeño"
+    - "芯片融资"
+  title:
+    zh: "Oracle 最多借 157 亿美元买 OpenAI Jalapeño 芯片"
+    en: "Oracle lines up up to $15.7B from Broadcom to buy OpenAI Jalapeño chips"
+  summary:
+    zh: "CNBC 12 月 30 日援引 The Information 报道，Oracle 已安排最多向 Broadcom 借款 157 亿美元，用于购买 OpenAI 定制的 Jalapeño 推理芯片并回租给 OpenAI；两家公司分别在监管文件中披露了匹配的融资条款，但均未点名对手方或芯片，Oracle 可在 2029 年 3 月 29 日前提取、固定年利率 5.5%、每笔提款分五年按季偿还，截至 11 月 30 日尚未提款，实际采购总额可能超过贷款；Oracle 截至 11 月 30 日另有 2630 亿美元租赁承诺，OpenAI 此前同意约五年向 Oracle 购买约 3000 亿美元算力。"
+    en: "CNBC reported on December 30, citing The Information, that Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño inference chips and could lease them back to OpenAI. Oracle and Broadcom disclosed matching terms in separate regulatory filings without naming the counterparty or the chips; Oracle can draw funds through March 29, 2029 at a fixed 5.5% annual rate, repaying each draw quarterly over five years, and reported no outstanding borrowings as of November 30. The total purchase could exceed the loan; Oracle also disclosed $263 billion of additional lease commitments as of November 30, while OpenAI had agreed to buy about $300 billion of Oracle computing capacity over roughly five years."
+  sources:
+    - type: "filing"
+      title: "Oracle Form 8-K (loan agreement, November 30, 2026)"
+      url: "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+    - type: "filing"
+      title: "Broadcom Form 8-K (loan commitment, November 2026)"
+      url: "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+    - type: "news"
+      title: "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says (CNBC)"
+      url: "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+  details:
+    business:
+      type: "deal"
+      amountUsd: 15700000000
+      counterparty: "Broadcom"
+      note: "Oracle 可提取至 2029-03-29，固定年利率 5.5%，每笔提款分五年按季偿还；采购总额可能超过贷款；截至 2026-11-30 未提款"
+
+- id: "2026-12-30-fed-minutes-data-center-inflation"
+  date: "2026-12-30"
+  category: "business"
+  importance: 4
+  region: "us"
+  org: "Federal Reserve"
+  tags:
+    - "美联储"
+    - "数据中心"
+    - "通胀"
+    - "利率"
+  title:
+    zh: "美联储纪要：数据中心建设推高通胀，或继续加息"
+    en: "Fed minutes cite data-center buildout in inflation, signal more hikes"
+  summary:
+    zh: "美联储 12 月 30 日公布 12 月 8–9 日 FOMC 会议纪要：几乎所有与会者认为基准情景下可能适合进一步上调联邦基金利率目标区间，少数人认为本次有理由加息 50 个基点，最终会议仍加息 25 个基点至 4%–4.25%，点阵图指向 2027 年至少再加息两次；官员将通胀持续归因于数据中心建设所用投入品需求、能源价格与关税传导，多数人称通胀进展已停滞，并将中性利率预估上调 0.2 个百分点至 3.4%。"
+    en: "The Federal Reserve released minutes of its December 8–9 FOMC meeting on December 30: almost all participants judged that further increases in the federal funds rate target range would likely be appropriate, a couple saw merit in a 50bp hike though the committee raised rates 25bp to 4%–4.25%, and the dot plot pointed to at least two more hikes in 2027. Officials attributed persistent inflation to demand for inputs used in the data-center buildout, energy prices and tariff pass-through, most said progress toward 2% had stalled, and they raised their estimate of the neutral rate to 3.4%, up 0.2 percentage points."
+  sources:
+    - type: "gov"
+      title: "Minutes of the Federal Open Market Committee, December 8–9, 2026 (Federal Reserve)"
+      url: "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    - type: "news"
+      title: "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show (CNBC)"
+      url: "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+
+- id: "2026-12-30-samsung-mobile-dram-price-hike"
+  date: "2026-12-30"
+  category: "compute"
+  importance: 3
+  region: "kr"
+  org: "Samsung Electronics, Apple"
+  tags:
+    - "Samsung"
+    - "DRAM"
+    - "Apple"
+    - "存储涨价"
+  title:
+    zh: "Samsung 手机 DRAM 涨价约 30%，Apple 接受"
+    en: "Samsung raises mobile DRAM prices about 30%, Apple reportedly accepts"
+  summary:
+    zh: "韩国《首尔经济日报》12 月 30 日援引市场研究机构 Sigmaintell 报道，随着存储厂商把产能集中到 AI 服务器所需的高带宽内存（HBM）与服务器 DDR5，手机 DRAM 供应趋紧；Samsung 向 Apple 提出约 30% 的移动 DRAM 供货涨价并获接受，Sigmaintell 预计 2027 年第一季度 LPDDR4X 4GB 与 LPDDR5X 12GB 合约价分别环比上涨 21% 和 13%，而 UFS 3.1 256GB 合约价预计下跌 8%；Samsung 与 Apple 均未确认该报道。"
+    en: "Seoul Economic Daily reported on December 30, citing market-research firm Sigmaintell, that Samsung asked Apple for about a 30% increase in mobile DRAM supply prices and Apple is understood to have accepted, as memory makers shift capacity toward AI-server HBM and server DDR5. Sigmaintell expects first-quarter 2027 contract prices for LPDDR4X 4GB and LPDDR5X 12GB to rise 21% and 13% quarter-on-quarter respectively, while UFS 3.1 256GB NAND prices are forecast to fall 8%; neither Samsung nor Apple confirmed the report."
+  sources:
+    - type: "news"
+      title: "Smartphone Memory Splits: Mobile DRAM Up 21%, NAND Down 8% (Seoul Economic Daily)"
+      url: "https://en.sedaily.com/business/2026/12/30/smartphone-memory-splits-mobile-dram-up-21-percent-nand"
+    - type: "news"
+      title: "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report (Investing.com via Yahoo Finance)"
+      url: "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"
+
+- id: "2026-12-30-bytedance-seedance-3-0"
+  date: "2026-12-30"
+  category: "model"
+  importance: 4
+  region: "cn"
+  org: "ByteDance"
+  tags:
+    - "Seedance"
+    - "字节跳动"
+    - "视频生成"
+    - "ARR"
+  title:
+    zh: "晚点：字节计划春节前后推出 Seedance 3.0"
+    en: "LatePost: ByteDance plans Seedance 3.0 around 2027 Spring Festival"
+  summary:
+    zh: "《晚点 LatePost》12 月 30 日报道，字节跳动计划在 2027 年春节前后推出视频生成模型 Seedance 3.0，参数规模将超过现有视频模型，并把生成与编辑统一到同一模型——语言与视觉共用一个主干、两个输出头分别生成文本与视频，支持对话式逐处修改并强化 Agent 能力；报道称 Seedance 年化经常性收入（ARR）在 2026 年下半年一度接近 45 亿美元（年初约 8000 万美元、6 月约 20 亿美元）后回落，海外收入占比已过半，火山引擎相关负责人称该 ARR 数据不实，豆包公关负责人刘星称“完全错误、与实际差距较大”。"
+    en: "LatePost reported on December 30 that ByteDance plans to launch its Seedance 3.0 video model around the 2027 Spring Festival with a parameter scale it says is unprecedented for video models, unifying generation and editing in one model with a shared language-vision backbone and separate text and video heads, conversational per-region edits and stronger agentic capabilities. The report said Seedance's annualised recurring revenue approached $4.5 billion in the second half of 2026 (from about $80 million early in the year and about $2 billion in June) before pulling back, with more than half now coming from overseas; a Volcano Engine official said the ARR figure was inaccurate and Doubao PR head Liu Xing called it 'completely wrong' and far from reality."
+  sources:
+    - type: "news"
+      title: "消息称字节 Seedance 3.0 规模在视频生成模型中“前所未见”，并强化 Agent 能力（IT之家）"
+      url: "https://m.ithome.com/html/1049808.htm"
+    - type: "news"
+      title: "Seedance ARR 下半年接近 45 亿美元？豆包公关负责人：完全错误（每日经济新闻）"
+      url: "https://www.nbd.com.cn/articles/2026-12-30/4691611.html"
+
+- id: "2026-12-30-xiaomi-robotics-2"
+  date: "2026-12-30"
+  category: "model"
+  importance: 4
+  region: "cn"
+  org: "Xiaomi"
+  tags:
+    - "Xiaomi"
+    - "Xiaomi-Robotics-2"
+    - "具身智能"
+    - "机器人基础模型"
+  title:
+    zh: "小米发布 Xiaomi-Robotics-2 通用机器人基础模型"
+    en: "Xiaomi releases Xiaomi-Robotics-2 generalist robot foundation model"
+  summary:
+    zh: "小米 12 月 30 日发布 Xiaomi-Robotics-2 通用机器人基础模型：无需微调即可在未见过的开放环境中按自然语言指令完成 200 多项任务；在 48 项开放任务、96 次试验中平均任务进度 78.1%、成功率 54.2%；在小米汽车工厂折盒工位连续自主运行 20 小时折叠 3,294 个料箱，并结合 LLM Agent 完成超过 25 分钟的家务洗衣收纳；在每任务平均少于 2 小时（20% 数据）的微调下平均成功率 48.9%，达到或超过 Xiaomi-Robotics-1 与 π0.5 全量数据表现；RoboCasa365、HumanoidDojo、Loco-Mani Arena 分别以 69.2%、30.8%、47.9% 排名第一，代码已公开、计划开源模型并提供 API。"
+    en: "Xiaomi released Xiaomi-Robotics-2, a generalist robot foundation model, on December 30: without fine-tuning it completed more than 200 tasks in unseen open environments from natural-language instructions; across 48 open tasks and 96 trials it averaged 78.1% task progress and 54.2% success; on a Xiaomi EV factory box-folding station two robots ran autonomously for 20 hours and folded 3,294 boxes, and with an LLM planner it completed more than 25 minutes of autonomous laundry loading and storage at home. With less than 2 hours of fine-tuning data per task (20% of the dataset) it averaged 48.9% success, matching or exceeding Xiaomi-Robotics-1 and π0.5 trained on full data; it ranked first on RoboCasa365 (69.2%), HumanoidDojo (30.8%) and Loco-Mani Arena (47.9%), with code public and weights and API planned."
+  sources:
+    - type: "official"
+      title: "Xiaomi-Robotics-2: A Generalist Robot Foundation Model for the Real World (Xiaomi Robotics)"
+      url: "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+    - type: "repo"
+      title: "XiaomiRobotics/Xiaomi-Robotics-2 (GitHub)"
+      url: "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
+  details:
+    model:
+      version:
+        stage: "ga"
+        note: "通用机器人基础模型；代码已公开，计划开源权重并提供 API"
+    benchmarks:
+      - { name: "48 open tasks (task progress)", score: "78.1%" }
+      - { name: "48 open tasks (success rate)", score: "54.2%" }
+      - { name: "RoboCasa365 (non-agentic)", score: "69.2%" }
+      - { name: "HumanoidDojo", score: "30.8%" }
+      - { name: "Loco-Mani Arena", score: "47.9%" }
+
+- id: "2026-12-30-moonshot-kimi-life-science"
+  date: "2026-12-30"
+  category: "model"
+  importance: 3
+  region: "cn"
+  org: "Moonshot AI"
+  tags:
+    - "Kimi"
+    - "生命科学"
+    - "开源权重"
+    - "科研 Agent"
+  title:
+    zh: "Kimi 推出生命科学套件：20 个 Skills 连接 10+ 数据库"
+    en: "Moonshot launches Kimi life-science suite with 20 skills and 10+ databases"
+  summary:
+    zh: "月之暗面 12 月 30 日推出“Kimi 生命科学”套件，在 Kimi Work 与 Kimi.com 同步上线：约 20 个专业科研 Skills 连接 PubMed、Open Targets、ClinicalTrials.gov、ChEMBL、RCSB PDB、AlphaFold DB、UniProt 等 10 多个生物医学数据库，覆盖靶点评估、组学分析、蛋白质设计（BoltzGen、Chai-1、Boltz-2、ESM）、科研绘图与论文写作；官方披露 Benchling 基于 2,000 个真实湿实验任务对 Kimi K3 后训练，使 BenchBench-Protocol 从 46.9% 升至 71.8%，比 Claude Opus 5.5 高 11.3 个百分点；Periodic Labs 基于 Kimi K2.6 训练的材料模型 Neon 将 FrontierXRD 分析成功率从 2.7% 提升至 55.3%。"
+    en: "Moonshot AI launched its Kimi Life Science suite on December 30 in Kimi Work and Kimi.com: about 20 specialised research skills connect more than 10 biomedical databases including PubMed, Open Targets, ClinicalTrials.gov, ChEMBL, RCSB PDB, AlphaFold DB and UniProt for target assessment, omics analysis, protein design with BoltzGen, Chai-1, Boltz-2 and ESM, scientific plotting and paper writing. Moonshot said Benchling post-trained Kimi K3 on 2,000 real wet-lab tasks, lifting BenchBench-Protocol from 46.9% to 71.8%, 11.3 points above Claude Opus 5.5, while Periodic Labs trained its materials model Neon on Kimi K2.6 and raised FrontierXRD analysis success from 2.7% to 55.3%."
+  sources:
+    - type: "official"
+      title: "开放模型加速科学研究：科研工作者如何使用 Kimi？（月之暗面）"
+      url: "https://www.kimi.com/news/open-model-for-science"
+    - type: "official"
+      title: "A Blueprint for Specialized Intelligence (Benchling)"
+      url: "https://www.benchling.com/blog/a-blueprint-for-specialized-intelligence"
