@@ -3,7 +3,7 @@
 - id: 2019-02-14-gpt-2-release
   date: 2019-02-14
   category: model
-  importance: 5
+  importance: 9
   region: us
   org: OpenAI
   tags:
@@ -27,7 +27,7 @@
 - id: 2019-04-19-ernie-paper
   date: 2019-04-19
   category: research
-  importance: 4
+  importance: 7
   region: cn
   org: Baidu
   tags:
@@ -48,7 +48,7 @@
 - id: 2019-08-23-huawei-ascend-910
   date: 2019-08-23
   category: compute
-  importance: 4
+  importance: 7
   region: cn
   org: Huawei
   tags:
@@ -72,7 +72,7 @@
 - id: 2019-09-17-megatron-lm-paper
   date: 2019-09-17
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: NVIDIA
   tags:
@@ -93,7 +93,7 @@
 - id: 2019-10-23-t5-paper
   date: 2019-10-23
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -114,7 +114,7 @@
 - id: 2019-10-30-alphastar-nature
   date: 2019-10-30
   category: research
-  importance: 4
+  importance: 7
   region: uk
   org: DeepMind
   tags:

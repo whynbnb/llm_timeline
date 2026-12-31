@@ -112,8 +112,8 @@ for (const file of files) {
       catCount[e.category] = (catCount[e.category] ?? 0) + 1;
     }
     // importance
-    if (!Number.isInteger(e.importance) || e.importance < 3 || e.importance > 5) {
-      err(file, id, 'importance must be an integer 3, 4 or 5');
+    if (!Number.isInteger(e.importance) || e.importance < 1 || e.importance > 10) {
+      err(file, id, 'importance must be an integer between 1 and 10');
     }
     // region
     if (!REGIONS.has(e.region)) {
@@ -493,8 +493,8 @@ try {
         else if (m.mode === 'collaborative') mathCollaborative++;
         else if (m.mode === 'assisted') mathAssisted++;
       }
-      if (!Number.isInteger(m.importance) || m.importance < 3 || m.importance > 5) {
-        errors.push(`${label}: importance must be an integer 3, 4 or 5`);
+      if (!Number.isInteger(m.importance) || m.importance < 1 || m.importance > 10) {
+        errors.push(`${label}: importance must be an integer between 1 and 10`);
       }
       if (!MATH_VERIFICATIONS.has(m.verification)) {
         errors.push(`${label}: invalid verification "${m.verification}"`);

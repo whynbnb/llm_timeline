@@ -3,7 +3,7 @@
 - id: 2021-01-05-clip
   date: 2021-01-05
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -27,7 +27,7 @@
 - id: 2021-01-05-dall-e
   date: 2021-01-05
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -48,7 +48,7 @@
 - id: 2021-01-11-switch-transformer-paper
   date: 2021-01-11
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google Brain
   tags:
@@ -69,7 +69,7 @@
 - id: 2021-03-18-glm-paper
   date: 2021-03-18
   category: research
-  importance: 4
+  importance: 7
   region: cn
   org: Tsinghua University, BAAI
   tags:
@@ -90,7 +90,7 @@
 - id: 2021-04-21-eu-ai-act-proposal
   date: 2021-04-21
   category: policy
-  importance: 5
+  importance: 9
   region: eu
   org: European Commission
   tags:
@@ -114,7 +114,7 @@
 - id: 2021-04-26-pangu-alpha-paper
   date: 2021-04-26
   category: research
-  importance: 4
+  importance: 7
   region: cn
   org: Huawei
   tags:
@@ -135,7 +135,7 @@
 - id: 2021-05-18-google-lamda
   date: 2021-05-18
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -156,7 +156,7 @@
 - id: 2021-05-28-anthropic-launches-124m
   date: 2021-05-28
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -180,7 +180,7 @@
 - id: 2021-06-01-wu-dao-2-1-75t
   date: 2021-06-01
   category: research
-  importance: 5
+  importance: 9
   region: cn
   org: BAAI
   tags:
@@ -204,7 +204,7 @@
 - id: 2021-06-17-lora-paper
   date: 2021-06-17
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Microsoft
   tags:
@@ -225,7 +225,7 @@
 - id: 2021-06-29-github-copilot-preview
   date: 2021-06-29
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: "GitHub, OpenAI"
   tags:
@@ -246,7 +246,7 @@
 - id: 2021-07-07-codex-paper
   date: 2021-07-07
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -267,7 +267,7 @@
 - id: 2021-08-16-foundation-models-report
   date: 2021-08-16
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Stanford University (HAI)
   tags:
@@ -288,7 +288,7 @@
 - id: 2021-09-03-flan-paper
   date: 2021-09-03
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -309,7 +309,7 @@
 - id: 2021-12-08-gopher-paper
   date: 2021-12-08
   category: research
-  importance: 4
+  importance: 7
   region: uk
   org: DeepMind
   tags:
@@ -330,7 +330,7 @@
 - id: 2021-12-20-latent-diffusion-paper
   date: 2021-12-20
   category: research
-  importance: 4
+  importance: 7
   region: eu
   org: "LMU Munich, Runway"
   tags:

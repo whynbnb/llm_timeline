@@ -4,6 +4,7 @@ import TodayControl from './TodayControl.astro';
 import { events, computeStats } from '../lib/events';
 import { getUI } from '../lib/i18n';
 import { CATEGORY_KEYS, REGION_KEYS, SOURCE_TYPES } from '../lib/schema';
+import { importanceTier } from '../lib/importance';
 import { lineageFamilies } from '../lib/lineage';
 import { orgProfiles, canonicalOrgsForEvent } from '../lib/orgs';
 import type { Locale } from '../lib/types';
@@ -92,7 +93,12 @@ const clientI18n = {
   sourceKeys: sourceTypeKeys,
   sourceLabels: t.sourceTypes,
   sourceColors: sourceColor,
-  importanceLabels: { 5: t.levelMilestone, 4: t.levelMajor, 3: t.levelNotable },
+  importanceLabels: Object.fromEntries(Array.from({ length: 10 }, (_, i) => {
+    const n = i + 1;
+    const tier = importanceTier(n);
+    const tierName = tier === 'milestone' ? t.levelMilestone : tier === 'major' ? t.levelMajor : tier === 'notable' ? t.levelNotable : tier === 'minor' ? t.levelMinor : t.levelRoutine;
+    return [n, `${n} · ${tierName}`];
+  })),
   sourceHealthLabels: t.facts.sourceStatuses,
   text: {
     yearsLabel: t.statYears,
@@ -588,12 +594,13 @@ const clientI18n = {
           })).filter((row) => row.value > 0)
         );
         const impMax = visible.length;
+        const impColor = (n) => (n >= 9 ? 'var(--accent)' : n >= 7 ? '#bd8f45' : n >= 5 ? '#5f86bd' : n >= 3 ? '#8d949e' : '#b8bcc4');
         renderBars(
           $('#chart-importance'),
-          [5, 4, 3].map((level) => ({
+          [10, 9, 8, 7, 6, 5, 4, 3, 2, 1].map((level) => ({
             label: I18N.importanceLabels[level] || String(level),
             value: importance[level] || 0,
-            color: level === 5 ? 'var(--accent)' : level === 4 ? '#bd8f45' : '#5f86bd',
+            color: impColor(level),
             sub: impMax ? Math.round(((importance[level] || 0) / impMax) * 100) + '%' : '0%',
           }))
         );

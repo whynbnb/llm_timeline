@@ -3,7 +3,7 @@
 - id: 2011-02-16-ibm-watson-jeopardy
   date: 2011-02-16
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: IBM
   tags:
@@ -24,7 +24,7 @@
 - id: 2011-10-04-apple-siri-iphone-4s
   date: 2011-10-04
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Apple
   tags:
@@ -45,7 +45,7 @@
 - id: 2011-12-29-google-brain-large-scale-unsupervised
   date: 2011-12-29
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: "Google, Stanford University"
   tags:

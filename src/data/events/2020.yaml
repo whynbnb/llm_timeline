@@ -3,7 +3,7 @@
 - id: 2020-01-23-scaling-laws-paper
   date: 2020-01-23
   category: research
-  importance: 5
+  importance: 9
   region: us
   org: OpenAI
   tags:
@@ -24,7 +24,7 @@
 - id: 2020-05-14-nvidia-a100
   date: 2020-05-14
   category: compute
-  importance: 4
+  importance: 7
   region: us
   org: NVIDIA
   tags:
@@ -48,7 +48,7 @@
 - id: 2020-05-28-gpt-3-paper
   date: 2020-05-28
   category: research
-  importance: 5
+  importance: 10
   region: us
   org: OpenAI
   tags:
@@ -69,7 +69,7 @@
 - id: 2020-06-11-openai-api
   date: 2020-06-11
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -90,7 +90,7 @@
 - id: 2020-06-19-ddpm-paper
   date: 2020-06-19
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: UC Berkeley
   tags:
@@ -111,7 +111,7 @@
 - id: 2020-10-22-vit-paper
   date: 2020-10-22
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: "Google Research, Google Brain"
   tags:
@@ -132,7 +132,7 @@
 - id: 2020-11-30-alphafold-2-casp14
   date: 2020-11-30
   category: research
-  importance: 5
+  importance: 10
   region: uk
   org: DeepMind
   tags:

@@ -4,7 +4,7 @@
   date: 2023-05-31
   type: system
   mode: tool
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: OpenAI 发布 PRM800K：80 万条步骤级数学推理标注
@@ -30,7 +30,7 @@
   date: 2023-06-27
   type: system
   mode: tool
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: LeanDojo 开源：面向大模型的 Lean 定理证明环境与检索基准
@@ -53,7 +53,7 @@
   date: 2023-10-16
   type: system
   mode: tool
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: EleutherAI 开源数学大模型 Llemma 7B/34B 与 Proof-Pile-2
@@ -76,7 +76,7 @@
   date: 2023-12-14
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 10
   verification: journal
   title:
     zh: DeepMind FunSearch：大模型首次在开放数学问题上作出新发现
@@ -100,7 +100,7 @@
   date: 2024-01-17
   type: system
   mode: autonomous
-  importance: 5
+  importance: 10
   verification: journal
   title:
     zh: DeepMind AlphaGeometry 解出 25/30 道 IMO 几何题
@@ -123,7 +123,7 @@
   date: 2024-02-05
   type: system
   mode: tool
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: DeepSeek 开源 DeepSeekMath 7B 并提出 GRPO 算法
@@ -150,7 +150,7 @@
   date: 2024-05-23
   type: system
   mode: tool
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: DeepSeek-Prover 用 800 万条 Lean 4 陈述推进开源定理证明
@@ -171,7 +171,7 @@
   date: 2024-07-11
   type: competition
   mode: autonomous
-  importance: 3
+  importance: 6
   verification: graded
   title:
     zh: NuminaMath 7B 赢得首届 AIMO 进步奖：50 题答对 29 题
@@ -193,7 +193,7 @@
   date: 2024-07-15
   type: benchmark
   mode: tool
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: PutnamBench：672 道 Putnam 竞赛题的 Lean 4 形式化基准
@@ -215,7 +215,7 @@
   date: 2024-07-25
   type: competition
   mode: autonomous
-  importance: 5
+  importance: 10
   verification: lean
   title:
     zh: AlphaProof 与 AlphaGeometry 2 在 IMO 2024 达到银牌水平
@@ -236,7 +236,7 @@
   date: 2024-08-15
   type: system
   mode: tool
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: DeepSeek-Prover-V1.5：7B 开源 Lean 定理证明模型
@@ -259,7 +259,7 @@
   date: 2024-09-12
   type: benchmark
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: preprint
   title:
     zh: OpenAI o1-preview 将数学竞赛解题提升到新台阶
@@ -283,7 +283,7 @@
   date: 2024-10-10
   type: benchmark
   mode: tool
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: Omni-MATH：4,428 道多领域奥赛题的基准
@@ -305,7 +305,7 @@
   date: 2024-11-08
   type: benchmark
   mode: tool
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: Epoch AI 发布 FrontierMath：研究级数学基准
@@ -328,7 +328,7 @@
   date: 2024-12-20
   type: benchmark
   mode: autonomous
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: OpenAI o3 公布：AIME 96.7%、FrontierMath 25.2%
@@ -352,7 +352,7 @@
   date: 2025-01-20
   type: benchmark
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: preprint
   title:
     zh: DeepSeek-R1 开源：纯 RL 推理在 AIME 与 MATH 对标 o1
@@ -379,7 +379,7 @@
   date: 2025-04-16
   type: benchmark
   mode: autonomous
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: OpenAI o3/o4-mini：o4-mini 借 Python 在 AIME 2025 达 99.5%
@@ -400,7 +400,7 @@
   date: 2025-04-30
   type: system
   mode: tool
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: DeepSeek-Prover-V2：MiniF2F 通过率 88.9% 的开源 Lean 证明模型
@@ -428,7 +428,7 @@
   date: 2025-05-14
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 10
   verification: computer
   title:
     zh: DeepMind AlphaEvolve：48 次乘法刷新 4×4 矩阵乘法纪录
@@ -455,7 +455,7 @@
   date: 2025-05-29
   type: benchmark
   mode: tool
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: MathArena：用刚结束的数学竞赛题做防污染评测
@@ -477,7 +477,7 @@
   date: 2025-07-19
   type: competition
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: expert
   title:
     zh: OpenAI 实验推理模型在 IMO 2025 达到金牌水平
@@ -500,7 +500,7 @@
   date: 2025-07-21
   type: competition
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: graded
   title:
     zh: Gemini Deep Think 获 IMO 2025 官方评分金牌
@@ -520,7 +520,7 @@
   date: 2025-07-28
   type: competition
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: Harmonic Aristotle 为 IMO 2025 五题生成 Lean 4 形式证明
@@ -546,7 +546,7 @@
   date: 2025-07-31
   type: competition
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: 字节 Seed-Prover 用 Lean 4 证明 IMO 2025 五道题
@@ -568,7 +568,7 @@
   date: 2025-08-05
   type: system
   mode: tool
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: 开源形式化证明器 Goedel-Prover-V2 引入自我修正
@@ -590,7 +590,7 @@
   date: 2025-10-27
   type: discovery
   mode: assisted
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: ChatGPT 大幅协助证明 Nesterov 加速梯度法的点收敛性
@@ -609,7 +609,7 @@
   date: 2025-11-12
   type: discovery
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: journal
   title:
     zh: AlphaProof 论文登上 Nature：强化学习与形式化证明结合
@@ -628,7 +628,7 @@
   date: 2025-11-20
   type: discovery
   mode: assisted
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: OpenAI 与数学家发布 GPT-5 加速科研案例：含 4 项数学新结果
@@ -647,7 +647,7 @@
   date: 2025-11-27
   type: system
   mode: autonomous
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: DeepSeek 开源 Math-V2：自验证推理达 IMO/CMO 金牌水平
@@ -670,7 +670,7 @@
   date: 2025-12-01
   type: competition
   mode: autonomous
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: DeepSeek-V3.2-Speciale 在 IMO、CMO、IOI 与 ICPC 达金牌线
@@ -697,7 +697,7 @@
   date: 2025-12-11
   type: discovery
   mode: autonomous
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: GPT-5.2 Pro 推导最大似然估计学习曲线单调性新结果
@@ -719,7 +719,7 @@
   date: 2025-12-16
   type: discovery
   mode: collaborative
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: Johannes Schmitt 与多模型合作发现模空间交数极值不等式
@@ -741,7 +741,7 @@
   date: 2026-01-12
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: lean
   title:
     zh: GPT-5.2 Pro 与 Aristotle 解决 Erdős 问题 728
@@ -764,7 +764,7 @@
   date: 2026-01-20
   type: system
   mode: tool
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: Numina-Lean-Agent：用通用编码 Agent 解出 Putnam 2025 满分
@@ -787,7 +787,7 @@
   date: 2026-02-05
   type: discovery
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: AxiomProver 自主证明 Fel 数值半群合冲猜想
@@ -813,7 +813,7 @@
   date: 2026-02-11
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: expert
   title:
     zh: Gemini Deep Think 研究 Agent Aletheia 评估 700 道 Erdős 开放问题
@@ -839,7 +839,7 @@
   date: 2026-02-26
   type: competition
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: graded
   title:
     zh: Putnam 2025 官方评分：DeepSeek-Speciale Agent 103/120 进入人类前 3
@@ -861,7 +861,7 @@
   date: 2026-04-13
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: lean
   title:
     zh: GPT-5.4 Pro 提出关键方法，攻克 Erdős 问题 1196 与 1217
@@ -883,7 +883,7 @@
   date: 2026-05-20
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 10
   verification: expert
   title:
     zh: OpenAI 通用推理模型推翻 Erdős 单位距离猜想
@@ -906,7 +906,7 @@
   date: 2026-05-21
   type: discovery
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: DeepMind AlphaProof Nexus：Lean Agent 解出 9/353 道 Erdős 开放问题
@@ -929,7 +929,7 @@
   date: 2026-07-20
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 10
   verification: lean
   title:
     zh: Claude Fable 5 找到反例，推翻三维雅可比猜想
@@ -954,7 +954,7 @@
   date: 2026-07-24
   type: competition
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: expert
   title:
     zh: Claude Opus 5 在 IMO 2026 六题全对获 42/42
@@ -974,7 +974,7 @@
   date: 2026-08-01
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: lean
   title:
     zh: OpenAI 内部模型 Astra 公布十项数学与理论 CS 进展
@@ -997,7 +997,7 @@
   date: 2026-08-10
   type: discovery
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: Claude 将黎曼 ζ 临界线零点比例下界从 41.6% 提升到 67.2%
@@ -1020,7 +1020,7 @@
   date: 2026-08-30
   type: discovery
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: GPT-6 Astra 将有界素数间隙记录改进到 186
@@ -1042,7 +1042,7 @@
   date: 2026-09-04
   type: formalization
   mode: autonomous
-  importance: 5
+  importance: 10
   verification: lean
   title:
     zh: Claude 多智能体 11 天完成费马大定理 Lean 形式化
@@ -1067,7 +1067,7 @@
   date: 2026-09-08
   type: discovery
   mode: collaborative
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: Buckmaster 与 Alpöge 用 Claude/Codex 推进光滑外力流体爆破
@@ -1097,7 +1097,7 @@
   date: 2026-09-08
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 10
   verification: lean
   title:
     zh: OpenAI 万级智能体给出带外力 Navier–Stokes 有限时间爆破证明
@@ -1123,7 +1123,7 @@
   date: 2026-09-16
   type: discovery
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: GPT-6 Astra 被归功于刘维尔函数 Goldbach 型定理的无条件证明
@@ -1148,7 +1148,7 @@
   date: 2026-09-28
   type: formalization
   mode: collaborative
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: FrenzyMath 与数学家半月完成 Poincaré 猜想 Lean 4 形式化
@@ -1175,7 +1175,7 @@
   date: 2026-09-30
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: lean
   title:
     zh: OpenAI 内部模型证明拟黎曼猜想：Re(s) > 7/8 无零点
@@ -1200,7 +1200,7 @@
   date: 2026-10-02
   type: discovery
   mode: collaborative
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: Meta 发布数学家与 Muse Spark 合作的 6 篇论文，5 篇回答开放问题
@@ -1223,7 +1223,7 @@
   date: 2026-10-04
   type: discovery
   mode: assisted
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: Bizeul、Klartag 与 Lehec 的 ChatGPT 辅助 KLS 猜想证明
@@ -1242,7 +1242,7 @@
   date: 2026-10-05
   type: discovery
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: Claude 被归功于发现真正次二次 3SUM 与次三次 APSP 算法
@@ -1264,7 +1264,7 @@
   date: 2026-10-06
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: preprint
   title:
     zh: OpenAI 一次发布 722 篇 AI 数学手稿，分属 372 个结果族
@@ -1289,7 +1289,7 @@
   date: 2026-10-07
   type: competition
   mode: autonomous
-  importance: 3
+  importance: 6
   verification: graded
   title:
     zh: NVIDIA 开源 Nemotron 竞赛配方：IMO 2026 金牌、IOI 超人类最高分
@@ -1313,7 +1313,7 @@
   date: 2026-10-11
   type: ecosystem
   mode: tool
-  importance: 3
+  importance: 4
   verification: announcement
   title:
     zh: 丘成桐数学与人工智能实验室联盟在清华大学成立
@@ -1334,7 +1334,7 @@
   date: 2026-10-12
   type: discovery
   mode: collaborative
-  importance: 3
+  importance: 6
   verification: lean
   title:
     zh: Cureton 与 Thorner 借 AxiomProver 建立 Dedekind ζ 一致无零点半平面
@@ -1361,7 +1361,7 @@
   date: 2026-10-13
   type: discovery
   mode: assisted
-  importance: 3
+  importance: 6
   verification: lean
   title:
     zh: ChatGPT/Codex 协助将 3×3 矩阵乘法秩下界提高到 21
@@ -1385,7 +1385,7 @@
   date: 2026-10-14
   type: benchmark
   mode: tool
-  importance: 4
+  importance: 8
   verification: expert
   title:
     zh: First Proof 第三批：ProofCouncil 解出 9/10 研究级问题
@@ -1412,7 +1412,7 @@
   date: 2026-10-15
   type: discovery
   mode: assisted
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: Altifina 多模型框架发现 Lee–Loh–Sudakov 有向割猜想证明
@@ -1434,7 +1434,7 @@
   date: 2026-10-15
   type: discovery
   mode: autonomous
-  importance: 3
+  importance: 6
   verification: lean
   title:
     zh: DeepMind Gemini Agent 自主发现经 Lean 验证的 Busy Beaver 加速
@@ -1456,7 +1456,7 @@
   date: 2026-10-15
   type: discovery
   mode: collaborative
-  importance: 5
+  importance: 9
   verification: lean
   title:
     zh: 书生-S2 人机协同攻克三维 Ghys 猜想
@@ -1479,7 +1479,7 @@
   date: 2026-10-15
   type: discovery
   mode: assisted
-  importance: 3
+  importance: 6
   verification: lean
   title:
     zh: AI 辅助工作给出偶特征线性 MDS 猜想证明
@@ -1507,7 +1507,7 @@
   date: 2026-10-16
   type: ecosystem
   mode: tool
-  importance: 3
+  importance: 4
   verification: announcement
   title:
     zh: SAIR 软启动 Open Math OS：面向协作数学研究的开放环境
@@ -1531,7 +1531,7 @@
   date: 2026-10-18
   type: discovery
   mode: autonomous
-  importance: 3
+  importance: 6
   verification: lean
   title:
     zh: GPT-5.6 Sol 自主推导并 Lean 形式化注意力头表达能力理论
@@ -1555,7 +1555,7 @@
   date: 2026-10-22
   type: discovery
   mode: assisted
-  importance: 3
+  importance: 6
   verification: lean
   title:
     zh: Claude 协助证明并分类五维两平移格最密堆积
@@ -1579,7 +1579,7 @@
   date: 2026-10-23
   type: discovery
   mode: autonomous
-  importance: 3
+  importance: 5
   verification: preprint
   title:
     zh: 多模型协作给出高斯正交系综最大特征值间隙律证明
@@ -1600,7 +1600,7 @@
   date: 2026-10-26
   type: formalization
   mode: collaborative
-  importance: 5
+  importance: 9
   verification: lean
   title:
     zh: Axiom 在 Lean 中形式化有限单群分类（CFSG）
@@ -1627,7 +1627,7 @@
   date: 2026-10-26
   type: discovery
   mode: autonomous
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: OpenAI 提出欧氏波动方程局部光滑性证明及 Kakeya 推论
@@ -1652,7 +1652,7 @@
   date: 2026-11-04
   type: formalization
   mode: collaborative
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: Axiom 完成 Stacks Project 的 Lean 形式化：约 1,500 万行代码
@@ -1672,7 +1672,7 @@
   date: 2026-11-09
   type: formalization
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: 1,000 个 Claude Fable 5.2 Agent 在 28.7 小时内复现费马大定理 Lean 证明
@@ -1695,7 +1695,7 @@
   date: 2026-11-20
   type: formalization
   mode: collaborative
-  importance: 5
+  importance: 10
   verification: lean
   title:
     zh: Alpöge 与 Claude 的黎曼猜想 Lean 证明获 Lean FRO 与 Mathlib 认证
@@ -1720,7 +1720,7 @@
   date: 2026-11-23
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 10
   verification: lean
   title:
     zh: Anthropic 与 OpenAI 同日发布 VP≠VNP 证明与 Lean 成果
@@ -1749,7 +1749,7 @@
   date: 2026-11-24
   type: discovery
   mode: autonomous
-  importance: 4
+  importance: 7
   verification: preprint
   title:
     zh: OpenAI 集中发布矩阵乘法指数 9/4、LP 与向日葵等结果
@@ -1774,7 +1774,7 @@
   date: 2026-12-02
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: lean
   title:
     zh: Claude 给出可分无限维复 Hilbert 空间不变子空间问题反例
@@ -1794,7 +1794,7 @@
   date: 2026-12-04
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: lean
   title:
     zh: OpenAI 发布光滑四维 Poincaré 反例手稿，Lean 经第三方复核
@@ -1824,7 +1824,7 @@
   date: 2026-12-12
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: lean
   title:
     zh: OpenAI 发布 abc、ERH 与 Schanuel 等数论与代数几何结果
@@ -1849,7 +1849,7 @@
   date: 2026-12-15
   type: discovery
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: OpenAI 发布 Beal 猜想与费马大定理相关证明声明
@@ -1871,7 +1871,7 @@
   date: 2026-12-20
   type: discovery
   mode: autonomous
-  importance: 5
+  importance: 9
   verification: lean
   title:
     zh: OpenAI 发布 BSD 秩猜想证明声明，Lean 结果获独立确认
@@ -1896,7 +1896,7 @@
   date: 2026-12-27
   type: discovery
   mode: autonomous
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: OpenAI 追加 BSD 强公式手稿：覆盖有理数与数域上的 11 个目标
@@ -1921,7 +1921,7 @@
   date: "2026-12-29"
   type: discovery
   mode: collaborative
-  importance: 4
+  importance: 8
   verification: lean
   title:
     zh: "匿名者发布 1,800 万行 Lean 证明，声称攻克 Langlands 部分情形"

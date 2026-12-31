@@ -3,7 +3,7 @@
 - id: 1997-05-11-deep-blue-kasparov
   date: 1997-05-11
   category: research
-  importance: 5
+  importance: 9
   region: us
   org: IBM
   tags:
@@ -24,7 +24,7 @@
 - id: 1997-11-01-lstm-paper
   date: 1997-11-01
   category: research
-  importance: 4
+  importance: 7
   region: eu
   org: Technical University of Munich
   tags:

@@ -3,7 +3,7 @@
 - id: 2014-01-26-google-acquires-deepmind
   date: 2014-01-26
   category: business
-  importance: 4
+  importance: 7
   region: uk
   org: Google, DeepMind
   tags:
@@ -29,7 +29,7 @@
 - id: 2014-06-10-gan-paper
   date: 2014-06-10
   category: research
-  importance: 5
+  importance: 10
   region: ca
   org: Université de Montréal
   tags:
@@ -50,7 +50,7 @@
 - id: 2014-09-01-bahdanau-attention-paper
   date: 2014-09-01
   category: research
-  importance: 4
+  importance: 7
   region: ca
   org: Université de Montréal, Jacobs University Bremen
   tags:
@@ -71,7 +71,7 @@
 - id: 2014-09-10-seq2seq-paper
   date: 2014-09-10
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -92,7 +92,7 @@
 - id: 2014-09-17-googlenet-paper
   date: 2014-09-17
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -113,7 +113,7 @@
 - id: 2014-12-22-adam-optimizer-paper
   date: 2014-12-22
   category: research
-  importance: 4
+  importance: 7
   region: global
   org: University of Amsterdam, University of Toronto
   tags:

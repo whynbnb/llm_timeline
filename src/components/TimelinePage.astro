@@ -9,6 +9,7 @@ import { getEventLineage } from '../lib/lineage';
 import type { Locale } from '../lib/types';
 import type { TimelineEvent } from '../lib/schema';
 import { localISODate } from '../lib/date';
+import { importanceTier, HIDE_LOW_THRESHOLDS } from '../lib/importance';
 
 interface Props {
   locale: Locale;
@@ -51,11 +52,14 @@ const sourceTypeKeys = Object.keys(SOURCE_TYPES) as Array<keyof typeof SOURCE_TY
 const sourceTypeCount = (k: string) => events.filter((e) => e.sources.some((s) => s.type === k)).length;
 const primaryEventCount = events.filter((e) => e.sources.some((s) => s.type !== 'news')).length;
 
-const levelLabels: Record<number, string> = {
-  5: t.levelMilestone,
-  4: t.levelMajor,
-  3: t.levelNotable,
+const levelLabels: Record<string, string> = {
+  milestone: t.levelMilestone,
+  major: t.levelMajor,
+  notable: t.levelNotable,
+  minor: t.levelMinor,
+  routine: t.levelRoutine,
 };
+const levelLabel = (n: number) => levelLabels[importanceTier(n)] ?? '';
 
 const lineageByEvent = new Map(events.map((e) => [e.id, getEventLineage(e.id, locale)]));
 
@@ -273,6 +277,17 @@ function sourceTypeSummary(e: TimelineEvent) {
               <button class="chip" type="button" data-value="major">{t.importanceMajor}</button>
               <button class="chip" type="button" data-value="milestone">{t.importanceMilestone}</button>
             </div>
+            <div class="hide-low-control" title={t.hideLowHint}>
+              <label class="hide-low-toggle">
+                <input type="checkbox" id="hide-low-toggle" />
+                <span>{t.hideLowLabel}</span>
+              </label>
+              <select id="hide-low-threshold" aria-label={t.hideLowHint}>
+                {HIDE_LOW_THRESHOLDS.map((n) => (
+                  <option value={n} selected={n === 5}>{t.hideLowOption.replace('{n}', String(n))}</option>
+                ))}
+              </select>
+            </div>
           </div>
 
           <div class="filter-row">
@@ -382,11 +397,7 @@ function sourceTypeSummary(e: TimelineEvent) {
                               {t.categories[e.category]}
                             </span>
                             <span class="badge badge-region">{t.regions[e.region]}</span>
-                            <span class="imp" title={`${t.importanceUnit} ${e.importance}/5`} aria-label={`${t.importanceUnit} ${e.importance}/5`}>
-                              {[1, 2, 3, 4, 5].map((i) => (
-                                <i class={i <= e.importance ? 'on' : ''}>◆</i>
-                              ))}
-                            </span>
+                            <span class="imp" title={`${t.importanceUnit} ${e.importance}/10`} aria-label={`${t.importanceUnit} ${e.importance}/10`}>{e.importance}<span class="imp-den">/10</span></span>
                             <button class="fav-btn" type="button" data-fav={e.id} aria-pressed="false" aria-label={`${t.favAdd}: ${e.title[locale]}`} title={t.favAdd}>
                               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z"></path>
@@ -514,6 +525,7 @@ function sourceTypeSummary(e: TimelineEvent) {
                   data-year={e.date.slice(0, 4)}
                   data-date={e.date}
                   data-importance={e.importance}
+                  data-importance-tier={importanceTier(e.importance)}
                   data-sources={[...new Set(e.sources.map((s) => s.type))].join(',')}
                   data-primary={e.sources.some((s) => s.type !== 'news') ? '1' : '0'}
                   data-search={searchBlob(e)}
@@ -538,12 +550,8 @@ function sourceTypeSummary(e: TimelineEvent) {
                         </svg>
                       </button>
                       <div class="ecard-levelwrap">
-                        <span class="imp" title={`${t.importanceUnit} ${e.importance}/5`} aria-label={`${t.importanceUnit} ${e.importance}/5`}>
-                          {[1, 2, 3, 4, 5].map((i) => (
-                            <i class={i <= e.importance ? 'on' : ''}>◆</i>
-                          ))}
-                        </span>
-                        <span class={`ecard-level lv-${e.importance}`}>{levelLabels[e.importance] ?? ''}</span>
+                        <span class="imp" title={`${t.importanceUnit} ${e.importance}/10`} aria-label={`${t.importanceUnit} ${e.importance}/10`}>{e.importance}<span class="imp-den">/10</span></span>
+                        <span class={`ecard-level lv-${importanceTier(e.importance)}`}>{levelLabel(e.importance)}</span>
                       </div>
                     </div>
                   </header>
@@ -627,7 +635,7 @@ function sourceTypeSummary(e: TimelineEvent) {
 - id: 2023-03-14-gpt-4
   date: "2023-03-14"
   category: model
-  importance: 5
+  importance: 9
   region: us
   org: OpenAI
   tags: [GPT-4, 多模态]
@@ -716,6 +724,7 @@ function sourceTypeSummary(e: TimelineEvent) {
         regions: new Set(),
         years: new Set(),
         imp: 'all',
+        hideLow: 0,
         source: 'all',
         order: 'desc',
         view: 'timeline',
@@ -744,6 +753,8 @@ function sourceTypeSummary(e: TimelineEvent) {
       const ecards = $$('.ecard');
       const total = events.length;
       const FAV_KEY = 'ai-timeline-favorites';
+      const HIDE_LOW_KEY = 'ai-timeline-hide-low';
+      const tierOf = (n) => (n >= 9 ? 'milestone' : n >= 7 ? 'major' : n >= 5 ? 'notable' : n >= 3 ? 'minor' : 'routine');
       const VIEWS_KEY = 'ai-timeline-saved-views';
       const EVENT_IDS = new Set(events.map((el) => el.id));
       const STAR_SVG =
@@ -757,6 +768,36 @@ function sourceTypeSummary(e: TimelineEvent) {
         if (qv === 'cards' || qv === 'timeline') state.view = qv;
       } catch (e) {}
 
+      try {
+        const savedLow = Number(localStorage.getItem(HIDE_LOW_KEY));
+        if ([4, 5, 6].includes(savedLow)) state.hideLow = savedLow;
+      } catch (e) {}
+      const hideLowToggle = $('#hide-low-toggle');
+      const hideLowThreshold = $('#hide-low-threshold');
+      function syncHideLowUI() {
+        if (hideLowToggle) hideLowToggle.checked = state.hideLow > 0;
+        if (hideLowThreshold) {
+          hideLowThreshold.disabled = state.hideLow === 0;
+          if (state.hideLow > 0) hideLowThreshold.value = String(state.hideLow);
+        }
+      }
+      function setHideLow(value) {
+        state.hideLow = [4, 5, 6].includes(Number(value)) ? Number(value) : 0;
+        try {
+          if (state.hideLow) localStorage.setItem(HIDE_LOW_KEY, String(state.hideLow));
+          else localStorage.removeItem(HIDE_LOW_KEY);
+        } catch (e) {}
+        syncHideLowUI();
+        apply();
+      }
+      if (hideLowToggle) hideLowToggle.addEventListener('change', () => {
+        const threshold = hideLowThreshold ? Number(hideLowThreshold.value) || 5 : 5;
+        setHideLow(hideLowToggle.checked ? threshold : 0);
+      });
+      if (hideLowThreshold) hideLowThreshold.addEventListener('change', () => {
+        if (state.hideLow > 0) setHideLow(Number(hideLowThreshold.value) || 5);
+      });
+
       function syncUrl() {
         try {
           const url = new URL(location.href);
@@ -769,6 +810,7 @@ function sourceTypeSummary(e: TimelineEvent) {
           put('region', Array.from(state.regions).join(','));
           put('year', Array.from(state.years).join(','));
           put('imp', state.imp === 'all' ? '' : state.imp);
+          put('hidelow', state.hideLow ? String(state.hideLow) : '');
           put('source', state.source === 'all' ? '' : state.source);
           put('order', state.order === 'desc' ? '' : state.order);
           put('view', state.view === 'cards' ? 'cards' : '');
@@ -825,6 +867,9 @@ function sourceTypeSummary(e: TimelineEvent) {
         addValues('year', state.years, chipValues('year'));
         const imp = params.get('imp');
         if (imp === 'major' || imp === 'milestone') state.imp = imp;
+        const hidelow = Number(params.get('hidelow'));
+        if ([4, 5, 6].includes(hidelow)) state.hideLow = hidelow;
+        syncHideLowUI();
         const source = params.get('source');
         if (source && chipValues('source').has(source)) state.source = source;
         const order = params.get('order');
@@ -903,6 +948,7 @@ function sourceTypeSummary(e: TimelineEvent) {
           region: Array.from(state.regions),
           year: Array.from(state.years),
           imp: state.imp,
+          hideLow: state.hideLow || 0,
           source: state.source,
           order: state.order,
           view: state.view,
@@ -918,6 +964,7 @@ function sourceTypeSummary(e: TimelineEvent) {
           region: [...(Array.isArray(v.region) ? v.region : [])].sort(),
           year: [...(Array.isArray(v.year) ? v.year : [])].sort(),
           imp: v.imp || 'all',
+          hideLow: Number(v.hideLow) || 0,
           source: v.source || 'all',
           order: v.order === 'asc' ? 'asc' : 'desc',
           view: v.view === 'cards' ? 'cards' : 'timeline',
@@ -997,6 +1044,8 @@ function sourceTypeSummary(e: TimelineEvent) {
         state.regions = pick(s.region, 'region');
         state.years = pick(s.year, 'year');
         state.imp = s.imp === 'major' || s.imp === 'milestone' ? s.imp : 'all';
+        state.hideLow = [4, 5, 6].includes(Number(s.hideLow)) ? Number(s.hideLow) : 0;
+        syncHideLowUI();
         const sourceValues = validValues('source');
         state.source = typeof s.source === 'string' && s.source !== 'all' && sourceValues.has(s.source) ? s.source : 'all';
         state.order = s.order === 'asc' ? 'asc' : 'desc';
@@ -1020,8 +1069,9 @@ function sourceTypeSummary(e: TimelineEvent) {
           if (!hit) return false;
         }
         const imp = Number(el.dataset.importance || 0);
-        if (state.imp === 'major' && imp < 4) return false;
-        if (state.imp === 'milestone' && imp < 5) return false;
+        if (state.imp === 'major' && imp < 7) return false;
+        if (state.imp === 'milestone' && imp < 9) return false;
+        if (state.hideLow && imp <= state.hideLow) return false;
         if (state.source !== 'all') {
           if (state.source === 'primary') {
             if (el.dataset.primary !== '1') return false;
@@ -1264,6 +1314,9 @@ function sourceTypeSummary(e: TimelineEvent) {
         state.regions.clear();
         state.years.clear();
         state.imp = 'all';
+        state.hideLow = 0;
+        try { localStorage.removeItem(HIDE_LOW_KEY); } catch (e) {}
+        syncHideLowUI();
         state.source = 'all';
         state.favOnly = false;
         if (saveViewForm && !saveViewForm.hidden) setSaveFormOpen(false);
@@ -1444,7 +1497,7 @@ function sourceTypeSummary(e: TimelineEvent) {
           impClone.classList.add('detail-imp');
           meta.appendChild(impClone);
         }
-        const lvl = el('span', 'ecard-level lv-' + src.dataset.importance);
+        const lvl = el('span', 'ecard-level lv-' + tierOf(Number(src.dataset.importance) || 0));
         const cardSrc = document.querySelector('.ecard[data-event-id="' + id + '"] .ecard-level');
         lvl.textContent = cardSrc ? cardSrc.textContent : '';
         meta.appendChild(lvl);
@@ -1573,7 +1626,7 @@ function sourceTypeSummary(e: TimelineEvent) {
             categoryLabel: ((src.querySelector('.badge-cat') || {}).textContent || '').trim(),
             categoryColor: (src.style.getPropertyValue('--cat') || '').trim(),
             regionLabel: ((src.querySelector('.badge-region') || {}).textContent || '').trim(),
-            importance: Number(src.dataset.importance) || 3,
+            importance: Number(src.dataset.importance) || 0,
             importanceLabel: levelEl ? levelEl.textContent : '',
             tags: Array.from(src.querySelectorAll('.event-meta .tag')).map((x) => x.dataset.tag || x.textContent.replace(/^#/, '')),
             sourceCount: src.querySelectorAll('.source-list .source').length,

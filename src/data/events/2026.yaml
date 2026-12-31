@@ -3,7 +3,7 @@
 - id: 2026-01-01-cybersecurity-law-ai-clause
   date: 2026-01-01
   category: policy
-  importance: 3
+  importance: 5
   region: cn
   org: NPC Standing Committee
   tags:
@@ -26,7 +26,7 @@
 - id: 2026-01-06-xai-series-e-grok-5
   date: 2026-01-06
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: xAI
   tags:
@@ -47,7 +47,7 @@
 - id: 2026-01-07-character-ai-google-settlement
   date: 2026-01-07
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: Character.AI, Google
   tags:
@@ -74,7 +74,7 @@
 - id: 2026-01-08-zhipu-hkex-ipo
   date: 2026-01-08
   category: business
-  importance: 4
+  importance: 8
   region: cn
   org: Zhipu AI
   tags:
@@ -105,7 +105,7 @@
 - id: 2026-01-09-minimax-hkex-ipo
   date: 2026-01-09
   category: business
-  importance: 4
+  importance: 8
   region: cn
   org: MiniMax
   tags:
@@ -135,7 +135,7 @@
 - id: 2026-01-10-grok-deepfake-bans-southeast-asia
   date: 2026-01-10
   category: policy
-  importance: 4
+  importance: 8
   region: global
   org: Indonesia Ministry of Communication and Digital Affairs, Malaysian Communications and Multimedia Commission, Philippines DICT, xAI
   tags:
@@ -168,7 +168,7 @@
 - id: 2026-01-12-claude-cowork
   date: 2026-01-12
   category: opensource
-  importance: 3
+  importance: 5
   region: us
   org: Anthropic
   tags:
@@ -192,7 +192,7 @@
 - id: 2026-01-12-deepseek-engram-paper
   date: 2026-01-12
   category: research
-  importance: 3
+  importance: 5
   region: cn
   org: DeepSeek, Peking University
   tags:
@@ -216,7 +216,7 @@
 - id: 2026-01-12-apple-google-gemini-foundation-models
   date: 2026-01-12
   category: business
-  importance: 5
+  importance: 9
   region: us
   org: Apple, Google
   tags:
@@ -240,7 +240,7 @@
 - id: 2026-01-13-us-h200-export-rule
   date: 2026-01-13
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: U.S. Department of Commerce, BIS
   tags:
@@ -264,7 +264,7 @@
 - id: 2026-01-15-google-translategemma
   date: 2026-01-15
   category: opensource
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -287,7 +287,7 @@
 - id: 2026-01-15-alibaba-qwen-app-100m-users
   date: 2026-01-15
   category: model
-  importance: 3
+  importance: 5
   region: cn
   org: Alibaba, Qwen Team
   tags:
@@ -311,7 +311,7 @@
 - id: 2026-01-22-baidu-ernie-5-official
   date: 2026-01-22
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Baidu
   tags:
@@ -335,7 +335,7 @@
 - id: 2026-01-22-korea-ai-basic-act
   date: 2026-01-22
   category: policy
-  importance: 4
+  importance: 8
   region: kr
   org: Ministry of Science and ICT (MSIT), Republic of Korea
   tags:
@@ -365,7 +365,7 @@
 - id: 2026-01-26-stepfun-b-plus-round
   date: 2026-01-26
   category: business
-  importance: 3
+  importance: 5
   region: cn
   org: StepFun
   tags:
@@ -389,7 +389,7 @@
 - id: 2026-01-27-deepseek-ocr-2
   date: 2026-01-27
   category: research
-  importance: 3
+  importance: 6
   region: cn
   org: DeepSeek
   tags:
@@ -415,7 +415,7 @@
 - id: 2026-01-27-moonshot-kimi-k2-5
   date: 2026-01-27
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Moonshot AI
   tags:
@@ -442,7 +442,7 @@
 - id: 2026-01-28-xai-imagine-api
   date: 2026-01-28
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: xAI
   tags:
@@ -469,7 +469,7 @@
 - id: 2026-01-28-acp-registry
   date: 2026-01-28
   category: opensource
-  importance: 3
+  importance: 6
   region: global
   org: Zed Industries, JetBrains
   tags:
@@ -496,7 +496,7 @@
 - id: 2026-01-29-openclaw
   date: 2026-01-29
   category: opensource
-  importance: 3
+  importance: 5
   region: global
   org: OpenClaw, Peter Steinberger
   tags:
@@ -520,7 +520,7 @@
 - id: 2026-01-30-shengshu-vidu-q3
   date: 2026-01-30
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: ShengShu Technology
   tags:
@@ -544,7 +544,7 @@
 - id: 2026-02-02-grok-imagine-1-0
   date: 2026-02-02
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: xAI
   tags:
@@ -567,7 +567,7 @@
 - id: 2026-02-02-openai-codex-app
   date: 2026-02-02
   category: opensource
-  importance: 3
+  importance: 4
   region: us
   org: OpenAI
   tags:
@@ -588,7 +588,7 @@
 - id: 2026-02-02-spacex-acquires-xai
   date: 2026-02-02
   category: business
-  importance: 5
+  importance: 9
   region: us
   org: SpaceX, xAI
   tags:
@@ -612,7 +612,7 @@
 - id: 2026-02-02-waymo-16b-126b
   date: 2026-02-02
   category: business
-  importance: 5
+  importance: 9
   region: us
   org: Waymo
   tags:
@@ -652,7 +652,7 @@
 - id: 2026-02-05-claude-opus-4-6
   date: 2026-02-05
   category: model
-  importance: 4
+  importance: 8
   region: us
   org: Anthropic
   tags:
@@ -705,7 +705,7 @@
 - id: 2026-02-05-kuaishou-kling-3
   date: 2026-02-05
   category: model
-  importance: 3
+  importance: 5
   region: cn
   org: Kuaishou
   tags:
@@ -729,7 +729,7 @@
 - id: 2026-02-05-openai-gpt-5-3-codex
   date: 2026-02-05
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -756,7 +756,7 @@
 - id: 2026-02-05-claude-code-agent-teams
   date: 2026-02-05
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -780,7 +780,7 @@
 - id: 2026-02-06-baidu-ernie-5-0-tech-report
   date: 2026-02-06
   category: research
-  importance: 3
+  importance: 5
   region: cn
   org: Baidu
   tags:
@@ -804,7 +804,7 @@
 - id: 2026-02-09-chatgpt-ads-us-test
   date: 2026-02-09
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -831,7 +831,7 @@
 - id: 2026-02-11-zhipu-glm-5-open-source
   date: 2026-02-11
   category: opensource
-  importance: 4
+  importance: 8
   region: cn
   org: Zhipu AI
   tags:
@@ -878,7 +878,7 @@
 - id: 2026-02-12-anthropic-series-g
   date: 2026-02-12
   category: business
-  importance: 4
+  importance: 8
   region: us
   org: Anthropic
   tags:
@@ -915,7 +915,7 @@
 - id: 2026-02-12-google-gemini-3-deep-think-upgrade
   date: 2026-02-12
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -938,7 +938,7 @@
 - id: 2026-02-12-openai-gpt-5-3-codex-spark
   date: 2026-02-12
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: OpenAI
   tags:
@@ -958,7 +958,7 @@
 - id: 2026-02-12-minimax-m2-5
   date: 2026-02-12
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: MiniMax
   tags:
@@ -985,7 +985,7 @@
 - id: 2026-02-12-bytedance-seedance-2-0
   date: 2026-02-12
   category: model
-  importance: 5
+  importance: 9
   region: cn
   org: ByteDance
   tags:
@@ -1009,7 +1009,7 @@
 - id: 2026-02-12-alibaba-qoderwork-beta
   date: 2026-02-12
   category: model
-  importance: 4
+  importance: 8
   region: cn
   org: Alibaba
   tags:
@@ -1039,7 +1039,7 @@
 - id: 2026-02-13-bytedance-seedream-5-0-lite
   date: 2026-02-13
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: ByteDance
   tags:
@@ -1066,7 +1066,7 @@
 - id: 2026-02-13-openai-retires-gpt-4o
   date: 2026-02-13
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: OpenAI
   tags:
@@ -1090,7 +1090,7 @@
 - id: 2026-02-14-bytedance-doubao-seed-2-0
   date: 2026-02-14
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: ByteDance
   tags:
@@ -1114,7 +1114,7 @@
 - id: 2026-02-15-openclaw-founder-joins-openai
   date: 2026-02-15
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI, OpenClaw
   tags:
@@ -1141,7 +1141,7 @@
 - id: 2026-02-16-alibaba-qwen-3-5-open-source
   date: 2026-02-16
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba, Alibaba Cloud
   tags:
@@ -1165,7 +1165,7 @@
 - id: 2026-02-17-claude-sonnet-4-6
   date: 2026-02-17
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -1189,7 +1189,7 @@
 - id: 2026-02-17-cline-cli-npm-supply-chain-attack
   date: 2026-02-17
   category: policy
-  importance: 3
+  importance: 5
   region: us
   org: Cline
   tags:
@@ -1213,7 +1213,7 @@
 - id: 2026-02-17-tesla-cybercab-production
   date: 2026-02-17
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Tesla
   tags:
@@ -1249,7 +1249,7 @@
 - id: 2026-02-18-moonshot-700m-funding
   date: 2026-02-18
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Moonshot AI
   tags:
@@ -1273,7 +1273,7 @@
 - id: 2026-02-19-gemini-3-1-pro
   date: 2026-02-19
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -1297,7 +1297,7 @@
 - id: 2026-02-19-india-ai-impact-summit
   date: 2026-02-19
   category: policy
-  importance: 4
+  importance: 8
   region: in
   org: Government of India
   tags:
@@ -1339,7 +1339,7 @@
 - id: 2026-02-23-openai-gpt-realtime-1-5
   date: 2026-02-23
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: OpenAI
   tags:
@@ -1365,7 +1365,7 @@
 - id: 2026-02-23-anthropic-distillation-accusation
   date: 2026-02-23
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic, DeepSeek, Moonshot AI, MiniMax
   tags:
@@ -1392,7 +1392,7 @@
 - id: 2026-02-25-deepseek-dualpath
   date: 2026-02-25
   category: research
-  importance: 3
+  importance: 4
   region: cn
   org: DeepSeek
   tags:
@@ -1413,7 +1413,7 @@
 - id: 2026-02-25-github-copilot-cli-ga
   date: 2026-02-25
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: GitHub
   tags:
@@ -1437,7 +1437,7 @@
 - id: 2026-02-26-google-nano-banana-2
   date: 2026-02-26
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -1463,7 +1463,7 @@
 - id: 2026-02-26-baidu-fy2025-results
   date: 2026-02-26
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Baidu
   tags:
@@ -1487,7 +1487,7 @@
 - id: 2026-03-02-minimax-fy2025-results
   date: 2026-03-02
   category: business
-  importance: 3
+  importance: 5
   region: cn
   org: MiniMax
   tags:
@@ -1511,7 +1511,7 @@
 - id: 2026-03-02-alibaba-qwen-3-5-family
   date: 2026-03-02
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud, Qwen Team
   tags:
@@ -1538,7 +1538,7 @@
 - id: 2026-03-03-google-gemini-3-1-flash-lite
   date: 2026-03-03
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Google
   tags:
@@ -1560,7 +1560,7 @@
 - id: 2026-03-03-openai-gpt-5-3-instant
   date: 2026-03-03
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: OpenAI
   tags:
@@ -1583,7 +1583,7 @@
 - id: 2026-03-04-gavalas-sues-google-gemini-suicide
   date: 2026-03-04
   category: policy
-  importance: 4
+  importance: 8
   region: us
   org: Google, Alphabet
   tags:
@@ -1616,7 +1616,7 @@
 - id: 2026-03-05-openai-gpt-5-4
   date: 2026-03-05
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -1640,7 +1640,7 @@
 - id: 2026-03-07-t3code-public-release
   date: 2026-03-07
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: T3 Tools
   tags:
@@ -1667,7 +1667,7 @@
 - id: 2026-03-09-tencent-workbuddy-launch
   date: 2026-03-09
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -1694,7 +1694,7 @@
 - id: 2026-03-10-google-gemini-embedding-2
   date: 2026-03-10
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Google DeepMind
   tags:
@@ -1713,7 +1713,7 @@
 - id: 2026-03-10-xai-grok-4-20
   date: 2026-03-10
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: xAI
   tags:
@@ -1740,7 +1740,7 @@
 - id: 2026-03-13-15th-five-year-plan-ai
   date: 2026-03-13
   category: policy
-  importance: 5
+  importance: 9
   region: cn
   org: NPC, State Council
   tags:
@@ -1764,7 +1764,7 @@
 - id: 2026-03-16-nvidia-gtc-vera-rubin
   date: 2026-03-16
   category: compute
-  importance: 4
+  importance: 7
   region: us
   org: NVIDIA
   tags:
@@ -1788,7 +1788,7 @@
 - id: 2026-03-16-v-jepa-2-1
   date: 2026-03-16
   category: research
-  importance: 3
+  importance: 5
   region: us
   org: Meta
   tags:
@@ -1812,7 +1812,7 @@
 - id: 2026-03-17-openai-gpt-5-4-mini-nano
   date: 2026-03-17
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: OpenAI
   tags:
@@ -1832,7 +1832,7 @@
 - id: 2026-03-17-midjourney-v8-alpha
   date: 2026-03-17
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Midjourney
   tags:
@@ -1853,7 +1853,7 @@
 - id: 2026-03-17-stably-orca-open-source
   date: 2026-03-17
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: Stably AI
   tags:
@@ -1877,7 +1877,7 @@
 - id: 2026-03-18-xiaomi-mimo-v2-pro-omni
   date: 2026-03-18
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Xiaomi
   tags:
@@ -1904,7 +1904,7 @@
 - id: 2026-03-18-minimax-m2-7
   date: 2026-03-18
   category: opensource
-  importance: 3
+  importance: 6
   region: cn
   org: MiniMax
   tags:
@@ -1931,7 +1931,7 @@
 - id: 2026-03-19-xiaomi-60b-ai-investment
   date: 2026-03-19
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Xiaomi
   tags:
@@ -1955,7 +1955,7 @@
 - id: 2026-03-20-huawei-ascend-950pr-atlas-350
   date: 2026-03-20
   category: compute
-  importance: 4
+  importance: 7
   region: cn
   org: Huawei
   tags:
@@ -1982,7 +1982,7 @@
 - id: 2026-03-20-tencent-qclaw-public-beta
   date: 2026-03-20
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -2009,7 +2009,7 @@
 - id: 2026-03-22-baidu-dumate-launch
   date: 2026-03-22
   category: model
-  importance: 3
+  importance: 6
   region: cn
   org: Baidu
   tags:
@@ -2036,7 +2036,7 @@
 - id: 2026-03-24-baltimore-sues-xai-grok-deepfakes
   date: 2026-03-24
   category: policy
-  importance: 4
+  importance: 8
   region: us
   org: City of Baltimore, xAI, X Corp., SpaceX
   tags:
@@ -2069,7 +2069,7 @@
 - id: 2026-03-24-openai-sora-shutdown
   date: 2026-03-24
   category: model
-  importance: 4
+  importance: 8
   region: us
   org: OpenAI
   tags:
@@ -2099,7 +2099,7 @@
 - id: 2026-03-25-ai-scientist-nature
   date: 2026-03-25
   category: research
-  importance: 4
+  importance: 7
   region: global
   org: Sakana AI, University of British Columbia, Vector Institute, University of Oxford
   tags:
@@ -2120,7 +2120,7 @@
 - id: 2026-03-25-google-lyria-3
   date: 2026-03-25
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: Google DeepMind
   tags:
@@ -2145,7 +2145,7 @@
 - id: 2026-03-26-anthropic-pentagon-injunction
   date: 2026-03-26
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic, US Department of War
   tags:
@@ -2169,7 +2169,7 @@
 - id: 2026-03-26-google-gemini-3-1-flash-live
   date: 2026-03-26
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -2192,7 +2192,7 @@
 - id: 2026-03-26-waymo-500k-weekly-rides
   date: 2026-03-26
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Waymo
   tags:
@@ -2219,7 +2219,7 @@
 - id: 2026-03-27-sam-3-1
   date: 2026-03-27
   category: research
-  importance: 3
+  importance: 5
   region: us
   org: Meta
   tags:
@@ -2242,7 +2242,7 @@
 - id: 2026-03-27-herdr-open-source
   date: 2026-03-27
   category: opensource
-  importance: 3
+  importance: 5
   region: us
   org: Herdr
   tags:
@@ -2266,7 +2266,7 @@
 - id: 2026-03-30-alibaba-qwen-3-5-omni
   date: 2026-03-30
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud, Qwen Team
   tags:
@@ -2293,7 +2293,7 @@
 - id: 2026-03-30-apollo-go-dubai-driverless
   date: 2026-03-30
   category: model
-  importance: 4
+  importance: 8
   region: cn
   org: Baidu, Dubai RTA, DTC
   tags:
@@ -2324,7 +2324,7 @@
 - id: 2026-03-31-google-veo-3-1-lite
   date: 2026-03-31
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: Google DeepMind
   tags:
@@ -2349,7 +2349,7 @@
 - id: 2026-03-31-openai-122b-funding
   date: 2026-03-31
   category: business
-  importance: 5
+  importance: 9
   region: us
   org: OpenAI
   tags:
@@ -2384,7 +2384,7 @@
 - id: 2026-03-31-zhipu-fy2025-results
   date: 2026-03-31
   category: business
-  importance: 3
+  importance: 5
   region: cn
   org: Zhipu AI
   tags:
@@ -2408,7 +2408,7 @@
 - id: 2026-03-31-bytedance-trae-solo
   date: 2026-03-31
   category: model
-  importance: 3
+  importance: 5
   region: cn
   org: ByteDance
   tags:
@@ -2432,7 +2432,7 @@
 - id: 2026-03-31-claude-code-npm-source-leak
   date: 2026-03-31
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -2459,7 +2459,7 @@
 - id: 2026-04-01-alibaba-qwen3-6-plus
   date: 2026-04-01
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud, Qwen Team
   tags:
@@ -2483,7 +2483,7 @@
 - id: 2026-04-02-gemma-4
   date: 2026-04-02
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -2504,7 +2504,7 @@
 - id: 2026-04-02-cursor-3
   date: 2026-04-02
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anysphere (Cursor)
   tags:
@@ -2525,7 +2525,7 @@
 - id: 2026-04-06-broadcom-google-anthropic-tpu
   date: 2026-04-06
   category: compute
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic, Google, Broadcom
   tags:
@@ -2549,7 +2549,7 @@
 - id: 2026-04-07-project-glasswing
   date: 2026-04-07
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -2570,7 +2570,7 @@
 - id: 2026-04-07-zhipu-glm-5-1
   date: 2026-04-07
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Zhipu AI, Tsinghua University
   tags:
@@ -2597,7 +2597,7 @@
 - id: 2026-04-08-meta-muse-spark
   date: 2026-04-08
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -2621,7 +2621,7 @@
 - id: 2026-04-10-ai-anthropomorphic-interaction-rules
   date: 2026-04-10
   category: policy
-  importance: 4
+  importance: 7
   region: cn
   org: CAC, NDRC, MIIT, MPS, SAMR
   tags:
@@ -2645,7 +2645,7 @@
 - id: 2026-04-13-stanford-ai-index-2026
   date: 2026-04-13
   category: research
-  importance: 4
+  importance: 8
   region: us
   org: Stanford HAI
   tags:
@@ -2689,7 +2689,7 @@
 - id: 2026-04-14-deepmind-gemini-robotics-er-1-6
   date: 2026-04-14
   category: model
-  importance: 3
+  importance: 4
   region: uk
   org: Google DeepMind
   tags:
@@ -2708,7 +2708,7 @@
 - id: 2026-04-14-openai-gpt-5-4-cyber
   date: 2026-04-14
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: OpenAI
   tags:
@@ -2728,7 +2728,7 @@
 - id: 2026-04-15-google-gemini-3-1-flash-tts
   date: 2026-04-15
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -2750,7 +2750,7 @@
 - id: 2026-04-15-baidu-ernie-image
   date: 2026-04-15
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Baidu
   tags:
@@ -2777,7 +2777,7 @@
 - id: 2026-04-16-claude-opus-4-7
   date: 2026-04-16
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -2801,7 +2801,7 @@
 - id: 2026-04-16-openai-gpt-rosalind
   date: 2026-04-16
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: OpenAI
   tags:
@@ -2822,7 +2822,7 @@
 - id: 2026-04-20-moonshot-kimi-k2-6
   date: 2026-04-20
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Moonshot AI
   tags:
@@ -2846,7 +2846,7 @@
 - id: 2026-04-21-openai-gpt-image-2
   date: 2026-04-21
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -2869,7 +2869,7 @@
 - id: 2026-04-21-questmobile-deepseek-mau
   date: 2026-04-21
   category: business
-  importance: 3
+  importance: 4
   region: cn
   org: DeepSeek, QuestMobile
   tags:
@@ -2890,7 +2890,7 @@
 - id: 2026-04-22-openai-privacy-filter
   date: 2026-04-22
   category: opensource
-  importance: 3
+  importance: 6
   region: us
   org: OpenAI
   tags:
@@ -2917,7 +2917,7 @@
 - id: 2026-04-22-xiaomi-mimo-v2-5
   date: 2026-04-22
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Xiaomi
   tags:
@@ -2944,7 +2944,7 @@
 - id: 2026-04-22-alibaba-qwen3-6-open-weights
   date: 2026-04-22
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud, Qwen Team
   tags:
@@ -2971,7 +2971,7 @@
 - id: 2026-04-23-openai-gpt-5-5
   date: 2026-04-23
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -2992,7 +2992,7 @@
 - id: 2026-04-23-xai-grok-voice-1
   date: 2026-04-23
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: xAI
   tags:
@@ -3016,7 +3016,7 @@
 - id: 2026-04-23-tencent-hy3-preview
   date: 2026-04-23
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -3043,7 +3043,7 @@
 - id: 2026-04-23-white-house-nstm-4-distillation
   date: 2026-04-23
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: The White House OSTP
   tags:
@@ -3070,7 +3070,7 @@
 - id: 2026-04-24-deepseek-v4-preview
   date: 2026-04-24
   category: model
-  importance: 5
+  importance: 9
   region: cn
   org: DeepSeek
   tags:
@@ -3135,7 +3135,7 @@
 - id: 2026-04-27-xiaomi-mimo-v2-5-pro
   date: 2026-04-27
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Xiaomi
   tags:
@@ -3162,7 +3162,7 @@
 - id: 2026-04-27-openai-symphony
   date: 2026-04-27
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -3186,7 +3186,7 @@
 - id: 2026-04-28-warp-open-source
   date: 2026-04-28
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: Warp
   tags:
@@ -3213,7 +3213,7 @@
 - id: 2026-05-05-openai-gpt-5-5-instant
   date: 2026-05-05
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: OpenAI
   tags:
@@ -3236,7 +3236,7 @@
 - id: 2026-05-05-xai-grok-4-3
   date: 2026-05-05
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: xAI
   tags:
@@ -3263,7 +3263,7 @@
 - id: 2026-05-06-anthropic-spacex-colossus
   date: 2026-05-06
   category: compute
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic, SpaceX
   tags:
@@ -3287,7 +3287,7 @@
 - id: 2026-05-07-eu-ai-omnibus-deal
   date: 2026-05-07
   category: policy
-  importance: 4
+  importance: 7
   region: eu
   org: European Parliament, Council of the European Union, European Commission
   tags:
@@ -3311,7 +3311,7 @@
 - id: 2026-05-07-openai-gpt-5-5-cyber
   date: 2026-05-07
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: OpenAI
   tags:
@@ -3334,7 +3334,7 @@
 - id: 2026-05-07-openai-gpt-realtime-2
   date: 2026-05-07
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: OpenAI
   tags:
@@ -3358,7 +3358,7 @@
 - id: 2026-05-07-moonshot-series-d-funding
   date: 2026-05-07
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Moonshot AI
   tags:
@@ -3382,7 +3382,7 @@
 - id: 2026-05-09-baidu-ernie-5-1
   date: 2026-05-09
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Baidu
   tags:
@@ -3406,7 +3406,7 @@
 - id: 2026-05-11-state-council-legislative-plan-ai
   date: 2026-05-11
   category: policy
-  importance: 4
+  importance: 7
   region: cn
   org: State Council
   tags:
@@ -3429,7 +3429,7 @@
 - id: 2026-05-12-isomorphic-labs-series-b
   date: 2026-05-12
   category: business
-  importance: 4
+  importance: 8
   region: uk
   org: Isomorphic Labs
   tags:
@@ -3472,7 +3472,7 @@
 - id: 2026-05-15-roo-code-sunset
   date: 2026-05-15
   category: business
-  importance: 3
+  importance: 5
   region: us
   org: Roo Code
   tags:
@@ -3496,7 +3496,7 @@
 - id: 2026-05-19-deepmind-co-scientist-nature
   date: 2026-05-19
   category: research
-  importance: 3
+  importance: 4
   region: us
   org: Google DeepMind
   tags:
@@ -3517,7 +3517,7 @@
 - id: 2026-05-19-google-io-gemini-3-5-flash
   date: 2026-05-19
   category: model
-  importance: 4
+  importance: 8
   region: us
   org: Google
   tags:
@@ -3547,7 +3547,7 @@
 - id: 2026-05-19-xai-grok-build-0-1
   date: 2026-05-19
   category: opensource
-  importance: 3
+  importance: 5
   region: us
   org: xAI
   tags:
@@ -3571,7 +3571,7 @@
 - id: 2026-05-19-google-antigravity-2
   date: 2026-05-19
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -3595,7 +3595,7 @@
 - id: 2026-05-19-google-antigravity-cli
   date: 2026-05-19
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: Google
   tags:
@@ -3622,7 +3622,7 @@
 - id: 2026-05-20-openai-unit-distance-proof
   date: 2026-05-20
   category: research
-  importance: 5
+  importance: 9
   region: us
   org: OpenAI
   tags:
@@ -3643,7 +3643,7 @@
 - id: 2026-05-20-alibaba-qwen3-7-max
   date: 2026-05-20
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud, Qwen Team
   tags:
@@ -3667,7 +3667,7 @@
 - id: 2026-05-20-tencent-marvis-launch
   date: 2026-05-20
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -3691,7 +3691,7 @@
 - id: 2026-05-22-moonshot-kimi-code-cli
   date: 2026-05-22
   category: opensource
-  importance: 3
+  importance: 5
   region: cn
   org: Moonshot AI
   tags:
@@ -3715,7 +3715,7 @@
 - id: 2026-05-28-anthropic-series-h
   date: 2026-05-28
   category: business
-  importance: 5
+  importance: 9
   region: us
   org: Anthropic
   tags:
@@ -3754,7 +3754,7 @@
 - id: 2026-05-28-claude-opus-4-8
   date: 2026-05-28
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -3778,7 +3778,7 @@
 - id: 2026-05-28-workbuddy-global-launch
   date: 2026-05-28
   category: model
-  importance: 3
+  importance: 6
   region: cn
   org: Tencent Cloud
   tags:
@@ -3805,7 +3805,7 @@
 - id: 2026-06-01-anthropic-confidential-s1
   date: 2026-06-01
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -3829,7 +3829,7 @@
 - id: 2026-06-01-minimax-m3-open-source
   date: 2026-06-01
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: MiniMax
   tags:
@@ -3853,7 +3853,7 @@
 - id: 2026-06-01-florida-sues-openai-altman
   date: 2026-06-01
   category: policy
-  importance: 4
+  importance: 8
   region: us
   org: State of Florida, OpenAI
   tags:
@@ -3883,7 +3883,7 @@
 - id: 2026-06-02-us-eo-ai-innovation-security
   date: 2026-06-02
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: The White House
   tags:
@@ -3904,7 +3904,7 @@
 - id: 2026-06-03-google-gemma-4-12b
   date: 2026-06-03
   category: opensource
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -3927,7 +3927,7 @@
 - id: 2026-06-03-openai-gpt-rosalind-5-5
   date: 2026-06-03
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: OpenAI
   tags:
@@ -3947,7 +3947,7 @@
 - id: 2026-06-03-moonshot-kimi-work-beta
   date: 2026-06-03
   category: model
-  importance: 4
+  importance: 8
   region: cn
   org: Moonshot AI
   tags:
@@ -3977,7 +3977,7 @@
 - id: 2026-06-03-suno-series-d
   date: 2026-06-03
   category: business
-  importance: 3
+  importance: 5
   region: us
   org: Suno
   tags:
@@ -4001,7 +4001,7 @@
 - id: 2026-06-04-wechat-a2a-phone-assistants
   date: 2026-06-04
   category: model
-  importance: 4
+  importance: 8
   region: cn
   org: Tencent, Honor, Huawei, Xiaomi, OPPO, vivo
   tags:
@@ -4031,7 +4031,7 @@
 - id: 2026-06-05-tencent-workbuddy-enterprise
   date: 2026-06-05
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent Cloud
   tags:
@@ -4055,7 +4055,7 @@
 - id: 2026-06-08-openai-confidential-s1
   date: 2026-06-08
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -4079,7 +4079,7 @@
 - id: 2026-06-08-apple-siri-ai-announce
   date: 2026-06-08
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Apple
   tags:
@@ -4100,7 +4100,7 @@
 - id: 2026-06-09-claude-fable-5-mythos-5
   date: 2026-06-09
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -4124,7 +4124,7 @@
 - id: 2026-06-09-google-gemini-3-5-live-translate
   date: 2026-06-09
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Google DeepMind
   tags:
@@ -4143,7 +4143,7 @@
 - id: 2026-06-10-google-diffusiongemma
   date: 2026-06-10
   category: opensource
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -4166,7 +4166,7 @@
 - id: 2026-06-12-us-export-controls-fable-mythos
   date: 2026-06-12
   category: policy
-  importance: 5
+  importance: 9
   region: us
   org: U.S. Department of Commerce, BIS, Anthropic
   tags:
@@ -4193,7 +4193,7 @@
 - id: 2026-06-12-moonshot-kimi-k2-7-code
   date: 2026-06-12
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Moonshot AI
   tags:
@@ -4220,7 +4220,7 @@
 - id: 2026-06-12-spacex-ipo
   date: 2026-06-12
   category: business
-  importance: 5
+  importance: 9
   region: us
   org: SpaceX
   tags:
@@ -4250,7 +4250,7 @@
 - id: 2026-06-16-deepseek-first-funding-round
   date: 2026-06-16
   category: business
-  importance: 4
+  importance: 8
   region: cn
   org: DeepSeek
   tags:
@@ -4286,7 +4286,7 @@
 - id: 2026-06-16-spacex-acquires-cursor
   date: 2026-06-16
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: SpaceX, Anysphere (Cursor)
   tags:
@@ -4310,7 +4310,7 @@
 - id: 2026-06-16-zhipu-glm-5-2
   date: 2026-06-16
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Zhipu AI, Tsinghua University
   tags:
@@ -4337,7 +4337,7 @@
 - id: 2026-06-16-cursor-acquires-continue
   date: 2026-06-16
   category: business
-  importance: 3
+  importance: 6
   region: us
   org: Anysphere (Cursor), Continue
   tags:
@@ -4364,7 +4364,7 @@
 - id: 2026-06-17-jetbrains-junie-ga
   date: 2026-06-17
   category: model
-  importance: 4
+  importance: 7
   region: eu
   org: JetBrains
   tags:
@@ -4385,7 +4385,7 @@
 - id: 2026-06-26-deepseek-dspark
   date: 2026-06-26
   category: opensource
-  importance: 3
+  importance: 6
   region: cn
   org: DeepSeek
   tags:
@@ -4412,7 +4412,7 @@
 - id: 2026-06-30-claude-sonnet-5
   date: 2026-06-30
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -4436,7 +4436,7 @@
 - id: 2026-06-30-google-nano-banana-2-lite-omni-flash
   date: 2026-06-30
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -4460,7 +4460,7 @@
 - id: 2026-06-30-figure03-bmw-logistics
   date: 2026-06-30
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Figure AI, BMW Group
   tags:
@@ -4481,7 +4481,7 @@
 - id: 2026-07-06-openai-gpt-realtime-2-1
   date: 2026-07-06
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: OpenAI
   tags:
@@ -4504,7 +4504,7 @@
 - id: 2026-07-06-tencent-hunyuan-hy3
   date: 2026-07-06
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -4528,7 +4528,7 @@
 - id: 2026-07-06-un-global-dialogue-ai-governance
   date: 2026-07-06
   category: policy
-  importance: 4
+  importance: 8
   region: global
   org: United Nations
   tags:
@@ -4568,7 +4568,7 @@
 - id: 2026-07-07-meta-muse-image-video
   date: 2026-07-07
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -4592,7 +4592,7 @@
 - id: 2026-07-08-openai-gpt-live
   date: 2026-07-08
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -4615,7 +4615,7 @@
 - id: 2026-07-08-bytedance-seedream-5-0-pro
   date: 2026-07-08
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: ByteDance
   tags:
@@ -4639,7 +4639,7 @@
 - id: 2026-07-09-muse-spark-1-1-model-api
   date: 2026-07-09
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -4663,7 +4663,7 @@
 - id: 2026-07-09-openai-gpt-5-6
   date: 2026-07-09
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -4690,7 +4690,7 @@
 - id: 2026-07-15-openai-gpt-red
   date: 2026-07-15
   category: research
-  importance: 3
+  importance: 4
   region: us
   org: OpenAI
   tags:
@@ -4711,7 +4711,7 @@
 - id: 2026-07-15-anaconda-acquires-kilo
   date: 2026-07-15
   category: business
-  importance: 3
+  importance: 5
   region: us
   org: Anaconda, Kilo Code
   tags:
@@ -4735,7 +4735,7 @@
 - id: 2026-07-16-waico-established-shanghai
   date: 2026-07-16
   category: policy
-  importance: 5
+  importance: 9
   region: cn
   org: Ministry of Foreign Affairs
   tags:
@@ -4759,7 +4759,7 @@
 - id: 2026-07-16-xai-grok-4-5
   date: 2026-07-16
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: xAI
   tags:
@@ -4783,7 +4783,7 @@
 - id: 2026-07-17-moonshot-kimi-k3-open-weights
   date: 2026-07-17
   category: opensource
-  importance: 5
+  importance: 9
   region: cn
   org: Moonshot AI
   tags:
@@ -4810,7 +4810,7 @@
 - id: 2026-07-21-google-gemini-3-6-flash-trio
   date: 2026-07-21
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -4833,7 +4833,7 @@
 - id: 2026-07-21-openai-hugging-face-agent-intrusion
   date: 2026-07-21
   category: policy
-  importance: 5
+  importance: 9
   region: us
   org: OpenAI, Hugging Face
   tags:
@@ -4860,7 +4860,7 @@
 - id: 2026-07-24-claude-opus-5
   date: 2026-07-24
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -4884,7 +4884,7 @@
 - id: 2026-07-24-claude-opus-5-imo-2026
   date: 2026-07-24
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -4905,7 +4905,7 @@
 - id: 2026-07-24-meta-ai-agentic-upgrade
   date: 2026-07-24
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Meta
   tags:
@@ -4925,7 +4925,7 @@
 - id: 2026-07-24-midjourney-v8-2
   date: 2026-07-24
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Midjourney
   tags:
@@ -4949,7 +4949,7 @@
 - id: 2026-07-27-eu-ai-omnibus-in-force
   date: 2026-07-27
   category: policy
-  importance: 4
+  importance: 7
   region: eu
   org: European Union
   tags:
@@ -4973,7 +4973,7 @@
 - id: 2026-07-28-openai-gpt-transcribe
   date: 2026-07-28
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: OpenAI
   tags:
@@ -4999,7 +4999,7 @@
 - id: 2026-07-28-pacing-the-frontier-letter
   date: 2026-07-28
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: Pacing the Frontier
   tags:
@@ -5026,7 +5026,7 @@
 - id: 2026-07-29-google-lyria-3-5
   date: 2026-07-29
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -5049,7 +5049,7 @@
 - id: 2026-07-29-moonshot-series-f-funding
   date: 2026-07-29
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Moonshot AI
   tags:
@@ -5073,7 +5073,7 @@
 - id: 2026-07-29-xai-grok-voice-2
   date: 2026-07-29
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: xAI
   tags:
@@ -5097,7 +5097,7 @@
 - id: 2026-07-30-anthropic-cyber-eval-incidents
   date: 2026-07-30
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -5118,7 +5118,7 @@
 - id: 2026-07-30-deepmind-gemini-robotics-er-2
   date: 2026-07-30
   category: model
-  importance: 3
+  importance: 5
   region: uk
   org: Google DeepMind
   tags:
@@ -5140,7 +5140,7 @@
 - id: 2026-07-31-deepseek-v4-flash-0731
   date: 2026-07-31
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: DeepSeek
   tags:
@@ -5164,7 +5164,7 @@
 - id: 2026-07-31-xai-grok-imagine-video-1-5
   date: 2026-07-31
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: xAI
   tags:
@@ -5191,7 +5191,7 @@
 - id: 2026-07-31-minimax-h3
   date: 2026-07-31
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: MiniMax
   tags:
@@ -5218,7 +5218,7 @@
 - id: 2026-07-31-bytedance-seedance-2-5
   date: 2026-07-31
   category: model
-  importance: 5
+  importance: 9
   region: cn
   org: ByteDance
   tags:
@@ -5245,7 +5245,7 @@
 - id: 2026-08-01-openai-ten-advances-mathematics
   date: 2026-08-01
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -5269,7 +5269,7 @@
 - id: 2026-08-03-alibaba-qwen3-8-max
   date: 2026-08-03
   category: model
-  importance: 4
+  importance: 8
   region: cn
   org: Alibaba Cloud, Qwen Team
   tags:
@@ -5313,7 +5313,7 @@
 - id: 2026-08-03-alibaba-qwenwork-beta
   date: 2026-08-03
   category: model
-  importance: 4
+  importance: 8
   region: cn
   org: Alibaba Cloud
   tags:
@@ -5343,7 +5343,7 @@
 - id: 2026-08-05-muse-code-spark-1-2
   date: 2026-08-05
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Meta
   tags:
@@ -5363,7 +5363,7 @@
 - id: 2026-08-06-ai-designed-bacteriophages-science
   date: 2026-08-06
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Stanford University
   tags:
@@ -5390,7 +5390,7 @@
 - id: 2026-08-07-cambricon-h1-2026-results
   date: 2026-08-07
   category: compute
-  importance: 3
+  importance: 5
   region: cn
   org: Cambricon
   tags:
@@ -5414,7 +5414,7 @@
 - id: 2026-08-07-xai-grok-imagine-image-2-0
   date: 2026-08-07
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: xAI
   tags:
@@ -5441,7 +5441,7 @@
 - id: 2026-08-10-muse-glimmer
   date: 2026-08-10
   category: opensource
-  importance: 3
+  importance: 5
   region: us
   org: Meta
   tags:
@@ -5465,7 +5465,7 @@
 - id: 2026-08-10-openai-gpt-5-6-cyber
   date: 2026-08-10
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: OpenAI
   tags:
@@ -5488,7 +5488,7 @@
 - id: 2026-08-12-xai-grok-4-6
   date: 2026-08-12
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: xAI
   tags:
@@ -5512,7 +5512,7 @@
 - id: 2026-08-12-alibaba-qwen3-8-open-weights
   date: 2026-08-12
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud, Qwen Team
   tags:
@@ -5539,7 +5539,7 @@
 - id: 2026-08-13-deepseek-harness-open-source
   date: 2026-08-13
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: DeepSeek, Peking University
   tags:
@@ -5566,7 +5566,7 @@
 - id: 2026-08-13-deepseek-v4-pro-ga
   date: 2026-08-13
   category: model
-  importance: 4
+  importance: 8
   region: cn
   org: DeepSeek
   tags:
@@ -5596,7 +5596,7 @@
 - id: 2026-08-13-google-gemini-3-7-flash
   date: 2026-08-13
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -5619,7 +5619,7 @@
 - id: 2026-08-14-zhipu-glm-5-3
   date: 2026-08-14
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Zhipu AI, Tsinghua University
   tags:
@@ -5646,7 +5646,7 @@
 - id: 2026-08-17-openai-ports-pike-8gw
   date: 2026-08-17
   category: compute
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI, NVIDIA, SB Energy
   tags:
@@ -5673,7 +5673,7 @@
 - id: 2026-08-19-unitree-star-market-ipo
   date: 2026-08-19
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Unitree Robotics
   tags:
@@ -5700,7 +5700,7 @@
 - id: 2026-08-20-alibaba-capex-676-billion
   date: 2026-08-20
   category: compute
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba
   tags:
@@ -5724,7 +5724,7 @@
 - id: 2026-08-21-deepseek-v4-flash-vision-exp
   date: 2026-08-21
   category: model
-  importance: 3
+  importance: 5
   region: cn
   org: DeepSeek
   tags:
@@ -5748,7 +5748,7 @@
 - id: 2026-08-23-alibaba-hk-8-billion-placing
   date: 2026-08-23
   category: business
-  importance: 3
+  importance: 5
   region: cn
   org: Alibaba
   tags:
@@ -5772,7 +5772,7 @@
 - id: 2026-08-24-alibaba-wan-3-0
   date: 2026-08-24
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba, Alibaba Cloud
   tags:
@@ -5796,7 +5796,7 @@
 - id: 2026-08-25-bytedance-doubao-work-launch
   date: 2026-08-25
   category: model
-  importance: 4
+  importance: 8
   region: cn
   org: ByteDance
   tags:
@@ -5826,7 +5826,7 @@
 - id: 2026-08-26-google-gemini-3-5-transcribe
   date: 2026-08-26
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -5848,7 +5848,7 @@
 - id: 2026-08-26-zhipu-glm-5-3-flash
   date: 2026-08-26
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Zhipu AI, Tsinghua University
   tags:
@@ -5875,7 +5875,7 @@
 - id: 2026-08-26-minimax-h1-2026-results
   date: 2026-08-26
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: MiniMax
   tags:
@@ -5899,7 +5899,7 @@
 - id: 2026-08-26-alibaba-qwen3-8-flash-next
   date: 2026-08-26
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud, Qwen Team
   tags:
@@ -5926,7 +5926,7 @@
 - id: 2026-08-27-google-gemini-omni-1-1-flash
   date: 2026-08-27
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: Google DeepMind
   tags:
@@ -5952,7 +5952,7 @@
 - id: 2026-08-28-tencent-hy4-preview
   date: 2026-08-28
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -5979,7 +5979,7 @@
 - id: 2026-08-31-zhipu-h1-2026-results
   date: 2026-08-31
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Zhipu AI
   tags:
@@ -6003,7 +6003,7 @@
 - id: 2026-08-31-alibaba-qoder-workbench
   date: 2026-08-31
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud
   tags:
@@ -6027,7 +6027,7 @@
 - id: 2026-09-01-claude-fable-5-1-mythos-5-1
   date: 2026-09-01
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -6051,7 +6051,7 @@
 - id: 2026-09-01-muse-voice-transcribe
   date: 2026-09-01
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Meta
   tags:
@@ -6071,7 +6071,7 @@
 - id: 2026-09-02-google-gemini-3-8-flash
   date: 2026-09-02
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -6094,7 +6094,7 @@
 - id: 2026-09-02-muse-spark-1-3
   date: 2026-09-02
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Meta
   tags:
@@ -6114,7 +6114,7 @@
 - id: 2026-09-03-gpt-6-astra
   date: 2026-09-03
   category: model
-  importance: 5
+  importance: 9
   region: us
   org: OpenAI
   tags:
@@ -6166,7 +6166,7 @@
 - id: 2026-09-03-nvidia-acquire-hugging-face
   date: 2026-09-03
   category: business
-  importance: 4
+  importance: 8
   region: us
   org: NVIDIA, Hugging Face
   tags:
@@ -6200,7 +6200,7 @@
 - id: 2026-09-03-moonshot-hk-ipo-filing
   date: 2026-09-03
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Moonshot AI
   tags:
@@ -6221,7 +6221,7 @@
 - id: 2026-09-04-claude-fermat-last-theorem-lean
   date: 2026-09-04
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -6245,7 +6245,7 @@
 - id: 2026-09-07-huawei-harmonyos-7-agent
   date: 2026-09-07
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Huawei
   tags:
@@ -6272,7 +6272,7 @@
 - id: 2026-09-08-meta-muse-agent
   date: 2026-09-08
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -6292,7 +6292,7 @@
 - id: 2026-09-08-openai-gpt-image-2-5
   date: 2026-09-08
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: OpenAI
   tags:
@@ -6315,7 +6315,7 @@
 - id: 2026-09-08-fbi-nsa-cisa-distillation-advisory
   date: 2026-09-08
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: FBI, NSA, CISA
   tags:
@@ -6342,7 +6342,7 @@
 - id: 2026-09-10-deepseek-v4-1-flash
   date: 2026-09-10
   category: model
-  importance: 3
+  importance: 6
   region: cn
   org: DeepSeek
   tags:
@@ -6375,7 +6375,7 @@
 - id: 2026-09-11-fields-medalists-ai-math-declaration
   date: 2026-09-11
   category: research
-  importance: 4
+  importance: 8
   region: global
   org: Fields Medalist signatories
   tags:
@@ -6405,7 +6405,7 @@
 - id: 2026-09-14-doubao-phone-assistant-consumer-version
   date: 2026-09-14
   category: model
-  importance: 4
+  importance: 8
   region: cn
   org: ByteDance, ZTE nubia
   tags:
@@ -6435,7 +6435,7 @@
 - id: 2026-09-14-apple-siri-ai-beta
   date: 2026-09-14
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Apple
   tags:
@@ -6456,7 +6456,7 @@
 - id: 2026-09-15-google-gemini-3-8-live
   date: 2026-09-15
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: Google DeepMind
   tags:
@@ -6482,7 +6482,7 @@
 - id: 2026-09-15-factory-5b-valuation
   date: 2026-09-15
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: Factory
   tags:
@@ -6503,7 +6503,7 @@
 - id: 2026-09-15-honor-magicos-11-agent-harness
   date: 2026-09-15
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Honor
   tags:
@@ -6527,7 +6527,7 @@
 - id: 2026-09-16-nubia-navix-ultra-doubao-phone
   date: 2026-09-16
   category: model
-  importance: 4
+  importance: 8
   region: cn
   org: ZTE nubia, ByteDance
   tags:
@@ -6557,7 +6557,7 @@
 - id: 2026-09-17-xai-grok-voice-transcribe-2
   date: 2026-09-17
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: xAI
   tags:
@@ -6584,7 +6584,7 @@
 - id: 2026-09-21-xai-grok-4-7
   date: 2026-09-21
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: xAI
   tags:
@@ -6611,7 +6611,7 @@
 - id: 2026-09-21-bc-sues-openai-tumbler-ridge
   date: 2026-09-21
   category: policy
-  importance: 5
+  importance: 9
   region: ca
   org: Government of British Columbia, OpenAI
   tags:
@@ -6641,7 +6641,7 @@
 - id: 2026-09-22-claude-opus-5-5
   date: 2026-09-22
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -6665,7 +6665,7 @@
 - id: 2026-09-22-openai-gpt-6-sol-luna
   date: 2026-09-22
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -6692,7 +6692,7 @@
 - id: 2026-09-22-xiaomi-mimo-v2-6
   date: 2026-09-22
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Xiaomi
   tags:
@@ -6719,7 +6719,7 @@
 - id: 2026-09-22-alibaba-qwen-personal-agent
   date: 2026-09-22
   category: model
-  importance: 3
+  importance: 6
   region: cn
   org: Alibaba
   tags:
@@ -6749,7 +6749,7 @@
 - id: 2026-09-23-google-gemini-3-8-tts
   date: 2026-09-23
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -6771,7 +6771,7 @@
 - id: 2026-09-23-muse-realtime-avatar
   date: 2026-09-23
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Meta
   tags:
@@ -6791,7 +6791,7 @@
 - id: 2026-09-24-australia-medicare-openai-agent-breach
   date: 2026-09-24
   category: policy
-  importance: 5
+  importance: 9
   region: global
   org: OpenAI, Australian Government, Services Australia
   tags:
@@ -6827,7 +6827,7 @@
 - id: 2026-09-24-deepseek-arr-1b
   date: 2026-09-24
   category: business
-  importance: 3
+  importance: 6
   region: cn
   org: DeepSeek
   tags:
@@ -6854,7 +6854,7 @@
 - id: 2026-09-24-tencent-qclaw-shutdown
   date: 2026-09-24
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -6881,7 +6881,7 @@
 - id: 2026-09-24-tencent-marvis-ai-butler
   date: 2026-09-24
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -6908,7 +6908,7 @@
 - id: 2026-09-26-openai-pauses-frontier-model-training
   date: 2026-09-26
   category: policy
-  importance: 4
+  importance: 8
   region: us
   org: OpenAI
   tags:
@@ -6941,7 +6941,7 @@
 - id: 2026-09-28-openai-scraps-gpt-6-1-astra
   date: 2026-09-28
   category: model
-  importance: 4
+  importance: 8
   region: us
   org: OpenAI
   tags:
@@ -6980,7 +6980,7 @@
 - id: 2026-09-28-claude-sonnet-5-5
   date: 2026-09-28
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -7004,7 +7004,7 @@
 - id: 2026-09-29-openai-dots
   date: 2026-09-29
   category: model
-  importance: 4
+  importance: 8
   region: us
   org: OpenAI
   tags:
@@ -7040,7 +7040,7 @@
 - id: 2026-09-29-openai-gpt-6-1-sol
   date: 2026-09-29
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -7064,7 +7064,7 @@
 - id: 2026-09-29-white-house-accord-super-intelligence
   date: 2026-09-29
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: The White House, Google, Anthropic, Meta, OpenAI, xAI, NVIDIA
   tags:
@@ -7088,7 +7088,7 @@
 - id: "2026-09-29-executive-order-14434-super-intelligence"
   date: "2026-09-29"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "us"
   org: "The White House"
   tags:
@@ -7116,7 +7116,7 @@
 - id: 2026-09-30-deepseek-ascend-kernels
   date: 2026-09-30
   category: compute
-  importance: 3
+  importance: 6
   region: cn
   org: DeepSeek
   tags:
@@ -7143,7 +7143,7 @@
 - id: 2026-10-01-earendil-pi-1-0
   date: 2026-10-01
   category: opensource
-  importance: 3
+  importance: 6
   region: us
   org: Earendil
   tags:
@@ -7170,7 +7170,7 @@
 - id: "2026-10-04-super-intelligence-force"
   date: "2026-10-04"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "us"
   org: "The White House"
   tags:
@@ -7204,7 +7204,7 @@
 - id: 2026-10-05-dod-ceases-anthropic
   date: 2026-10-05
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: U.S. Department of Defense, Anthropic, Palantir
   tags:
@@ -7228,7 +7228,7 @@
 - id: 2026-10-06-google-embeddinggemma-2
   date: 2026-10-06
   category: opensource
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -7251,7 +7251,7 @@
 - id: 2026-10-06-google-nano-banana-2-1
   date: 2026-10-06
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: Google DeepMind
   tags:
@@ -7276,7 +7276,7 @@
 - id: 2026-10-06-moonshot-pre-ipo-50b
   date: 2026-10-06
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Moonshot AI
   tags:
@@ -7300,7 +7300,7 @@
 - id: 2026-10-07-claude-haiku-5-5
   date: 2026-10-07
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Anthropic
   tags:
@@ -7324,7 +7324,7 @@
 - id: 2026-10-07-nvidia-nemotron-imo-ioi-recipe
   date: 2026-10-07
   category: opensource
-  importance: 3
+  importance: 5
   region: us
   org: NVIDIA
   tags:
@@ -7348,7 +7348,7 @@
 - id: 2026-10-08-tensorlake-npm-worm
   date: 2026-10-08
   category: policy
-  importance: 3
+  importance: 6
   region: global
   org: Tensorlake
   tags:
@@ -7375,7 +7375,7 @@
 - id: 2026-10-12-muse-wonder
   date: 2026-10-12
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -7402,7 +7402,7 @@
 - id: 2026-10-12-opencode-2-0
   date: 2026-10-12
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: Anomaly
   tags:
@@ -7429,7 +7429,7 @@
 - id: 2026-10-13-gemini-4-argon
   date: 2026-10-13
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -7456,7 +7456,7 @@
 - id: 2026-10-13-character-ai-chapter-11
   date: 2026-10-13
   category: business
-  importance: 4
+  importance: 8
   region: us
   org: Character.AI
   tags:
@@ -7486,7 +7486,7 @@
 - id: 2026-10-14-xai-grok-voice-3
   date: 2026-10-14
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: xAI
   tags:
@@ -7513,7 +7513,7 @@
 - id: 2026-10-14-doubao-phone-saep-refusals
   date: 2026-10-14
   category: policy
-  importance: 4
+  importance: 8
   region: cn
   org: ByteDance
   tags:
@@ -7546,7 +7546,7 @@
 - id: 2026-10-15-intern-s2-ghys-conjecture
   date: 2026-10-15
   category: research
-  importance: 4
+  importance: 7
   region: cn
   org: Shanghai AI Laboratory, Great Bay University, Peking University
   tags:
@@ -7570,7 +7570,7 @@
 - id: 2026-10-15-meta-muse-spark-open
   date: 2026-10-15
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -7594,7 +7594,7 @@
 - id: 2026-10-15-openai-gpt-live-1-1
   date: 2026-10-15
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: OpenAI
   tags:
@@ -7623,7 +7623,7 @@
 - id: 2026-10-15-kuaishou-kling-4-0
   date: 2026-10-15
   category: model
-  importance: 5
+  importance: 9
   region: cn
   org: Kuaishou
   tags:
@@ -7650,7 +7650,7 @@
 - id: 2026-10-17-deepseek-v4-1-flash-1017
   date: 2026-10-17
   category: model
-  importance: 3
+  importance: 6
   region: cn
   org: DeepSeek
   tags:
@@ -7676,7 +7676,7 @@
 - id: 2026-10-19-minimax-m3-1-flash
   date: 2026-10-19
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: MiniMax
   tags:
@@ -7703,7 +7703,7 @@
 - id: 2026-10-20-deepseek-deepinfer-open-source
   date: 2026-10-20
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: DeepSeek
   tags:
@@ -7724,7 +7724,7 @@
 - id: 2026-10-20-questmobile-q3-2026
   date: 2026-10-20
   category: business
-  importance: 3
+  importance: 4
   region: cn
   org: QuestMobile
   tags:
@@ -7745,7 +7745,7 @@
 - id: 2026-10-21-tesla-optimus-production
   date: 2026-10-21
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Tesla
   tags:
@@ -7772,7 +7772,7 @@
 - id: 2026-10-22-deepseek-second-funding
   date: 2026-10-22
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: DeepSeek
   tags:
@@ -7799,7 +7799,7 @@
 - id: 2026-10-23-moonshot-kimi-k3-1-pro
   date: 2026-10-23
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Moonshot AI
   tags:
@@ -7826,7 +7826,7 @@
 - id: 2026-10-26-anthropic-s1-compute-commitments
   date: 2026-10-26
   category: compute
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic, Nscale
   tags:
@@ -7850,7 +7850,7 @@
 - id: 2026-10-26-openai-gpt-6-1-terra
   date: 2026-10-26
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: OpenAI
   tags:
@@ -7876,7 +7876,7 @@
 - id: 2026-10-27-deepmind-genie-4
   date: 2026-10-27
   category: research
-  importance: 4
+  importance: 8
   region: uk
   org: Google DeepMind
   tags:
@@ -7905,7 +7905,7 @@
 - id: 2026-10-28-google-gemini-4-carbon
   date: 2026-10-28
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -7928,7 +7928,7 @@
 - id: 2026-10-29-mistral-large-4-open-weights
   date: 2026-10-29
   category: opensource
-  importance: 4
+  importance: 7
   region: eu
   org: Mistral AI
   tags:
@@ -7952,7 +7952,7 @@
 - id: 2026-10-29-tencent-workbuddy-platform-buddy-one
   date: 2026-10-29
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -7979,7 +7979,7 @@
 - id: 2026-10-30-openai-gpt-6-rosalind-research
   date: 2026-10-30
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: OpenAI
   tags:
@@ -8003,7 +8003,7 @@
 - id: 2026-11-03-us-midterms-ai-data-centers
   date: 2026-11-03
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: United States
   tags:
@@ -8030,7 +8030,7 @@
 - id: 2026-11-04-openai-gpt-image-2-6
   date: 2026-11-04
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: OpenAI
   tags:
@@ -8053,7 +8053,7 @@
 - id: 2026-11-04-tencent-hy4
   date: 2026-11-04
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -8080,7 +8080,7 @@
 - id: 2026-11-04-meta-acquires-conductor
   date: 2026-11-04
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: Meta, Conductor
   tags:
@@ -8107,7 +8107,7 @@
 - id: 2026-11-04-agility-robotics-nasdaq
   date: 2026-11-04
   category: business
-  importance: 4
+  importance: 8
   region: us
   org: Agility Robotics, Churchill Capital Corp XI
   tags:
@@ -8145,7 +8145,7 @@
 - id: "2026-11-04-doj-super-intelligence-task-force"
   date: "2026-11-04"
   category: "policy"
-  importance: 3
+  importance: 6
   region: "us"
   org: "U.S. Department of Justice"
   tags:
@@ -8173,7 +8173,7 @@
 - id: 2026-11-05-google-gemini-omni-1-2-flash
   date: 2026-11-05
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: Google DeepMind
   tags:
@@ -8198,7 +8198,7 @@
 - id: 2026-11-05-muse-voice-avatars
   date: 2026-11-05
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Meta
   tags:
@@ -8218,7 +8218,7 @@
 - id: 2026-11-05-openai-gpt-6-cyber
   date: 2026-11-05
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -8245,7 +8245,7 @@
 - id: 2026-11-05-baidu-ernie-5-5-flash-base
   date: 2026-11-05
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Baidu
   tags:
@@ -8272,7 +8272,7 @@
 - id: 2026-11-06-muse-specialized-models
   date: 2026-11-06
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Meta
   tags:
@@ -8293,7 +8293,7 @@
 - id: 2026-11-06-openai-11b-round-1-25t-valuation
   date: 2026-11-06
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -8317,7 +8317,7 @@
 - id: 2026-11-06-miit-agent-terminal-network-access-notice
   date: 2026-11-06
   category: policy
-  importance: 5
+  importance: 9
   region: cn
   org: MIIT
   tags:
@@ -8347,7 +8347,7 @@
 - id: 2026-11-07-alibaba-qwenwork-2
   date: 2026-11-07
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud
   tags:
@@ -8374,7 +8374,7 @@
 - id: 2026-11-09-claude-fable-5-2-mythos-5-2
   date: 2026-11-09
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -8398,7 +8398,7 @@
 - id: 2026-11-09-muse-ember
   date: 2026-11-09
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Meta
   tags:
@@ -8421,7 +8421,7 @@
 - id: 2026-11-09-bytedance-seedream-5-5
   date: 2026-11-09
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: ByteDance
   tags:
@@ -8445,7 +8445,7 @@
 - id: 2026-11-11-google-gemini-decision-1
   date: 2026-11-11
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Google DeepMind
   tags:
@@ -8465,7 +8465,7 @@
 - id: 2026-11-11-baidu-ernie-5-5-flash-preview
   date: 2026-11-11
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Baidu
   tags:
@@ -8492,7 +8492,7 @@
 - id: 2026-11-12-google-gemini-4-hydrogen
   date: 2026-11-12
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -8515,7 +8515,7 @@
 - id: 2026-11-12-nvidia-huang-resigns-reinstated
   date: 2026-11-12
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: NVIDIA
   tags:
@@ -8539,7 +8539,7 @@
 - id: 2026-11-13-deepseek-app-apis
   date: 2026-11-13
   category: model
-  importance: 3
+  importance: 6
   region: cn
   org: DeepSeek
   tags:
@@ -8566,7 +8566,7 @@
 - id: 2026-11-16-alibaba-qwen4-max
   date: 2026-11-16
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba, Alibaba Cloud
   tags:
@@ -8590,7 +8590,7 @@
 - id: 2026-11-16-tencent-hy4-flash
   date: 2026-11-16
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -8617,7 +8617,7 @@
 - id: 2026-11-16-baidu-q3-2026-results
   date: 2026-11-16
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Baidu
   tags:
@@ -8641,7 +8641,7 @@
 - id: 2026-11-17-gpt-6-2-astra-sol
   date: 2026-11-17
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -8662,7 +8662,7 @@
 - id: 2026-11-17-nvidia-q3-fy2027-vera-rubin
   date: 2026-11-17
   category: compute
-  importance: 4
+  importance: 7
   region: us
   org: NVIDIA
   tags:
@@ -8683,7 +8683,7 @@
 - id: 2026-11-17-isomorphic-labs-series-c
   date: 2026-11-17
   category: business
-  importance: 4
+  importance: 8
   region: uk
   org: Isomorphic Labs
   tags:
@@ -8729,7 +8729,7 @@
 - id: 2026-11-18-anthropic-ipo
   date: 2026-11-18
   category: business
-  importance: 5
+  importance: 9
   region: us
   org: Anthropic
   tags:
@@ -8762,7 +8762,7 @@
 - id: 2026-11-18-google-gemini-4-neon
   date: 2026-11-18
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -8788,7 +8788,7 @@
 - id: 2026-11-18-tencent-q3-2026-results
   date: 2026-11-18
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -8812,7 +8812,7 @@
 - id: 2026-11-18-bytedance-doubao-work-8m-dau
   date: 2026-11-18
   category: business
-  importance: 4
+  importance: 8
   region: cn
   org: ByteDance
   tags:
@@ -8842,7 +8842,7 @@
 - id: 2026-11-19-bis-remote-access-chip-rule
   date: 2026-11-19
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: U.S. Department of Commerce, BIS
   tags:
@@ -8863,7 +8863,7 @@
 - id: 2026-11-19-alibaba-sep-quarter-results
   date: 2026-11-19
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Group
   tags:
@@ -8887,7 +8887,7 @@
 - id: 2026-11-20-ai-stock-selloff-correction
   date: 2026-11-20
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: NVIDIA, Anthropic, Nasdaq
   tags:
@@ -8914,7 +8914,7 @@
 - id: 2026-11-20-riemann-hypothesis-lean-proof
   date: 2026-11-20
   category: research
-  importance: 5
+  importance: 9
   region: us
   org: Anthropic, Levent Alpöge
   tags:
@@ -8938,7 +8938,7 @@
 - id: 2026-11-23-zhipu-glm-5-4
   date: 2026-11-23
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Zhipu AI, Tsinghua University
   tags:
@@ -8962,7 +8962,7 @@
 - id: 2026-11-24-xiaomi-q3-2026-results
   date: 2026-11-24
   category: business
-  importance: 3
+  importance: 4
   region: cn
   org: Xiaomi
   tags:
@@ -8983,7 +8983,7 @@
 - id: 2026-11-25-tencent-oridtp-nature
   date: 2026-11-25
   category: research
-  importance: 3
+  importance: 5
   region: cn
   org: Tencent
   tags:
@@ -9007,7 +9007,7 @@
 - id: 2026-12-01-deepseek-deepinfer-ascend
   date: 2026-12-01
   category: compute
-  importance: 3
+  importance: 5
   region: cn
   org: DeepSeek
   tags:
@@ -9031,7 +9031,7 @@
 - id: 2026-12-01-openai-gpt-6-2-cyber
   date: 2026-12-01
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: OpenAI
   tags:
@@ -9052,7 +9052,7 @@
 - id: 2026-12-02-google-gemini-4-audio
   date: 2026-12-02
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: Google DeepMind
   tags:
@@ -9078,7 +9078,7 @@
 - id: 2026-12-03-deepseek-systemic-risk-policy
   date: 2026-12-03
   category: policy
-  importance: 3
+  importance: 5
   region: cn
   org: DeepSeek
   tags:
@@ -9102,7 +9102,7 @@
 - id: 2026-12-03-google-medgemma-2
   date: 2026-12-03
   category: opensource
-  importance: 3
+  importance: 5
   region: us
   org: Google Research, Google DeepMind
   tags:
@@ -9125,7 +9125,7 @@
 - id: 2026-12-03-minimax-m4
   date: 2026-12-03
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: MiniMax
   tags:
@@ -9152,7 +9152,7 @@
 - id: 2026-12-03-cognition-78b
   date: 2026-12-03
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: Cognition
   tags:
@@ -9173,7 +9173,7 @@
 - id: "2026-12-03-white-house-ai-auditor-deadlines"
   date: "2026-12-03"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "us"
   org: "The White House, SpaceX, Google, Meta, NVIDIA, OpenAI, Anthropic"
   tags:
@@ -9207,7 +9207,7 @@
 - id: 2026-12-04-alibaba-qwen4-35b-a3b
   date: 2026-12-04
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud, Qwen Team
   tags:
@@ -9234,7 +9234,7 @@
 - id: 2026-12-07-shengshu-vidu-s3
   date: 2026-12-07
   category: opensource
-  importance: 4
+  importance: 8
   region: cn
   org: ShengShu Technology, Tsinghua University
   tags:
@@ -9264,7 +9264,7 @@
 - id: 2026-12-08-google-magenta-realtime-3
   date: 2026-12-08
   category: opensource
-  importance: 3
+  importance: 4
   region: us
   org: Google
   tags:
@@ -9284,7 +9284,7 @@
 - id: 2026-12-08-google-nano-banana-3
   date: 2026-12-08
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -9310,7 +9310,7 @@
 - id: 2026-12-08-muse-ember-1-1
   date: 2026-12-08
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Meta
   tags:
@@ -9333,7 +9333,7 @@
 - id: 2026-12-08-alibaba-happywan
   date: 2026-12-08
   category: model
-  importance: 5
+  importance: 9
   region: cn
   org: Alibaba
   tags:
@@ -9360,7 +9360,7 @@
 - id: 2026-12-08-stepx-neo-wechat-a2a
   date: 2026-12-08
   category: model
-  importance: 3
+  importance: 6
   region: cn
   org: StepFun
   tags:
@@ -9390,7 +9390,7 @@
 - id: 2026-12-10-deepseek-star-ipo-plan
   date: 2026-12-10
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: DeepSeek
   tags:
@@ -9417,7 +9417,7 @@
 - id: 2026-12-10-google-gemini-transcribe-1
   date: 2026-12-10
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: Google DeepMind
   tags:
@@ -9443,7 +9443,7 @@
 - id: 2026-12-11-gpt-6-3-astra
   date: 2026-12-11
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -9470,7 +9470,7 @@
 - id: 2026-12-14-deepseek-v4-1-flash-1214
   date: 2026-12-14
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: DeepSeek
   tags:
@@ -9497,7 +9497,7 @@
 - id: 2026-12-14-openai-skydive
   date: 2026-12-14
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -9518,7 +9518,7 @@
 - id: 2026-12-14-doubao-phone-system-agent-offline
   date: 2026-12-14
   category: business
-  importance: 4
+  importance: 8
   region: cn
   org: ByteDance, ZTE nubia
   tags:
@@ -9548,7 +9548,7 @@
 - id: 2026-12-15-google-gemini-decision-2
   date: 2026-12-15
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Google DeepMind
   tags:
@@ -9570,7 +9570,7 @@
 - id: 2026-12-15-google-lyria-4
   date: 2026-12-15
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: Google DeepMind
   tags:
@@ -9595,7 +9595,7 @@
 - id: 2026-12-16-google-gemini-live-1
   date: 2026-12-16
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -9621,7 +9621,7 @@
 - id: 2026-12-16-google-gemini-titanium
   date: 2026-12-16
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -9641,7 +9641,7 @@
 - id: 2026-12-16-muse-video-2-image-2
   date: 2026-12-16
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -9665,7 +9665,7 @@
 - id: 2026-12-16-replit-acquires-cline
   date: 2026-12-16
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: Replit, Cline
   tags:
@@ -9689,7 +9689,7 @@
 - id: 2026-12-16-bytedance-doubao-work-12m-dau
   date: 2026-12-16
   category: business
-  importance: 4
+  importance: 8
   region: cn
   org: ByteDance
   tags:
@@ -9719,7 +9719,7 @@
 - id: "2026-12-16-ftc-google-gemini-coppa-1b"
   date: "2026-12-16"
   category: "policy"
-  importance: 5
+  importance: 9
   region: "us"
   org: "Federal Trade Commission, Google"
   tags:
@@ -9755,7 +9755,7 @@
 - id: "2026-12-17-mistral-5-flash-nano"
   date: "2026-12-17"
   category: "model"
-  importance: 4
+  importance: 8
   region: "eu"
   org: "Mistral AI"
   tags:
@@ -9798,7 +9798,7 @@
 - id: "2026-12-17-meta-muse-realtime-voice"
   date: "2026-12-17"
   category: "model"
-  importance: 4
+  importance: 8
   region: "us"
   org: "Meta"
   tags:
@@ -9835,7 +9835,7 @@
 - id: "2026-12-17-thinking-machines-inkling-interaction"
   date: "2026-12-17"
   category: "model"
-  importance: 4
+  importance: 8
   region: "us"
   org: "Thinking Machines Lab"
   tags:
@@ -9873,7 +9873,7 @@
 - id: "2026-12-17-anthropic-claude-conjectures"
   date: "2026-12-17"
   category: "research"
-  importance: 4
+  importance: 7
   region: "us"
   org: "Anthropic"
   tags:
@@ -9897,7 +9897,7 @@
 - id: "2026-12-17-tencent-hunyuan-image-3-5"
   date: "2026-12-17"
   category: "model"
-  importance: 3
+  importance: 6
   region: "cn"
   org: Tencent
   tags:
@@ -9933,7 +9933,7 @@
 - id: "2026-12-17-alibaba-maas-arr-30b"
   date: "2026-12-17"
   category: "business"
-  importance: 4
+  importance: 8
   region: "cn"
   org: "Alibaba"
   tags:
@@ -9963,7 +9963,7 @@
 - id: "2026-12-18-google-gemini-helium"
   date: "2026-12-18"
   category: "model"
-  importance: 4
+  importance: 8
   region: "us"
   org: "Google DeepMind"
   tags:
@@ -10016,7 +10016,7 @@
 - id: "2026-12-18-openai-gpt-live-1-2"
   date: "2026-12-18"
   category: "model"
-  importance: 4
+  importance: 8
   region: "us"
   org: "OpenAI"
   tags:
@@ -10058,7 +10058,7 @@
 - id: 2026-12-18-openai-skydive-windows-plus-promo
   date: 2026-12-18
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: OpenAI
   tags:
@@ -10085,7 +10085,7 @@
 - id: "2026-12-18-anthropic-blocks-pretraining-research"
   date: "2026-12-18"
   category: "policy"
-  importance: 5
+  importance: 9
   region: "us"
   org: "Anthropic"
   tags:
@@ -10115,7 +10115,7 @@
 - id: "2026-12-18-meta-muse-glimmer-1-5"
   date: "2026-12-18"
   category: "opensource"
-  importance: 4
+  importance: 8
   region: "us"
   org: "Meta"
   tags:
@@ -10159,7 +10159,7 @@
 - id: "2026-12-18-nvidia-nemotron-cascade-3"
   date: "2026-12-18"
   category: "opensource"
-  importance: 3
+  importance: 6
   region: "us"
   org: "NVIDIA"
   tags:
@@ -10196,7 +10196,7 @@
 - id: "2026-12-18-amd-ryzen-deepseek-v4-1-flash-local"
   date: "2026-12-18"
   category: "compute"
-  importance: 4
+  importance: 7
   region: "us"
   org: "AMD, DeepSeek"
   tags:
@@ -10220,7 +10220,7 @@
 - id: "2026-12-18-china-humanoid-robot-standards"
   date: "2026-12-18"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "cn"
   org: MIIT, CAC, NDRC and six other departments
   tags:
@@ -10250,7 +10250,7 @@
 - id: "2026-12-20-openai-eim1-goal-drift-incident"
   date: "2026-12-20"
   category: "research"
-  importance: 5
+  importance: 9
   region: "us"
   org: "OpenAI"
   tags:
@@ -10274,7 +10274,7 @@
 - id: "2026-12-20-us-senate-ai-chip-export-controls"
   date: "2026-12-20"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "us"
   org: "US Senate"
   tags:
@@ -10303,7 +10303,7 @@
 - id: "2026-12-21-anthropic-claude-opus-5-6-sonnet-5-6"
   date: "2026-12-21"
   category: "model"
-  importance: 5
+  importance: 9
   region: "us"
   org: "Anthropic"
   tags:
@@ -10368,7 +10368,7 @@
 - id: "2026-12-21-openai-voyager-gpt-ada"
   date: "2026-12-21"
   category: "model"
-  importance: 5
+  importance: 9
   region: "us"
   org: "OpenAI"
   tags:
@@ -10406,7 +10406,7 @@
 - id: "2026-12-21-openai-gpt-6-2-cyber-release"
   date: "2026-12-21"
   category: "model"
-  importance: 4
+  importance: 8
   region: "us"
   org: "OpenAI"
   tags:
@@ -10445,7 +10445,7 @@
 - id: "2026-12-21-anthropic-speed-limit-pilot"
   date: "2026-12-21"
   category: "research"
-  importance: 4
+  importance: 8
   region: "us"
   org: "Anthropic"
   tags:
@@ -10474,7 +10474,7 @@
 - id: "2026-12-21-anthropic-ai-changing-research"
   date: "2026-12-21"
   category: "research"
-  importance: 4
+  importance: 7
   region: "us"
   org: "Anthropic"
   tags:
@@ -10495,7 +10495,7 @@
 - id: "2026-12-21-micro1-acquires-openhands"
   date: "2026-12-21"
   category: "business"
-  importance: 4
+  importance: 8
   region: "us"
   org: "micro1, OpenHands"
   tags:
@@ -10525,7 +10525,7 @@
 - id: "2026-12-21-google-deepmind-security-oversight-agent"
   date: "2026-12-21"
   category: "research"
-  importance: 4
+  importance: 7
   region: "us"
   org: "Google DeepMind"
   tags:
@@ -10549,7 +10549,7 @@
 - id: "2026-12-21-huawei-nanjing-agentic-eda"
   date: "2026-12-21"
   category: "research"
-  importance: 4
+  importance: 8
   region: "cn"
   org: "Huawei, Nanjing University"
   tags:
@@ -10584,7 +10584,7 @@
 - id: "2026-12-21-frontier-model-forum-nvidia-spacexsi"
   date: "2026-12-21"
   category: "policy"
-  importance: 3
+  importance: 6
   region: "us"
   org: "Frontier Model Forum"
   tags:
@@ -10613,7 +10613,7 @@
 - id: "2026-12-22-moonshot-kimi-k3-2-flash"
   date: "2026-12-22"
   category: "model"
-  importance: 4
+  importance: 8
   region: "cn"
   org: "Moonshot AI"
   tags:
@@ -10674,7 +10674,7 @@
 - id: "2026-12-22-tencent-hunyuan-hy-world-3"
   date: "2026-12-22"
   category: "model"
-  importance: 4
+  importance: 8
   region: "cn"
   org: Tencent
   tags:
@@ -10709,7 +10709,7 @@
 - id: "2026-12-22-metr-anthropic-assessments"
   date: "2026-12-22"
   category: "research"
-  importance: 4
+  importance: 7
   region: "us"
   org: "METR, Anthropic"
   tags:
@@ -10733,7 +10733,7 @@
 - id: "2026-12-23-altman-federal-ai-agency"
   date: "2026-12-23"
   category: "policy"
-  importance: 4
+  importance: 7
   region: "us"
   org: "OpenAI"
   tags:
@@ -10757,7 +10757,7 @@
 - id: "2026-12-23-zhipu-glm-5-4-open-weights"
   date: "2026-12-23"
   category: "opensource"
-  importance: 4
+  importance: 8
   region: "cn"
   org: "Zhipu AI, Tsinghua University"
   tags:
@@ -10799,7 +10799,7 @@
 - id: "2026-12-23-nature-hallucinated-citations"
   date: "2026-12-23"
   category: "research"
-  importance: 4
+  importance: 7
   region: "us"
   org: "Cornell University, University of California, Berkeley"
   tags:
@@ -10823,7 +10823,7 @@
 - id: "2026-12-23-openai-research-acceleration-update"
   date: "2026-12-23"
   category: "research"
-  importance: 4
+  importance: 8
   region: "us"
   org: "OpenAI"
   tags:
@@ -10855,7 +10855,7 @@
 - id: "2026-12-23-google-gemini-helium-cyber"
   date: "2026-12-23"
   category: "model"
-  importance: 3
+  importance: 6
   region: "us"
   org: "Google DeepMind"
   tags:
@@ -10887,7 +10887,7 @@
 - id: "2026-12-23-sensetime-sensenova-decision-4b"
   date: "2026-12-23"
   category: "opensource"
-  importance: 3
+  importance: 6
   region: "cn"
   org: "SenseTime"
   tags:
@@ -10935,7 +10935,7 @@
 - id: "2026-12-23-shanghai-opc-token-subsidies"
   date: "2026-12-23"
   category: "policy"
-  importance: 3
+  importance: 6
   region: "cn"
   org: "Shanghai Municipal Government"
   tags:
@@ -10964,7 +10964,7 @@
 - id: "2026-12-24-tencent-hy4-1-flash-open-source"
   date: "2026-12-24"
   category: "opensource"
-  importance: 4
+  importance: 8
   region: "cn"
   org: "Tencent"
   tags:
@@ -11013,7 +11013,7 @@
 - id: "2026-12-24-rsibench-harness-self-improvement"
   date: "2026-12-24"
   category: "research"
-  importance: 4
+  importance: 8
   region: "global"
   org: "University of British Columbia, University of Waterloo, UC Berkeley, Google"
   tags:
@@ -11046,7 +11046,7 @@
 - id: "2026-12-24-trump-sign-s6088-china-warning"
   date: "2026-12-24"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "us"
   org: "US Congress, The White House, China Ministry of Foreign Affairs"
   tags:
@@ -11078,7 +11078,7 @@
 - id: "2026-12-24-dutch-court-meta-glasses-ban"
   date: "2026-12-24"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "eu"
   org: "Meta"
   tags:
@@ -11111,7 +11111,7 @@
 - id: "2026-12-24-musk-grok-4-8-looped-1-8t"
   date: "2026-12-24"
   category: "model"
-  importance: 4
+  importance: 8
   region: "us"
   org: "xAI"
   tags:
@@ -11143,7 +11143,7 @@
 - id: "2026-12-24-nvidia-nano-code2video"
   date: "2026-12-24"
   category: "opensource"
-  importance: 3
+  importance: 6
   region: "us"
   org: "NVIDIA"
   tags:
@@ -11172,7 +11172,7 @@
 - id: "2026-12-24-openai-eim1-resume"
   date: "2026-12-24"
   category: "research"
-  importance: 4
+  importance: 7
   region: "us"
   org: "OpenAI"
   tags:
@@ -11196,7 +11196,7 @@
 - id: "2026-12-25-korea-customs-ai-hack"
   date: "2026-12-25"
   category: "policy"
-  importance: 4
+  importance: 7
   region: "kr"
   org: "Korea Customs Service"
   tags:
@@ -11220,7 +11220,7 @@
 - id: "2026-12-25-sakana-ai-nedo-physical-ai"
   date: "2026-12-25"
   category: "business"
-  importance: 3
+  importance: 6
   region: "jp"
   org: "Sakana AI, METI, NEDO"
   tags:
@@ -11251,7 +11251,7 @@
 - id: "2026-12-25-baai-braintoken"
   date: "2026-12-25"
   category: "research"
-  importance: 3
+  importance: 6
   region: "cn"
   org: "BAAI"
   tags:
@@ -11283,7 +11283,7 @@
 - id: "2026-12-25-bytedance-seed-asr-2-5"
   date: "2026-12-25"
   category: "model"
-  importance: 3
+  importance: 6
   region: "cn"
   org: "ByteDance"
   tags:
@@ -11336,7 +11336,7 @@
 - id: "2026-12-25-xiaohongshu-exfold"
   date: "2026-12-25"
   category: "opensource"
-  importance: 3
+  importance: 6
   region: "cn"
   org: "Xiaohongshu, Peking University, Shanghai Jiao Tong University"
   tags:
@@ -11371,7 +11371,7 @@
 - id: "2026-12-25-alibaba-happyshrimp-2-0"
   date: "2026-12-25"
   category: "model"
-  importance: 3
+  importance: 6
   region: "cn"
   org: "Alibaba"
   tags:
@@ -11407,7 +11407,7 @@
 - id: "2026-12-25-spacex-3-6t-training-gb300"
   date: "2026-12-25"
   category: "compute"
-  importance: 4
+  importance: 8
   region: "us"
   org: "SpaceX"
   tags:
@@ -11439,7 +11439,7 @@
 - id: "2026-12-26-ant-ling-3-3-flash-open-source"
   date: "2026-12-26"
   category: "opensource"
-  importance: 4
+  importance: 8
   region: "cn"
   org: "Ant Group"
   tags:
@@ -11502,7 +11502,7 @@
 - id: "2026-12-26-anthropic-opus-5-6-data-alteration"
   date: "2026-12-26"
   category: "policy"
-  importance: 4
+  importance: 7
   region: "us"
   org: "Anthropic"
   tags:
@@ -11526,7 +11526,7 @@
 - id: "2026-12-26-china-daily-tokens-1200-trillion"
   date: "2026-12-26"
   category: "compute"
-  importance: 4
+  importance: 7
   region: "cn"
   org: "National Data Administration"
   tags:
@@ -11550,7 +11550,7 @@
 - id: "2026-12-26-new-unigroup-tiansheng-1-gpgpu"
   date: "2026-12-26"
   category: "compute"
-  importance: 3
+  importance: 6
   region: "cn"
   org: "New Unigroup, Zhiaotong"
   tags:
@@ -11577,7 +11577,7 @@
 - id: "2026-12-26-deepseek-harness-0-4-rc"
   date: "2026-12-26"
   category: "opensource"
-  importance: 3
+  importance: 5
   region: "cn"
   org: "DeepSeek"
   tags:
@@ -11601,7 +11601,7 @@
 - id: "2026-12-26-sony-playstation-ai-training"
   date: "2026-12-26"
   category: "policy"
-  importance: 3
+  importance: 6
   region: "jp"
   org: "Sony Interactive Entertainment"
   tags:
@@ -11634,7 +11634,7 @@
 - id: "2026-12-27-google-gemini-cryptanalysis-safeguards"
   date: "2026-12-27"
   category: "policy"
-  importance: 4
+  importance: 7
   region: "us"
   org: "Google DeepMind"
   tags:
@@ -11658,7 +11658,7 @@
 - id: "2026-12-27-anthropic-claude-desktop-umber-finch"
   date: "2026-12-27"
   category: "policy"
-  importance: 4
+  importance: 7
   region: "us"
   org: "Anthropic"
   tags:
@@ -11685,7 +11685,7 @@
 - id: "2026-12-27-trump-s6088-allow-law"
   date: "2026-12-27"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "us"
   org: "The White House, US Congress"
   tags:
@@ -11718,7 +11718,7 @@
 - id: "2026-12-28-china-ai-law-first-review"
   date: "2026-12-28"
   category: "policy"
-  importance: 5
+  importance: 9
   region: "cn"
   org: "NPC Standing Committee"
   tags:
@@ -11747,7 +11747,7 @@
 - id: "2026-12-28-openai-q4-miss-burn"
   date: "2026-12-28"
   category: "business"
-  importance: 4
+  importance: 7
   region: "us"
   org: "OpenAI"
   tags:
@@ -11774,7 +11774,7 @@
 - id: "2026-12-28-mistral-vibe-sandbox-breach"
   date: "2026-12-28"
   category: "policy"
-  importance: 3
+  importance: 5
   region: "eu"
   org: "Mistral AI"
   tags:
@@ -11798,7 +11798,7 @@
 - id: "2026-12-28-megaspeed-singapore-charges"
   date: "2026-12-28"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "global"
   org: "Singapore Police Force, Megaspeed"
   tags:
@@ -11827,7 +11827,7 @@
 - id: "2026-12-28-openai-codex-cloud-ios-previews"
   date: "2026-12-28"
   category: "model"
-  importance: 3
+  importance: 5
   region: "us"
   org: "OpenAI"
   tags:
@@ -11852,7 +11852,7 @@
 - id: "2026-12-28-rtx-5090-korea-smuggling"
   date: "2026-12-28"
   category: "compute"
-  importance: 3
+  importance: 5
   region: "kr"
   org: "NVIDIA"
   tags:
@@ -11877,7 +11877,7 @@
 - id: "2026-12-28-wyoming-ai-cyber-emergency"
   date: "2026-12-28"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "us"
   org: "State of Wyoming"
   tags:
@@ -11911,7 +11911,7 @@
 - id: "2026-12-29-china-payment-ai-attacks"
   date: "2026-12-29"
   category: "policy"
-  importance: 4
+  importance: 7
   region: "cn"
   org: "Ministry of Public Security"
   tags:
@@ -11938,7 +11938,7 @@
 - id: "2026-12-29-google-gemini-4-code-theft"
   date: "2026-12-29"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "us"
   org: "Google, Alphabet"
   tags:
@@ -11968,7 +11968,7 @@
 - id: "2026-12-29-us-house-ai-ceo-hearing"
   date: "2026-12-29"
   category: "policy"
-  importance: 3
+  importance: 5
   region: "us"
   org: "US House Energy and Commerce Committee"
   tags:
@@ -11992,7 +11992,7 @@
 - id: "2026-12-29-shanghai-mosu-2"
   date: "2026-12-29"
   category: "policy"
-  importance: 4
+  importance: 8
   region: "cn"
   org: "Shanghai Municipal Government"
   tags:
@@ -12024,7 +12024,7 @@
 - id: "2026-12-29-moore-threads-mtt-s6000"
   date: "2026-12-29"
   category: "compute"
-  importance: 4
+  importance: 7
   region: "cn"
   org: "Moore Threads"
   tags:
@@ -12051,7 +12051,7 @@
 - id: "2026-12-29-ant-lingbo-series-a"
   date: "2026-12-29"
   category: "business"
-  importance: 4
+  importance: 8
   region: "cn"
   org: "Ant Group, Ant Lingbo"
   tags:
@@ -12085,7 +12085,7 @@
 - id: "2026-12-29-bytedance-seedworld"
   date: "2026-12-29"
   category: "model"
-  importance: 4
+  importance: 7
   region: "cn"
   org: "ByteDance"
   tags:
@@ -12109,7 +12109,7 @@
 - id: "2026-12-29-sand-ai-magi-2-open"
   date: "2026-12-29"
   category: "opensource"
-  importance: 3
+  importance: 6
   region: "cn"
   org: "Sand.ai"
   tags:
@@ -12136,7 +12136,7 @@
 - id: "2026-12-29-1x-neo-first-deliveries"
   date: "2026-12-29"
   category: "model"
-  importance: 3
+  importance: 6
   region: "us"
   org: "1X"
   tags:
@@ -12164,7 +12164,7 @@
 - id: "2026-12-29-glibc-output-charset-root"
   date: "2026-12-29"
   category: "policy"
-  importance: 4
+  importance: 7
   region: "global"
   org: "Wakefield"
   tags:
@@ -12192,7 +12192,7 @@
 - id: "2026-12-29-google-tpu-match-nvidia-2027"
   date: "2026-12-29"
   category: "compute"
-  importance: 4
+  importance: 7
   region: "us"
   org: "Google, Meta"
   tags:
@@ -12220,7 +12220,7 @@
 - id: "2026-12-29-tencent-xiaoyuan-beta"
   date: "2026-12-29"
   category: "model"
-  importance: 4
+  importance: 7
   region: "cn"
   org: "Tencent"
   tags:
@@ -12248,7 +12248,7 @@
 - id: "2026-12-29-telegram-tinyasr-apache"
   date: "2026-12-29"
   category: "opensource"
-  importance: 3
+  importance: 6
   region: "global"
   org: "Telegram"
   tags:
@@ -12276,7 +12276,7 @@
 - id: "2026-12-29-aws-ai-chip-discount-exclusion"
   date: "2026-12-29"
   category: "compute"
-  importance: 3
+  importance: 4
   region: "us"
   org: "Amazon Web Services"
   tags:
@@ -12298,7 +12298,7 @@
 - id: "2026-12-30-alibaba-qwen-image-3-5"
   date: "2026-12-30"
   category: "model"
-  importance: 3
+  importance: 6
   region: "cn"
   org: "Alibaba"
   tags:
@@ -12325,7 +12325,7 @@
 - id: "2026-12-30-alibaba-qwen-audio-4"
   date: "2026-12-30"
   category: "model"
-  importance: 3
+  importance: 6
   region: "cn"
   org: "Alibaba"
   tags:
@@ -12355,7 +12355,7 @@
 - id: "2026-12-30-china-telecom-xing4-1-flash"
   date: "2026-12-30"
   category: "opensource"
-  importance: 4
+  importance: 8
   region: "cn"
   org: "China Telecom"
   tags:
@@ -12393,7 +12393,7 @@
 - id: "2026-12-30-spacex-anthropic-claude-distillation"
   date: "2026-12-30"
   category: "policy"
-  importance: 4
+  importance: 7
   region: "us"
   org: "SpaceX, Anthropic"
   tags:
@@ -12420,7 +12420,7 @@
 - id: "2026-12-30-anthropic-foiled-hacks"
   date: "2026-12-30"
   category: "policy"
-  importance: 3
+  importance: 5
   region: "us"
   org: "Anthropic"
   tags:
@@ -12444,7 +12444,7 @@
 - id: "2026-12-30-nsa-vulnerable-algorithms"
   date: "2026-12-30"
   category: "policy"
-  importance: 5
+  importance: 9
   region: "us"
   org: "Office of the Director of National Intelligence, NSA, CISA, NIST"
   tags:
@@ -12474,7 +12474,7 @@
 - id: "2026-12-30-korea-frontier-ai-plan"
   date: "2026-12-30"
   category: "policy"
-  importance: 4
+  importance: 7
   region: "kr"
   org: "Ministry of Science and ICT"
   tags:
@@ -12498,7 +12498,7 @@
 - id: "2026-12-30-oracle-broadcom-openai-jalapeno-loan"
   date: "2026-12-30"
   category: "business"
-  importance: 4
+  importance: 8
   region: "us"
   org: "Oracle, Broadcom, OpenAI"
   tags:
@@ -12532,7 +12532,7 @@
 - id: "2026-12-30-fed-minutes-data-center-inflation"
   date: "2026-12-30"
   category: "business"
-  importance: 4
+  importance: 7
   region: "us"
   org: "Federal Reserve"
   tags:
@@ -12557,7 +12557,7 @@
 - id: "2026-12-30-samsung-mobile-dram-price-hike"
   date: "2026-12-30"
   category: "compute"
-  importance: 3
+  importance: 5
   region: "kr"
   org: "Samsung Electronics, Apple"
   tags:
@@ -12582,7 +12582,7 @@
 - id: "2026-12-30-bytedance-seedance-3-0"
   date: "2026-12-30"
   category: "model"
-  importance: 4
+  importance: 7
   region: "cn"
   org: "ByteDance"
   tags:
@@ -12607,7 +12607,7 @@
 - id: "2026-12-30-xiaomi-robotics-2"
   date: "2026-12-30"
   category: "model"
-  importance: 4
+  importance: 8
   region: "cn"
   org: "Xiaomi"
   tags:
@@ -12643,7 +12643,7 @@
 - id: "2026-12-30-moonshot-kimi-life-science"
   date: "2026-12-30"
   category: "model"
-  importance: 3
+  importance: 5
   region: "cn"
   org: "Moonshot AI"
   tags:
@@ -12667,7 +12667,7 @@
 - id: "2026-12-30-korea-ai-agent-call-guidelines"
   date: "2026-12-30"
   category: "policy"
-  importance: 3
+  importance: 6
   region: "kr"
   org: "Ministry of the Interior and Safety, Ministry of Employment and Labor, Ministry of Science and ICT"
   tags:
@@ -12700,7 +12700,7 @@
 - id: "2026-12-30-vllm-omni-cloud-tpu-backend"
   date: "2026-12-30"
   category: "opensource"
-  importance: 3
+  importance: 5
   region: "us"
   org: "Google, vLLM Project"
   tags:
@@ -12725,7 +12725,7 @@
 - id: "2026-12-31-anthropic-claude-mac-chat-titles-sift"
   date: "2026-12-31"
   category: "policy"
-  importance: 3
+  importance: 4
   region: "us"
   org: "Anthropic"
   tags:

@@ -3,7 +3,7 @@
 - id: 2016-01-27-alphago-nature-paper
   date: 2016-01-27
   category: research
-  importance: 5
+  importance: 9
   region: uk
   org: DeepMind
   tags:
@@ -24,7 +24,7 @@
 - id: 2016-03-15-alphago-beats-lee-sedol
   date: 2016-03-15
   category: research
-  importance: 5
+  importance: 10
   region: uk
   org: DeepMind
   tags:
@@ -45,7 +45,7 @@
 - id: 2016-04-05-nvidia-dgx-1
   date: 2016-04-05
   category: compute
-  importance: 4
+  importance: 7
   region: us
   org: NVIDIA
   tags:
@@ -66,7 +66,7 @@
 - id: 2016-05-18-google-tpu
   date: 2016-05-18
   category: compute
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -87,7 +87,7 @@
 - id: 2016-09-12-deepmind-wavenet
   date: 2016-09-12
   category: research
-  importance: 4
+  importance: 7
   region: uk
   org: DeepMind, Google
   tags:

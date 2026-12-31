@@ -308,11 +308,7 @@ const clientI18n = {
                           </svg>
                           {t.categories[e.category]}
                         </span>
-                        <span class="imp" title={`${t.importanceUnit} ${e.importance}/5`} aria-label={`${t.importanceUnit} ${e.importance}/5`}>
-                          {[1, 2, 3, 4, 5].map((i) => (
-                            <i class={i <= e.importance ? 'on' : ''}>◆</i>
-                          ))}
-                        </span>
+                        <span class="imp" title={`${t.importanceUnit} ${e.importance}/10`} aria-label={`${t.importanceUnit} ${e.importance}/10`}>{e.importance}<span class="imp-den">/10</span></span>
                         <span class="org-event-region">{t.regions[e.region]}</span>
                       </div>
                       <h4 class="org-event-title">{e.title[locale]}</h4>

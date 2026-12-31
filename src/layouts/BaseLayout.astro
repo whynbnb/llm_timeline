@@ -699,13 +699,13 @@ const jsonLd = JSON.stringify({
             ctx.font = '500 16px ' + SANS;
             ctx.fillText(String(data.regionLabel), pillX + pillW + 16, pillY + pillH / 2 + 1);
           }
-          var imp = Math.max(0, Math.min(5, Number(data.importance) || 0));
-          var dx0 = R - 64;
-          ctx.font = '600 14px ' + SANS;
+          var imp = Math.max(0, Math.min(10, Number(data.importance) || 0));
+          var dx0 = R - 140;
+          ctx.font = '600 12px ' + SANS;
           ctx.textAlign = 'center';
-          for (var di = 1; di <= 5; di++) {
+          for (var di = 1; di <= 10; di++) {
             ctx.fillStyle = di <= imp ? theme.accent : theme.borderStrong;
-            ctx.fillText('◆', dx0 + (di - 1) * 15, pillY + pillH / 2 + 1);
+            ctx.fillText('◆', dx0 + (di - 1) * 14, pillY + pillH / 2 + 1);
           }
 
           // Title

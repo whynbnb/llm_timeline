@@ -8,6 +8,7 @@ import { getEventFacts } from '../lib/facts';
 import { getEventLineage } from '../lib/lineage';
 import { mathEntries, MATH_TYPES } from '../lib/math';
 import { VENDORS, vendorColorsDark, vendorColorsLight, vendorKeyForEvent } from '../lib/vendors';
+import { importanceTier, HIDE_LOW_THRESHOLDS } from '../lib/importance';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -88,14 +89,18 @@ const regionColorLight: Record<string, string> = {
   global: '#5c6e8a',
 };
 const importanceColorDark: Record<string, string> = {
-  3: '#7f9bb8',
-  4: '#d6a04a',
-  5: '#e6685e',
+  routine: '#4f6a86',
+  minor: '#5f7f9e',
+  notable: '#7f9bb8',
+  major: '#d6a04a',
+  milestone: '#e6685e',
 };
 const importanceColorLight: Record<string, string> = {
-  3: '#5c7a9c',
-  4: '#a3782b',
-  5: '#c04a40',
+  routine: '#4f6785',
+  minor: '#587291',
+  notable: '#5c7a9c',
+  major: '#a3782b',
+  milestone: '#c04a40',
 };
 
 const axisData = events.map((e) => ({
@@ -222,7 +227,14 @@ const clientI18n = {
   regionLabels: Object.fromEntries(REGION_KEYS.map((k) => [k, t.regions[k]])),
   sourceLabels: SOURCE_TYPES,
   sourceTypeLabels: t.sourceTypes,
-  levels: { 5: t.levelMilestone, 4: t.levelMajor, 3: t.levelNotable },
+  levels: {
+    milestone: t.levelMilestone,
+    major: t.levelMajor,
+    notable: t.levelNotable,
+    minor: t.levelMinor,
+    routine: t.levelRoutine,
+  },
+  importanceRanges: { milestone: '9–10', major: '7–8', notable: '5–6', minor: '3–4', routine: '1–2' },
   text: {
     hint: t.axisDetailHint,
     zoom: t.axisZoomLabel,
@@ -436,6 +448,17 @@ const clientI18n = {
               <button class="chip is-active" type="button" data-imp="all">{t.importanceAll}</button>
               <button class="chip" type="button" data-imp="major">{t.importanceMajor}</button>
               <button class="chip" type="button" data-imp="milestone">{t.importanceMilestone}</button>
+            </div>
+            <div class="hide-low-control" title={t.hideLowHint}>
+              <label class="hide-low-toggle">
+                <input type="checkbox" id="hide-low-toggle" />
+                <span>{t.hideLowLabel}</span>
+              </label>
+              <select id="hide-low-threshold" aria-label={t.hideLowHint}>
+                {HIDE_LOW_THRESHOLDS.map((n) => (
+                  <option value={n} selected={n === 5}>{t.hideLowOption.replace('{n}', String(n))}</option>
+                ))}
+              </select>
             </div>
           </div>
 
@@ -719,6 +742,7 @@ const clientI18n = {
         regions: new Set(),
         years: new Set(),
         imp: 'all',
+        hideLow: 0,
         source: 'all',
         query: '',
         asOf: '',
@@ -727,6 +751,14 @@ const clientI18n = {
         windowWidth: savedWindowYears,
       };
       const FAV_KEY = 'ai-timeline-favorites';
+      const HIDE_LOW_KEY = 'ai-timeline-hide-low';
+      const tierOrder = ['milestone', 'major', 'notable', 'minor', 'routine'];
+      const tierOf = (n) => (n >= 9 ? 'milestone' : n >= 7 ? 'major' : n >= 5 ? 'notable' : n >= 3 ? 'minor' : 'routine');
+      const impLabel = (n) => I18N.levels[tierOf(n)] || '';
+      try {
+        const savedLow = Number(localStorage.getItem(HIDE_LOW_KEY));
+        if ([4, 5, 6].includes(savedLow)) state.hideLow = savedLow;
+      } catch (e) {}
       const STAR_SVG =
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z"></path></svg>';
       const EVENT_IDS = new Set([...events, ...mathItems].map((e) => e.id));
@@ -759,8 +791,8 @@ const clientI18n = {
         (isDarkTheme() ? I18N.vendorColorsDark : I18N.vendorColorsLight)[key] || '';
       const regionColor = (key) =>
         (isDarkTheme() ? I18N.regionColorsDark : I18N.regionColorsLight)[key] || '';
-      const importanceColor = (level) =>
-        (isDarkTheme() ? I18N.importanceColorsDark : I18N.importanceColorsLight)[level] || '';
+      const importanceColor = (tier) =>
+        (isDarkTheme() ? I18N.importanceColorsDark : I18N.importanceColorsLight)[tier] || '';
       const vendorName = (key) => (VENDORS.find((v) => v.key === key) || {}).name || '';
       const laneColor = (key) => {
         if (state.topic === 'math') {
@@ -776,7 +808,7 @@ const clientI18n = {
         const mode = colorMode();
         if (mode === 'vendor') return p.vendor[e.vendor] || p.cat[e.category] || '';
         if (mode === 'region') return p.region[e.region] || p.region.global || '';
-        if (mode === 'importance') return p.imp[e.importance] || '';
+        if (mode === 'importance') return p.imp[tierOf(e.importance)] || '';
         return p.cat[e.category] || '';
       };
 
@@ -926,8 +958,9 @@ const clientI18n = {
           const hit = state.years.has(y) || (state.years.has(I18N.otherYear) && y < I18N.recentFrom);
           if (!hit) return false;
         }
-        if (state.imp === 'major' && e.importance < 4) return false;
-        if (state.imp === 'milestone' && e.importance < 5) return false;
+        if (state.imp === 'major' && e.importance < 7) return false;
+        if (state.imp === 'milestone' && e.importance < 9) return false;
+        if (state.hideLow && e.importance <= state.hideLow) return false;
         if (state.source !== 'all') {
           if (state.source === 'primary') {
             if (!e.sources.some((s) => s.type !== 'news')) return false;
@@ -1349,7 +1382,7 @@ const clientI18n = {
         // points
         screenPoints = [];
         visibleCount = 0;
-        const baseR = { 3: 3.1, 4: 4.3, 5: 5.9 };
+        const impR = (n) => 1.8 + 0.42 * n;
         const labelRects = [];
         for (const e of currentItems()) {
           if (!isVisible(e)) continue;
@@ -1364,7 +1397,7 @@ const clientI18n = {
             const laneIdx = vendorGroup ? vendorIdx[e.vendor] || 0 : e.lane;
             y = plotT + laneIdx * laneH + e.scatter * laneH;
           }
-          const r = (baseR[e.importance] || 3) * boost;
+          const r = impR(e.importance) * boost;
           const color = colorForItem(e, p);
           screenPoints.push({ e, x, y, r });
           ctx.beginPath();
@@ -1373,7 +1406,7 @@ const clientI18n = {
           ctx.arc(x, y, r, 0, Math.PI * 2);
           ctx.fill();
           ctx.globalAlpha = 1;
-          if (e.importance === 5) {
+          if (e.importance >= 9) {
             ctx.strokeStyle = p.ring;
             ctx.lineWidth = 1.2;
             ctx.beginPath();
@@ -1385,11 +1418,11 @@ const clientI18n = {
             ctx.globalAlpha = 0.72;
             ctx.lineWidth = 1.2;
             ctx.beginPath();
-            ctx.arc(x, y, r + (e.importance === 5 ? 5 : 2.8), 0, Math.PI * 2);
+            ctx.arc(x, y, r + (e.importance >= 9 ? 5 : 2.8), 0, Math.PI * 2);
             ctx.stroke();
             ctx.globalAlpha = 1;
           }
-          if (e.importance === 5 && pxPerDay >= 14) {
+          if (e.importance >= 9 && pxPerDay >= 14) {
             const label = e.title.length > 30 ? e.title.slice(0, 29) + '…' : e.title;
             ctx.font = '600 10.5px -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif';
             const tw = ctx.measureText(label).width;
@@ -1661,8 +1694,8 @@ const clientI18n = {
         meta.appendChild(badge);
         const lvl = document.createElement('span');
         lvl.className = 'axis-tip-level';
-        if (colorMode() === 'importance') lvl.style.color = importanceColor(e.importance);
-        lvl.textContent = I18N.levels[e.importance] || '';
+        if (colorMode() === 'importance') lvl.style.color = importanceColor(tierOf(e.importance));
+        lvl.textContent = impLabel(e.importance);
         meta.appendChild(lvl);
         tooltip.appendChild(meta);
         const title = document.createElement('div');
@@ -2024,9 +2057,10 @@ const clientI18n = {
         meta.appendChild(el('span', 'badge badge-region', I18N.mathModeLabels[e.mode] || e.mode));
         meta.appendChild(el('span', 'badge badge-region', I18N.mathVerificationLabels[e.verification] || e.verification));
         const imp = el('span', 'imp detail-imp');
-        for (let i = 1; i <= 5; i++) imp.appendChild(el('i', i <= e.importance ? 'on' : '', '◆'));
+        imp.appendChild(document.createTextNode(String(e.importance)));
+        imp.appendChild(el('span', 'imp-den', '/10'));
         meta.appendChild(imp);
-        meta.appendChild(el('span', 'ecard-level lv-' + e.importance, I18N.levels[e.importance] || ''));
+        meta.appendChild(el('span', 'ecard-level lv-' + tierOf(e.importance), impLabel(e.importance)));
         panelBody.appendChild(meta);
 
         const h2 = el('h2', 'detail-title', e.title);
@@ -2076,9 +2110,10 @@ const clientI18n = {
         meta.appendChild(cat);
         meta.appendChild(el('span', 'badge badge-region', I18N.regionLabels[e.region] || e.region));
         const imp = el('span', 'imp detail-imp');
-        for (let i = 1; i <= 5; i++) imp.appendChild(el('i', i <= e.importance ? 'on' : '', '◆'));
+        imp.appendChild(document.createTextNode(String(e.importance)));
+        imp.appendChild(el('span', 'imp-den', '/10'));
         meta.appendChild(imp);
-        meta.appendChild(el('span', 'ecard-level lv-' + e.importance, I18N.levels[e.importance] || ''));
+        meta.appendChild(el('span', 'ecard-level lv-' + tierOf(e.importance), impLabel(e.importance)));
         panelBody.appendChild(meta);
 
         const h2 = el('h2', 'detail-title', e.title);
@@ -2189,7 +2224,7 @@ const clientI18n = {
               ? I18N.mathModeLabels[evObj.mode] || ''
               : I18N.regionLabels[evObj.region] || '',
             importance: evObj.importance,
-            importanceLabel: I18N.levels[evObj.importance] || '',
+            importanceLabel: impLabel(evObj.importance),
             tags: isMath
               ? [I18N.mathModeLabels[evObj.mode] || '', I18N.mathVerificationLabels[evObj.verification] || '', ...(evObj.models || [])].filter(Boolean)
               : evObj.tags || [],
@@ -2417,6 +2452,33 @@ const clientI18n = {
         }
       }
 
+      const hideLowToggle = document.getElementById('hide-low-toggle');
+      const hideLowThreshold = document.getElementById('hide-low-threshold');
+      function syncHideLowUI() {
+        if (hideLowToggle) hideLowToggle.checked = state.hideLow > 0;
+        if (hideLowThreshold) {
+          hideLowThreshold.disabled = state.hideLow === 0;
+          if (state.hideLow > 0) hideLowThreshold.value = String(state.hideLow);
+        }
+      }
+      function setHideLow(value) {
+        state.hideLow = [4, 5, 6].includes(Number(value)) ? Number(value) : 0;
+        try {
+          if (state.hideLow) localStorage.setItem(HIDE_LOW_KEY, String(state.hideLow));
+          else localStorage.removeItem(HIDE_LOW_KEY);
+        } catch (e) {}
+        syncHideLowUI();
+        refresh();
+      }
+      if (hideLowToggle) hideLowToggle.addEventListener('change', () => {
+        const threshold = hideLowThreshold ? Number(hideLowThreshold.value) || 5 : 5;
+        setHideLow(hideLowToggle.checked ? threshold : 0);
+      });
+      if (hideLowThreshold) hideLowThreshold.addEventListener('change', () => {
+        if (state.hideLow > 0) setHideLow(Number(hideLowThreshold.value) || 5);
+      });
+      syncHideLowUI();
+
       function syncColorChips() {
         if (!colorGroup) return;
         Array.from(colorGroup.querySelectorAll('.chip')).forEach((chip) => {
@@ -2442,9 +2504,9 @@ const clientI18n = {
           }));
         }
         if (mode === 'importance') {
-          return [5, 4, 3].map((n) => ({
-            label: I18N.levels[n] || String(n),
-            color: importanceColor(n),
+          return tierOrder.map((tier) => ({
+            label: (I18N.levels[tier] || tier) + ' ' + (I18N.importanceRanges[tier] || ''),
+            color: importanceColor(tier),
           }));
         }
         const map = isDarkTheme() ? I18N.catColorsDark : I18N.catColorsLight;
@@ -2556,6 +2618,9 @@ const clientI18n = {
         state.regions.clear();
         state.years.clear();
         state.imp = 'all';
+        state.hideLow = 0;
+        try { localStorage.removeItem(HIDE_LOW_KEY); } catch (e) {}
+        syncHideLowUI();
         state.source = 'all';
         state.favOnly = false;
         state.query = '';
@@ -2721,6 +2786,9 @@ const clientI18n = {
         state.years.clear();
         state.hiddenCats.clear();
         state.imp = 'all';
+        state.hideLow = 0;
+        try { localStorage.removeItem(HIDE_LOW_KEY); } catch (e) {}
+        syncHideLowUI();
         state.source = 'all';
         state.favOnly = false;
         syncQuickChips();

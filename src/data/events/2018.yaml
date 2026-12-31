@@ -3,7 +3,7 @@
 - id: 2018-06-11-gpt-1-paper
   date: 2018-06-11
   category: research
-  importance: 5
+  importance: 9
   region: us
   org: OpenAI
   tags:
@@ -27,7 +27,7 @@
 - id: 2018-10-11-bert-paper
   date: 2018-10-11
   category: research
-  importance: 5
+  importance: 10
   region: us
   org: Google AI Language
   tags:
@@ -48,7 +48,7 @@
 - id: 2018-12-02-alphafold1-casp13
   date: 2018-12-02
   category: research
-  importance: 4
+  importance: 7
   region: uk
   org: DeepMind
   tags:

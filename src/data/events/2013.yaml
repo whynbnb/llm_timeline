@@ -3,7 +3,7 @@
 - id: 2013-01-16-word2vec-paper
   date: 2013-01-16
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -24,7 +24,7 @@
 - id: 2013-12-19-deepmind-dqn-atari
   date: 2013-12-19
   category: research
-  importance: 4
+  importance: 7
   region: uk
   org: DeepMind
   tags:
@@ -45,7 +45,7 @@
 - id: 2013-12-20-vae-paper
   date: 2013-12-20
   category: research
-  importance: 4
+  importance: 7
   region: eu
   org: University of Amsterdam
   tags:

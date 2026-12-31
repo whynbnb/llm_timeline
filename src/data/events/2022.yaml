@@ -3,7 +3,7 @@
 - id: 2022-01-28-chain-of-thought-paper
   date: 2022-01-28
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -24,7 +24,7 @@
 - id: 2022-03-04-instructgpt-paper
   date: 2022-03-04
   category: research
-  importance: 5
+  importance: 9
   region: us
   org: OpenAI
   tags:
@@ -48,7 +48,7 @@
 - id: 2022-03-22-nvidia-h100
   date: 2022-03-22
   category: compute
-  importance: 4
+  importance: 7
   region: us
   org: NVIDIA
   tags:
@@ -69,7 +69,7 @@
 - id: 2022-03-29-chinchilla-paper
   date: 2022-03-29
   category: research
-  importance: 5
+  importance: 9
   region: uk
   org: DeepMind
   tags:
@@ -90,7 +90,7 @@
 - id: 2022-04-04-palm
   date: 2022-04-04
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -114,7 +114,7 @@
 - id: 2022-04-06-dall-e-2
   date: 2022-04-06
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -138,7 +138,7 @@
 - id: 2022-05-02-opt-175b
   date: 2022-05-02
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -159,7 +159,7 @@
 - id: 2022-05-23-google-imagen
   date: 2022-05-23
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google Research
   tags:
@@ -183,7 +183,7 @@
 - id: 2022-05-27-flashattention-paper
   date: 2022-05-27
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Stanford University
   tags:
@@ -204,7 +204,7 @@
 - id: 2022-06-15-emergent-abilities-paper
   date: 2022-06-15
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google, DeepMind, Stanford University
   tags:
@@ -225,7 +225,7 @@
 - id: 2022-08-22-stable-diffusion-public-release
   date: 2022-08-22
   category: opensource
-  importance: 5
+  importance: 10
   region: global
   org: "Stability AI, LMU Munich, Runway"
   tags:
@@ -249,7 +249,7 @@
 - id: 2022-09-21-openai-whisper
   date: 2022-09-21
   category: opensource
-  importance: 4
+  importance: 8
   region: us
   org: OpenAI
   tags:
@@ -297,7 +297,7 @@
 - id: 2022-09-29-meta-make-a-video
   date: 2022-09-29
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -321,7 +321,7 @@
 - id: 2022-10-04-white-house-ai-bill-of-rights
   date: 2022-10-04
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: The White House OSTP
   tags:
@@ -342,7 +342,7 @@
 - id: 2022-10-05-google-imagen-video
   date: 2022-10-05
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google Research
   tags:
@@ -366,7 +366,7 @@
 - id: 2022-10-07-us-bis-ai-chip-export-controls
   date: 2022-10-07
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: U.S. Department of Commerce, BIS
   tags:
@@ -390,7 +390,7 @@
 - id: 2022-10-17-langchain-open-source
   date: 2022-10-17
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: LangChain
   tags:
@@ -411,7 +411,7 @@
 - id: 2022-11-01-meta-esmfold-atlas
   date: 2022-11-01
   category: research
-  importance: 4
+  importance: 8
   region: us
   org: Meta
   tags:
@@ -457,7 +457,7 @@
 - id: 2022-11-30-chatgpt
   date: 2022-11-30
   category: model
-  importance: 5
+  importance: 10
   region: us
   org: OpenAI
   tags:
@@ -478,7 +478,7 @@
 - id: 2022-12-08-alphacode-science
   date: 2022-12-08
   category: research
-  importance: 4
+  importance: 7
   region: uk
   org: DeepMind
   tags:
@@ -505,7 +505,7 @@
 - id: 2022-12-15-constitutional-ai-paper
   date: 2022-12-15
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:

@@ -6,6 +6,7 @@ import { getUI } from '../lib/i18n';
 import { CATEGORIES, CATEGORY_KEYS } from '../lib/schema';
 import { getEventFacts } from '../lib/facts';
 import { lineageFamilies, getEventLineage } from '../lib/lineage';
+import { importanceTier } from '../lib/importance';
 import type { Locale } from '../lib/types';
 
 interface Props {
@@ -143,7 +144,7 @@ for (const id of referencedIds) {
     lineage: getEventLineage(ev.id, locale),
     categoryLabel: t.categories[ev.category],
     regionLabel: t.regions[ev.region],
-    importanceLabel: ({ 5: t.levelMilestone, 4: t.levelMajor, 3: t.levelNotable } as Record<number, string>)[ev.importance] || '',
+    importanceLabel: ({ milestone: t.levelMilestone, major: t.levelMajor, notable: t.levelNotable, minor: t.levelMinor, routine: t.levelRoutine } as Record<string, string>)[importanceTier(ev.importance)] || '',
   };
 }
 const eventsJson = JSON.stringify(lineageEvents).replace(/</g, '\\u003c');
@@ -418,7 +419,7 @@ const clientI18n = {
                         <span class="lineage-card-label">{n.label}</span>
                         <span class="lineage-card-title">{n.title}</span>
                         <span class="lineage-card-meta">
-                          <span class="lineage-card-level" aria-label={`${t.importanceUnit} ${n.importance}/5`}>{'◆'.repeat(n.importance)}</span>
+                          <span class="lineage-card-level" aria-label={`${t.importanceUnit} ${n.importance}/10`}>{n.importance}/10</span>
                         </span>
                       </button>
                     </li>
@@ -1154,9 +1155,11 @@ const clientI18n = {
         meta.appendChild(cat);
         meta.appendChild(el('span', 'badge badge-region', e.regionLabel));
         const imp = el('span', 'imp detail-imp');
-        for (let i = 1; i <= 5; i++) imp.appendChild(el('i', i <= e.importance ? 'on' : '', '◆'));
+        imp.appendChild(document.createTextNode(String(e.importance)));
+        imp.appendChild(el('span', 'imp-den', '/10'));
         meta.appendChild(imp);
-        meta.appendChild(el('span', 'ecard-level lv-' + e.importance, e.importanceLabel || ''));
+        const tier = e.importance >= 9 ? 'milestone' : e.importance >= 7 ? 'major' : e.importance >= 5 ? 'notable' : e.importance >= 3 ? 'minor' : 'routine';
+        meta.appendChild(el('span', 'ecard-level lv-' + tier, e.importanceLabel || ''));
         panelBody.appendChild(meta);
 
         const h2 = el('h2', 'detail-title', e.title);

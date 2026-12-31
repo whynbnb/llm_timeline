@@ -3,7 +3,7 @@
 - id: 2015-02-11-batchnorm-paper
   date: 2015-02-11
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -24,7 +24,7 @@
 - id: 2015-02-25-dqn-nature-paper
   date: 2015-02-25
   category: research
-  importance: 5
+  importance: 9
   region: uk
   org: DeepMind
   tags:
@@ -45,7 +45,7 @@
 - id: 2015-05-28-deep-learning-nature-review
   date: 2015-05-28
   category: research
-  importance: 4
+  importance: 7
   region: global
   org: "New York University, Université de Montréal, University of Toronto"
   tags:
@@ -66,7 +66,7 @@
 - id: 2015-11-09-tensorflow-open-source
   date: 2015-11-09
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -90,7 +90,7 @@
 - id: 2015-12-10-resnet-paper
   date: 2015-12-10
   category: research
-  importance: 5
+  importance: 9
   region: cn
   org: Microsoft Research Asia
   tags:
@@ -111,7 +111,7 @@
 - id: 2015-12-11-openai-founded
   date: 2015-12-11
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:

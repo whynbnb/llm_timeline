@@ -10,7 +10,7 @@
 | `id` | string | 是 | 全局唯一，格式 `YYYY-MM-DD-slug`（小写字母、数字、连字符） |
 | `date` | string | 是 | `YYYY-MM-DD`，事件首次官方公布/发生的日期，精确到日 |
 | `category` | enum | 是 | `model` / `opensource` / `research` / `compute` / `policy` / `business` |
-| `importance` | int | 是 | `5` 时代里程碑 · `4` 行业重大 · `3` 重要进展 |
+| `importance` | int | 是 | `1`–`10` 整数：`9–10` 里程碑 · `7–8` 重大 · `5–6` 进展 · `3–4` 记录 · `1–2` 补充 |
 | `region` | enum | 是 | `cn` / `us` / `ca` / `eu` / `uk` / `jp` / `kr` / `in` / `global` |
 | `org` | string | 是 | 主导机构/公司，多个用英文逗号分隔，如 `OpenAI, Microsoft` |
 | `tags` | string[] | 是 | 1–4 个关键词标签（中文为主） |
@@ -137,7 +137,7 @@
 | `date` | string | 是 | `YYYY-MM-DD`，官方公布/首次公开日期（预印本以首次提交日、竞赛以成绩公布日为准） |
 | `type` | enum | 是 | `discovery` 研究突破 · `formalization` 形式化 · `competition` 竞赛 · `benchmark` 评测基准 · `system` 模型与系统 · `ecosystem` 生态 |
 | `mode` | enum | 是 | `autonomous` AI 自主 · `collaborative` 人机协作 · `assisted` AI 辅助（人类主导）· `tool` 工具与评测 |
-| `importance` | int | 是 | `5` 里程碑 · `4` 重大 · `3` 重要 |
+| `importance` | int | 是 | `1`–`10` 整数，分级同主时间线 |
 | `verification` | enum | 是 | `journal` 同行评审 · `lean` Lean 验证 · `graded` 官方阅卷 · `expert` 专家复核 · `computer` 计算验证 · `preprint` 预印本/公告 · `announcement` 公告 |
 | `title.zh` / `title.en` | string | 是 | 双语标题（中文不超过 60 字） |
 | `summary.zh` / `summary.en` | string | 是 | 双语摘要，包含模型、数字、日期、机构或分数等硬信息 |
@@ -161,9 +161,18 @@
 
 ## 重要度（importance）参考
 
-- **5**：改变行业格局的里程碑（如 GPT-4 发布、ChatGPT 上线、DeepSeek-R1、欧盟 AI 法案通过）
-- **4**：头部实验室旗舰发布、超大额融资/算力项目、重大监管落地
-- **3**：重要版本迭代、中型融资、有影响力的研究或开源发布
+重要度采用 **1–10 分**整数，用于卡片强调、时间轴点大小/配色、统计分布以及“不看低分”筛选：
+
+- **10**：开创时代或改写范式的节点（如反向传播、AlexNet、Transformer、GPT-3、AlphaFold 2、ChatGPT、GPT-4、DeepSeek-R1 等）
+- **9**：改变行业格局的里程碑（旗舰发布、关键政策/诉讼、重大算力与商业事件）
+- **8**：具备结构化硬信息（`details`）或至少 4 条来源的重大事件
+- **7**：重大事件（头部实验室旗舰、超大额融资/算力项目、重大监管落地等）
+- **6**：带结构化信息或至少 3 条来源的重要进展
+- **5**：有 2 条来源的重要版本迭代、研究与开源发布
+- **4**：单一来源且无 `details` 的一般记录（当前收录事件的最低分）
+- **1–3**：预留给补充/背景条目；当前未使用，低于所选阈值时会被“不看低分”隐藏
+
+当前主时间线事件分布为 10 分 14 条、9 分 71 条、8 分 115 条、7 分 586 条、6 分 118 条、5 分 170 条、4 分 94 条；数学成就按验证强度与里程碑分级（10 分 10 条、9 分 17 条、8 分 18 条、7 分 13 条、6 分 8 条、5 分 14 条、4 分 2 条）。时间线、时间轴（含数学专题）与数学页均提供“不看低分”开关，可选隐藏不高于 4、5 或 6 分的事件，开关与阈值通过 `localStorage` 跨页面保留，时间线同时写入 URL 参数 `hidelow` 与筛选视图。
 
 ## 编写原则
 

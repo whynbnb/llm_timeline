@@ -3,7 +3,7 @@
 - id: 2023-01-10-deep-synthesis-regulation
   date: 2023-01-10
   category: policy
-  importance: 3
+  importance: 4
   region: cn
   org: CAC, MIIT, MPS
   tags:
@@ -23,7 +23,7 @@
 - id: 2023-01-17-getty-sues-stability-ai
   date: 2023-01-17
   category: policy
-  importance: 4
+  importance: 8
   region: uk
   org: Getty Images, Stability AI
   tags:
@@ -59,7 +59,7 @@
 - id: 2023-01-23-microsoft-openai-multibillion-investment
   date: 2023-01-23
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: Microsoft, OpenAI
   tags:
@@ -80,7 +80,7 @@
 - id: 2023-01-26-nist-ai-rmf-1
   date: 2023-01-26
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: NIST
   tags:
@@ -104,7 +104,7 @@
 - id: 2023-02-01-chatgpt-plus-launch
   date: 2023-02-01
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: OpenAI
   tags:
@@ -125,7 +125,7 @@
 - id: 2023-02-06-google-bard
   date: 2023-02-06
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -146,7 +146,7 @@
 - id: 2023-02-07-microsoft-new-bing
   date: 2023-02-07
   category: model
-  importance: 5
+  importance: 9
   region: us
   org: Microsoft, OpenAI
   tags:
@@ -170,7 +170,7 @@
 - id: 2023-02-27-meta-llama-paper
   date: 2023-02-27
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -190,7 +190,7 @@
 - id: 2023-03-01-openai-gpt-3-5-turbo-whisper-api
   date: 2023-03-01
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -211,7 +211,7 @@
 - id: 2023-03-06-chatbox-open-source
   date: 2023-03-06
   category: opensource
-  importance: 3
+  importance: 5
   region: cn
   org: Chatbox AI
   tags:
@@ -235,7 +235,7 @@
 - id: 2023-03-14-anthropic-claude-launch
   date: 2023-03-14
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -255,7 +255,7 @@
 - id: 2023-03-14-google-med-palm-2
   date: 2023-03-14
   category: model
-  importance: 3
+  importance: 6
   region: us
   org: Google
   tags:
@@ -281,7 +281,7 @@
 - id: 2023-03-14-openai-gpt-4
   date: 2023-03-14
   category: model
-  importance: 5
+  importance: 10
   region: us
   org: OpenAI
   tags:
@@ -333,7 +333,7 @@
 - id: 2023-03-16-baidu-ernie-bot
   date: 2023-03-16
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Baidu
   tags:
@@ -353,7 +353,7 @@
 - id: 2023-03-21-adobe-firefly
   date: 2023-03-21
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Adobe
   tags:
@@ -377,7 +377,7 @@
 - id: 2023-03-21-google-bard-waitlist
   date: 2023-03-21
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Google
   tags:
@@ -397,7 +397,7 @@
 - id: 2023-03-23-openai-chatgpt-plugins
   date: 2023-03-23
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -417,7 +417,7 @@
 - id: 2023-03-30-autogpt-open-source
   date: 2023-03-30
   category: opensource
-  importance: 4
+  importance: 7
   region: uk
   org: Significant Gravitas
   tags:
@@ -438,7 +438,7 @@
 - id: 2023-04-05-meta-segment-anything
   date: 2023-04-05
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -458,7 +458,7 @@
 - id: 2023-04-11-alibaba-tongyi-qianwen
   date: 2023-04-11
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba, Alibaba Cloud
   tags:
@@ -478,7 +478,7 @@
 - id: 2023-04-14-high-flyer-agi-lab
   date: 2023-04-14
   category: business
-  importance: 3
+  importance: 6
   region: cn
   org: High-Flyer, DeepSeek
   tags:
@@ -505,7 +505,7 @@
 - id: 2023-04-14-meta-dinov2
   date: 2023-04-14
   category: opensource
-  importance: 3
+  importance: 6
   region: us
   org: Meta
   tags:
@@ -531,7 +531,7 @@
 - id: 2023-04-20-google-deepmind-merger
   date: 2023-04-20
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google, DeepMind
   tags:
@@ -555,7 +555,7 @@
 - id: 2023-05-03-lmsys-chatbot-arena
   date: 2023-05-03
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: LMSYS, UC Berkeley
   tags:
@@ -585,7 +585,7 @@
 - id: 2023-05-06-iflytek-spark-v1
   date: 2023-05-06
   category: model
-  importance: 3
+  importance: 4
   region: cn
   org: iFlytek
   tags:
@@ -605,7 +605,7 @@
 - id: 2023-05-09-meta-imagebind
   date: 2023-05-09
   category: research
-  importance: 3
+  importance: 5
   region: us
   org: Meta
   tags:
@@ -628,7 +628,7 @@
 - id: 2023-05-09-aider-open-source
   date: 2023-05-09
   category: opensource
-  importance: 3
+  importance: 5
   region: us
   org: Aider
   tags:
@@ -652,7 +652,7 @@
 - id: 2023-05-10-google-bard-palm2-io
   date: 2023-05-10
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Google
   tags:
@@ -672,7 +672,7 @@
 - id: 2023-05-10-google-musiclm
   date: 2023-05-10
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Google
   tags:
@@ -692,7 +692,7 @@
 - id: 2023-05-10-google-palm-2
   date: 2023-05-10
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google
   tags:
@@ -715,7 +715,7 @@
 - id: 2023-05-11-anthropic-100k-context
   date: 2023-05-11
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Anthropic
   tags:
@@ -735,7 +735,7 @@
 - id: 2023-05-15-c-eval-benchmark
   date: 2023-05-15
   category: research
-  importance: 3
+  importance: 4
   region: cn
   org: Shanghai Jiao Tong University, Tsinghua University, University of Edinburgh
   tags:
@@ -755,7 +755,7 @@
 - id: 2023-05-18-chatgpt-ios-app
   date: 2023-05-18
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -776,7 +776,7 @@
 - id: 2023-05-21-lobechat-open-source
   date: 2023-05-21
   category: opensource
-  importance: 3
+  importance: 5
   region: cn
   org: LobeHub (LobeChat)
   tags:
@@ -800,7 +800,7 @@
 - id: 2023-05-22-meta-mms
   date: 2023-05-22
   category: opensource
-  importance: 3
+  importance: 6
   region: us
   org: Meta
   tags:
@@ -826,7 +826,7 @@
 - id: 2023-05-29-stanford-dpo
   date: 2023-05-29
   category: research
-  importance: 3
+  importance: 4
   region: us
   org: Stanford University
   tags:
@@ -846,7 +846,7 @@
 - id: 2023-05-30-nvidia-trillion-market-cap
   date: 2023-05-30
   category: compute
-  importance: 5
+  importance: 9
   region: us
   org: NVIDIA
   tags:
@@ -870,7 +870,7 @@
 - id: 2023-05-30-statement-on-ai-risk
   date: 2023-05-30
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: Center for AI Safety (CAIS)
   tags:
@@ -891,7 +891,7 @@
 - id: 2023-06-08-cohere-series-c
   date: 2023-06-08
   category: business
-  importance: 4
+  importance: 7
   region: ca
   org: Cohere
   tags:
@@ -915,7 +915,7 @@
 - id: 2023-06-09-baai-wudao-3
   date: 2023-06-09
   category: research
-  importance: 3
+  importance: 5
   region: cn
   org: BAAI
   tags:
@@ -939,7 +939,7 @@
 - id: 2023-06-13-amd-instinct-mi300x
   date: 2023-06-13
   category: compute
-  importance: 3
+  importance: 4
   region: us
   org: AMD
   tags:
@@ -960,7 +960,7 @@
 - id: 2023-06-13-openai-function-calling-16k
   date: 2023-06-13
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -981,7 +981,7 @@
 - id: 2023-06-26-databricks-acquires-mosaicml
   date: 2023-06-26
   category: business
-  importance: 3
+  importance: 4
   region: us
   org: Databricks, MosaicML
   tags:
@@ -1001,7 +1001,7 @@
 - id: 2023-06-29-meituan-acquires-light-year
   date: 2023-06-29
   category: business
-  importance: 4
+  importance: 7
   region: cn
   org: Meituan, Light Year
   tags:
@@ -1025,7 +1025,7 @@
 - id: 2023-07-05-pangu-weather-nature
   date: 2023-07-05
   category: research
-  importance: 4
+  importance: 7
   region: cn
   org: Huawei Cloud
   tags:
@@ -1048,7 +1048,7 @@
 - id: 2023-07-07-alibaba-tongyi-wanxiang
   date: 2023-07-07
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba, Alibaba Cloud
   tags:
@@ -1072,7 +1072,7 @@
 - id: 2023-07-07-huawei-pangu-3
   date: 2023-07-07
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Huawei
   tags:
@@ -1093,7 +1093,7 @@
 - id: 2023-07-11-anthropic-claude-2
   date: 2023-07-11
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -1119,7 +1119,7 @@
 - id: 2023-07-12-google-notebooklm
   date: 2023-07-12
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Google
   tags:
@@ -1139,7 +1139,7 @@
 - id: 2023-07-13-china-genai-interim-measures
   date: 2023-07-13
   category: policy
-  importance: 4
+  importance: 8
   region: cn
   org: Cyberspace Administration of China, NDRC, Ministry of Education, MOST, MIIT, MPS, NRTA
   tags:
@@ -1165,7 +1165,7 @@
 - id: 2023-07-13-ftc-investigates-openai
   date: 2023-07-13
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: U.S. Federal Trade Commission, OpenAI
   tags:
@@ -1186,7 +1186,7 @@
 - id: 2023-07-13-google-bard-europe
   date: 2023-07-13
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Google
   tags:
@@ -1206,7 +1206,7 @@
 - id: 2023-07-18-meta-llama-2
   date: 2023-07-18
   category: opensource
-  importance: 5
+  importance: 9
   region: us
   org: Meta, Microsoft
   tags:
@@ -1229,7 +1229,7 @@
 - id: 2023-07-26-stability-sdxl-1
   date: 2023-07-26
   category: opensource
-  importance: 4
+  importance: 7
   region: uk
   org: Stability AI
   tags:
@@ -1249,7 +1249,7 @@
 - id: 2023-07-26-frontier-model-forum
   date: 2023-07-26
   category: policy
-  importance: 3
+  importance: 5
   region: us
   org: Anthropic, Google, Microsoft, OpenAI
   tags:
@@ -1273,7 +1273,7 @@
 - id: 2023-07-28-rt2-vision-language-action
   date: 2023-07-28
   category: research
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -1297,7 +1297,7 @@
 - id: 2023-08-02-meta-audiocraft
   date: 2023-08-02
   category: opensource
-  importance: 3
+  importance: 6
   region: us
   org: Meta
   tags:
@@ -1323,7 +1323,7 @@
 - id: 2023-08-03-alibaba-qwen-7b
   date: 2023-08-03
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud, Qwen Team
   tags:
@@ -1345,7 +1345,7 @@
 - id: 2023-08-09-anthropic-claude-instant-1-2
   date: 2023-08-09
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: Anthropic
   tags:
@@ -1368,7 +1368,7 @@
 - id: 2023-08-17-bytedance-doubao-beta
   date: 2023-08-17
   category: model
-  importance: 3
+  importance: 5
   region: cn
   org: ByteDance
   tags:
@@ -1392,7 +1392,7 @@
 - id: 2023-08-22-meta-seamlessm4t
   date: 2023-08-22
   category: opensource
-  importance: 3
+  importance: 6
   region: us
   org: Meta
   tags:
@@ -1418,7 +1418,7 @@
 - id: 2023-08-22-openai-gpt-3-5-turbo-fine-tuning
   date: 2023-08-22
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: OpenAI
   tags:
@@ -1438,7 +1438,7 @@
 - id: 2023-08-23-anthropic-claude-2-amazon-bedrock
   date: 2023-08-23
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Anthropic
   tags:
@@ -1458,7 +1458,7 @@
 - id: 2023-08-24-meta-code-llama
   date: 2023-08-24
   category: opensource
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -1484,7 +1484,7 @@
 - id: 2023-08-28-chatgpt-enterprise
   date: 2023-08-28
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -1505,7 +1505,7 @@
 - id: 2023-08-29-huawei-mate-60-pro
   date: 2023-08-29
   category: compute
-  importance: 4
+  importance: 7
   region: cn
   org: Huawei
   tags:
@@ -1529,7 +1529,7 @@
 - id: 2023-08-31-first-batch-genai-filing
   date: 2023-08-31
   category: policy
-  importance: 4
+  importance: 7
   region: cn
   org: Baidu, ByteDance, Zhipu AI, Chinese Academy of Sciences, Baichuan Intelligence, SenseTime, MiniMax, Shanghai AI Laboratory
   tags:
@@ -1552,7 +1552,7 @@
 - id: 2023-09-06-baichuan-2
   date: 2023-09-06
   category: opensource
-  importance: 3
+  importance: 5
   region: cn
   org: Baichuan Intelligence
   tags:
@@ -1575,7 +1575,7 @@
 - id: 2023-09-07-anthropic-claude-pro
   date: 2023-09-07
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Anthropic
   tags:
@@ -1595,7 +1595,7 @@
 - id: 2023-09-07-tencent-hunyuan
   date: 2023-09-07
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Tencent
   tags:
@@ -1615,7 +1615,7 @@
 - id: 2023-09-19-deepmind-alphamissense
   date: 2023-09-19
   category: research
-  importance: 4
+  importance: 7
   region: uk
   org: Google DeepMind
   tags:
@@ -1635,7 +1635,7 @@
 - id: 2023-09-19-google-bard-extensions
   date: 2023-09-19
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Google
   tags:
@@ -1655,7 +1655,7 @@
 - id: 2023-09-19-authors-guild-openai-lawsuit
   date: 2023-09-19
   category: policy
-  importance: 4
+  importance: 8
   region: us
   org: Authors Guild, OpenAI
   tags:
@@ -1691,7 +1691,7 @@
 - id: 2023-09-20-huawei-atlas-900-supercluster
   date: 2023-09-20
   category: compute
-  importance: 4
+  importance: 7
   region: cn
   org: Huawei
   tags:
@@ -1712,7 +1712,7 @@
 - id: 2023-09-20-openai-dall-e-3
   date: 2023-09-20
   category: model
-  importance: 4
+  importance: 8
   region: us
   org: OpenAI
   tags:
@@ -1741,7 +1741,7 @@
 - id: 2023-09-21-microsoft-365-copilot
   date: 2023-09-21
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Microsoft
   tags:
@@ -1764,7 +1764,7 @@
 - id: 2023-09-25-amazon-anthropic-investment
   date: 2023-09-25
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: Amazon, Anthropic
   tags:
@@ -1788,7 +1788,7 @@
 - id: 2023-09-25-openai-gpt-4v-voice-vision
   date: 2023-09-25
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -1811,7 +1811,7 @@
 - id: 2023-09-27-meta-emu
   date: 2023-09-27
   category: research
-  importance: 3
+  importance: 5
   region: us
   org: Meta
   tags:
@@ -1834,7 +1834,7 @@
 - id: 2023-09-27-meta-llama-2-long
   date: 2023-09-27
   category: research
-  importance: 3
+  importance: 4
   region: us
   org: Meta
   tags:
@@ -1854,7 +1854,7 @@
 - id: 2023-09-27-meta-meta-ai-assistant
   date: 2023-09-27
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Meta
   tags:
@@ -1874,7 +1874,7 @@
 - id: 2023-09-27-mistral-7b
   date: 2023-09-27
   category: opensource
-  importance: 4
+  importance: 7
   region: eu
   org: Mistral AI
   tags:
@@ -1894,7 +1894,7 @@
 - id: 2023-10-06-open-webui-open-source
   date: 2023-10-06
   category: opensource
-  importance: 3
+  importance: 5
   region: global
   org: Open WebUI
   tags:
@@ -1918,7 +1918,7 @@
 - id: 2023-10-09-moonshot-kimi-chat
   date: 2023-10-09
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Moonshot AI
   tags:
@@ -1938,7 +1938,7 @@
 - id: 2023-10-17-baichuan-300m-funding
   date: 2023-10-17
   category: business
-  importance: 3
+  importance: 5
   region: cn
   org: Baichuan Intelligence, Alibaba, Tencent, Xiaomi
   tags:
@@ -1962,7 +1962,7 @@
 - id: 2023-10-17-baidu-ernie-4
   date: 2023-10-17
   category: model
-  importance: 4
+  importance: 7
   region: cn
   org: Baidu
   tags:
@@ -1985,7 +1985,7 @@
 - id: 2023-10-17-bis-china-chip-export-controls
   date: 2023-10-17
   category: policy
-  importance: 5
+  importance: 9
   region: us
   org: U.S. Department of Commerce, BIS
   tags:
@@ -2011,7 +2011,7 @@
 - id: 2023-10-18-global-ai-governance-initiative
   date: 2023-10-18
   category: policy
-  importance: 3
+  importance: 5
   region: cn
   org: Ministry of Foreign Affairs
   tags:
@@ -2034,7 +2034,7 @@
 - id: 2023-10-20-zhipu-25b-funding
   date: 2023-10-20
   category: business
-  importance: 3
+  importance: 5
   region: cn
   org: Zhipu AI, Alibaba, Tencent, Meituan, Ant Group, Xiaomi
   tags:
@@ -2058,7 +2058,7 @@
 - id: 2023-10-27-chatglm3-open-source
   date: 2023-10-27
   category: opensource
-  importance: 3
+  importance: 5
   region: cn
   org: Zhipu AI, Tsinghua University
   tags:
@@ -2082,7 +2082,7 @@
 - id: 2023-10-30-biden-ai-executive-order
   date: 2023-10-30
   category: policy
-  importance: 5
+  importance: 9
   region: us
   org: The White House
   tags:
@@ -2103,7 +2103,7 @@
 - id: 2023-10-30-g7-hiroshima-ai-code
   date: 2023-10-30
   category: policy
-  importance: 3
+  importance: 6
   region: global
   org: G7
   tags:
@@ -2138,7 +2138,7 @@
 - id: 2023-11-01-bletchley-declaration
   date: 2023-11-01
   category: policy
-  importance: 4
+  importance: 7
   region: uk
   org: UK Government
   tags:
@@ -2162,7 +2162,7 @@
 - id: 2023-11-02-deepseek-coder
   date: 2023-11-02
   category: opensource
-  importance: 3
+  importance: 6
   region: cn
   org: DeepSeek, High-Flyer
   tags:
@@ -2195,7 +2195,7 @@
 - id: 2023-11-02-uk-ai-safety-institute
   date: 2023-11-02
   category: policy
-  importance: 4
+  importance: 8
   region: uk
   org: UK Government
   tags:
@@ -2231,7 +2231,7 @@
 - id: 2023-11-03-xai-grok-1-announcement
   date: 2023-11-03
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: xAI
   tags:
@@ -2254,7 +2254,7 @@
 - id: 2023-11-06-lingyiwanwu-yi
   date: 2023-11-06
   category: opensource
-  importance: 3
+  importance: 5
   region: cn
   org: 01.AI, Alibaba Cloud
   tags:
@@ -2278,7 +2278,7 @@
 - id: 2023-11-06-openai-devday-gpt-4-turbo
   date: 2023-11-06
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -2305,7 +2305,7 @@
 - id: 2023-11-14-deepmind-graphcast-science
   date: 2023-11-14
   category: research
-  importance: 4
+  importance: 8
   region: uk
   org: Google DeepMind
   tags:
@@ -2352,7 +2352,7 @@
 - id: 2023-11-15-microsoft-maia-100-cobalt-100
   date: 2023-11-15
   category: compute
-  importance: 4
+  importance: 7
   region: us
   org: Microsoft
   tags:
@@ -2373,7 +2373,7 @@
 - id: 2023-11-16-meta-emu-video-edit
   date: 2023-11-16
   category: research
-  importance: 3
+  importance: 6
   region: us
   org: Meta
   tags:
@@ -2399,7 +2399,7 @@
 - id: 2023-11-17-openai-board-fires-altman
   date: 2023-11-17
   category: business
-  importance: 5
+  importance: 9
   region: us
   org: OpenAI
   tags:
@@ -2426,7 +2426,7 @@
 - id: 2023-11-20-gpqa-benchmark
   date: 2023-11-20
   category: research
-  importance: 4
+  importance: 8
   region: us
   org: NYU, Anthropic, Cohere
   tags:
@@ -2464,7 +2464,7 @@
 - id: 2023-11-21-anthropic-claude-2-1
   date: 2023-11-21
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Anthropic
   tags:
@@ -2487,7 +2487,7 @@
 - id: 2023-11-21-openai-chatgpt-voice-free
   date: 2023-11-21
   category: model
-  importance: 3
+  importance: 5
   region: us
   org: OpenAI
   tags:
@@ -2510,7 +2510,7 @@
 - id: 2023-11-28-pika-labs-1-0
   date: 2023-11-28
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Pika Labs
   tags:
@@ -2534,7 +2534,7 @@
 - id: 2023-11-29-deepseek-llm-67b
   date: 2023-11-29
   category: opensource
-  importance: 3
+  importance: 6
   region: cn
   org: DeepSeek
   tags:
@@ -2561,7 +2561,7 @@
 - id: 2023-11-29-gnome-materials
   date: 2023-11-29
   category: research
-  importance: 4
+  importance: 7
   region: uk
   org: Google DeepMind
   tags:
@@ -2585,7 +2585,7 @@
 - id: 2023-11-30-meta-audiobox-seamless
   date: 2023-11-30
   category: opensource
-  importance: 3
+  importance: 6
   region: us
   org: Meta
   tags:
@@ -2614,7 +2614,7 @@
 - id: 2023-11-30-openai-tender-offer-86b
   date: 2023-11-30
   category: business
-  importance: 4
+  importance: 7
   region: us
   org: OpenAI
   tags:
@@ -2635,7 +2635,7 @@
 - id: 2023-12-01-alibaba-qwen-72b
   date: 2023-12-01
   category: opensource
-  importance: 4
+  importance: 7
   region: cn
   org: Alibaba Cloud, Qwen Team
   tags:
@@ -2659,7 +2659,7 @@
 - id: 2023-12-01-mamba-selective-state-spaces
   date: 2023-12-01
   category: research
-  importance: 3
+  importance: 4
   region: us
   org: Carnegie Mellon University, Princeton University
   tags:
@@ -2679,7 +2679,7 @@
 - id: 2023-12-06-google-gemini-1
   date: 2023-12-06
   category: model
-  importance: 5
+  importance: 9
   region: us
   org: Google DeepMind
   tags:
@@ -2702,7 +2702,7 @@
 - id: 2023-12-06-meta-imagine-with-meta-ai
   date: 2023-12-06
   category: model
-  importance: 3
+  importance: 4
   region: us
   org: Meta
   tags:
@@ -2722,7 +2722,7 @@
 - id: 2023-12-07-meta-purple-llama-llama-guard
   date: 2023-12-07
   category: policy
-  importance: 3
+  importance: 6
   region: us
   org: Meta
   tags:
@@ -2748,7 +2748,7 @@
 - id: 2023-12-07-sarvam-ai-series-a
   date: 2023-12-07
   category: business
-  importance: 4
+  importance: 7
   region: in
   org: Sarvam AI
   tags:
@@ -2769,7 +2769,7 @@
 - id: 2023-12-09-eu-ai-act-political-agreement
   date: 2023-12-09
   category: policy
-  importance: 5
+  importance: 9
   region: eu
   org: European Parliament, Council of the European Union
   tags:
@@ -2789,7 +2789,7 @@
 - id: 2023-12-11-mistral-mixtral-8x7b
   date: 2023-12-11
   category: opensource
-  importance: 4
+  importance: 7
   region: eu
   org: Mistral AI
   tags:
@@ -2813,7 +2813,7 @@
 - id: 2023-12-13-google-gemini-pro-api
   date: 2023-12-13
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Google DeepMind
   tags:
@@ -2840,7 +2840,7 @@
 - id: 2023-12-14-funsearch-math-discoveries
   date: 2023-12-14
   category: research
-  importance: 4
+  importance: 7
   region: uk
   org: Google DeepMind
   tags:
@@ -2864,7 +2864,7 @@
 - id: 2023-12-20-midjourney-v6
   date: 2023-12-20
   category: model
-  importance: 4
+  importance: 7
   region: us
   org: Midjourney
   tags:
@@ -2888,7 +2888,7 @@
 - id: 2023-12-27-nyt-sues-openai-microsoft
   date: 2023-12-27
   category: policy
-  importance: 4
+  importance: 7
   region: us
   org: The New York Times, OpenAI, Microsoft
   tags:

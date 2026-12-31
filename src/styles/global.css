@@ -1555,12 +1555,12 @@ html[data-theme='light'] .ecard:hover {
   white-space: nowrap;
 }
 
-.ecard-level.lv-5 {
+.ecard-level.lv-milestone {
   color: var(--gold);
   background: color-mix(in srgb, var(--gold) 16%, transparent);
 }
 
-.ecard-level.lv-4 {
+.ecard-level.lv-major {
   color: var(--cat);
   background: color-mix(in srgb, var(--cat) 14%, transparent);
 }
@@ -1708,7 +1708,7 @@ html[data-theme='light'] .srctype.type-repo {
   background: color-mix(in srgb, var(--cat, var(--accent)) 12%, transparent);
 }
 
-.ecard[data-importance='5'] {
+.ecard[data-importance-tier='milestone'] {
   border-color: color-mix(in srgb, var(--cat) 35%, var(--border));
   background:
     radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--cat) 20%, transparent), transparent 58%),
@@ -1716,23 +1716,23 @@ html[data-theme='light'] .srctype.type-repo {
     var(--card);
 }
 
-.ecard[data-importance='5'] .ecard-watermark {
+.ecard[data-importance-tier='milestone'] .ecard-watermark {
   width: 150px;
   height: 150px;
   opacity: 0.09;
 }
 
 @media (min-width: 900px) {
-  .ecard[data-importance='5'] {
+  .ecard[data-importance-tier='milestone'] {
     grid-column: span 2;
   }
 
-  .ecard[data-importance='5'] .ecard-title {
+  .ecard[data-importance-tier='milestone'] .ecard-title {
     font-size: 1.32rem;
     line-height: 1.4;
   }
 
-  .ecard[data-importance='5'] .ecard-summary {
+  .ecard[data-importance-tier='milestone'] .ecard-summary {
     font-size: 0.94rem;
     -webkit-line-clamp: 4;
   }
@@ -3177,12 +3177,12 @@ html[data-theme='light'] .ecard:hover {
   background: var(--chip-bg);
 }
 
-.ecard-level.lv-5 {
+.ecard-level.lv-milestone {
   color: var(--accent);
   background: color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
-.ecard-level.lv-4 {
+.ecard-level.lv-major {
   color: var(--text-dim);
   background: var(--chip-bg);
 }
@@ -3226,25 +3226,25 @@ html[data-theme='light'] .ecard:hover {
   background: var(--chip-bg);
 }
 
-.ecard[data-importance='5'] {
+.ecard[data-importance-tier='milestone'] {
   border-color: var(--border-strong);
   background: var(--card-solid);
 }
 
-.ecard[data-importance='5']::before {
+.ecard[data-importance-tier='milestone']::before {
   height: 3px;
   opacity: 1;
 }
 
 @media (min-width: 900px) {
-  .ecard[data-importance='5'] .ecard-title {
+  .ecard[data-importance-tier='milestone'] .ecard-title {
     font-family: var(--font-serif);
     font-size: 1.3rem;
     font-weight: 600;
     letter-spacing: -0.005em;
   }
 
-  .ecard[data-importance='5'] .ecard-summary {
+  .ecard[data-importance-tier='milestone'] .ecard-summary {
     font-size: 0.94rem;
   }
 }
@@ -7131,4 +7131,100 @@ a.hbar-row:hover .hbar-fill {
   .math-note {
     font-size: 0.76rem;
   }
+}
+
+
+/* ---------- 1–10 importance scores & hide-low control ---------- */
+.imp {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 1px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.imp i {
+  display: none;
+}
+
+.imp-den {
+  font-size: 0.58rem;
+  font-weight: 500;
+  color: var(--text-faint);
+}
+
+.detail-meta .detail-imp {
+  margin-left: 2px;
+}
+
+.hide-low-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 4px;
+  padding: 3px 9px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--chip-bg);
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.hide-low-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.hide-low-toggle input {
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.hide-low-control select {
+  border: 0;
+  padding: 1px 2px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.76rem;
+  cursor: pointer;
+}
+
+.hide-low-control select:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.math-importance {
+  color: var(--gold);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.ecard-level.lv-minor,
+.ecard-level.lv-routine {
+  color: var(--text-dim);
+  background: var(--chip-bg);
+}
+
+.lineage-card-level {
+  font-size: 0.62rem;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.9;
 }
